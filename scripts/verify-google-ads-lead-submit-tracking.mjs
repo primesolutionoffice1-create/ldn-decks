@@ -46,6 +46,9 @@ function loadLeadSubmit({ sendResult, googleAdsCalls = [], eventId = 'event-123'
     getUtmParams() {
       return {};
     },
+    getLeadAttributionContext() {
+      return {};
+    },
     getOptionalTrackingConsent() {
       return 'declined';
     },
@@ -61,6 +64,7 @@ function loadLeadSubmit({ sendResult, googleAdsCalls = [], eventId = 'event-123'
     async sendContactEmail() {
       return sendResult;
     },
+    trackFormStart() {},
     trackFormSubmit({ eventId: trackedEventId, formType }) {
       return {
         eventId: trackedEventId,

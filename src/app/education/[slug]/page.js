@@ -12,6 +12,8 @@ import ServiceAreasGrid from '@/components/ServiceAreasGrid';
 import CallLink from '@/components/CallLink';
 import GuideCommercialLinks from '@/components/GuideCommercialLinks';
 import MidArticleCta from '@/components/MidArticleCta';
+import EstimateArticleCta from '@/components/EstimateArticleCta';
+import { estimateMidIndex, estimatePlacementFor } from '@/lib/estimateCtaPlacements';
 import styles from '@/app/blog/[slug]/BlogContent.module.css';
 
 // Pre-render all education articles at build time for proper indexing
@@ -188,14 +190,17 @@ export default async function SingleEducationPage({ params }) {
 
   // Mid-article CTA slot: nearest H2 boundary to the midpoint (see blog
   // template for rationale). Short guides skip it.
+  const estimatePlacement = estimatePlacementFor(`education/${article.slug}`);
   const h2Indexes = paragraphs
     .map((para, i) => (para.startsWith('## ') ? i : -1))
     .filter((i) => i > 0);
-  const midCtaIdx = paragraphs.length >= 16 && h2Indexes.length
-    ? h2Indexes.reduce((best, i) =>
-        Math.abs(i - paragraphs.length / 2) < Math.abs(best - paragraphs.length / 2) ? i : best,
-      h2Indexes[0])
-    : -1;
+  const midCtaIdx = estimatePlacement
+    ? estimateMidIndex(paragraphs)
+    : paragraphs.length >= 16 && h2Indexes.length
+      ? h2Indexes.reduce((best, i) =>
+          Math.abs(i - paragraphs.length / 2) < Math.abs(best - paragraphs.length / 2) ? i : best,
+        h2Indexes[0])
+      : -1;
 
   const articleDate = new Date(article.date);
   const articleModifiedDate = new Date(article.dateModified || article.date);
@@ -354,7 +359,11 @@ export default async function SingleEducationPage({ params }) {
 
                {paragraphs.map((para, idx) => (
                  <React.Fragment key={`block-${idx}`}>
-                   {idx === midCtaIdx && <MidArticleCta />}
+                   {idx === midCtaIdx && (
+                     estimatePlacement
+                       ? <EstimateArticleCta location="mid_article" />
+                       : <MidArticleCta />
+                   )}
                    {renderContentBlock(para, idx)}
                  </React.Fragment>
                ))}
@@ -414,6 +423,14 @@ export default async function SingleEducationPage({ params }) {
                  </p>
                  <Link href="/get-estimate" className={styles.ctaBtn}>Get a Free Estimate</Link>
                </div>
+
+               {estimatePlacement && (
+                 <EstimateArticleCta
+                   location="end_article"
+                   serviceHref={estimatePlacement.href}
+                   serviceLabel={estimatePlacement.label}
+                 />
+               )}
              </div>
           </div>
        </div>

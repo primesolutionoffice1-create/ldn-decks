@@ -4,6 +4,7 @@ import { usePathname } from 'next/navigation';
 import { useContact } from '@/context/ContactContext';
 import styles from './ContactForm.module.css';
 import { useLeadSubmit } from '@/hooks/useLeadSubmit';
+import { onEstimateFormFocus } from '@/lib/tracking';
 import { createSubmissionGate } from '@/lib/submissionGate';
 import CallLink from '@/components/CallLink';
 import { formatServiceArea } from '@/lib/business';
@@ -19,6 +20,7 @@ export default function ContactForm({ hideInfoCol = false, noPadding = false, de
   ].includes(pathname);
   const { closeContact } = useContact();
   const submit = useLeadSubmit({ formType: 'quote' });
+  const formId = hideInfoCol ? 'embedded_contact_form' : 'contact_form';
   const fieldId = useId();
   const id = (name) => `${fieldId}-${name}`;
 
@@ -80,10 +82,12 @@ export default function ContactForm({ hideInfoCol = false, noPadding = false, de
           )}
           <div className={`${styles.formCol} ${noPadding ? styles.formColNoPadding : ''}`}>
             <form
+              id={formId}
               onSubmit={handleSubmit}
+              onFocusCapture={onEstimateFormFocus}
               className={styles.formBlock}
               aria-label="Project Inquiry Form"
-              data-form-location={hideInfoCol ? 'embedded_contact_form' : 'contact_form'}
+              data-form-location={formId}
             >
               {/* Honeypot — bots auto-fill every input, real users never see this.
                   Server-side check in sendEmail.js silently accepts then drops. */}

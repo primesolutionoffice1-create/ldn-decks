@@ -6,6 +6,7 @@ import MobileProofStrip from "@/components/MobileProofStrip";
 import Features from "@/components/Features";
 import CalculatorCTA from "@/components/CalculatorCTA";
 import FinancingTeaser from "@/components/FinancingTeaser";
+import EstimateArticleCta from "@/components/EstimateArticleCta";
 import Introduction from "@/components/Introduction";
 import MaterialPartners from "@/components/MaterialPartners";
 import NamedAuthor from "@/components/NamedAuthor";
@@ -222,6 +223,7 @@ export default function Home() {
             <RelatedGuides currentPath="/" />
             <VideoSection />
             <ContactMap />
+            <EstimateArticleCta location="home" />
             <ContactHome />
       </main>
     );
