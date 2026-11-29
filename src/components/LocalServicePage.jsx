@@ -10,7 +10,7 @@ import { ORG_ID } from '@/lib/business';
 import { SITE_URL } from '@/lib/seo';
 import { publicProfileLinks } from '@/lib/publicProfiles';
 import { buildCityProfile, servicePageTypes } from '@/data/localServicePages';
-import { deckBuilderPath, isCompetingCityServicePath } from '@/lib/consolidatedCityUrls';
+import { competingCityServiceDestination, competingCityServiceLinkLabel, deckBuilderPath } from '@/lib/consolidatedCityUrls';
 import { localServiceBuyerFaqs } from '@/data/localServiceBuyerFaqs';
 import styles from './LocalServicePage.module.css';
 
@@ -202,9 +202,8 @@ export default function LocalServicePage({ city, serviceKey }) {
   }));
   const publicReviewSources = publicProfileLinks();
   const localServiceHref = (item) => {
-    if (isCompetingCityServicePath(item.path, city.citySlug)) {
-      return deckBuilderPath(city.citySlug);
-    }
+    const consolidated = competingCityServiceDestination(item.path, city.citySlug);
+    if (consolidated) return consolidated;
     if (item.path === 'service') {
       return STATIC_DECK_BUILDER_CITY_SLUGS.has(city.citySlug)
         ? deckBuilderPath(city.citySlug)
@@ -220,9 +219,8 @@ export default function LocalServicePage({ city, serviceKey }) {
     seenSiblingHrefs.add(href);
     siblingServiceLinks.push({
       href,
-      label: isCompetingCityServicePath(item.path, city.citySlug)
-        ? `Deck builder in ${city.city}`
-        : `${item.label} in ${city.city}`,
+      label: competingCityServiceLinkLabel(item.path, city.citySlug, city.city)
+        || `${item.label} in ${city.city}`,
     });
   }
   const pageContext = {

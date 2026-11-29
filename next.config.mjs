@@ -456,9 +456,11 @@ const nextConfig = {
       { source: '/service/stafford', destination: '/deck-builder-stafford-va', permanent: true },
 
       // Competing city-service copies for the 14 deck-builder pages.
-      // Each hop lands on that city's own /deck-builder-{slug}-va URL.
-      // Cascades is not sent to Sterling. Broadlands, Lansdowne, and
-      // One Loudoun are not sent to Ashburn. Fairfax Station is not included.
+      // Composite copies land on that city's deck-builder page. Deck-repair
+      // copies land on /services/deck-repair. Screened-porch copies land on
+      // the Fairfax, Loudoun, or Northern Virginia porch page. Cascades is
+      // not sent to Sterling. Broadlands, Lansdowne, and One Loudoun are not
+      // sent to Ashburn. Fairfax Station is not included.
       // PR #264 (open) only adds /deck-builder-sterling, a different source.
       // /service/lansdowne and /service/broadlands were the two dedicated
       // deck-builder cities still missing from the /service/ list above.
