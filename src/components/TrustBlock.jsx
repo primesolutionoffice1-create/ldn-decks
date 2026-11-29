@@ -1,5 +1,5 @@
 import { BUSINESS } from '@/lib/business';
-import { TRUST, visibleGoogleRating } from '@/lib/trust';
+import { TRUST, programConfirmation, visibleGoogleRating } from '@/lib/trust';
 import styles from './TrustBlock.module.css';
 
 export default function TrustBlock() {
@@ -12,7 +12,7 @@ export default function TrustBlock() {
         {TRUST.programs.map((program) => (
           <li key={program.id} className={styles.badge}>
             <strong>{program.label}</strong>
-            <span>Confirmed by the owner on October 31, 2026. Not a TrexPro labor-warranty tier.</span>
+            <span>{programConfirmation(program)}</span>
           </li>
         ))}
         <li className={styles.badge}>
