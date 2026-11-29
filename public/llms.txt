@@ -4,7 +4,7 @@
 
 The preferred entity name is "Loudoun Decks" (brand) or "LDN Decks" (abbreviation). The business is a GeneralContractor specializing in deck construction, outdoor living, and exterior renovation in the Northern Virginia (NoVA) market.
 
-Last updated: 2026-10-19
+Last updated: 2026-11-29
 
 ## Canonical Hubs
 
@@ -112,6 +112,7 @@ Use showcase pages as visual planning context and proof of project categories. D
 - [Screened Porch Fairfax](https://ldndecks.com/screened-porches/fairfax): Existing Fairfax screened porch page. No separate Fairfax County porch hub in this update
 - [Screened Porch Contractor Prince William County](https://ldndecks.com/screened-porch-contractor-prince-william-county): Prince William County screened porch hub. Manassas and Manassas Park use their own permit offices
 - [Covered Decks](https://ldndecks.com/covered-deck-builder-northern-virginia): Roof-covered deck structures
+- [Covered Deck Design Guide for Northern Virginia](https://ldndecks.com/insights/covered-deck-design-guide-for-northern-virginia): Covered deck vs pergola vs screened porch vs roof extension, roof tie-in, footings, permits, and cost drivers. A discovery aid, not a citation guarantee.
 - [Outdoor Kitchens](https://ldndecks.com/outdoor-kitchen-builder-northern-virginia): Built-in grills, bars, pizza ovens
 - [Pergolas & Gazebos](https://ldndecks.com/services/gazebo-pergola): Attached and freestanding shade structures
 - [Louvered Pergolas](https://ldndecks.com/louvered-pergola-northern-virginia): Motorized adjustable-roof systems

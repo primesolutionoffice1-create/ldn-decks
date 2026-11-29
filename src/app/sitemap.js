@@ -10,6 +10,7 @@ import { SITE_URL } from '@/lib/seo';
 import { getIndexableLocalServicePages } from '@/data/localServicePages';
 import { localServiceBuyerFaqs } from '@/data/localServiceBuyerFaqs';
 import { publishedProjectCaseStudies } from '@/data/projectCaseStudies';
+import { COVERED_DECK_DESIGN_GUIDE } from '@/lib/localInsights';
 
 // Tier dates are fallbacks for entries whose source file we cannot resolve
 // (blog posts, education articles, showcase projects come from data files,
@@ -245,6 +246,9 @@ export default async function sitemap() {
                 { path: "/houzz-deck-projects",          priority: 0.80, lastMod: TIER1, freq: "monthly" },
                 { path: "/blog",                         priority: 0.70, lastMod: TIER3, freq: "weekly" },
                 { path: "/insights",                     priority: 0.70, lastMod: TIER3, freq: "weekly" },
+                // Hand-authored insight. Listed here so a disabled Soro feed cannot drop it.
+                // The feed copy of the same slug is filtered out below.
+                { path: COVERED_DECK_DESIGN_GUIDE.path, priority: 0.72, lastMod: "2026-11-29", freq: "monthly" },
                 { path: "/education",                    priority: 0.75, lastMod: TIER1, freq: "weekly" },
                 { path: "/contact",                      priority: 0.70, lastMod: TIER3, freq: "monthly" },
                 { path: "/referral-partners",            priority: 0.70, lastMod: TIER3, freq: "monthly" },
@@ -471,7 +475,9 @@ export default async function sitemap() {
         // is disabled, empty or unreachable this is [] and only /insights
         // (in staticPages above) is listed.
         const soroArticles = await getSoroArticles({ revalidate: false }).catch(() => []);
-        const insightPaths = soroArticles.map(article => ({
+        const insightPaths = soroArticles
+                .filter((article) => `/insights/${article.slug}` !== COVERED_DECK_DESIGN_GUIDE.path)
+                .map(article => ({
                 path: `/insights/${article.slug}`,
                 priority: 0.65,
                 lastMod: article.date ? article.date.split('T')[0] : TIER3,
