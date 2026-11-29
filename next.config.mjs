@@ -1,6 +1,22 @@
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { gsc404Redirects } from './src/lib/gsc404Redirects.mjs';
+import { competingCityServiceRedirects } from './src/lib/consolidatedCityUrls.mjs';
+
+const cityServiceRedirects = [
+  ...competingCityServiceRedirects(),
+  { source: '/service/lansdowne', destination: '/deck-builder-lansdowne-va', permanent: true },
+  { source: '/service/broadlands', destination: '/deck-builder-broadlands-va', permanent: true },
+];
+
+// www host rules must stay above the www catch-all so these city URLs
+// reach the deck-builder page in one hop.
+const cityServiceWwwRedirects = cityServiceRedirects.map(({ source, destination }) => ({
+  source,
+  has: [{ type: 'host', value: 'www.ldndecks.com' }],
+  destination: `https://ldndecks.com${destination}`,
+  statusCode: 301,
+}));
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
@@ -35,6 +51,7 @@ const nextConfig = {
   async redirects() {
     return [
       ...gscWwwRedirects,
+      ...cityServiceWwwRedirects,
       { source: '/review-request', destination: 'https://ldndecks.com/review', statusCode: 301 },
       // Primary Domain Normalization (www -> non-www)
       // Moving this to the top ensures 1-hop redirection for Googlebot.
@@ -437,6 +454,15 @@ const nextConfig = {
       { source: '/service/purcellville', destination: '/deck-builder-purcellville-va', permanent: true },
       { source: '/service/one-loudoun', destination: '/deck-builder-one-loudoun-va', permanent: true },
       { source: '/service/stafford', destination: '/deck-builder-stafford-va', permanent: true },
+
+      // Competing city-service copies for the 14 deck-builder pages.
+      // Each hop lands on that city's own /deck-builder-{slug}-va URL.
+      // Cascades is not sent to Sterling. Broadlands, Lansdowne, and
+      // One Loudoun are not sent to Ashburn. Fairfax Station is not included.
+      // PR #264 (open) only adds /deck-builder-sterling, a different source.
+      // /service/lansdowne and /service/broadlands were the two dedicated
+      // deck-builder cities still missing from the /service/ list above.
+      ...cityServiceRedirects,
 
       // Legacy WordPress image redirects (broken 404s from old WP upload paths)
       { source: '/wp-content/uploads/2024/09/ldndecks-logo-new-e1731874431860.webp', destination: '/ldndecks-logo.webp', permanent: true },

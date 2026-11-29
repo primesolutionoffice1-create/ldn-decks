@@ -36,7 +36,7 @@ export default function Page() {
       permitLabel="Fairfax County permit guide"
       serviceCityLinks={[
         { href: '/screened-porches/fairfax', label: 'Screened porches in Fairfax' },
-        { href: '/screened-porches/centreville', label: 'Screened porches in Centreville' },
+        { href: '/deck-builder-centreville-va', label: 'Deck builder in Centreville' },
         { href: '/screened-porches/mclean', label: 'Screened porches in McLean' },
         { href: '/screened-porches/vienna', label: 'Screened porches in Vienna' },
         { href: '/screened-porches/herndon', label: 'Screened porches in Herndon' },
