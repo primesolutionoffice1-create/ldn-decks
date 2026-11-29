@@ -9,7 +9,6 @@ export const TRUST = {
       id: 'trex-platinum-partner',
       label: 'Trex Platinum Partner',
       confirmedOn: '2026-10-31',
-      note: 'Not a TrexPro labor-warranty tier.',
     },
     {
       id: 'timbertech-certified',
