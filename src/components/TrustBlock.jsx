@@ -21,11 +21,13 @@ export default function TrustBlock() {
         </li>
         {rating ? (
           <li className={styles.badge}>
-            <strong>Google {rating.ratingValue.toFixed(1)}</strong>
+            {/* Visible text only. This line is not JSON-LD. */}
+            <a href={rating.profileUrl}>
+              {`Google: ${rating.ratingValue.toFixed(1)} from ${rating.reviewCount} ratings`}
+            </a>
             <span>
-              {rating.reviewCount} reviews, as of <time dateTime={rating.asOf}>{rating.asOfLabel}</time>
+              as of <time dateTime={rating.asOf}>{rating.asOfLabel}</time>
             </span>
-            <a href={rating.profileUrl}>Open public profile</a>
             {rating.writeReviewUrl ? <a href={rating.writeReviewUrl}>Leave a review</a> : null}
           </li>
         ) : null}
