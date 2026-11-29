@@ -9,6 +9,7 @@ export const TRUST = {
       id: 'trex-platinum-partner',
       label: 'Trex Platinum Partner',
       confirmedOn: '2026-10-31',
+      note: 'Not a TrexPro labor-warranty tier.',
     },
     {
       id: 'timbertech-certified',
@@ -28,6 +29,13 @@ export const TRUST = {
     writeReviewUrl: 'https://search.google.com/local/writereview?placeid=ChIJPemJZw5FtokRCbr9O-EO1pE',
   },
 };
+
+const PROGRAM_CONFIRMED = 'Confirmed by the owner on October 31, 2026.';
+
+export function programConfirmation(program) {
+  const note = typeof program?.note === 'string' ? program.note.trim() : '';
+  return note ? `${PROGRAM_CONFIRMED} ${note}` : PROGRAM_CONFIRMED;
+}
 
 const HTTP_URL = /^https?:\/\/\S+$/i;
 
