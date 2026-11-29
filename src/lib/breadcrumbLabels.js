@@ -172,6 +172,7 @@ export const SEGMENT_LABELS = {
   'deck-resurfacing-northern-virginia': 'Deck Resurfacing in Northern Virginia',
   'rooftop-deck-builder-northern-virginia': 'Rooftop Deck Builder in Northern Virginia',
   'covered-deck-builder-northern-virginia': 'Covered Deck Builder in Northern Virginia',
+  'covered-deck-design-guide-for-northern-virginia': 'Covered Deck Design Guide',
   'louvered-pergola-northern-virginia': 'Louvered Pergola in Northern Virginia',
   'three-season-room-northern-virginia': 'Three-Season Room in Northern Virginia',
   'deck-footing-code-northern-virginia': 'Deck Footing Code in Northern Virginia',

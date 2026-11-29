@@ -176,7 +176,7 @@ export default function PorchVsDeckPage() {
           <p style={S.p}><LinkedText text={permitBenchmark} /></p>
 
           <h2 style={S.h2}>A Deck Connected to a Screened Porch</h2>
-          <p style={S.p}>A deck can connect to a screened porch. The deck is the grill and sun zone. The screened porch is the dining and relaxing zone. The price for the combined project is in your written estimate.</p>
+          <p style={S.p}>A deck can connect to a screened porch. The deck is the grill and sun zone. The screened porch is the dining and relaxing zone. An open covered deck sits between them: a solid roof and open sides. Roof shape, house tie-in, and footings for that cover are in the <Link href="/insights/covered-deck-design-guide-for-northern-virginia" style={{ color: 'var(--color-primary)' }}>covered deck design guide for Northern Virginia</Link>. The price for the combined project is in your written estimate.</p>
 
           <h2 style={S.h2}>Can You Convert a Deck into a Porch Later?</h2>
           <p style={S.p}><LinkedText text={conversionAnswer} /></p>

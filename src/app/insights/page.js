@@ -2,6 +2,7 @@ import React from 'react';
 import Link from 'next/link';
 import { buildMetadata, SITE_URL } from '@/lib/seo';
 import { getSoroArticles, insightDocumentTitle, fitInsightText } from '@/lib/soro';
+import { mergeLocalInsights } from '@/lib/localInsights';
 import { ORG_ID, WEBSITE_ID } from '@/lib/business';
 import WebPageSchema from '@/components/WebPageSchema';
 import JsonLd from '@/components/JsonLd';
@@ -52,7 +53,7 @@ function buildCollectionSchema(articles) {
 }
 
 export default async function InsightsPage() {
-  const articles = await getSoroArticles();
+  const articles = mergeLocalInsights(await getSoroArticles());
   const newest = articles.find((article) => article.date);
 
   return (
