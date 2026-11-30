@@ -255,6 +255,72 @@ if (napDriftFiles.length) {
   process.exitCode = 1;
 }
 
+// Unverified Trex and TimberTech wording. The Trex locator title is
+// "TrexPro Contractor". TimberTech is an install fact, not a certification.
+// These phrases fail the schema check, which CI runs on every pull request.
+const MANUFACTURER_CLAIM_PATTERNS = [
+  { label: 'Platinum', re: /\bPlatinum\b/i },
+  { label: 'Platinum Partner', re: /Platinum\s+Partner/i },
+  { label: 'TimberTech Certified', re: /TimberTech\s+Certified/i },
+  { label: 'Trex Certified', re: /Trex\s+Certified/i },
+  { label: 'partner brands', re: /partner brands/i },
+  {
+    label: 'certified near Trex or TimberTech',
+    re: /certified[\s\S]{0,80}(?:Trex|TimberTech)|(?:Trex|TimberTech)[\s\S]{0,80}certified/i,
+  },
+];
+
+const MANUFACTURER_TEXT_EXTENSIONS = new Set(['.js', '.jsx', '.ts', '.tsx', '.mjs', '.cjs', '.txt', '.html', '.json', '.md', '.xml', '.svg']);
+
+function isManufacturerClaimAllowlisted(file) {
+  const rel = file.split(path.sep).join('/');
+  return /(?:^|\/)(?:__tests__|tests)\//.test(rel) || /\.(?:test|spec)\.(?:js|jsx|mjs|ts|tsx)$/.test(rel);
+}
+
+function stripManufacturerClaimComments(source) {
+  const withoutBlock = source
+    .replace(/\/\*[\s\S]*?\*\//g, '')
+    .replace(/<!--[\s\S]*?-->/g, '');
+  return withoutBlock.split('\n').map((line) => {
+    let out = '';
+    for (let i = 0; i < line.length; i += 1) {
+      if (line[i] === '/' && line[i + 1] === '/' && line[i - 1] !== ':') break;
+      out += line[i];
+    }
+    return out;
+  }).join('\n');
+}
+
+function walkManufacturerClaimFiles(dir) {
+  const out = [];
+  if (!fs.existsSync(dir)) return out;
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    if (entry.name === 'node_modules' || entry.name === '.next') continue;
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) {
+      out.push(...walkManufacturerClaimFiles(full));
+    } else if (entry.isFile() && MANUFACTURER_TEXT_EXTENSIONS.has(path.extname(entry.name))) {
+      out.push(full);
+    }
+  }
+  return out;
+}
+
+const manufacturerClaimHits = [];
+for (const file of [...walkManufacturerClaimFiles(path.resolve('src')), ...walkManufacturerClaimFiles(path.resolve('public'))]) {
+  if (isManufacturerClaimAllowlisted(file)) continue;
+  const source = stripManufacturerClaimComments(fs.readFileSync(file, 'utf8'));
+  for (const pattern of MANUFACTURER_CLAIM_PATTERNS) {
+    if (pattern.re.test(source)) {
+      manufacturerClaimHits.push(`${path.relative(process.cwd(), file)} (${pattern.label})`);
+    }
+  }
+}
+
+if (manufacturerClaimHits.length) {
+  fail(`Unverified Trex or TimberTech claim. Use "TrexPro Contractor" or "TrexPro builder", and "We install TimberTech decking". Remove Platinum, TimberTech Certified, Trex Certified, and Platinum Partner:\n${[...new Set(manufacturerClaimHits)].join('\n')}`);
+}
+
 console.log(JSON.stringify({
   ok: napDriftFiles.length === 0,
   appFiles: appFiles.length,
@@ -266,6 +332,7 @@ console.log(JSON.stringify({
   entityPolicyFiles: entityPolicyFiles.length,
   reviewSchemaFiles: reviewSchemaFiles.length,
   napDriftFiles: napDriftFiles.length,
+  manufacturerClaimHits: manufacturerClaimHits.length,
   educationAnswerBlockArticleCount,
   educationQuickAnswerPartCount,
   unsafeJsonLdWarnings,

@@ -88,7 +88,7 @@ const expansionSections = [
   {
     title: "Composite vs Wood for South Riding's Climate",
     paragraphs: [
-      "Northern Virginia's climate  -  hot, humid summers and freeze-thaw winters  -  is hard on wood decks. South Riding's PT originals show it: cupping, cracking, mildew growth and the gray patina that comes from years of UV and moisture exposure. Composite boards are engineered to resist all of it, and the manufacturer warranties that back them (25-year limited on Trex Enhance, lifetime limited on Transcend) stay enforceable when the deck is installed by a certified crew.",
+      "Northern Virginia's climate  -  hot, humid summers and freeze-thaw winters  -  is hard on wood decks. South Riding's PT originals show it: cupping, cracking, mildew growth and the gray patina that comes from years of UV and moisture exposure. Composite boards are engineered to resist all of it, and the manufacturer warranties that back them (25-year limited on Trex Enhance, lifetime limited on Transcend) stay enforceable when the deck is installed by a TrexPro Contractor.",
       "Color selection in South Riding is partly aesthetic and partly practical. Earth tones  -  Toasted Sand, Saddle, Spiced Rum  -  have the strongest DRC approval record and blend with the community's neutral siding palettes. Darker tones absorb more heat but hide dirt and leaf stain; lighter tones stay cooler underfoot but show debris sooner. We walk through the tradeoffs at the design meeting and recommend based on the home's orientation and the DRC's track record."
     ],
     listItems: [

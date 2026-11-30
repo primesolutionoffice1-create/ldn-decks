@@ -53,7 +53,7 @@ export default function Page() {
       faqs={[
         {
           q: 'Who builds screened porches in Prince William County?',
-          a: 'Loudoun Decks builds screened porches in Prince William County, including Woodbridge, Lake Ridge, Gainesville, Haymarket, and Bristow. We install Trex and TimberTech decking and work with both as partner brands. Call (571) 655-7207 or request a written estimate.',
+          a: 'Loudoun Decks builds screened porches in Prince William County, including Woodbridge, Lake Ridge, Gainesville, Haymarket, and Bristow. Loudoun Decks is a TrexPro Contractor. We install TimberTech decking. Call (571) 655-7207 or request a written estimate.',
         },
         {
           q: 'Who is a screened porch contractor near me in Prince William County?',

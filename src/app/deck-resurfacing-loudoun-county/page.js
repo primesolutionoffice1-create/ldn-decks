@@ -56,7 +56,7 @@ export default function Page() {
       faqs={[
         {
           q: 'Who does deck resurfacing in Loudoun County?',
-          a: 'Loudoun Decks resurfaces decks in Loudoun County, including Ashburn, Leesburg, Sterling, Cascades, and Brambleton, after a frame inspection. We install Trex and TimberTech decking and work with both as partner brands. Call (571) 655-7207 or request a written estimate.',
+          a: 'Loudoun Decks resurfaces decks in Loudoun County, including Ashburn, Leesburg, Sterling, Cascades, and Brambleton, after a frame inspection. Loudoun Decks is a TrexPro Contractor. We install TimberTech decking. Call (571) 655-7207 or request a written estimate.',
         },
         {
           q: 'Who offers deck resurfacing near me in Loudoun County?',

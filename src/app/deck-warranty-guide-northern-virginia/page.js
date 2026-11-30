@@ -15,7 +15,7 @@ import CallLink from '@/components/CallLink';
 export const metadata = buildMetadata({
   path: '/deck-warranty-guide-northern-virginia',
   title: 'Deck Warranty Guide | What\'s Covered in Northern Virginia',
-  description: 'We install Trex and TimberTech decking and work with both as partner brands. This guide does not state a TrexPro level.',
+  description: 'Loudoun Decks is a TrexPro Contractor. We install TimberTech decking. This guide does not state a TrexPro labor warranty.',
   image: '/social/deck-warranty-guide-northern-virginia-social.png',
 });
 
@@ -30,11 +30,11 @@ const faqs = [
   },
   {
     q: "Does a deck warranty cover labor costs?",
-    a: "We install Trex and TimberTech decking and work with both as partner brands. The Trex decking limited warranty's stated remedy is replacement of affected material or a refund of the product purchase price, not installation labor. A separate TrexPro Residential Limited Labor Warranty can cover reasonable labor only when a TrexPro contractor installs eligible products on an individual residence and the warranties are registered. Loudoun Decks does not state a TrexPro level, so that labor warranty is not part of the firm's offer.",
+    a: "Loudoun Decks is a TrexPro Contractor. We install TimberTech decking. The Trex decking limited warranty's stated remedy is replacement of affected material or a refund of the product purchase price, not installation labor. Loudoun Decks does not state a TrexPro labor warranty, so that coverage is not part of the firm's offer.",
   },
   {
     q: "Is a deck warranty transferable when I sell my home?",
-    a: "The current Trex decking limited warranty and the TrexPro residential labor warranty each say a residential warranty may be transferred one time within five years of the original purchase. That is a Trex condition, not a Loudoun Decks benefit. Confirm TimberTech or AZEK transfer rules in the current manufacturer warranty for the installed collection.",
+    a: "The current Trex decking limited warranty says a residential warranty may be transferred one time within five years of the original purchase. That is a Trex condition, not a Loudoun Decks benefit. Confirm TimberTech or AZEK transfer rules in the current manufacturer warranty for the installed collection.",
   },
   {
     q: "What does a workmanship warranty cover on a deck?",
@@ -68,10 +68,10 @@ export default function DeckWarrantyGuidePage() {
   return (
     <>
       <JsonLd data={faqSchema} />
-      <WebPageSchema dateModified="2026-11-14" url="https://ldndecks.com/deck-warranty-guide-northern-virginia" name="Deck Warranty Guide | What\" description="We install Trex and TimberTech decking and work with both as partner brands. This guide does not state a TrexPro level." speakable />
+      <WebPageSchema dateModified="2026-11-14" url="https://ldndecks.com/deck-warranty-guide-northern-virginia" name="Deck Warranty Guide | What\" description="Loudoun Decks is a TrexPro Contractor. We install TimberTech decking. This guide does not state a TrexPro labor warranty." speakable />
       <ArticleSchema
         title="Deck Warranty Guide: What's Covered in Northern Virginia"
-        description="Trex product warranty terms by collection, the separate TrexPro labor warranty, and why written workmanship terms are a different document."
+        description="Trex product warranty terms by collection, and why written workmanship terms are a different document."
         path="/deck-warranty-guide-northern-virginia"
         image="/images/img36.jpeg"
         datePublished="2026-04-26"
@@ -90,7 +90,7 @@ export default function DeckWarrantyGuidePage() {
       <section data-speakable="true" style={{ background: '#fff3e0', borderLeft: '4px solid var(--color-primary)', padding: '1.5rem 0' }}>
         <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
           <p style={{ fontWeight: 600, marginBottom: '0.5rem' }}>Quick Answer:</p>
-          <p>We install Trex and TimberTech decking and work with both as partner brands. Trex&apos;s current decking limited warranty lists residential terms by collection, including 25 years for Enhance, 35 years for Select, and 50 years for Transcend and Signature. That product warranty is not a labor warranty. A separate TrexPro® Residential Limited Labor Warranty can apply only when a TrexPro contractor installs eligible products and registers the warranties. Loudoun Decks does not state a TrexPro level on this page, so that labor coverage is not part of the firm&apos;s offer. <CallLink style={{ color: 'var(--color-primary)', fontWeight: 600 }}>Call (571) 655-7207</CallLink> to discuss the written workmanship terms in a project agreement.</p>
+          <p>Loudoun Decks is a TrexPro Contractor. We install TimberTech decking. Trex&apos;s current decking limited warranty lists residential terms by collection, including 25 years for Enhance, 35 years for Select, and 50 years for Transcend and Signature. That product warranty is not a labor warranty. Loudoun Decks does not state a TrexPro labor warranty, so that labor coverage is not part of the firm&apos;s offer. <CallLink style={{ color: 'var(--color-primary)', fontWeight: 600 }}>Call (571) 655-7207</CallLink> to discuss the written workmanship terms in a project agreement.</p>
         </div>
       </section>
 
@@ -111,8 +111,8 @@ export default function DeckWarrantyGuidePage() {
           </div>
 
           {/* ===== SECTION 1: Why Warranties Matter ===== */}
-          <p style={S.p}>A new deck is a large project. {QUOTE_LABEL}: {OPEN_DECK_RANGE} Those are quoted prices, not a fixed price for every deck. Warranty coverage still matters: homeowners should know what the product warranty covers, what a separate installer-program labor warranty requires, and what the signed workmanship terms say. Last reviewed November 1, 2026.</p>
-          <p style={S.p}>This guide breaks down every warranty layer that protects (or fails to protect) your deck: manufacturer product warranties, written installer workmanship terms, and the critical role that installer certification can play in keeping your coverage intact. We&apos;ll also cover how to file a claim, the difference between warranty and insurance, and the specific warranty pitfalls we see most often in Loudoun, Fairfax, and Prince William counties.</p>
+          <p style={S.p}>A new deck is a large project. {QUOTE_LABEL}: {OPEN_DECK_RANGE} Those are quoted prices, not a fixed price for every deck. Warranty coverage still matters: homeowners should know what the product warranty covers and what the signed workmanship terms say. Last reviewed November 1, 2026.</p>
+          <p style={S.p}>This guide breaks down every warranty layer that protects (or fails to protect) your deck: manufacturer product warranties, written installer workmanship terms, and the installation conditions that keep that coverage intact. We&apos;ll also cover how to file a claim, the difference between warranty and insurance, and the specific warranty pitfalls we see most often in Loudoun, Fairfax, and Prince William counties.</p>
           <p style={S.p}>Whether you&apos;re comparing quotes, evaluating contractors, or dealing with a deck issue years after installation, this guide gives you the knowledge to protect your investment.</p>
 
           {/* ===== SECTION 2: Manufacturer Warranty Comparison ===== */}
@@ -185,20 +185,9 @@ export default function DeckWarrantyGuidePage() {
           <h3 style={S.h3}>6. Unauthorized Modifications</h3>
           <p style={S.p}>Painting, staining, or coating composite decking voids the warranty. The surface shell is engineered to resist UV and moisture &mdash; adding a topcoat interferes with that system. We occasionally see homeowners paint their composite deck to change the color, not realizing they&apos;ve voided 25+ years of coverage.</p>
 
-          {/* ===== SECTION 5: Why Installer Certification Matters ===== */}
-          <h2 style={{ ...S.h2, marginTop: '2.5rem' }}>TrexPro Labor Warranty Is Separate</h2>
-          <p style={S.p}>The product warranty above does not become a labor warranty because an installer uses the word Platinum. Trex publishes a separate TrexPro® Residential Limited Labor Warranty. The copy linked from Trex&apos;s warranty page on October 18, 2026 is copyright 2026 and is available at <a href="https://online.flippingbook.com/view/322590450/" style={{ color: 'var(--color-primary)' }}>the current TrexPro labor warranty</a>.</p>
-          <p style={S.p}>That labor warranty pays reasonable labor to replace, remove, and dispose of a defective product only after Trex confirms a covered product defect. It requires all of the following:</p>
-          <ul style={{ paddingLeft: '1.2rem', lineHeight: 1.8, marginBottom: '1rem' }}>
-            <li>A TrexPro contractor installed the products. Trex names three levels: TrexPro, TrexPro Gold, and TrexPro Platinum.</li>
-            <li>The installation is on an individual residence. Commercial installations are excluded.</li>
-            <li>The warranties are registered.</li>
-            <li>The term depends on the contractor level, the decking line, and whether decking, railing, and Trex fasteners are installed. Trex says the decking line governs the tier when both decking and railing are installed.</li>
-            <li>Railing coverage requires rails, infills, and hardware made entirely of eligible Trex railing. The fastener tier also requires Trex-supplied fasteners.</li>
-          </ul>
-          <p style={S.p}>We install Trex and TimberTech decking and work with both as partner brands. Loudoun Decks does not state a TrexPro, TrexPro Gold, or TrexPro Platinum level on this page. Do not read any labor term in Trex&apos;s table as a benefit included in a Loudoun Decks proposal. Ask Trex, or the written proposal, which program status applies to that contract.</p>
-          <p style={S.p}>The program names are also described on <a href="https://www.trex.com/deck-ideas/what-is-a-trexpro-builder-and-why-should-i-use-one/" style={{ color: 'var(--color-primary)' }}>Trex&apos;s TrexPro builder page</a>. That article is dated August 31, 2023, and its year summary is older than the 2026 labor warranty. Use the 2026 warranty for the term.</p>
-          <p style={S.p}><strong>The critical distinction:</strong> Installation that does not follow Trex&apos;s instructions can take the product warranty outside its conditions. A TrexPro labor warranty, when it applies, is still Trex&apos;s warranty. It is not the contractor&apos;s workmanship warranty, and it is not proof that Loudoun Decks holds a particular TrexPro level.</p>
+          <h2 style={{ ...S.h2, marginTop: '2.5rem' }}>Product Coverage Is Not Labor Coverage</h2>
+          <p style={S.p}>The product warranty above does not include installation labor. Loudoun Decks is a TrexPro Contractor. We install TimberTech decking. Loudoun Decks does not state a TrexPro labor warranty. Do not read a manufacturer labor document as a benefit included in a Loudoun Decks proposal. The written proposal states the workmanship terms.</p>
+          <p style={S.p}><strong>The critical distinction:</strong> Installation that does not follow Trex&apos;s instructions can take the product warranty outside its conditions. Manufacturer labor coverage, when Trex applies it, is still Trex&apos;s warranty. It is not the contractor&apos;s workmanship warranty.</p>
           <p style={S.p}>This is one of the most important factors when <Link href="/how-to-choose-a-deck-builder-northern-virginia" style={{ color: 'var(--color-primary)', fontWeight: 600 }}>choosing a deck builder</Link> in Northern Virginia. The cheapest quote can become a liability if the installer cannot document code compliance, manufacturer installation requirements, and clear service terms.</p>
 
           {/* ===== SECTION 6: Written Workmanship Warranty Terms ===== */}
@@ -252,7 +241,7 @@ export default function DeckWarrantyGuidePage() {
           <p style={S.p}>For product defects, contact the manufacturer directly: Trex at 1-800-289-8739, TimberTech at 1-800-307-7780, or Fiberon at 1-800-573-8841. For installation defects, contact us at (571) 655-7207. If you&apos;re unsure which category applies, call us first &mdash; we&apos;ll help you determine the right path and can often facilitate manufacturer claims on your behalf.</p>
 
           <h3 style={S.h3}>Step 4: Provide Required Documentation</h3>
-          <p style={S.p}>Manufacturers will ask for: proof of purchase or installation contract, installation date, photos of the defect, your installer&apos;s name and certification level, and confirmation that the deck was built with permits. If we built your deck, we can provide all of this documentation from our records.</p>
+          <p style={S.p}>Manufacturers will ask for: proof of purchase or installation contract, installation date, photos of the defect, your installer&apos;s name and contact information, and confirmation that the deck was built with permits. If we built your deck, we can provide all of this documentation from our records.</p>
 
           <h3 style={S.h3}>Step 5: Inspection and Resolution</h3>
           <p style={S.p}>The manufacturer may send an inspector or request additional photos. Approved claims typically result in replacement materials shipped to your address. Claim timing depends on the manufacturer, product line, documentation quality, and review workload, so homeowners should verify current process details directly with the brand.</p>

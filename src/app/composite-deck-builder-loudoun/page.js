@@ -41,8 +41,7 @@ const communities = [
 ];
 
 const trustBadges = [
-  'public Trex profile and product-line familiarity',
-  'TimberTech/AZEK Installer',
+  'TrexPro Contractor',
   'Public Google Review Profile',
   'BBB Profile Available',
   'Written Warranty Terms',

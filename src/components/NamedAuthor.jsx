@@ -51,7 +51,7 @@ export default function NamedAuthor({ context = 'Northern Virginia', lastUpdated
           <span style={{ fontWeight: 500, color: '#555' }} itemProp="jobTitle">{BUSINESS.founder.jobTitle}, Loudoun Decks</span>
         </p>
         <p style={{ margin: 0, fontSize: '0.85rem', color: '#555', lineHeight: 1.55 }} itemProp="description">
-          {BUSINESS.founder.hasCredential}. Deck planning in {context} is scoped in the written estimate. {programLabels}.{' '}
+          {BUSINESS.founder.hasCredential}. Deck planning in {context} is scoped in the written estimate. {programLabels}. We install TimberTech decking.{' '}
           <Link href="/team" style={{ color: 'var(--color-primary)', fontWeight: 600 }}>Meet the team</Link>
         </p>
         {lastUpdated && (

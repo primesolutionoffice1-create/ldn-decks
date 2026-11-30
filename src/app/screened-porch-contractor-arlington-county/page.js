@@ -57,7 +57,7 @@ export default function Page() {
         {
           heading: 'Materials',
           paragraphs: [
-            'Deck boards on a porch project are specified from the Trex and TimberTech lines Loudoun Decks is certified to plan. The roof, posts, and screen system are part of the same structural scope. Options that showed up in recent Northern Virginia porch quotes, including EZE-Breeze on one screened porch, are listed only when they are in that project’s written estimate.',
+            'Deck boards on a porch project are specified from Trex decking. Loudoun Decks is a TrexPro Contractor. We install TimberTech decking. The roof, posts, and screen system are part of the same structural scope. Options that showed up in recent Northern Virginia porch quotes, including EZE-Breeze on one screened porch, are listed only when they are in that project’s written estimate.',
             'Loudoun Decks was founded in 2022 by Nicolae Zugrav, who has 15 years of deck-building experience. The crew adds 40+ years of combined experience. The company is a Class A contractor, and project agreements use written workmanship warranty terms.',
           ],
         },
@@ -106,7 +106,7 @@ export default function Page() {
         },
         {
           q: 'What materials are used on an Arlington screened porch?',
-          a: 'Loudoun Decks is a Trex Platinum Partner and TimberTech Certified. Deck boards, when the porch includes a deck, are named from those lines in the written estimate. The roof, posts, and screen system are specified in the same scope. A product option is included only when that estimate lists it.',
+          a: 'Loudoun Decks is a TrexPro Contractor. We install TimberTech decking. Deck boards, when the porch includes a deck, are named from those lines in the written estimate. The roof, posts, and screen system are specified in the same scope. A product option is included only when that estimate lists it.',
         },
         {
           q: 'What license and warranty apply?',

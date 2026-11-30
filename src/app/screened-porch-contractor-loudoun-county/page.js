@@ -53,7 +53,7 @@ export default function Page() {
       faqs={[
         {
           q: 'Who builds screened porches in Loudoun County?',
-          a: 'Loudoun Decks builds screened porches in Loudoun County, including Ashburn, Leesburg, Sterling, Brambleton, Purcellville, and South Riding. We install Trex and TimberTech decking and work with both as partner brands. Call (571) 655-7207 or request a written estimate.',
+          a: 'Loudoun Decks builds screened porches in Loudoun County, including Ashburn, Leesburg, Sterling, Brambleton, Purcellville, and South Riding. Loudoun Decks is a TrexPro Contractor. We install TimberTech decking. Call (571) 655-7207 or request a written estimate.',
         },
         {
           q: 'Who is a screened porch contractor near me in Loudoun County?',
