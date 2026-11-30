@@ -25,22 +25,22 @@ import PremiumCityLeadQualifier from '@/components/PremiumCityLeadQualifier';
 export const metadata = buildMetadata({
   path: '/deck-builder-vienna-va',
   title: 'Deck Builder in Vienna, VA | Composite Decks | Loudoun Decks',
-  description: 'Trusted deck builder in Vienna, VA. Google reviews. Custom Trex & TimberTech decks, screened porches & pergolas. Town of Vienna permit experts. Free estimate.',
+  description: 'Vienna VA deck builder for composite deck replacement, Town of Vienna and Fairfax County permit-path planning, railings, stairs, screened porches, and written estimates.',
   image: '/social/deck-builder-vienna-va-social.png',
 });
 
 const inclusions = [
   {
-    title: "Town of Vienna Experts",
-    desc: "We navigate the unique building department requirements of the Town of Vienna and prepare the permit package around current town and Fairfax County expectations."
+    title: "Town and County Permit-Path Planning",
+    desc: "We verify whether the property is inside Town limits and prepare the project scope around current Town of Vienna zoning review and Fairfax County building-permit requirements."
   },
   {
     title: "Fairfax Luxury Standards",
     desc: "Building high-end outdoor spaces that match the premium real estate of Vienna, Windover Heights, and Tysons Woods."
   },
   {
-    title: "Full Project Management",
-    desc: "From initial CAD designs to HOA submissions and final county inspections, we handle the entire process in Vienna."
+    title: "Project Coordination",
+    desc: "We organize drawings, material selections, HOA documentation, permit-path requirements, and inspection milestones around the confirmed project scope."
   }
 ];
 
@@ -50,16 +50,16 @@ const viennaFAQs = [
     a: "Most professional deck projects in Vienna are priced in a written estimate. Composite decks (Trex/AZEK) typically are priced in a written estimate per square foot installed, depending on structural needs and railing choices."
   },
   {
-    q: "Do I need a permit for a deck in the Town of Vienna?",
-    a: "Yes. If your property is within the Town of Vienna limits, you need a permit from the Town's building department. If you are in the Vienna zip code but outside town limits, you fall under Fairfax County. We handle the process for both."
+    q: "How does Town of Vienna deck permit routing work?",
+    a: "For properties inside Town limits, Fairfax County serves as the building official while the Town reviews the project for Town zoning and related requirements. Applicants should confirm the current Town and County submission sequence for their scope. Vienna ZIP-code homes outside Town limits usually follow Fairfax County review without the Town step."
   },
   {
     q: "Do HOAs in Vienna allow composite decking?",
-    a: "Yes, nearly all Vienna HOAs (like those in Vienna Woods or Country Creek) approve and often prefer composite decking due to its consistent appearance and lack of maintenance issues over time."
+    a: "Many Vienna HOAs and architectural committees consider composite decking, but approval depends on the community's current standards and the submitted product line, color, railing style, stair location, and visibility. HOA review is separate from Town or County permit review."
   },
   {
     q: "How long does it take to build a deck in Vienna?",
-    a: "Permit review usually takes 2-4 weeks. Once the permit is issued, construction of a standard composite deck typically takes 1-2 weeks. Screened porches or multi-level projects may take 3-4 weeks."
+    a: "On-site construction for a standard composite replacement may take 1-2 weeks after approvals, while screened porches, multi-level decks, major stair rebuilds, and structural corrections can take longer. Approval timing varies with Town, County, HOA, revision, and engineering requirements."
   },
   {
     q: "Are you a licensed deck builder in Fairfax County?",
@@ -82,21 +82,21 @@ const expansionSections = [
     title: "Vienna's Choice for Premium Outdoor Living",
     paragraphs: [
       "Vienna, VA is a community that values quality, tradition, and well-maintained properties. As a premier deck builder in Vienna, Loudoun Decks understands that a deck is more than just an add-on; it is a critical extension of your home's value and your family's lifestyle. From the historic charm of Windover Heights to the modern renovations in Tysons Woods, we build outdoor spaces that stand the test of time.",
-      "We specialize in 'Full Projects Only,' meaning we manage the design, the structural engineering, the permitting, and the final Premium build. Our clients in Vienna expect precision, and that is exactly what we deliver. We utilize advanced materials like Trex Transcend and TimberTech Vintage to ensure your deck remains as beautiful as the day it was finished, with no need for the sanding and staining required by traditional wood decks.",
-      "Whether you are looking to replace a 20-year-old pressure-treated deck or you are designing a brand-new outdoor oasis from scratch, our team provides the local expertise and craftsmanship necessary to navigate Vienna's unique regulatory environment."
+      "We specialize in full custom projects. Design, structural planning, permit-path requirements, and the finished build are organized around the confirmed scope. Our clients in Vienna expect precision, and that is exactly what we deliver. We utilize advanced materials like Trex Transcend and TimberTech Vintage to ensure your deck remains as beautiful as the day it was finished, with no need for the sanding and staining required by traditional wood decks.",
+      "Whether you are looking to replace a 20-year-old pressure-treated deck or you are designing a new one, confirm the jurisdiction and the permit path before the design is finalized."
     ]
   },
   {
     title: "Navigating Vienna & Fairfax County Regulations",
     paragraphs: [
-      "Building in Vienna requires a deep understanding of local zoning and building codes. If your home is within the Town of Vienna limits, your project must go through the Town's specific building department. This often involves a faster review cycle but requires precise adherence to town-specific setbacks and height restrictions. We verify the jurisdiction, setback rules, and submission requirements before plans are finalized.",
-      "For homes in the greater Vienna area that fall under Fairfax County jurisdiction, we utilize our years of experience with the Fairfax County Land Development Services (LDS) portal. We ensure every footing, every ledger connection, and every railing detail meets or exceeds the current building codes. We manage the paperwork so you can focus on choosing your materials and design.",
-      "Loudoun Decks is a trusted deck builder serving Loudoun County, Fairfax County, and Prince William County. We prepare permit and HOA submissions carefully for NoVA jurisdictions, including the sometimes complex requirements of Vienna HOAs."
+      "Building in Vienna starts with a jurisdiction check. Fairfax County serves as the building official for properties inside the Town, while the Town reviews applicable zoning and site requirements. The exact submission sequence should be confirmed against the current Town and County instructions before plans are finalized.",
+      "For homes in the greater Vienna area outside Town limits, projects generally follow Fairfax County Land Development Services review. The scope should account for footings, ledger attachment, flashing, railings, stair geometry, setbacks, environmental constraints, and any engineered details required by the reviewing authority.",
+      "Loudoun Decks is a trusted deck builder serving Loudoun County, Fairfax County, and Prince William County. Town, County, and HOA documentation should follow the reviewer for that address and the community's current standards."
     ],
     listItems: [
-      { label: "Town of Vienna Specialist", text: "Expertise in navigating the Town's specific building department and zoning rules." },
-      { label: "Fairfax County Compliant", text: "All projects outside town limits are built to the highest Fairfax County safety standards." },
-      { label: "HOA Submission Management", text: "We provide full CAD drawings and site plans for your HOA's architectural review board." },
+      { label: "Jurisdiction Check", text: "Confirm whether Town of Vienna zoning review and Fairfax County building review apply to the address and scope." },
+      { label: "Fairfax County Planning", text: "Prepare the project around current County submission requirements, adopted code, and approved details." },
+      { label: "HOA Documentation", text: "Organize the drawings and material details requested by the applicable architectural review process." },
       { label: "Virginia Class A Contractor, Lic. #2705191673", text: "Verify the current record with Virginia DPOR. An insurance certificate is not published on this page." }
     ]
   },
@@ -123,7 +123,7 @@ export default function ViennaDeckBuilderPage() {
     <main>
       <JsonLd data={viennaFaqSchema} />
       <LocalBusinessSchema city="Vienna" url="https://ldndecks.com/deck-builder-vienna-va" />
-      <WebPageSchema dateModified="2026-10-18" url="https://ldndecks.com/deck-builder-vienna-va" name="Deck Builder in Vienna, VA | Composite Decks | Loudoun Decks" description="Trusted deck builder in Vienna, VA. Google reviews. Custom Trex &amp; TimberTech decks, screened porches &amp; pergolas. Town of Vienna permit experts. Free estimate." speakable />
+      <WebPageSchema dateModified="2026-11-30" url="https://ldndecks.com/deck-builder-vienna-va" name="Deck Builder in Vienna, VA | Composite Decks | Loudoun Decks" description="Vienna VA deck builder for composite deck replacement, Town of Vienna and Fairfax County permit-path planning, railings, stairs, screened porches, and written estimates." speakable />
       <ServicesHeader
         subtext="Vienna, VA Deck Builder"
         title="Custom Deck Builder in Vienna, VA"
@@ -144,10 +144,10 @@ export default function ViennaDeckBuilderPage() {
       <ServiceMain
         subtitle="Vienna's Trusted Choice"
         title="Deck Builder Vienna VA - Premium Craftsmanship"
-        description="We build the outdoor spaces Vienna homeowners are proud to show off. Custom designs, Town of Vienna permit expertise, and premium materials from a written estimate."
+        description="We build Vienna composite deck replacements and outdoor living projects around jurisdiction checks, structural planning, premium materials, and a written estimate."
         listItems={[
           "Trex, TimberTech and AZEK material planning",
-          "Town of Vienna building permit experts",
+          "Town of Vienna and Fairfax County permit-path planning",
           "Custom multi-level and single-level designs",
           "Screened porches, pergolas & outdoor kitchens",
           "Public reviews - call (571) 655-7207"
@@ -164,7 +164,7 @@ export default function ViennaDeckBuilderPage() {
       <PlanningUpdate
         market="Vienna decks in 2026"
         notes={[
-          "Vienna projects need a first-step jurisdiction check because Town of Vienna and Fairfax County addresses can sit close together but follow different permit paths.",
+          "Vienna projects need a first-step jurisdiction check. Inside Town limits, Fairfax County is the building official and the Town reviews zoning. Addresses outside Town limits usually follow Fairfax County without the Town step.",
           "Mature trees, tighter lots, and older pressure-treated decks make repair-vs-replacement planning more important before a budget is finalized.",
           "HOA and town review packets should show material selections, railings, stairs, and rear-yard visibility clearly before submission."
         ]}
@@ -176,7 +176,7 @@ export default function ViennaDeckBuilderPage() {
       />
       <GeoAnswerBlock
         question="What should Vienna homeowners confirm before building or replacing a deck?"
-        answer="Vienna deck projects should begin with a jurisdiction check because Town of Vienna and Fairfax County addresses can follow different permit paths. Homeowners should also review mature trees, rear-yard visibility, older framing, HOA or town documentation, composite material options, stairs, railings, and whether the project is a repair, resurfacing, or full replacement."
+        answer="Vienna deck projects should begin with a jurisdiction check. For properties inside Town limits, Fairfax County is the building official and the Town reviews zoning and related requirements. Vienna ZIP-code homes outside Town limits usually follow Fairfax County review without the Town step. Homeowners should also review mature trees, rear-yard visibility, older framing, HOA or town documentation, composite material options, stairs, railings, and whether the project is a repair, resurfacing, or full replacement."
         facts={[
           'Primary buyer intent: Town of Vienna permit clarity, composite deck replacement, screened porches, and mature-lot planning.',
           'Conversion path: Fairfax permit guide, safety checklist, composite cost guide, and written estimate.'
@@ -193,12 +193,12 @@ export default function ViennaDeckBuilderPage() {
         intro="Vienna estimates work best when the project is qualified by jurisdiction, age of the existing deck, town or HOA documentation, mature-tree impact, privacy needs, and whether the homeowner wants a simple replacement or a higher-finish composite outdoor living upgrade."
         projectTypes={[
           'Composite deck replacement for mature Vienna lots',
-          'Town of Vienna or Fairfax County permit-ready deck plans',
+          'Town of Vienna and Fairfax County permit-path planning',
           'Screened porch, pergola, and outdoor living additions',
           'Resurfacing decisions where the frame needs safety review first',
         ]}
         planningSignals={[
-          'Exact jurisdiction: Town of Vienna or Fairfax County',
+          'Address jurisdiction: inside Town of Vienna limits, or Fairfax County outside Town limits',
           'Current deck age, photos, and visible framing concerns',
           'HOA, town review, or neighbor-facing visibility requirements',
           'Material direction: Trex, TimberTech, AZEK, wood comparison, or budget planning',
@@ -257,7 +257,7 @@ export default function ViennaDeckBuilderPage() {
 
       <SimpleCTA title="Build Your Dream Deck in Vienna" buttonText="Get Free Estimate" link="/get-estimate" />
       <RelatedGuides currentPath="/deck-builder-vienna-va" />
-      <NamedAuthor context="Vienna and Northern Virginia" lastUpdated="2026-10-18" />
+      <NamedAuthor context="Vienna and Northern Virginia" lastUpdated="2026-11-30" />
       <ContactHome />
     </main>
   );
