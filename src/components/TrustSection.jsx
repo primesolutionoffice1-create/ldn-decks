@@ -42,15 +42,14 @@ export default function TrustSection() {
 
         <div className={styles.workGrid}>
           {WORK.map((project) => (
-            <Link key={project.href} href={project.href} prefetch={false} className={styles.workCard}>
+            <Link key={project.href} href={project.href} className={styles.workCard}>
               <div className={styles.workPhoto}>
                 <Image
                   src={project.src}
                   alt={project.alt}
                   fill
-                  sizes="(max-width: 800px) calc(100vw - 2.5rem), 380px"
-                  quality={65}
-                  fetchPriority="low"
+                  sizes="(max-width: 800px) 100vw, 380px"
+                  quality={75}
                   className={styles.workImage}
                 />
               </div>

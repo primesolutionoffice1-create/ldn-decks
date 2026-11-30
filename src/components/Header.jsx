@@ -142,7 +142,6 @@ export default function Header() {
               alt="Loudoun Decks — Northern Virginia deck builder"
               width={200}
               height={100}
-              sizes="(max-width: 900px) 68px, 200px"
               style={{ objectFit: "contain" }}
               loading="eager"
               fetchPriority="low"
