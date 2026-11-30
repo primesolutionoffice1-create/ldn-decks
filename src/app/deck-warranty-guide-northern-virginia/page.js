@@ -15,7 +15,7 @@ import CallLink from '@/components/CallLink';
 export const metadata = buildMetadata({
   path: '/deck-warranty-guide-northern-virginia',
   title: 'Deck Warranty Guide | What\'s Covered in Northern Virginia',
-  description: 'Loudoun Decks is a TrexPro Contractor. We install TimberTech decking. This guide does not state a TrexPro labor warranty.',
+  description: 'Trex decking warranty terms by collection, and the written workmanship terms in the project agreement. This guide does not state a TrexPro labor warranty.',
   image: '/social/deck-warranty-guide-northern-virginia-social.png',
 });
 
@@ -30,7 +30,7 @@ const faqs = [
   },
   {
     q: "Does a deck warranty cover labor costs?",
-    a: "Loudoun Decks is a TrexPro Contractor. We install TimberTech decking. The Trex decking limited warranty's stated remedy is replacement of affected material or a refund of the product purchase price, not installation labor. Loudoun Decks does not state a TrexPro labor warranty, so that coverage is not part of the firm's offer.",
+    a: "The Trex decking limited warranty's stated remedy is replacement of affected material or a refund of the product purchase price, not installation labor. Loudoun Decks does not state a TrexPro labor warranty, so that coverage is not part of the firm's offer.",
   },
   {
     q: "Is a deck warranty transferable when I sell my home?",
@@ -68,7 +68,7 @@ export default function DeckWarrantyGuidePage() {
   return (
     <>
       <JsonLd data={faqSchema} />
-      <WebPageSchema dateModified="2026-11-14" url="https://ldndecks.com/deck-warranty-guide-northern-virginia" name="Deck Warranty Guide | What\" description="Loudoun Decks is a TrexPro Contractor. We install TimberTech decking. This guide does not state a TrexPro labor warranty." speakable />
+      <WebPageSchema dateModified="2026-11-14" url="https://ldndecks.com/deck-warranty-guide-northern-virginia" name="Deck Warranty Guide | What\" description="Trex decking warranty terms by collection, and the written workmanship terms in the project agreement. This guide does not state a TrexPro labor warranty." speakable />
       <ArticleSchema
         title="Deck Warranty Guide: What's Covered in Northern Virginia"
         description="Trex product warranty terms by collection, and why written workmanship terms are a different document."
@@ -90,7 +90,7 @@ export default function DeckWarrantyGuidePage() {
       <section data-speakable="true" style={{ background: '#fff3e0', borderLeft: '4px solid var(--color-primary)', padding: '1.5rem 0' }}>
         <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
           <p style={{ fontWeight: 600, marginBottom: '0.5rem' }}>Quick Answer:</p>
-          <p>Loudoun Decks is a TrexPro Contractor. We install TimberTech decking. Trex&apos;s current decking limited warranty lists residential terms by collection, including 25 years for Enhance, 35 years for Select, and 50 years for Transcend and Signature. That product warranty is not a labor warranty. Loudoun Decks does not state a TrexPro labor warranty, so that labor coverage is not part of the firm&apos;s offer. <CallLink style={{ color: 'var(--color-primary)', fontWeight: 600 }}>Call (571) 655-7207</CallLink> to discuss the written workmanship terms in a project agreement.</p>
+          <p>Trex&apos;s current decking limited warranty lists residential terms by collection, including 25 years for Enhance, 35 years for Select, and 50 years for Transcend and Signature. That product warranty is not a labor warranty. Loudoun Decks does not state a TrexPro labor warranty, so that labor coverage is not part of the firm&apos;s offer. <CallLink style={{ color: 'var(--color-primary)', fontWeight: 600 }}>Call (571) 655-7207</CallLink> to discuss the written workmanship terms in a project agreement.</p>
         </div>
       </section>
 
@@ -186,7 +186,7 @@ export default function DeckWarrantyGuidePage() {
           <p style={S.p}>Painting, staining, or coating composite decking voids the warranty. The surface shell is engineered to resist UV and moisture &mdash; adding a topcoat interferes with that system. We occasionally see homeowners paint their composite deck to change the color, not realizing they&apos;ve voided 25+ years of coverage.</p>
 
           <h2 style={{ ...S.h2, marginTop: '2.5rem' }}>Product Coverage Is Not Labor Coverage</h2>
-          <p style={S.p}>The product warranty above does not include installation labor. Loudoun Decks is a TrexPro Contractor. We install TimberTech decking. Loudoun Decks does not state a TrexPro labor warranty. Do not read a manufacturer labor document as a benefit included in a Loudoun Decks proposal. The written proposal states the workmanship terms.</p>
+          <p style={S.p}>The product warranty above does not include installation labor. Loudoun Decks does not state a TrexPro labor warranty. Do not read a manufacturer labor document as a benefit included in a Loudoun Decks proposal. The written proposal states the workmanship terms.</p>
           <p style={S.p}><strong>The critical distinction:</strong> Installation that does not follow Trex&apos;s instructions can take the product warranty outside its conditions. Manufacturer labor coverage, when Trex applies it, is still Trex&apos;s warranty. It is not the contractor&apos;s workmanship warranty.</p>
           <p style={S.p}>This is one of the most important factors when <Link href="/how-to-choose-a-deck-builder-northern-virginia" style={{ color: 'var(--color-primary)', fontWeight: 600 }}>choosing a deck builder</Link> in Northern Virginia. The cheapest quote can become a liability if the installer cannot document code compliance, manufacturer installation requirements, and clear service terms.</p>
 

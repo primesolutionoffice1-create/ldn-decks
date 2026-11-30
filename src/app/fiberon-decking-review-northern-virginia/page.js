@@ -19,7 +19,7 @@ export const metadata = buildMetadata({
 const faqs = [
   {
     q: 'Does Loudoun Decks install Fiberon composite decking?',
-    a: 'Loudoun Decks is a TrexPro Contractor. We install TimberTech decking. We do not currently install Fiberon. If you prefer Fiberon, we can discuss the project, but our preferred composite lines — Trex Transcend and TimberTech Vintage Collection — offer comparable or superior warranties with local supplier availability in Northern Virginia.',
+    a: 'We do not currently install Fiberon. If you prefer Fiberon, we can discuss the project, but our preferred composite lines — Trex Transcend and TimberTech Vintage Collection — offer comparable or superior warranties with local supplier availability in Northern Virginia.',
   },
   {
     q: 'How does Fiberon compare to Trex in price?',

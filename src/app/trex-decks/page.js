@@ -16,7 +16,6 @@ import WebPageSchema from '@/components/WebPageSchema';
 import GeoAnswerBlock from '@/components/GeoAnswerBlock';
 import QuotedPricesBlock from '@/components/QuotedPricesBlock';
 import { OPEN_DECK_QUOTED } from '@/lib/quotedPrices';
-import { PARTNER_SENTENCE } from '@/lib/partnerBrands';
 import { buildMetadata } from '@/lib/seo';
 
 export const metadata = buildMetadata({
@@ -176,7 +175,7 @@ export default function TrexDecksPage() {
             Trex Deck Cost in Northern Virginia (2026)
           </h2>
           <p data-speakable style={{ marginBottom: '1.5rem', lineHeight: 1.7, color: '#2d3748' }}>
-            {PARTNER_SENTENCE} The range below is Loudoun Decks 2026 quoted prices for a new open deck. It is not a separate Trex Enhance, Transcend, or Signature rate.
+            Loudoun Decks is a TrexPro Contractor. The range below is Loudoun Decks 2026 quoted prices for a new open deck. It is not a separate Trex Enhance, Transcend, or Signature rate.
           </p>
           <QuotedPricesBlock paragraphs={[OPEN_DECK_QUOTED]} />
           <div style={{ overflowX: 'auto', marginBottom: '1.25rem' }}>

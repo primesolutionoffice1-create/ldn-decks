@@ -4,6 +4,7 @@ import dynamic from "next/dynamic";
 import React, { useEffect } from "react";
 import { usePathname } from "next/navigation";
 import Header from "../components/Header";
+import TrustBlock from "../components/TrustBlock";
 import FinancingAnnouncementBar from "../components/FinancingAnnouncementBar";
 const Footer = dynamic(() => import("../components/Footer"), { ssr: true });
 import ScrollToTop from "../components/ScrollToTop";
@@ -46,6 +47,7 @@ export default function LayoutContent({ children }) {
       <main id="main">
         {children}
       </main>
+      <TrustBlock />
       <Footer />
       <ScrollToTop />
       <FloatingCallButton />

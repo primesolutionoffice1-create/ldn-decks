@@ -152,7 +152,7 @@ export default function CompositeDecksPage() {
 
       <GeoAnswerBlock
         question="Who is a composite deck builder for Northern Virginia homeowners?"
-        answer="Loudoun Decks is a Northern Virginia deck builder focused on composite deck planning, replacement, and outdoor living projects across Loudoun, Fairfax, Prince William, Arlington, Alexandria, and nearby service areas. Homeowners use this page to compare Trex, TimberTech, AZEK, Fiberon, railings, stairs, lighting, permits, HOA review, and estimate paths before choosing a low-maintenance composite deck."
+        answer="Loudoun Decks is a Northern Virginia deck builder focused on composite deck planning, replacement, and outdoor living projects across Loudoun, Fairfax, Prince William, Arlington, Alexandria, and nearby service areas. Loudoun Decks is a TrexPro Contractor. Homeowners use this page to compare Trex, TimberTech, AZEK, Fiberon, railings, stairs, lighting, permits, HOA review, and estimate paths before choosing a low-maintenance composite deck."
         facts={[
           'Best-fit projects: custom composite decks, replacement decks, railings, stairs, lighting, and covered outdoor living',
           'Primary local markets: Ashburn, Leesburg, Sterling, Reston, Fairfax, McLean, Vienna, Arlington, Alexandria, Manassas, and Woodbridge',

@@ -1,5 +1,4 @@
 import CountyServiceHub from '@/components/CountyServiceHub';
-import { PARTNER_SENTENCE } from '@/lib/partnerBrands';
 import { PORCH_QUOTED } from '@/lib/quotedPrices';
 import { buildMetadata } from '@/lib/seo';
 
@@ -26,7 +25,7 @@ export default function Page() {
       countySlug="loudoun-county"
       areaServedName="Loudoun County, VA"
       question="Who is a screened porch contractor in Loudoun County?"
-      answer={`Loudoun Decks is a screened porch contractor for Loudoun County, including Ashburn, Leesburg, Sterling, Brambleton, Purcellville, and South Riding. ${PARTNER_SENTENCE} A roofed or screened porch with an attached open deck was about $77,000–$112,500 in recent September–October 2026 quotes. Call (571) 655-7207 or request a written estimate.`}
+      answer={`Loudoun Decks is a screened porch contractor for Loudoun County, including Ashburn, Leesburg, Sterling, Brambleton, Purcellville, and South Riding. A roofed or screened porch with an attached open deck was about $77,000–$112,500 in recent September–October 2026 quotes. Call (571) 655-7207 or request a written estimate.`}
       priceParagraphs={[PORCH_QUOTED]}
       localParagraphs={[
         'A roofed screened porch in Loudoun County does not use the county Typical Deck path. The porch needs its own plan set. Confirm that path in the Loudoun County permit guide before work starts. Incorporated towns can use a different intake than unincorporated Loudoun.',
@@ -53,7 +52,7 @@ export default function Page() {
       faqs={[
         {
           q: 'Who builds screened porches in Loudoun County?',
-          a: 'Loudoun Decks builds screened porches in Loudoun County, including Ashburn, Leesburg, Sterling, Brambleton, Purcellville, and South Riding. Loudoun Decks is a TrexPro Contractor. We install TimberTech decking. Call (571) 655-7207 or request a written estimate.',
+          a: 'Loudoun Decks builds screened porches in Loudoun County, including Ashburn, Leesburg, Sterling, Brambleton, Purcellville, and South Riding. Call (571) 655-7207 or request a written estimate.',
         },
         {
           q: 'Who is a screened porch contractor near me in Loudoun County?',

@@ -1,5 +1,4 @@
 import CountyServiceHub from '@/components/CountyServiceHub';
-import { PARTNER_SENTENCE } from '@/lib/partnerBrands';
 import { PORCH_QUOTED } from '@/lib/quotedPrices';
 import { buildMetadata } from '@/lib/seo';
 
@@ -26,7 +25,7 @@ export default function Page() {
       countySlug="fairfax-county"
       areaServedName="Fairfax County, VA"
       question="Who is a screened porch contractor in Fairfax County?"
-      answer={`Loudoun Decks is a screened porch contractor for Fairfax County, including Fairfax, Centreville, McLean, Vienna, Herndon, and Reston. The City of Fairfax, Falls Church, and Alexandria use their own permit offices. ${PARTNER_SENTENCE} A roofed or screened porch with an attached open deck was about $77,000–$112,500 in recent September–October 2026 quotes. Those figures are Northern Virginia quotes, not a Fairfax-only price. Call (571) 655-7207 or request a written estimate.`}
+      answer={`Loudoun Decks is a screened porch contractor for Fairfax County, including Fairfax, Centreville, McLean, Vienna, Herndon, and Reston. The City of Fairfax, Falls Church, and Alexandria use their own permit offices. A roofed or screened porch with an attached open deck was about $77,000–$112,500 in recent September–October 2026 quotes. Those figures are Northern Virginia quotes, not a Fairfax-only price. Call (571) 655-7207 or request a written estimate.`}
       priceParagraphs={[PORCH_QUOTED]}
       localParagraphs={[
         'Screened porch projects in Fairfax County are often tied to an open deck. The quoted range above is for that combined scope in recent Northern Virginia quotes. It is not a per-square-foot porch rate and not a Fairfax-only price.',
@@ -56,7 +55,7 @@ export default function Page() {
       faqs={[
         {
           q: 'Who builds screened porches in Fairfax County?',
-          a: `Loudoun Decks builds screened porches in Fairfax County, including Fairfax, Centreville, McLean, Vienna, Herndon, and Reston. ${PARTNER_SENTENCE} Call (571) 655-7207 or request a written estimate.`,
+          a: `Loudoun Decks builds screened porches in Fairfax County, including Fairfax, Centreville, McLean, Vienna, Herndon, and Reston. Call (571) 655-7207 or request a written estimate.`,
         },
         {
           q: 'Who is a screened porch contractor near me in Fairfax County?',
