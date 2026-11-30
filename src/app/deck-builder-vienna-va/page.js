@@ -25,7 +25,7 @@ import PremiumCityLeadQualifier from '@/components/PremiumCityLeadQualifier';
 export const metadata = buildMetadata({
   path: '/deck-builder-vienna-va',
   title: 'Deck Builder in Vienna, VA | Composite Decks | Loudoun Decks',
-  description: 'Vienna VA deck builder for composite deck replacement, Town of Vienna and Fairfax County permit-path planning, railings, stairs, screened porches, and written estimates.',
+  description: 'Vienna VA deck builder for composite deck replacement, screened porches, and Town of Vienna and Fairfax County permit-path planning.',
   image: '/social/deck-builder-vienna-va-social.png',
 });
 
@@ -123,7 +123,7 @@ export default function ViennaDeckBuilderPage() {
     <main>
       <JsonLd data={viennaFaqSchema} />
       <LocalBusinessSchema city="Vienna" url="https://ldndecks.com/deck-builder-vienna-va" />
-      <WebPageSchema dateModified="2026-11-30" url="https://ldndecks.com/deck-builder-vienna-va" name="Deck Builder in Vienna, VA | Composite Decks | Loudoun Decks" description="Vienna VA deck builder for composite deck replacement, Town of Vienna and Fairfax County permit-path planning, railings, stairs, screened porches, and written estimates." speakable />
+      <WebPageSchema dateModified="2026-11-30" url="https://ldndecks.com/deck-builder-vienna-va" name="Deck Builder in Vienna, VA | Composite Decks | Loudoun Decks" description="Vienna VA deck builder for composite deck replacement, screened porches, and Town of Vienna and Fairfax County permit-path planning." speakable />
       <ServicesHeader
         subtext="Vienna, VA Deck Builder"
         title="Custom Deck Builder in Vienna, VA"
