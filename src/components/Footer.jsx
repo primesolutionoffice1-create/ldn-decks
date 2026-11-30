@@ -1,5 +1,5 @@
 "use client";
-import React from 'react';
+import React, { useEffect, useRef } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { useContact } from '@/context/ContactContext';
@@ -63,10 +63,29 @@ const InstagramIcon = () => (
 
 export default function Footer() {
   const { openContact } = useContact();
+  const photoRef = useRef(null);
+
+  useEffect(() => {
+    const node = photoRef.current;
+    if (!node) return undefined;
+    const reveal = () => node.classList.add(styles.topFooterPhoto);
+    if (typeof IntersectionObserver !== 'function') {
+      reveal();
+      return undefined;
+    }
+    const observer = new IntersectionObserver((entries) => {
+      if (entries.some((entry) => entry.isIntersecting)) {
+        reveal();
+        observer.disconnect();
+      }
+    }, { rootMargin: '240px' });
+    observer.observe(node);
+    return () => observer.disconnect();
+  }, []);
   return (
     <footer className={styles.footerWrapper}>
       {/* Top Dark Background Layer with image */}
-      <div className={styles.topFooter}>
+      <div ref={photoRef} className={styles.topFooter}>
         <div className={styles.container}>
           <div className={styles.col1}>
             <div className={styles.logoCont}>

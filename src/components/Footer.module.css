@@ -5,13 +5,18 @@
 }
 
 .topFooter {
-  background-color: var(--black); 
-  background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('/footer-bg.jpg');
+  background-color: var(--black);
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
   padding: 100px 0;
   position: relative;
+}
+
+/* Applied when the footer nears the viewport so the photo is not
+   requested during the hero LCP. */
+.topFooterPhoto {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('/footer-bg.jpg');
 }
 
 .container {

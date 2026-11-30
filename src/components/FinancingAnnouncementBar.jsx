@@ -9,6 +9,7 @@ export default function FinancingAnnouncementBar() {
   return (
     <Link
       href="/deck-payment-estimator"
+      prefetch={false}
       className={styles.bar}
       aria-label="Deck financing available — see monthly payment options"
     >

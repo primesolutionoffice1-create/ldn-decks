@@ -12,12 +12,12 @@ const VideoSection = () => {
           </p>
         </div>
         <div className={styles.videoWrapper}>
-          <video 
-            className={styles.video} 
-            controls 
-            preload="metadata"
+          <video
+            className={styles.video}
+            controls
+            preload="none"
           >
-            <source src="/introvideo.mp4#t=1" type="video/mp4" />
+            <source src="/introvideo.mp4" type="video/mp4" />
             Your browser does not support the video tag.
           </video>
         </div>

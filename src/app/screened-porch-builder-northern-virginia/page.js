@@ -281,7 +281,7 @@ export default function ScreenedPorchBuilderNovaPage() {
             </div>
             <figure className={styles.heroFigure}>
               <div className={styles.photoFrame}>
-                <Image src="/images/projects/annandale-screened-porch/wood-ceiling-in-progress.png" alt="Wood ceiling and exposed framing on the Loudoun Decks screened porch project under construction in Annandale" fill priority sizes="(min-width: 960px) 48vw, 100vw" className={styles.photo} />
+                <Image src="/images/projects/annandale-screened-porch/wood-ceiling-in-progress.png" alt="Wood ceiling and exposed framing on the Loudoun Decks screened porch project under construction in Annandale" fill priority fetchPriority="high" quality={65} sizes="(min-width: 960px) 42vw, calc(100vw - 2.5rem)" className={styles.photo} />
                 <span className={styles.photoLabel}>Real Annandale project · In progress</span>
               </div>
               <figcaption className={styles.caption}>Wood ceiling details during construction. Screens and other work are not shown as complete.</figcaption>
