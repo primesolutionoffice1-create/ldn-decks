@@ -162,9 +162,9 @@ Live service-area or schema claims found, and what this branch does with them:
 
 | Place | What it said | Change |
 | --- | --- | --- |
-| `src/app/showcase/rooftop-deck-washington-dc/page.js` | Title, description, and body called Loudoun Decks a Washington, DC rooftop builder and offered “DC Deck Services” to DC homeowners. No `areaServed` node. The page was already noindex and out of `sitemap.xml`. | Copy now describes a completed project and the Virginia service area. The URL is unchanged. |
-| `src/lib/showcaseData.js` | Gallery card location `Washington, DC, March 2025`. | Location is the date only. |
-| `src/lib/breadcrumbLabels.js` | Breadcrumb `Rooftop Deck — Washington DC`. | Breadcrumb is `Rooftop deck project`. |
+| `src/app/showcase/rooftop-deck-washington-dc/page.js` | Title, description, and body called Loudoun Decks a Washington, DC rooftop builder and offered “DC Deck Services” to DC homeowners. No `areaServed` node. The page was already noindex and out of `sitemap.xml`. | The body is a case study of the completed March 2025 rooftop deck in Washington, DC. It says Loudoun Decks currently serves Northern Virginia only and does not offer DC services. The job location stays Washington, DC. The URL is unchanged. |
+| `src/lib/showcaseData.js` | Gallery card location `Washington, DC, March 2025`. | Kept. That string is the completed job location and date, not a service-area claim. |
+| `src/lib/breadcrumbLabels.js` | Breadcrumb `Rooftop Deck — Washington DC`. | Kept. It names the same completed project, not a place the company currently serves. |
 | `src/app/image-sitemap.xml/route.js` | Image title `Rooftop deck construction in Washington DC`. | Title no longer names DC. |
 | `public/llms-full.txt` | Listed the rooftop URL as a showcase. | The line now says that URL is not part of the service area. |
 | `src/app/services/entry-doors/page.js` | Fiberglass FAQ named “Maryland and Virginia’s humid summers.” Not schema. | Maryland removed. |

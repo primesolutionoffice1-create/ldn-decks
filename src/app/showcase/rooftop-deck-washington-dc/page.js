@@ -58,20 +58,15 @@ export default function RooftopDCPage() {
           </div>
 
           <div className={styles.description}>
-            <h2>Luxury Rooftop Living in the District</h2>
+            <h2>Completed rooftop deck, March 2025</h2>
             <p>
-              This custom rooftop deck project in Washington, DC showcases the intersection of structural engineering and high-end outdoor design. 
-              Building in DC requires navigating unique urban constraints, including strict weight-bearing protocols and specialized fire-rated materials.
+              This page is a case study of a completed rooftop deck in Washington, DC. The project date is March 2025, and the project type listed here is Rooftop Outdoor Living.
             </p>
             <p>
-              Loudoun Decks handled the entire process, from engineering schematics to final installation. The result is a stunning, private oasis 
-              that provides a perfect retreat from the city below, featuring durable composite materials that withstand the intense exposure of a rooftop environment.
+              The project photo shows a pedestal system and cable railings. The recorded work ran from engineering schematics to final installation, and the deck surface is composite.
             </p>
-            <h3>Our DC Deck Services</h3>
             <p>
-              Whether you are looking for a rooftop deck, a private balcony reconstruction, or a custom urban patio, our team brings Northern Virginia's 
-              highest standard of craftsmanship to Washington DC homeowners. We specialize in Trex, TimberTech, and premium hardwood solutions 
-              tailored for urban architecture.
+              Loudoun Decks currently serves Northern Virginia only.
             </p>
           </div>
         </div>
