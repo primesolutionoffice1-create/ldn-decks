@@ -111,7 +111,11 @@ if (!areasPage.includes('Stafford County Deck Builder Hub')) {
 if (areasPage.includes('charAt(0).toUpperCase()')) {
   errors.push('Areas page still title-cases community slugs');
 }
-if (!areasPage.includes('AREAS_META_DESCRIPTION') || AREAS_META_DESCRIPTION.includes('70+')) {
+const areasDescription = areasPage.match(/const AREAS_PAGE_DESCRIPTION = '([^']+)';/);
+if (!areasDescription || areasDescription[1].length > 155 || areasPage.includes('description: AREAS_META_DESCRIPTION') || areasPage.includes('description: COVERAGE_SENTENCE')) {
+  errors.push('Areas page metadata must be its own description of 155 characters or less');
+}
+if (AREAS_META_DESCRIPTION.includes('70+')) {
   errors.push('Areas metadata is not using the shared community description');
 }
 const cityData = read('src/data/cityData.js');

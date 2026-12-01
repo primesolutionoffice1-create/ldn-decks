@@ -15,7 +15,7 @@ import JsonLd from '@/components/JsonLd';
 import PlanningUpdate from '@/components/PlanningUpdate';
 import GeoAnswerBlock from '@/components/GeoAnswerBlock';
 import { BUSINESS } from '@/lib/business';
-import { areaServedSchema, COVERAGE_SENTENCE, formatServiceArea } from '@/lib/serviceAreaCatalog';
+import { areaServedSchema, formatServiceArea } from '@/lib/serviceAreaCatalog';
 import PaidSearchLeadForm from '@/components/PaidSearchLeadForm';
 import CallLink from '@/components/CallLink';
 import { buildMetadata } from '@/lib/seo';
@@ -87,7 +87,7 @@ const expansionSections = [
   {
     title: 'Local counties, local constraints',
     paragraphs: [
-      'Northern Virginia deck projects often move through more than one approval layer. A homeowner may need county permit approval, HOA architectural approval, utility awareness, site access planning and inspection scheduling before the first board is installed. That process is different in Fairfax, Loudoun, Prince William, and Arlington.',
+      'Northern Virginia deck projects often move through more than one approval layer. A homeowner may need county permit approval, HOA architectural approval, utility awareness, site access planning and inspection scheduling before the first board is installed. That process is different in Loudoun, Fairfax, Prince William, Arlington and Stafford.',
       'We plan around those local constraints from the first conversation. For deeper planning, start with the [Northern Virginia deck building guide](/northern-virginia-deck-building-guide), check basic footing depth assumptions with the [Deck Footing Depth Calculator Virginia](/tools/deck-footing-depth-calculator-virginia), then compare county-specific permit notes for [Loudoun County](/deck-permit-loudoun-county-virginia), [Fairfax County](/deck-permit-fairfax-county-virginia) and [Prince William County](/deck-permit-prince-william-county-virginia).',
     ],
     listItems: [
@@ -275,7 +275,7 @@ export default function DeckBuilderNorthernVirginiaPage() {
       <section style={{ background: '#fff', padding: '2rem 1.5rem 0' }}>
         <div style={{ maxWidth: 900, margin: '0 auto' }}>
           <p style={{ color: '#333', lineHeight: 1.7, fontSize: '1.05rem' }}>
-            Loudoun Decks is the deck builder for homeowners in {formatServiceArea()}. The work on this page is new decks, deck replacement, composite decking, railings, stairs, and the permit and HOA package that goes with them. {COVERAGE_SENTENCE}. A written estimate follows a look at the house, the grade, and the county.
+            Loudoun Decks is the deck builder for homeowners in {formatServiceArea()}. The work on this page is new decks, deck replacement, composite decking, railings, stairs, and the permit and HOA package that goes with them. A written estimate follows a look at the house, the grade, and the county.
           </p>
           <p style={{ marginTop: '0.8rem' }}>
             <CallLink ctaLocation="deck_builder_northern_virginia_intro" pageContext={{ pageType: 'service', county: 'Northern Virginia', service: 'Deck builder' }} />

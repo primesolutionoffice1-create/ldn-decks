@@ -80,7 +80,7 @@ export const showcaseProjects = [
     id: 14,
     slug: "rooftop-deck-washington-dc",
     title: "ROOFTOP DECK CONSTRUCTION",
-    location: "March 2025",
+    location: "Washington, DC, March 2025",
     image: "/showcase/img07.jpeg"
   }
 ];

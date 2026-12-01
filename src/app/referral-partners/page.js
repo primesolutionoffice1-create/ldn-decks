@@ -11,7 +11,7 @@ import { formatServiceArea, SERVICE_AREAS } from '@/lib/serviceAreaCatalog';
 export const metadata = buildMetadata({
   path: '/referral-partners',
   title: 'Referral Partners | LDN Decks Northern Virginia',
-  description: `Refer deck, porch, patio, and outdoor living projects to LDN Decks. ${COVERAGE_SENTENCE}.`,
+  description: 'Refer a Northern Virginia homeowner to Loudoun Decks for a deck, porch, patio, or outdoor living project.',
   image: '/social/referral-partners-social.png',
 });
 

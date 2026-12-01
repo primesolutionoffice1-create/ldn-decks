@@ -13,10 +13,13 @@ import { buildMetadata } from '@/lib/seo';
 import WebPageSchema from '@/components/WebPageSchema';
 import { COVERAGE_SENTENCE, formatServiceArea } from '@/lib/serviceAreaCatalog';
 
+const NEAR_YOU_TITLE = 'Deck Builder Near Me | Northern Virginia (5 Counties)';
+const NEAR_YOU_DESCRIPTION = 'Find a deck builder near you in Northern Virginia. County pages cover Loudoun, Fairfax, Prince William, Arlington, and Stafford.';
+
 export const metadata = buildMetadata({
   path: '/near-you',
-  title: 'Deck Builder Near Me | Northern Virginia',
-  description: `Find a deck builder near you in Northern Virginia. ${COVERAGE_SENTENCE}.`,
+  title: NEAR_YOU_TITLE,
+  description: NEAR_YOU_DESCRIPTION,
   image: '/social/deck-builder-near-you-social.png',
 });
 
@@ -38,11 +41,11 @@ const chooseItems = [
 export default function NearYouPage() {
   return (
     <main>
-      <WebPageSchema dateModified="2026-12-01" url="https://ldndecks.com/near-you" name="Deck Builder Near Me | Northern Virginia" description={`${COVERAGE_SENTENCE}.`} speakable />
+      <WebPageSchema dateModified="2026-06-01" url="https://ldndecks.com/near-you" name={NEAR_YOU_TITLE} description={NEAR_YOU_DESCRIPTION} speakable />
       <ServicesHeader
         subtext="Serving Northern Virginia"
         title="Deck Builder Near You"
-        description={`Looking for a deck builder near you in Northern Virginia? ${COVERAGE_SENTENCE}.`}
+        description="Looking for a Professional Deck Builder Near You in Northern Virginia? Loudoun Decks is a trusted local company serving homeowners across Loudoun, Fairfax, Prince William, Arlington, and Stafford counties."
       />
 
       <section className={styles.introSection}>

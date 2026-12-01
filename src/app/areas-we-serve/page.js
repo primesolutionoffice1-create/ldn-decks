@@ -6,10 +6,11 @@ import { buildMetadata } from '@/lib/seo';
 import WebPageSchema from '@/components/WebPageSchema';
 import { counties, getCityLink } from '@/data/cityData';
 import CallLink from '@/components/CallLink';
-import { AREAS_META_DESCRIPTION, COMMUNITIES_LABEL, COVERAGE_SENTENCE, INDEPENDENT_CITY_PLACES } from '@/lib/serviceArea';
+import { COMMUNITIES_LABEL, COVERAGE_SENTENCE, INDEPENDENT_CITY_PLACES } from '@/lib/serviceArea';
 import { isCatalogDirectoryName, SERVICE_AREA_COUNTY_SLUGS } from '@/lib/serviceAreaCatalog';
 
 const AREAS_TITLE = 'Areas We Serve | Deck Builder Across Northern Virginia';
+const AREAS_PAGE_DESCRIPTION = 'Deck service area in Northern Virginia: Loudoun, Fairfax, Prince William, and Stafford counties, plus Arlington, Alexandria, and nearby cities.';
 const INDEPENDENT_CITIES = INDEPENDENT_CITY_PLACES.map((place) => ({
   name: place.name,
   label: place.label,
@@ -25,7 +26,7 @@ const COUNTY_NOTES = {
 export const metadata = buildMetadata({
   path: '/areas-we-serve',
   title: AREAS_TITLE,
-  description: AREAS_META_DESCRIPTION,
+  description: AREAS_PAGE_DESCRIPTION,
   image: '/social/areas-we-serve-social.png',
 });
 
@@ -52,7 +53,7 @@ export default function AreasWeServePage() {
 
   return (
     <>
-      <WebPageSchema dateModified="2026-10-18" url="https://ldndecks.com/areas-we-serve" name={AREAS_TITLE} description={AREAS_META_DESCRIPTION} speakable />
+      <WebPageSchema dateModified="2026-10-18" url="https://ldndecks.com/areas-we-serve" name={AREAS_TITLE} description={AREAS_PAGE_DESCRIPTION} speakable />
       <section style={{ background: 'var(--color-dark)', color: '#fff', padding: '4rem 0' }}>
         <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
           <h1 style={{ fontSize: '2.5rem', fontWeight: 700, marginBottom: '1rem' }}>Areas We Serve</h1>

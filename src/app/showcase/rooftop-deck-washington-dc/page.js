@@ -26,7 +26,7 @@ export default function RooftopDCPage() {
         <div className={styles.container}>
           <Link href="/showcase" className={styles.backLink}>← Back to Showcase</Link>
           <h1 className={styles.title}>ROOFTOP DECK CONSTRUCTION</h1>
-          <p className={styles.location}>Completed project</p>
+          <p className={styles.location}>Washington, DC</p>
         </div>
       </section>
 
@@ -47,7 +47,7 @@ export default function RooftopDCPage() {
               <div className={styles.detailsBox}>
                 <h3>Project Details</h3>
                 <ul>
-                  <li><strong>Service area:</strong> Northern Virginia only</li>
+                  <li><strong>Location:</strong> Washington, DC</li>
                   <li><strong>Date:</strong> March 2025</li>
                   <li><strong>Type:</strong> Rooftop Outdoor Living</li>
                   <li><strong>Status:</strong> Completed</li>
@@ -58,17 +58,20 @@ export default function RooftopDCPage() {
           </div>
 
           <div className={styles.description}>
-            <h2>Rooftop deck project</h2>
+            <h2>Luxury Rooftop Living in the District</h2>
             <p>
-              This completed rooftop deck shows the structural planning a rooftop needs: weight on the roof, drainage, and materials that can take full sun.
-              {COVERAGE_SENTENCE}.
+              This custom rooftop deck project in Washington, DC showcases the intersection of structural engineering and high-end outdoor design. 
+              Building in DC requires navigating unique urban constraints, including strict weight-bearing protocols and specialized fire-rated materials.
             </p>
             <p>
-              The build covered engineering drawings through installation. The surface is composite, chosen for a rooftop that stays in the weather.
+              Loudoun Decks handled the entire process, from engineering schematics to final installation. The result is a stunning, private oasis 
+              that provides a perfect retreat from the city below, featuring durable composite materials that withstand the intense exposure of a rooftop environment.
             </p>
-            <h3>Where we build</h3>
+            <h3>Our DC Deck Services</h3>
             <p>
-              Rooftop decks, balcony rebuilds, and patios are planned for homes inside the Virginia service area. Trex and TimberTech are the product lines discussed on the site. The written estimate names the product for the project.
+              Whether you are looking for a rooftop deck, a private balcony reconstruction, or a custom urban patio, our team brings Northern Virginia's 
+              highest standard of craftsmanship to Washington DC homeowners. We specialize in Trex, TimberTech, and premium hardwood solutions 
+              tailored for urban architecture.
             </p>
           </div>
         </div>

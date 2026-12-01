@@ -232,7 +232,7 @@ export const SEGMENT_LABELS = {
   'credit-score-deck-financing': 'Credit Score & Deck Financing',
   'deck-lighting-railings-stairs-addon-cost': 'Deck Lighting, Railings & Stairs Add-on Cost',
   'mclean-great-falls-premium-deck-budget': 'McLean & Great Falls Premium Deck Budget',
-  'rooftop-deck-washington-dc': 'Rooftop deck project',
+  'rooftop-deck-washington-dc': 'Rooftop Deck — Washington DC',
   'sully-station-hoa-deck-rules': 'Sully Station HOA Deck Rules',
   'virginia-run-hoa-deck-rules': 'Virginia Run HOA Deck Rules',
 

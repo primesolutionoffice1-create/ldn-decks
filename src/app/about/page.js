@@ -135,7 +135,7 @@ export default function AboutPage() {
               { county: 'Loudoun County', cities: 'Ashburn, Leesburg, Sterling, Brambleton, South Riding, Purcellville', href: '/areas-we-serve' },
               { county: 'Fairfax County', cities: 'Reston, McLean, Vienna, Great Falls, Centreville, Herndon, Chantilly, Oakton', href: '/areas-we-serve' },
               { county: 'Prince William County', cities: 'Manassas, Haymarket, Gainesville, Bristow, Woodbridge', href: '/areas-we-serve' },
-              { county: 'Also Serving', cities: 'Arlington, Alexandria, Fairfax City, and Manassas Park', href: '/areas-we-serve' },
+              { county: 'Also Serving', cities: 'Arlington, Alexandria, Falls Church, Fairfax City, Stafford, and Manassas Park', href: '/areas-we-serve' },
             ].map((area) => (
               <div key={area.county}>
                 <h3 style={{ fontWeight: 600, marginBottom: '0.25rem', fontSize: '0.95rem' }}>{area.county}</h3>
