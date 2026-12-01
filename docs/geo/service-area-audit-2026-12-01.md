@@ -203,11 +203,11 @@ No `areaServed` value in the repository named Washington, DC, Maryland, Bethesda
 
 ## Sitemap city and area URLs
 
-92 sitemap URLs target a city, a county, or the Northern Virginia service region. Checked on the local production build (`next start`, port 3456) on 2026-12-01. Every one returned HTTP 200. Every canonical is the URL itself on `https://ldndecks.com`. 88 target a place in `src/lib/serviceAreaCatalog.js`. Four do not: three are regional pages, and `/blog/deck-builder-ashburn-farm-va` targets Ashburn Farm, which is not a catalog entry.
+92 sitemap URLs target a city, a county, or the Northern Virginia service region. Checked on the local production build (`next start`, port 3456) on 2026-12-01. Every one returned HTTP 200. Every canonical is the URL itself on `https://ldndecks.com`. All 92 map to `src/lib/serviceAreaCatalog.js`. `/deck-builder-northern-virginia`, `/near-you`, and `/areas-we-serve` map to Northern Virginia (region), which covers the 10 top-level areas and is not emitted in `areaServed`. `/blog/deck-builder-ashburn-farm-va` maps to Ashburn Farm, a Loudoun County CDP nested under that county.
 
 | URL | Area | In canonical list | Status | Canonical |
 | --- | --- | --- | ---: | --- |
-| `/deck-builder-northern-virginia` | Northern Virginia (region) | no | 200 | `https://ldndecks.com/deck-builder-northern-virginia` |
+| `/deck-builder-northern-virginia` | Northern Virginia (region) | yes | 200 | `https://ldndecks.com/deck-builder-northern-virginia` |
 | `/deck-builders-loudoun` | Loudoun County | yes | 200 | `https://ldndecks.com/deck-builders-loudoun` |
 | `/screened-porch-contractor-loudoun-county` | Loudoun County | yes | 200 | `https://ldndecks.com/screened-porch-contractor-loudoun-county` |
 | `/screened-porch-contractor-prince-william-county` | Prince William County | yes | 200 | `https://ldndecks.com/screened-porch-contractor-prince-william-county` |
@@ -229,14 +229,14 @@ No `areaServed` value in the repository named Washington, DC, Maryland, Bethesda
 | `/deck-builder-reston-va` | Reston | yes | 200 | `https://ldndecks.com/deck-builder-reston-va` |
 | `/deck-repair-loudoun-county` | Loudoun County | yes | 200 | `https://ldndecks.com/deck-repair-loudoun-county` |
 | `/composite-deck-builder-loudoun` | Loudoun County | yes | 200 | `https://ldndecks.com/composite-deck-builder-loudoun` |
-| `/near-you` | Northern Virginia (region) | no | 200 | `https://ldndecks.com/near-you` |
+| `/near-you` | Northern Virginia (region) | yes | 200 | `https://ldndecks.com/near-you` |
 | `/near-you/loudoun-county` | Loudoun County | yes | 200 | `https://ldndecks.com/near-you/loudoun-county` |
 | `/near-you/fairfax-county` | Fairfax County | yes | 200 | `https://ldndecks.com/near-you/fairfax-county` |
 | `/near-you/prince-william-county` | Prince William County | yes | 200 | `https://ldndecks.com/near-you/prince-william-county` |
 | `/near-you/arlington-county` | Arlington County | yes | 200 | `https://ldndecks.com/near-you/arlington-county` |
 | `/near-you/stafford-county` | Stafford County | yes | 200 | `https://ldndecks.com/near-you/stafford-county` |
 | `/deck-builder-mclean-va` | McLean | yes | 200 | `https://ldndecks.com/deck-builder-mclean-va` |
-| `/areas-we-serve` | Northern Virginia (region) | no | 200 | `https://ldndecks.com/areas-we-serve` |
+| `/areas-we-serve` | Northern Virginia (region) | yes | 200 | `https://ldndecks.com/areas-we-serve` |
 | `/deck-builder-great-falls-va` | Great Falls | yes | 200 | `https://ldndecks.com/deck-builder-great-falls-va` |
 | `/deck-builder-vienna-va` | Vienna | yes | 200 | `https://ldndecks.com/deck-builder-vienna-va` |
 | `/deck-builder-centreville-va` | Centreville | yes | 200 | `https://ldndecks.com/deck-builder-centreville-va` |
@@ -292,7 +292,7 @@ No `areaServed` value in the repository named Washington, DC, Maryland, Bethesda
 | `/screened-porches/manassas` | Manassas | yes | 200 | `https://ldndecks.com/screened-porches/manassas` |
 | `/screened-porches/woodbridge` | Woodbridge | yes | 200 | `https://ldndecks.com/screened-porches/woodbridge` |
 | `/blog/deck-builder-annandale-va` | Annandale | yes | 200 | `https://ldndecks.com/blog/deck-builder-annandale-va` |
-| `/blog/deck-builder-ashburn-farm-va` | Ashburn Farm | no | 200 | `https://ldndecks.com/blog/deck-builder-ashburn-farm-va` |
+| `/blog/deck-builder-ashburn-farm-va` | Ashburn Farm | yes | 200 | `https://ldndecks.com/blog/deck-builder-ashburn-farm-va` |
 | `/blog/deck-builder-hamilton-va` | Hamilton | yes | 200 | `https://ldndecks.com/blog/deck-builder-hamilton-va` |
 | `/blog/deck-builder-lake-ridge-va` | Lake Ridge | yes | 200 | `https://ldndecks.com/blog/deck-builder-lake-ridge-va` |
 | `/blog/deck-builder-clifton-va` | Clifton | yes | 200 | `https://ldndecks.com/blog/deck-builder-clifton-va` |

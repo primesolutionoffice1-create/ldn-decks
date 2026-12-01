@@ -42,6 +42,7 @@ const RAW_SERVICE_AREAS = [
   { id: 'clifton', name: 'Clifton', schemaName: 'Clifton, VA', kind: 'town', role: 'community', path: null, hasPage: false, parent: 'Fairfax County' },
 
   { id: 'ashburn', name: 'Ashburn', schemaName: 'Ashburn, VA', kind: 'cdp', role: 'community', path: '/deck-builder-ashburn-va', hasPage: true, parent: 'Loudoun County' },
+  { id: 'ashburn-farm', name: 'Ashburn Farm', schemaName: 'Ashburn Farm, VA', kind: 'cdp', role: 'community', path: '/blog/deck-builder-ashburn-farm-va', hasPage: true, parent: 'Loudoun County' },
   { id: 'leesburg', name: 'Leesburg', schemaName: 'Leesburg, VA', kind: 'town', role: 'community', path: '/deck-builder-leesburg-va', hasPage: true, parent: 'Loudoun County' },
   { id: 'sterling', name: 'Sterling', schemaName: 'Sterling, VA', kind: 'cdp', role: 'community', path: '/deck-builder-sterling-va', hasPage: true, parent: 'Loudoun County' },
   { id: 'south-riding', name: 'South Riding', schemaName: 'South Riding, VA', kind: 'cdp', role: 'community', path: '/deck-builder-south-riding-va', hasPage: true, parent: 'Loudoun County' },
@@ -70,9 +71,31 @@ const RAW_SERVICE_AREAS = [
   { id: 'falmouth', name: 'Falmouth', schemaName: 'Falmouth, VA', kind: 'cdp', role: 'community', path: null, hasPage: false, parent: 'Stafford County' },
   { id: 'garrisonville', name: 'Garrisonville', schemaName: 'Garrisonville, VA', kind: 'cdp', role: 'community', path: null, hasPage: false, parent: 'Stafford County' },
   { id: 'aquia-harbour', name: 'Aquia Harbour', schemaName: 'Aquia Harbour, VA', kind: 'cdp', role: 'community', path: null, hasPage: false, parent: 'Stafford County' },
+
+  {
+    id: 'northern-virginia',
+    name: 'Northern Virginia (region)',
+    kind: 'region',
+    role: 'region',
+    paths: ['/deck-builder-northern-virginia', '/near-you', '/areas-we-serve'],
+    hasPage: true,
+    covers: [
+      'loudoun-county',
+      'fairfax-county',
+      'prince-william-county',
+      'stafford-county',
+      'arlington-county',
+      'alexandria',
+      'fairfax-city',
+      'falls-church',
+      'manassas',
+      'manassas-park',
+    ],
+  },
 ];
 
 function schemaTypeFor(kind) {
+  if (kind === 'region') return null;
   if (kind === 'county') return 'AdministrativeArea';
   return 'City';
 }
@@ -91,6 +114,12 @@ const ids = new Set();
 for (const area of SERVICE_AREAS) {
   if (ids.has(area.id)) throw new Error(`Duplicate service area id ${area.id}`);
   ids.add(area.id);
+  if (area.kind === 'region') {
+    if (!Array.isArray(area.paths) || area.paths.length !== 3 || !Array.isArray(area.covers) || area.covers.length !== 10) {
+      throw new Error('Northern Virginia region must map 3 pages and cover 10 top-level areas');
+    }
+    continue;
+  }
   if (area.schemaType !== 'AdministrativeArea' && area.schemaType !== 'City') {
     throw new Error(`Unsupported schema type for ${area.id}`);
   }
@@ -141,6 +170,12 @@ const TOP_LEVEL_CITY_IDS = [
   'manassas-park',
 ];
 
+const regionEntry = SERVICE_AREAS.find((area) => area.id === 'northern-virginia');
+const coveredTopLevel = [...TOP_LEVEL_COUNTY_IDS, ...TOP_LEVEL_CITY_IDS];
+if (!regionEntry || regionEntry.covers.join() !== coveredTopLevel.join()) {
+  throw new Error('Northern Virginia region must cover the 10 top-level areas');
+}
+
 function placeNode(area, county) {
   const node = {
     '@type': 'City',
@@ -166,7 +201,7 @@ export function areaServedSchema(areas = SERVICE_AREAS) {
   const nestedIds = new Set();
   const nodes = counties.map((county) => {
     const containsPlace = areas
-      .filter((area) => area.parent === county.name)
+      .filter((area) => area.kind !== 'region' && area.parent === county.name)
       .map((area) => {
         nestedIds.add(area.id);
         return placeNode(area, county);
@@ -191,6 +226,13 @@ export function areaServedSchema(areas = SERVICE_AREAS) {
   if (!fairfax?.containsPlace?.some((place) => place.name === 'Fairfax Station, VA' && place.containedInPlace?.name === 'Fairfax County, VA')) {
     throw new Error('Fairfax Station must be nested under Fairfax County');
   }
+  const loudoun = nodes.find((area) => area.name === 'Loudoun County, VA');
+  if (!loudoun?.containsPlace?.some((place) => place.name === 'Ashburn Farm, VA' && place.containedInPlace?.name === 'Loudoun County, VA')) {
+    throw new Error('Ashburn Farm must be nested under Loudoun County');
+  }
+  if (JSON.stringify(nodes).includes('Northern Virginia')) {
+    throw new Error('Northern Virginia (region) must stay out of areaServed');
+  }
   if (nodes.length < 7 || nodes.length > 10) {
     throw new Error(`areaServed must have 7 to 10 top-level entries, found ${nodes.length}`);
   }
@@ -203,4 +245,12 @@ export function areaServedSchema(areas = SERVICE_AREAS) {
 
 export function isCatalogDirectoryName(name) {
   return SERVICE_AREAS.some((area) => area.directoryName === name || area.name === name);
+}
+
+export function serviceAreaForPath(pathname) {
+  const path = String(pathname || '').replace(/\/$/, '') || '/';
+  return SERVICE_AREAS.find((area) => {
+    const paths = [area.path, area.alsoPath, ...(area.paths || [])].filter(Boolean);
+    return paths.includes(path);
+  }) || null;
 }
