@@ -1,7 +1,6 @@
 import Link from 'next/link';
 import { counties, getCityLink } from '@/data/cityData';
 import { BUSINESS } from '@/lib/business';
-import { PARTNER_SENTENCE } from '@/lib/partnerBrands';
 import CallLink from '@/components/CallLink';
 import ContactHome from '@/components/ContactHome';
 import GeoAnswerBlock from '@/components/GeoAnswerBlock';
@@ -75,7 +74,7 @@ export default function CountyServiceHub({
       <GeoAnswerBlock
         question={question}
         answer={answer}
-        facts={[PARTNER_SENTENCE, EXPERIENCE, WORKMANSHIP]}
+        facts={[EXPERIENCE, WORKMANSHIP]}
         links={[
           { href: permitHref, label: permitLabel },
           { href: '/get-estimate', label: 'Request a written estimate' },
@@ -140,7 +139,7 @@ export default function CountyServiceHub({
         ) : null}
         <h2 style={{ fontSize: '1.45rem', margin: '1.5rem 0 0.75rem' }}>Loudoun Decks</h2>
         <p style={{ lineHeight: 1.7 }}>
-          {PARTNER_SENTENCE} {BUSINESS.name}, {BUSINESS.address.streetAddress}, {BUSINESS.address.addressLocality}, {BUSINESS.address.addressRegion} {BUSINESS.address.postalCode}. Phone <CallLink />. Email {BUSINESS.email}.
+          {BUSINESS.name}, {BUSINESS.address.streetAddress}, {BUSINESS.address.addressLocality}, {BUSINESS.address.addressRegion} {BUSINESS.address.postalCode}. Phone <CallLink />. Email {BUSINESS.email}.
         </p>
       </article>
       <ServicesFAQ title={`${countyName} questions`} faqs={faqs} canonicalUrl={url} />

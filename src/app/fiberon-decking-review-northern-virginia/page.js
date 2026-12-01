@@ -19,7 +19,7 @@ export const metadata = buildMetadata({
 const faqs = [
   {
     q: 'Does Loudoun Decks install Fiberon composite decking?',
-    a: 'We are a certified Trex and TimberTech/AZEK installer. We do not currently install Fiberon. If you prefer Fiberon, we can discuss the project, but our preferred composite lines — Trex Transcend and TimberTech Vintage Collection — offer comparable or superior warranties with local supplier availability in Northern Virginia.',
+    a: 'We do not currently install Fiberon. If you prefer Fiberon, we can discuss the project, but our preferred composite lines — Trex Transcend and TimberTech Vintage Collection — offer comparable or superior warranties with local supplier availability in Northern Virginia.',
   },
   {
     q: 'How does Fiberon compare to Trex in price?',
@@ -171,7 +171,7 @@ export default function FiberonReviewPage() {
           Fiberon Concordia and Symmetry are <strong>solid composite products</strong> that we have no credibility concerns about. The warranties are competitive, the heat and fade performance is comparable to Trex and TimberTech at equivalent price tiers, and the company has a 25+ year track record.
         </p>
         <p>
-          Our recommendation for Northern Virginia homeowners: <strong>choose Fiberon if you have a strong color or texture preference</strong> that Trex and TimberTech don't offer. For most projects, Trex Transcend and TimberTech Vintage Collection deliver equivalent or better outcomes with the added advantages of certified local installer availability, Northern Virginia supplier depth, and our team's hands-on product familiarity from 100+ installations.
+          Our recommendation for Northern Virginia homeowners: <strong>choose Fiberon if you have a strong color or texture preference</strong> that Trex and TimberTech don't offer. For most projects, Trex Transcend and TimberTech Vintage Collection deliver equivalent or better outcomes with the added advantages of local installer availability, Northern Virginia supplier depth, and our team's hands-on product familiarity from 100+ installations.
         </p>
 
         <p style={{ marginTop: '2rem' }}>

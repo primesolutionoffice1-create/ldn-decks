@@ -6,14 +6,9 @@
 export const TRUST = {
   programs: [
     {
-      id: 'trex-platinum-partner',
-      label: 'Trex Platinum Partner',
-      confirmedOn: '2026-10-31',
-    },
-    {
-      id: 'timbertech-certified',
-      label: 'TimberTech Certified',
-      confirmedOn: '2026-10-31',
+      id: 'trexpro-contractor',
+      label: 'TrexPro Contractor',
+      note: 'Listed on the Trex contractor locator.',
     },
   ],
   google: {
@@ -29,11 +24,9 @@ export const TRUST = {
   },
 };
 
-const PROGRAM_CONFIRMED = 'Confirmed by the owner on October 31, 2026.';
-
 export function programConfirmation(program) {
   const note = typeof program?.note === 'string' ? program.note.trim() : '';
-  return note ? `${PROGRAM_CONFIRMED} ${note}` : PROGRAM_CONFIRMED;
+  return note;
 }
 
 const HTTP_URL = /^https?:\/\/\S+$/i;

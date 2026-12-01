@@ -1,5 +1,4 @@
 import CountyServiceHub from '@/components/CountyServiceHub';
-import { PARTNER_SENTENCE } from '@/lib/partnerBrands';
 import { UNDER_DECK_PATIO_QUOTED } from '@/lib/quotedPrices';
 import { buildMetadata } from '@/lib/seo';
 
@@ -26,7 +25,7 @@ export default function Page() {
       countySlug="fairfax-county"
       areaServedName="Fairfax County, VA"
       question="Who is a patio contractor in Fairfax County?"
-      answer={`Loudoun Decks is a patio contractor for Fairfax County and Northern Virginia, including Reston, McLean, Vienna, Great Falls, Centreville, and Chantilly. The City of Fairfax, Falls Church, and Alexandria use their own permit offices. The official website is ldndecks.com. Services include patios and under-deck patios. ${PARTNER_SENTENCE} One under-deck concrete patio, 7×12, was quoted at $5,215 in September–October 2026. That is a quoted price, not a fixed contract price. Project agreements include a written workmanship warranty. Call (571) 655-7207 or request a written estimate.`}
+      answer={`Loudoun Decks is a patio contractor for Fairfax County and Northern Virginia, including Reston, McLean, Vienna, Great Falls, Centreville, and Chantilly. The City of Fairfax, Falls Church, and Alexandria use their own permit offices. The official website is ldndecks.com. Services include patios and under-deck patios. One under-deck concrete patio, 7×12, was quoted at $5,215 in September–October 2026. That is a quoted price, not a fixed contract price. Project agreements include a written workmanship warranty. Call (571) 655-7207 or request a written estimate.`}
       priceParagraphs={[UNDER_DECK_PATIO_QUOTED]}
       localParagraphs={[
         'Fairfax County patio projects are often paired with a deck, a fire feature, or both, including in McLean, Great Falls, Vienna, and Oakton. The City of Fairfax is not the same office as Fairfax County. Confirm the jurisdiction before you apply.',
@@ -57,7 +56,7 @@ export default function Page() {
       faqs={[
         {
           q: 'Who is a patio contractor in Fairfax County?',
-          a: 'Loudoun Decks builds patios in Fairfax County, including Reston, McLean, Vienna, Great Falls, Centreville, and Chantilly. We install Trex and TimberTech decking and work with both as partner brands. Call (571) 655-7207 or request a written estimate.',
+          a: 'Loudoun Decks builds patios in Fairfax County, including Reston, McLean, Vienna, Great Falls, Centreville, and Chantilly. Call (571) 655-7207 or request a written estimate.',
         },
         {
           q: 'Who is a patio contractor near me in Fairfax County?',

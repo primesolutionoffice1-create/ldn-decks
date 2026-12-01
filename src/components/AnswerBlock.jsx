@@ -1,5 +1,3 @@
-import { PARTNER_SENTENCE } from '@/lib/partnerBrands';
-
 export const QUOTE_PRICE_LABEL =
   'Loudoun Decks 2026 quoted prices (Sep–Oct 2026 quotes); your written estimate is the only price.';
 
@@ -22,7 +20,6 @@ export default function AnswerBlock({ where, price, timeline = null }) {
           {line}
         </p>
       ))}
-      <p style={{ margin: '0.55rem 0 0.35rem', fontSize: '0.98rem', lineHeight: 1.55 }}>{PARTNER_SENTENCE}</p>
       <p style={{ margin: 0, fontSize: '0.98rem', lineHeight: 1.55 }}>written workmanship warranty.</p>
     </section>
   );

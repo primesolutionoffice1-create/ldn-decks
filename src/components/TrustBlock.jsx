@@ -30,6 +30,7 @@ export default function TrustBlock() {
           </li>
         ) : null}
       </ul>
+      <p className={styles.note}>We install TimberTech decking.</p>
     </section>
   );
 }

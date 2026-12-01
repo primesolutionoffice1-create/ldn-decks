@@ -41,8 +41,6 @@ const communities = [
 ];
 
 const trustBadges = [
-  'public Trex profile and product-line familiarity',
-  'TimberTech/AZEK Installer',
   'Public Google Review Profile',
   'BBB Profile Available',
   'Written Warranty Terms',
@@ -192,7 +190,7 @@ export default function CompositeDeckBuilderLoudounPage() {
               Composite Deck Builder in Loudoun County, VA
             </h1>
             <p style={{ ...S.p, color: '#f4ede7', fontSize: 20 }}>
-              Design and build a low-maintenance Trex or TimberTech deck in Loudoun County with a local team that helps plan design, permits, HOA details, materials, framing, railings, stairs, and final walkthrough.
+              Design and build a low-maintenance Trex or TimberTech deck in Loudoun County with a local team that helps plan design, permits, HOA details, materials, framing, railings, stairs, and final walkthrough. Loudoun Decks is a TrexPro Contractor.
             </p>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: 12, margin: '30px 0 14px' }}>
               <Link href="/get-estimate" style={S.button}>Schedule My Free Composite Deck Consultation</Link>

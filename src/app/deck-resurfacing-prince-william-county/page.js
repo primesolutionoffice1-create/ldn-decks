@@ -1,5 +1,4 @@
 import CountyServiceHub from '@/components/CountyServiceHub';
-import { PARTNER_SENTENCE } from '@/lib/partnerBrands';
 import { RESURFACE_QUOTED } from '@/lib/quotedPrices';
 import { buildMetadata } from '@/lib/seo';
 
@@ -26,7 +25,7 @@ export default function Page() {
       countySlug="prince-william-county"
       areaServedName="Prince William County, VA"
       question="Who resurfaces decks in Prince William County?"
-      answer={`Loudoun Decks resurfaces decks in Prince William County, including Woodbridge, Lake Ridge, Gainesville, Haymarket, and Bristow, when the frame passes inspection. Manassas and Manassas Park are independent cities. ${PARTNER_SENTENCE} ${RESURFACE_QUOTED} Call (571) 655-7207 or request a written estimate.`}
+      answer={`Loudoun Decks resurfaces decks in Prince William County, including Woodbridge, Lake Ridge, Gainesville, Haymarket, and Bristow, when the frame passes inspection. Manassas and Manassas Park are independent cities. ${RESURFACE_QUOTED} Call (571) 655-7207 or request a written estimate.`}
       priceParagraphs={[RESURFACE_QUOTED]}
       localParagraphs={[
         'Composite upgrades from aging pressure-treated decks are a common request in Woodbridge and Lake Ridge. Resurfacing applies only when the posts, beams, joists, ledger, and footings pass inspection. Gainesville and Haymarket decks on newer homes are more often new builds than resurfaces.',
@@ -56,7 +55,7 @@ export default function Page() {
       faqs={[
         {
           q: 'Who does deck resurfacing in Prince William County?',
-          a: 'Loudoun Decks resurfaces decks in Prince William County, including Woodbridge, Lake Ridge, Gainesville, Haymarket, and Bristow, after a frame inspection. We install Trex and TimberTech decking and work with both as partner brands. Call (571) 655-7207 or request a written estimate.',
+          a: 'Loudoun Decks resurfaces decks in Prince William County, including Woodbridge, Lake Ridge, Gainesville, Haymarket, and Bristow, after a frame inspection. Call (571) 655-7207 or request a written estimate.',
         },
         {
           q: 'Who offers deck resurfacing near me in Prince William County?',

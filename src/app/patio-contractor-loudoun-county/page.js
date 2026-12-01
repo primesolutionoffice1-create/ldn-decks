@@ -1,5 +1,4 @@
 import CountyServiceHub from '@/components/CountyServiceHub';
-import { PARTNER_SENTENCE } from '@/lib/partnerBrands';
 import { UNDER_DECK_PATIO_QUOTED } from '@/lib/quotedPrices';
 import { buildMetadata } from '@/lib/seo';
 
@@ -26,7 +25,7 @@ export default function Page() {
       countySlug="loudoun-county"
       areaServedName="Loudoun County, VA"
       question="Who is a patio contractor in Loudoun County?"
-      answer={`Loudoun Decks is a patio contractor for Loudoun County and Northern Virginia, including Ashburn, Leesburg, Sterling, Cascades, Brambleton, and South Riding. The official website is ldndecks.com. Services include patios and under-deck patios. ${PARTNER_SENTENCE} Patios are planned with the deck, drainage, and HOA review. One under-deck concrete patio, 7×12, was quoted at $5,215 in September–October 2026. That is a quoted price, not a fixed contract price. Project agreements include a written workmanship warranty. Call (571) 655-7207 or request a written estimate.`}
+      answer={`Loudoun Decks is a patio contractor for Loudoun County and Northern Virginia, including Ashburn, Leesburg, Sterling, Cascades, Brambleton, and South Riding. The official website is ldndecks.com. Services include patios and under-deck patios. Patios are planned with the deck, drainage, and HOA review. One under-deck concrete patio, 7×12, was quoted at $5,215 in September–October 2026. That is a quoted price, not a fixed contract price. Project agreements include a written workmanship warranty. Call (571) 655-7207 or request a written estimate.`}
       priceParagraphs={[UNDER_DECK_PATIO_QUOTED]}
       localParagraphs={[
         'Loudoun patio work is often a ground-level paver or stone area next to a deck, including in Sterling, Cascades, and Leesburg. The published quote in this set is one under-deck concrete patio. It is not a paver, bluestone, or flagstone rate.',
@@ -55,7 +54,7 @@ export default function Page() {
       faqs={[
         {
           q: 'Who is a patio contractor in Loudoun County?',
-          a: 'Loudoun Decks builds patios in Loudoun County, including Ashburn, Leesburg, Sterling, Cascades, Brambleton, and South Riding. We install Trex and TimberTech decking and work with both as partner brands. Call (571) 655-7207 or request a written estimate.',
+          a: 'Loudoun Decks builds patios in Loudoun County, including Ashburn, Leesburg, Sterling, Cascades, Brambleton, and South Riding. Call (571) 655-7207 or request a written estimate.',
         },
         {
           q: 'Who is a patio contractor near me in Loudoun County?',

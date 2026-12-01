@@ -14,7 +14,6 @@ import { buildMetadata } from '@/lib/seo';
 import WebPageSchema from '@/components/WebPageSchema';
 import NamedAuthor from '@/components/NamedAuthor';
 import { formatServiceArea } from '@/lib/business';
-import { PARTNER_SENTENCE } from '@/lib/partnerBrands';
 import AboutTrustExpansion from '@/components/AboutTrustExpansion';
 
 export const metadata = buildMetadata({
@@ -30,7 +29,7 @@ const aboutFaqSchema = {
   "@id": "https://ldndecks.com/about#faq",
   "mainEntity": [
     { "@type": "Question", "name": "Who owns Loudoun Decks?", "acceptedAnswer": { "@type": "Answer", "text": "Loudoun Decks was founded by Nicolae Zugrav. Loudoun Decks is operated by Prime Solution LLC (Virginia contractor license #2705191673). Loudoun County building permits are filed under Prime Solution." } },
-    { "@type": "Question", "name": "Is Loudoun Decks licensed and insured?", "acceptedAnswer": { "@type": "Answer", "text": `The published license is Virginia Class A Contractor License #2705191673. Verify the current record with Virginia DPOR. A current insurance certificate is not published on this page. ${PARTNER_SENTENCE}` } },
+    { "@type": "Question", "name": "Is Loudoun Decks licensed and insured?", "acceptedAnswer": { "@type": "Answer", "text": "The published license is Virginia Class A Contractor License #2705191673. Verify the current record with Virginia DPOR. A current insurance certificate is not published on this page." } },
     { "@type": "Question", "name": "What areas does Loudoun Decks serve?", "acceptedAnswer": { "@type": "Answer", "text": `Loudoun Decks serves ${formatServiceArea()}.` } },
     { "@type": "Question", "name": "What is Loudoun Decks' Google reviews?", "acceptedAnswer": { "@type": "Answer", "text": "Loudoun Decks maintains a public Google review profile from Northern Virginia homeowners. Review text, dates, counts, and ratings should be verified directly on the public Google profile before quoting them." } },
     { "@type": "Question", "name": "What certifications does Loudoun Decks hold?", "acceptedAnswer": { "@type": "Answer", "text": "Loudoun Decks publishes verification paths for Trex, TimberTech, BBB, Houzz, Virginia DPOR license, and North American Deck and Railing Association (NADRA) profiles. Current profile details should be verified directly with each public source." } },

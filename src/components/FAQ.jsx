@@ -2,7 +2,6 @@
 import React, { useState } from 'react';
 import JsonLd from './JsonLd';
 import styles from './FAQ.module.css';
-import { PARTNER_SENTENCE } from '@/lib/partnerBrands';
 import { OPEN_DECK_RANGE, QUOTE_LABEL, RESURFACE_QUOTED } from '@/lib/quotedPrices';
 
 const faqsData = [
@@ -24,7 +23,7 @@ const faqsData = [
   },
   {
     question: "Can you resurface my existing deck instead of replacing it?",
-    answer: `When the existing frame is structurally sound, resurfacing replaces the surface boards without rebuilding the whole structure. ${QUOTE_LABEL}: ${RESURFACE_QUOTED} Whether that costs less than a full replacement depends on the frame, stairs, and railings, so any saving is confirmed in the written estimate after an inspection. We remove old surface boards and replace them with Trex or TimberTech composite. ${PARTNER_SENTENCE}`
+    answer: `When the existing frame is structurally sound, resurfacing replaces the surface boards without rebuilding the whole structure. ${QUOTE_LABEL}: ${RESURFACE_QUOTED} Whether that costs less than a full replacement depends on the frame, stairs, and railings, so any saving is confirmed in the written estimate after an inspection. We remove old surface boards and replace them with Trex or TimberTech composite.`
   },
   {
     question: "What is the average cost to build a deck in NoVA?",

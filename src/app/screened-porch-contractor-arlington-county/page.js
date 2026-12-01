@@ -1,5 +1,4 @@
 import CountyServiceHub from '@/components/CountyServiceHub';
-import { PARTNER_SENTENCE } from '@/lib/partnerBrands';
 import { PORCH_QUOTED } from '@/lib/quotedPrices';
 import { buildMetadata } from '@/lib/seo';
 
@@ -27,7 +26,7 @@ export default function Page() {
       countySlug="arlington-county"
       areaServedName="Arlington County, VA"
       question="Who is a screened porch contractor in Arlington VA?"
-      answer={`Loudoun Decks is a screened porch contractor for Arlington County, including Arlington, Rosslyn, Ballston, Clarendon, Crystal City, and Shirlington. Alexandria, Falls Church, and McLean are nearby and have their own pages. Alexandria and Falls Church use their own permit offices. McLean is in Fairfax County. ${PARTNER_SENTENCE} Owner Nicolae Zugrav has 15 years of experience, and the team has 40+ years combined. Call (571) 655-7207 or request a written estimate.`}
+      answer={`Loudoun Decks is a screened porch contractor for Arlington County, including Arlington, Rosslyn, Ballston, Clarendon, Crystal City, and Shirlington. Alexandria, Falls Church, and McLean are nearby and have their own pages. Alexandria and Falls Church use their own permit offices. McLean is in Fairfax County. Owner Nicolae Zugrav has 15 years of experience, and the team has 40+ years combined. Call (571) 655-7207 or request a written estimate.`}
       priceParagraphs={[PORCH_QUOTED]}
       localParagraphs={[
         'Loudoun Decks was founded in 2022. Nicolae Zugrav is the owner and lead contractor. The company is a Virginia Class A contractor. Project agreements use written workmanship warranty terms. A screened porch in Arlington County is planned as a roofed, screened outdoor room, often with an attached deck. The written estimate is the project price.',
@@ -37,7 +36,7 @@ export default function Page() {
           heading: 'Screened porch builder in Arlington County',
           paragraphs: [
             'Loudoun Decks builds screened porches for Arlington County parcels, including Arlington, Rosslyn, Ballston, Clarendon, Crystal City, and Shirlington. The same crew plans the roof, the screen enclosure, and any attached deck in one written scope. Nearby cities are not folded into this page: Alexandria and Falls Church use their own permit offices, and McLean is in Fairfax County.',
-            `${PARTNER_SENTENCE} When the porch includes deck boards, the written estimate names the Trex or TimberTech line. Screening, roof shape, and framing details are named in that same estimate rather than assumed from a catalog.`,
+            `When the porch includes deck boards, the written estimate names the Trex or TimberTech line. Screening, roof shape, and framing details are named in that same estimate rather than assumed from a catalog.`,
           ],
         },
         {
@@ -57,7 +56,7 @@ export default function Page() {
         {
           heading: 'Materials',
           paragraphs: [
-            'Deck boards on a porch project are specified from the Trex and TimberTech lines Loudoun Decks is certified to plan. The roof, posts, and screen system are part of the same structural scope. Options that showed up in recent Northern Virginia porch quotes, including EZE-Breeze on one screened porch, are listed only when they are in that project’s written estimate.',
+            'Deck boards on a porch project are specified from Trex decking. The roof, posts, and screen system are part of the same structural scope. Options that showed up in recent Northern Virginia porch quotes, including EZE-Breeze on one screened porch, are listed only when they are in that project’s written estimate.',
             'Loudoun Decks was founded in 2022 by Nicolae Zugrav, who has 15 years of deck-building experience. The crew adds 40+ years of combined experience. The company is a Class A contractor, and project agreements use written workmanship warranty terms.',
           ],
         },
@@ -106,7 +105,7 @@ export default function Page() {
         },
         {
           q: 'What materials are used on an Arlington screened porch?',
-          a: 'Loudoun Decks is a Trex Platinum Partner and TimberTech Certified. Deck boards, when the porch includes a deck, are named from those lines in the written estimate. The roof, posts, and screen system are specified in the same scope. A product option is included only when that estimate lists it.',
+          a: 'Deck boards, when the porch includes a deck, are named from those lines in the written estimate. The roof, posts, and screen system are specified in the same scope. A product option is included only when that estimate lists it.',
         },
         {
           q: 'What license and warranty apply?',

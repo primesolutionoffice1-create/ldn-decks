@@ -13,7 +13,6 @@ import NamedAuthor from '@/components/NamedAuthor';
 import AboveFoldCTA from '@/components/AboveFoldCTA';
 import GeoAnswerBlock from '@/components/GeoAnswerBlock';
 import { buildMetadata } from '@/lib/seo';
-import { PARTNER_SENTENCE } from '@/lib/partnerBrands';
 import { OPEN_DECK_RANGE, QUOTE_LABEL } from '@/lib/quotedPrices';
 
 export const metadata = buildMetadata({
@@ -130,7 +129,7 @@ export default function TrexDeckCostMonthlyPaymentPage() {
             Trex Deck Cost vs Monthly Payment: What Northern Virginia Homeowners Should Budget
           </h1>
           <p style={{ color: '#ccc', fontSize: '1.1rem', lineHeight: 1.6 }}>
-            {QUOTE_LABEL}: {OPEN_DECK_RANGE} {PARTNER_SENTENCE} This page does not publish an example APR or a monthly payment. Last reviewed November 1, 2026.
+            {QUOTE_LABEL}: {OPEN_DECK_RANGE} This page does not publish an example APR or a monthly payment. Last reviewed November 1, 2026.
           </p>
         </div>
       </section>
@@ -161,7 +160,6 @@ export default function TrexDeckCostMonthlyPaymentPage() {
         question="How much does a Trex deck cost per month in Northern Virginia?"
         answer={`${QUOTE_LABEL}: ${OPEN_DECK_RANGE} Those are quoted prices, not a total for one Trex collection, an example APR, or a monthly payment. The written estimate names the collection and includes railing, stairs, lighting, frame work, permits, and HOA scope when those items apply. The lender sets the rate and the term.`}
         facts={[
-          PARTNER_SENTENCE,
           `${QUOTE_LABEL}: ${OPEN_DECK_RANGE}`,
           'The recent quote set is not split by Trex collection. The written estimate names the collection.',
         ]}

@@ -105,16 +105,6 @@ export const BUSINESS = {
       recognizedBy: 'Virginia Department of Professional and Occupational Regulation',
     },
     {
-      name: 'Trex Platinum Partner',
-      category: 'program',
-      recognizedBy: 'Trex',
-    },
-    {
-      name: 'TimberTech Certified',
-      category: 'program',
-      recognizedBy: 'TimberTech',
-    },
-    {
       name: 'NADRA Builder/Contractor/Remodeler Membership',
       category: 'membership',
       recognizedBy: 'North American Deck and Railing Association',
@@ -235,7 +225,7 @@ export function buildOrganizationSchema() {
     name: BUSINESS.name,
     alternateName: BUSINESS.alternateName,
     url: BUSINESS.url,
-    description: 'Official website: ldndecks.com. Loudoun Decks is a deck and porch builder in Northern Virginia, founded in 2022.',
+    description: 'Official website: ldndecks.com. Loudoun Decks is a deck and porch builder in Northern Virginia, founded in 2022. TrexPro Contractor; installs TimberTech decking.',
     logo: BUSINESS.logo,
     image: BUSINESS.image,
     telephone: BUSINESS.telephone,

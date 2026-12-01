@@ -49,3 +49,10 @@
   font-weight: 700;
   text-decoration: none;
 }
+
+.note {
+  margin: 0.75rem 0 0;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: #333;
+}
