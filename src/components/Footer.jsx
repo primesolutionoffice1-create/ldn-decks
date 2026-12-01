@@ -4,6 +4,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { useContact } from '@/context/ContactContext';
 import { BUSINESS } from '@/lib/business';
+import { COVERAGE_SENTENCE } from '@/lib/serviceAreaCatalog';
 import styles from './Footer.module.css';
 
 const LICENSE_NUMBER = BUSINESS.founder.hasCredential.match(/#(\d+)/)?.[1];
@@ -179,6 +180,7 @@ export default function Footer() {
       {/* Bottom Solid Black Bar */}
       <div className={styles.bottomBar}>
         <p className={styles.contractorLine}>{CONTRACTOR_FOOTER_LINE}</p>
+        <p className={styles.contractorLine}>{COVERAGE_SENTENCE}.</p>
         <div className={styles.containerBottom}>
           <p>© Copyrights are Reserved by LDN Decks | <Link href="/privacy-policy">Privacy Policy</Link> | <Link href="/terms-of-service">Terms of Service</Link></p>
 

@@ -1,6 +1,9 @@
 import React from 'react';
 import Link from 'next/link';
 import styles from './ServicesFooterInfo.module.css';
+import { SERVICE_AREAS } from '@/lib/serviceAreaCatalog';
+
+const areaBadges = SERVICE_AREAS.filter((area) => area.kind === 'county' || area.kind === 'independent-city');
 
 export default function ServicesFooterInfo() {
   return (
@@ -13,15 +16,13 @@ export default function ServicesFooterInfo() {
            </p>
 
            <div className={styles.countiesWrap}>
-             <div className={styles.countyBadge}>Loudoun County</div>
-             <div className={styles.countyBadge}>Fairfax County</div>
-             <div className={styles.countyBadge}>Prince William County</div>
-             <div className={styles.countyBadge}>Arlington County</div>
-             <div className={styles.countyBadge}>Stafford County</div>
+             {areaBadges.map((area) => (
+               <div key={area.id} className={styles.countyBadge}>{area.name}</div>
+             ))}
            </div>
 
            <p className={styles.citiesText}>
-              Independent cities we serve include Alexandria, Falls Church, the City of Fairfax, Manassas, and Manassas Park. They are not part of the neighboring counties. <Link href="/areas-we-serve" style={{ color: 'var(--site-color)', fontWeight: 600 }}>View all service areas</Link>.
+              Independent cities in the service area are Alexandria, Falls Church, the City of Fairfax, Manassas, and Manassas Park. They are not part of the neighboring counties. <Link href="/areas-we-serve" style={{ color: 'var(--site-color)', fontWeight: 600 }}>View all service areas</Link>.
            </p>
         </div>
       </div>

@@ -6,7 +6,7 @@ import styles from './ContactForm.module.css';
 import { useLeadSubmit } from '@/hooks/useLeadSubmit';
 import { createSubmissionGate } from '@/lib/submissionGate';
 import CallLink from '@/components/CallLink';
-import { formatServiceArea } from '@/lib/business';
+import { formatServiceArea } from '@/lib/serviceAreaCatalog';
 
 export default function ContactForm({ hideInfoCol = false, noPadding = false, defaultService = "" }) {
   const [status, setStatus] = useState(null);

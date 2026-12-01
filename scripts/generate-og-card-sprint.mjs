@@ -452,7 +452,7 @@ const CARDS = [
   {
     file: 'rooftop-deck-washington-dc-social.png',
     kicker: 'ROOFTOP BUILD',
-    title: 'Washington DC Rooftop Deck',
+    title: 'Rooftop Deck Project',
     subtitle: 'Structural planning, premium materials and city-view outdoor living',
     accent: [84, 126, 176],
   },

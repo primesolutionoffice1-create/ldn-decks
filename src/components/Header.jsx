@@ -69,6 +69,11 @@ const MinusIcon = () => (
 );
 
 import { counties, getCanonicalCityUrl, getIndexableCitiesForCounty } from '@/data/cityData';
+import { SERVICE_AREA_COUNTY_SLUGS } from '@/lib/serviceAreaCatalog';
+
+const navCounties = SERVICE_AREA_COUNTY_SLUGS
+  .filter((slug) => counties[slug])
+  .map((slug) => [slug, counties[slug]]);
 
 import { useContact } from '@/context/ContactContext';
 import CallLink from '@/components/CallLink';
@@ -276,7 +281,7 @@ export default function Header() {
                 <div className={styles.navItem}>
                   <Link href="/near-you" className={isActive("/near-you")}>Near You <CaretDownIcon /></Link>
                   <div className={styles.dropdown}>
-                    {Object.entries(counties).map(([countySlug, county]) => (
+                    {navCounties.map(([countySlug, county]) => (
                       <div key={countySlug} className={styles.nestedNavItem}>
                         <Link href={`/near-you/${countySlug}`} onClick={() => setActiveSubMenu({})}>
                           {county.name} <CaretRightIcon />
@@ -466,7 +471,7 @@ export default function Header() {
             <div className={`${styles.drawerAccordion} ${openDropdown === 'near' ? styles.expanded : ''}`}>
                <div className={styles.drawerAccordionInner}>
                 <div className={styles.mobileDropdown}>
-                  {Object.entries(counties).map(([countySlug, county]) => (
+                  {navCounties.map(([countySlug, county]) => (
                     <React.Fragment key={countySlug}>
                       <div 
                         className={styles.mobileNavLink} 

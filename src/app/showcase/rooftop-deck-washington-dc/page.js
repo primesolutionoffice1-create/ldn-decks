@@ -7,12 +7,13 @@ import styles from '../[slug]/ProjectPage.module.css';
 import { buildMetadata } from '@/lib/seo';
 import WebPageSchema from '@/components/WebPageSchema';
 import NamedAuthor from '@/components/NamedAuthor';
+import { COVERAGE_SENTENCE } from '@/lib/serviceAreaCatalog';
 
 export async function generateMetadata() {
   return buildMetadata({
     path: '/showcase/rooftop-deck-washington-dc',
-    title: 'Rooftop Deck Construction Washington DC | Custom Outdoor Living',
-    description: 'Premier rooftop deck builder in Washington DC. See our latest custom rooftop construction featuring premium materials, structural engineering, and stunning city views.',
+    title: 'Rooftop Deck Project | Loudoun Decks',
+    description: `A completed rooftop deck project. ${COVERAGE_SENTENCE}.`,
     image: '/social/rooftop-deck-washington-dc-social.png',
   });
 }
@@ -20,12 +21,12 @@ export async function generateMetadata() {
 export default function RooftopDCPage() {
   return (
     <main className={styles.projectMain}>
-      <WebPageSchema dateModified="2026-06-01" url="https://ldndecks.com/showcase/rooftop-deck-washington-dc" name="Rooftop Deck Construction Washington DC | Custom Outdoor Living" description="Premier rooftop deck builder in Washington DC. See our latest custom rooftop construction featuring premium materials, structural engineering, and stunning city views." speakable />
+      <WebPageSchema dateModified="2026-12-01" url="https://ldndecks.com/showcase/rooftop-deck-washington-dc" name="Rooftop Deck Project | Loudoun Decks" description={`${COVERAGE_SENTENCE}.`} speakable />
       <section className={styles.hero}>
         <div className={styles.container}>
           <Link href="/showcase" className={styles.backLink}>← Back to Showcase</Link>
           <h1 className={styles.title}>ROOFTOP DECK CONSTRUCTION</h1>
-          <p className={styles.location}>Washington, DC</p>
+          <p className={styles.location}>Completed project</p>
         </div>
       </section>
 
@@ -35,7 +36,7 @@ export default function RooftopDCPage() {
             <div className={styles.mainImage}>
               <Image 
                 src="/showcase/img07.jpeg" 
-                alt="Custom rooftop deck construction in Washington DC by Loudoun Decks — pedestal system with cable railings" 
+                alt="Custom rooftop deck with a pedestal system and cable railings" 
                 width={1200} 
                 height={800} 
                 className={styles.img}
@@ -46,7 +47,7 @@ export default function RooftopDCPage() {
               <div className={styles.detailsBox}>
                 <h3>Project Details</h3>
                 <ul>
-                  <li><strong>Location:</strong> Washington, DC</li>
+                  <li><strong>Service area:</strong> Northern Virginia only</li>
                   <li><strong>Date:</strong> March 2025</li>
                   <li><strong>Type:</strong> Rooftop Outdoor Living</li>
                   <li><strong>Status:</strong> Completed</li>
@@ -57,20 +58,17 @@ export default function RooftopDCPage() {
           </div>
 
           <div className={styles.description}>
-            <h2>Luxury Rooftop Living in the District</h2>
+            <h2>Rooftop deck project</h2>
             <p>
-              This custom rooftop deck project in Washington, DC showcases the intersection of structural engineering and high-end outdoor design. 
-              Building in DC requires navigating unique urban constraints, including strict weight-bearing protocols and specialized fire-rated materials.
+              This completed rooftop deck shows the structural planning a rooftop needs: weight on the roof, drainage, and materials that can take full sun.
+              {COVERAGE_SENTENCE}.
             </p>
             <p>
-              Loudoun Decks handled the entire process, from engineering schematics to final installation. The result is a stunning, private oasis 
-              that provides a perfect retreat from the city below, featuring durable composite materials that withstand the intense exposure of a rooftop environment.
+              The build covered engineering drawings through installation. The surface is composite, chosen for a rooftop that stays in the weather.
             </p>
-            <h3>Our DC Deck Services</h3>
+            <h3>Where we build</h3>
             <p>
-              Whether you are looking for a rooftop deck, a private balcony reconstruction, or a custom urban patio, our team brings Northern Virginia's 
-              highest standard of craftsmanship to Washington DC homeowners. We specialize in Trex, TimberTech, and premium hardwood solutions 
-              tailored for urban architecture.
+              Rooftop decks, balcony rebuilds, and patios are planned for homes inside the Virginia service area. Trex and TimberTech are the product lines discussed on the site. The written estimate names the product for the project.
             </p>
           </div>
         </div>

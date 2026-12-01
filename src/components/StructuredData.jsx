@@ -3,13 +3,18 @@ import {
   buildOrganizationSchema,
   buildWebSiteSchema,
 } from '@/lib/business';
+import { areaServedSchema } from '@/lib/serviceAreaCatalog';
 import JsonLd from './JsonLd';
 
 export default function StructuredData() {
+  const organization = {
+    ...buildOrganizationSchema(),
+    areaServed: areaServedSchema(),
+  };
   const graph = {
     '@context': 'https://schema.org',
     '@graph': [
-      buildOrganizationSchema(),
+      organization,
       buildWebSiteSchema(),
     ],
   };

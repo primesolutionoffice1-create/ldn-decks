@@ -7,6 +7,7 @@ import WebPageSchema from '@/components/WebPageSchema';
 import { counties, getCityLink } from '@/data/cityData';
 import CallLink from '@/components/CallLink';
 import { AREAS_META_DESCRIPTION, COMMUNITIES_LABEL, COVERAGE_SENTENCE, INDEPENDENT_CITY_PLACES } from '@/lib/serviceArea';
+import { isCatalogDirectoryName, SERVICE_AREA_COUNTY_SLUGS } from '@/lib/serviceAreaCatalog';
 
 const AREAS_TITLE = 'Areas We Serve | Deck Builder Across Northern Virginia';
 const INDEPENDENT_CITIES = INDEPENDENT_CITY_PLACES.map((place) => ({
@@ -15,13 +16,7 @@ const INDEPENDENT_CITIES = INDEPENDENT_CITY_PLACES.map((place) => ({
   countySlug: place.lookupCountySlug,
 }));
 const INDEPENDENT_NAMES = new Set(INDEPENDENT_CITIES.map((city) => city.name));
-const COUNTY_ORDER = [
-  'loudoun-county',
-  'fairfax-county',
-  'prince-william-county',
-  'arlington-county',
-  'stafford-county',
-];
+const COUNTY_ORDER = SERVICE_AREA_COUNTY_SLUGS;
 const COUNTY_NOTES = {
   'fairfax-county': 'Alexandria, Falls Church, and the City of Fairfax are independent cities. They are listed in their own group. Some Fairfax County properties use those names as a mailing address. The mailing name or ZIP does not decide which office issues the building permit.',
   'prince-william-county': 'Manassas and Manassas Park are independent cities. They are listed in their own group, not as part of Prince William County. A mailing address does not decide permit authority.',
@@ -68,7 +63,7 @@ export default function AreasWeServePage() {
 
       <section style={{ background: '#fff3e0', borderLeft: '4px solid var(--color-primary)', padding: '1.5rem 0' }}>
         <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
-          <p>{COVERAGE_SENTENCE} If your community is listed below, we build there. If it is not listed, <CallLink style={{ color: 'var(--color-primary)', fontWeight: 600 }}>call us</CallLink> or <Link href="/get-estimate" style={{ color: 'var(--color-primary)', fontWeight: 600 }}>request an estimate</Link> and we will confirm whether we can take the project.</p>
+          <p>{COVERAGE_SENTENCE}. Communities inside those jurisdictions are listed below. If yours is not listed, <CallLink style={{ color: 'var(--color-primary)', fontWeight: 600 }}>call us</CallLink> or <Link href="/get-estimate" style={{ color: 'var(--color-primary)', fontWeight: 600 }}>request an estimate</Link> and we will confirm whether we can take the project.</p>
         </div>
       </section>
 
@@ -97,7 +92,7 @@ export default function AreasWeServePage() {
 
           <h2 style={{ fontSize: '1.5rem', fontWeight: 700, marginBottom: '1rem', borderBottom: '2px solid var(--color-primary)', paddingBottom: '0.5rem' }}>Independent cities</h2>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '0.9rem' }}>
-            {INDEPENDENT_CITIES.map((city) => (
+            {INDEPENDENT_CITIES.filter((city) => isCatalogDirectoryName(city.name)).map((city) => (
               <CityChip key={city.name} countySlug={city.countySlug} cityName={city.name} label={city.label} />
             ))}
           </div>

@@ -11,11 +11,12 @@ import Link from 'next/link';
 import styles from './NearYouPage.module.css';
 import { buildMetadata } from '@/lib/seo';
 import WebPageSchema from '@/components/WebPageSchema';
+import { COVERAGE_SENTENCE, formatServiceArea } from '@/lib/serviceAreaCatalog';
 
 export const metadata = buildMetadata({
   path: '/near-you',
-  title: 'Deck Builder Near Me | Northern Virginia (5 Counties)',
-  description: 'Find a trusted deck builder near you in Northern Virginia. Loudoun Decks serves Loudoun, Fairfax, Prince William, Arlington & Stafford counties — custom decks, patios & porches.',
+  title: 'Deck Builder Near Me | Northern Virginia',
+  description: `Find a deck builder near you in Northern Virginia. ${COVERAGE_SENTENCE}.`,
   image: '/social/deck-builder-near-you-social.png',
 });
 
@@ -37,11 +38,11 @@ const chooseItems = [
 export default function NearYouPage() {
   return (
     <main>
-      <WebPageSchema dateModified="2026-06-01" url="https://ldndecks.com/near-you" name="Deck Builder Near Me | Northern Virginia (5 Counties)" description="Find a trusted deck builder near you in Northern Virginia. Loudoun Decks serves Loudoun, Fairfax, Prince William, Arlington &amp; Stafford counties — custom decks, patios &amp; porches." speakable />
+      <WebPageSchema dateModified="2026-12-01" url="https://ldndecks.com/near-you" name="Deck Builder Near Me | Northern Virginia" description={`${COVERAGE_SENTENCE}.`} speakable />
       <ServicesHeader
         subtext="Serving Northern Virginia"
         title="Deck Builder Near You"
-        description="Looking for a Professional Deck Builder Near You in Northern Virginia? Loudoun Decks is a trusted local company serving homeowners across Loudoun, Fairfax, Prince William, Arlington, and Stafford counties."
+        description={`Looking for a deck builder near you in Northern Virginia? ${COVERAGE_SENTENCE}.`}
       />
 
       <section className={styles.introSection}>
@@ -75,8 +76,8 @@ export default function NearYouPage() {
           <div className={styles.countiesContent}>
             <h2 className={styles.sectionTitle}>Counties We Serve</h2>
             <p className={styles.sectionDesc}>
-              We proudly work throughout Northern Virginia, including Loudoun County, Fairfax County, Prince William County, Arlington County, and Stafford County.
-              If you live within these counties, our team can assist with deck builds, resurfacing, patios, pergolas, porches, and outdoor renovations.
+              {COVERAGE_SENTENCE}. The published area is {formatServiceArea()}.
+              If you live in one of those jurisdictions, our team can assist with deck builds, resurfacing, patios, pergolas, porches, and outdoor renovations.
             </p>
           </div>
         </div>

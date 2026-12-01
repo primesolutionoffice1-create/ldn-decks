@@ -7,6 +7,7 @@ import RelatedGuides from '@/components/RelatedGuides';
 import NamedAuthor from '@/components/NamedAuthor';
 import { buildMetadata } from '@/lib/seo';
 import { BUSINESS } from '@/lib/business';
+import { areaServedSchema } from '@/lib/serviceAreaCatalog';
 
 const path = '/deck-financing';
 const pageUrl = `${BUSINESS.url}${path}`;
@@ -87,7 +88,7 @@ const schemas = [
     name: 'Deck Financing Guidance',
     serviceType: 'Deck project financing guidance',
     provider: { '@id': `${BUSINESS.url}/#organization` },
-    areaServed: BUSINESS.areaServed.map((name) => ({ '@type': 'AdministrativeArea', name })),
+    areaServed: areaServedSchema(),
     description: 'Financing options may be available for eligible deck projects, including new decks, resurfacing, composite upgrades, deck repair, and safety improvements. Subject to approval. Terms may vary.',
     url: pageUrl,
     termsOfService: `${BUSINESS.url}/terms-of-service`,

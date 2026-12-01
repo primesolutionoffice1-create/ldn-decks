@@ -110,7 +110,7 @@ export default function DeckROICalculatorPage() {
           </div>
 
           {/* ===== SECTION 1: Why Deck ROI Matters ===== */}
-          <p style={S.p}>Every homeowner considering a new deck asks the same question: &ldquo;Will I get my money back?&rdquo; The answer in Northern Virginia is more favorable than almost anywhere else in the country. The DC metro area&apos;s high home values, strong buyer demand for outdoor living space, and relatively mild three-season climate create a market where decks deliver outsized returns.</p>
+          <p style={S.p}>Every homeowner considering a new deck asks the same question: &ldquo;Will I get my money back?&rdquo; The answer in Northern Virginia is more favorable than almost anywhere else in the country. Northern Virginia&apos;s high home values, strong buyer demand for outdoor living space, and relatively mild three-season climate create a market where decks deliver outsized returns.</p>
           <p style={S.p}>Material, size, features, and county can change a resale conversation. This page does not publish a recovery percentage, a national comparison, or a figure from a past sale.</p>
           <p style={S.p}>Whether you&apos;re building a deck primarily for enjoyment (most people) or with an eye toward resale (increasingly common in this market), understanding ROI helps you make smarter decisions about materials, scope, and budget.</p>
 
@@ -187,7 +187,7 @@ export default function DeckROICalculatorPage() {
           <p style={S.p}>Northern Virginia&apos;s climate allows outdoor living from April through November &mdash; roughly 7&ndash;8 months of the year. This extended use period makes outdoor space more valuable per square foot than in markets with shorter outdoor seasons. Buyers factor this into their willingness to pay.</p>
 
           <h3 style={S.h3}>Competitive Buyer Market</h3>
-          <p style={S.p}>Even with recent rate adjustments, the DC metro housing market remains competitive. This page does not publish a days-on-market figure or a ranking of exterior features.</p>
+          <p style={S.p}>Even with recent rate adjustments, the Northern Virginia housing market remains competitive. This page does not publish a days-on-market figure or a ranking of exterior features.</p>
 
           <h3 style={S.h3}>Remote Work Has Increased Outdoor Space Value</h3>
           <p style={S.p}>The post-2020 shift to remote and hybrid work &mdash; particularly prevalent among NoVA&apos;s government contractor and tech workforce &mdash; has permanently increased demand for functional outdoor spaces. Home offices need a complement, and decks serve as the &ldquo;outdoor room&rdquo; that remote workers use for breaks, calls, and mental health throughout the workday.</p>
