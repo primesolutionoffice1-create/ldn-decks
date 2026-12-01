@@ -74,8 +74,9 @@ if (!header.includes('Financing Available') || !header.includes('/deck-payment-e
 }
 
 const serviceArea = read('src/lib/serviceArea.js');
-const coverageMatch = serviceArea.match(/export const COVERAGE_SENTENCE = '([^']+)';/);
-const areasMetaMatch = serviceArea.match(/export const AREAS_META_DESCRIPTION = '([^']+)';/);
+const catalog = read('src/lib/serviceAreaCatalog.js');
+const coverageMatch = catalog.match(/export const COVERAGE_SENTENCE = '([^']+)';/);
+const areasMetaMatch = catalog.match(/export const AREAS_META_DESCRIPTION = '([^']+)';/);
 const COVERAGE_SENTENCE = coverageMatch?.[1] || '';
 const AREAS_META_DESCRIPTION = areasMetaMatch?.[1] || '';
 const declaredCount = (serviceArea.match(/match: '/g) || []).length;
@@ -90,21 +91,31 @@ if (hero.includes('titleShort') || hero.includes('titleFull') || hero.includes('
 if (!hero.includes('COVERAGE_SENTENCE') || !hero.includes('View all service areas') || !hero.includes('AREAS_HUB_PATH')) {
   errors.push('Homepage hero is missing the shared coverage line or service-area link');
 }
-if (!COVERAGE_SENTENCE.includes('Alexandria') || !COVERAGE_SENTENCE.includes('Falls Church') || !COVERAGE_SENTENCE.includes('Stafford')) {
-  errors.push('Coverage sentence dropped a declared area');
+if (!COVERAGE_SENTENCE.includes('Alexandria') || !COVERAGE_SENTENCE.includes('Fairfax City') || !COVERAGE_SENTENCE.includes('Falls Church') || !COVERAGE_SENTENCE.includes('Manassas') || !COVERAGE_SENTENCE.includes('Stafford')) {
+  errors.push('Coverage sentence dropped a named jurisdiction');
+}
+if (/\b(Maryland|Washington|District of Columbia)\b/.test(COVERAGE_SENTENCE)) {
+  errors.push('Coverage sentence names a place outside Virginia');
 }
 
 const areasPage = read('src/app/areas-we-serve/page.js');
 if (areasPage.includes('70+')) {
   errors.push('Areas page still claims an undemonstrated 70+ total');
 }
-if (!areasPage.includes('Stafford County Deck Builder Hub') || !areasPage.includes('Independent cities')) {
-  errors.push('Areas page is missing the Stafford hub or independent-city group');
+if (!areasPage.includes('Independent cities') || !areasPage.includes('COVERAGE_SENTENCE')) {
+  errors.push('Areas page is missing the coverage sentence or independent-city group');
+}
+if (!areasPage.includes('Stafford County Deck Builder Hub')) {
+  errors.push('Areas page is missing the Stafford County hub');
 }
 if (areasPage.includes('charAt(0).toUpperCase()')) {
   errors.push('Areas page still title-cases community slugs');
 }
-if (!areasPage.includes('AREAS_META_DESCRIPTION') || AREAS_META_DESCRIPTION.includes('70+')) {
+const areasDescription = areasPage.match(/const AREAS_PAGE_DESCRIPTION = '([^']+)';/);
+if (!areasDescription || areasDescription[1].length > 155 || areasPage.includes('description: AREAS_META_DESCRIPTION') || areasPage.includes('description: COVERAGE_SENTENCE')) {
+  errors.push('Areas page metadata must be its own description of 155 characters or less');
+}
+if (AREAS_META_DESCRIPTION.includes('70+')) {
   errors.push('Areas metadata is not using the shared community description');
 }
 const cityData = read('src/data/cityData.js');

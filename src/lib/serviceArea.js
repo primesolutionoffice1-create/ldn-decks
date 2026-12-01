@@ -1,8 +1,17 @@
-// Public service-area labels derived from BUSINESS.areaServed.
+// DECLARED_AREAS stays aligned with BUSINESS.areaServed.
+// The public list, coverage sentence, and organization areaServed
+// come from serviceAreaCatalog.js. business.js is left unchanged while
+// another open pull request owns that file.
 // Internal confirmation notes stay in docs/seo and are not exported here,
 // so they cannot ship in a client bundle or in public JSON-LD.
 
 import { BUSINESS } from './business';
+
+export {
+  AREAS_META_DESCRIPTION,
+  COVERAGE_SENTENCE,
+  SERVICE_AREA_FAQ_ANSWER,
+} from './serviceAreaCatalog';
 
 export const AREAS_HUB_PATH = '/areas-we-serve';
 export const COMMUNITIES_LABEL = 'Communities across Northern Virginia';
@@ -66,10 +75,6 @@ if (BUSINESS.areaServed.length !== DECLARED_AREAS.length) {
   throw new Error('BUSINESS.areaServed and DECLARED_AREAS drifted apart');
 }
 
-export const COVERAGE_SENTENCE = 'Serving Loudoun, Fairfax, Prince William, Arlington, and Stafford counties, plus Alexandria and Falls Church.';
-
-export const SERVICE_AREA_FAQ_ANSWER = 'Loudoun Decks is based in Centreville, Virginia, and serves Loudoun County, Fairfax County, Prince William County, Arlington County, and Stafford County, plus the independent cities of Alexandria, Falls Church, Fairfax, Manassas, and Manassas Park. A mailing address or ZIP code does not decide which office issues the building permit.';
-
 // Published places that are Virginia independent cities. lookupCountySlug is only
 // the existing cityData key used to resolve the current URL. It is not a parent.
 export const INDEPENDENT_CITY_PLACES = [
@@ -90,11 +95,3 @@ export function isIndependentCityName(cityName) {
   return INDEPENDENT_CITY_NAMES.has(cityName);
 }
 
-export const AREAS_META_DESCRIPTION = 'Communities across Northern Virginia: Loudoun, Fairfax, Prince William, Arlington, and Stafford counties, plus Alexandria and Falls Church.';
-
-const REQUIRED_COVERAGE_NAMES = ['Loudoun', 'Fairfax', 'Prince William', 'Arlington', 'Stafford', 'Alexandria', 'Falls Church'];
-for (const name of REQUIRED_COVERAGE_NAMES) {
-  if (!COVERAGE_SENTENCE.includes(name) || !AREAS_META_DESCRIPTION.includes(name)) {
-    throw new Error(`Service-area copy dropped ${name}`);
-  }
-}

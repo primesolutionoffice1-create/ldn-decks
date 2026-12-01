@@ -117,7 +117,7 @@ const homepageSchema = {
   ],
   // Homepage main entity is the canonical organization, referenced by @id only.
   // knowsAbout / hasOfferCatalog merge onto #organization without redefining
-  // its @type, name, address, or areaServed (those come from business.js).
+  // its @type, name, or address. areaServed is replaced from serviceAreaCatalog.js in StructuredData.
   "mainEntity": {
     "@id": "https://ldndecks.com/#organization",
     "knowsAbout": [

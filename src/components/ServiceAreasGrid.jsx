@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { counties, getCanonicalCityUrl, isCanonicalCity } from '@/data/cityData';
-import { formatServiceArea } from '@/lib/business';
+import { formatServiceArea, SERVICE_AREA_COUNTY_SLUGS } from '@/lib/serviceAreaCatalog';
 import styles from './ServiceAreasGrid.module.css';
 
 const LocationIcon = () => (
@@ -19,7 +19,7 @@ export default function ServiceAreasGrid() {
         </p>
         
         <div className={styles.columns}>
-          {Object.keys(counties).map((countySlug) => {
+          {SERVICE_AREA_COUNTY_SLUGS.filter((countySlug) => counties[countySlug]).map((countySlug) => {
             const county = counties[countySlug];
             return (
               <div key={countySlug} className={styles.column}>

@@ -71,7 +71,7 @@ const faqs = [
   },
   {
     q: "Are fiberglass doors better than wood?",
-    a: "In terms of longevity and maintenance, yes. Fiberglass is highly resistant to Maryland and Virginia's humid summers and freezing winters. It will not warp, swell, or rot like wood, yet it provides the exact same visual aesthetic when properly stained or painted."
+    a: "In terms of longevity and maintenance, yes. Fiberglass is highly resistant to Virginia's humid summers and freezing winters. It will not warp, swell, or rot like wood, yet it provides the exact same visual aesthetic when properly stained or painted."
   },
   {
     q: "Can you expand my doorway to add sidelites?",

@@ -59,7 +59,7 @@ if (!home.body.includes('<title>Custom Deck Builder in Northern Virginia | Loudo
 requireIncludes(home, 'Financing Available');
 requireIncludes(home, '2705191673', 'the published license number');
 requireIncludes(home, '"foundingDate":"2022"', 'foundingDate 2022');
-for (const area of ['Alexandria', 'Falls Church', 'Stafford']) {
+for (const area of ['Alexandria', 'Fairfax City', 'Falls Church', 'Manassas Park', 'Stafford']) {
   requireIncludes(home, area, area);
 }
 forbid(home, 'With Platinum installer');

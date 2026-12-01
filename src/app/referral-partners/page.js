@@ -6,11 +6,12 @@ import SimpleCTA from '@/components/SimpleCTA';
 import CallLink from '@/components/CallLink';
 import { buildMetadata } from '@/lib/seo';
 import { COVERAGE_SENTENCE } from '@/lib/serviceArea';
+import { formatServiceArea, SERVICE_AREAS } from '@/lib/serviceAreaCatalog';
 
 export const metadata = buildMetadata({
   path: '/referral-partners',
   title: 'Referral Partners | LDN Decks Northern Virginia',
-  description: 'Refer deck, porch, patio, and outdoor living projects to LDN Decks in Loudoun, Fairfax, Prince William, Arlington, Stafford, Alexandria, and Falls Church.',
+  description: 'Refer a Northern Virginia homeowner to Loudoun Decks for a deck, porch, patio, or outdoor living project.',
   image: '/social/referral-partners-social.png',
 });
 
@@ -33,13 +34,9 @@ const referralFits = [
   'A Northern Virginia homeowner comparing licensed contractors before a major project',
 ];
 
-const serviceAreas = [
-  { name: 'Loudoun County', href: '/near-you/loudoun-county' },
-  { name: 'Fairfax County', href: '/near-you/fairfax-county' },
-  { name: 'Prince William County', href: '/near-you/prince-william-county' },
-  { name: 'Arlington County', href: '/deck-builder-arlington-va' },
-  { name: 'Stafford County', href: '/deck-builder-stafford-va' },
-];
+const serviceAreas = SERVICE_AREAS
+  .filter((area) => area.hasPage && (area.kind === 'county' || area.kind === 'independent-city'))
+  .map((area) => ({ name: area.name, href: area.path }));
 
 const pageSchema = {
   '@context': 'https://schema.org',
@@ -59,7 +56,7 @@ const faqs = [
   },
   {
     q: 'Which areas does LDN Decks serve?',
-    a: 'LDN Decks serves Loudoun County, Fairfax County, Prince William County, Arlington County, Stafford County, and nearby Northern Virginia communities.',
+    a: `LDN Decks serves ${formatServiceArea()}.`,
   },
   {
     q: 'How should referral partners introduce a homeowner?',

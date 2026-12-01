@@ -103,7 +103,7 @@ export async function GET() {
     { page: '/deck-builder-ashburn-va', image: '/images/img08.jpeg', title: 'Custom wood fence in Ashburn, VA' },
     { page: '/multi-level-deck-builder-northern-virginia', image: '/images/img09.jpeg', title: 'Wood multi-level deck in Chantilly, VA' },
     { page: '/composite-decks', image: '/images/img13.jpeg', title: 'Composite deck with low-maintenance railings in Northern Virginia' },
-    { page: '/composite-deck-cost-northern-virginia', image: '/images/img11.jpeg', title: 'Rooftop deck construction in Washington DC' },
+    { page: '/composite-deck-cost-northern-virginia', image: '/images/img11.jpeg', title: 'Rooftop deck project photo' },
     { page: '/trex-decks', image: '/images/img12.jpeg', title: 'Trex composite deck project in Northern Virginia' },
     { page: '/services/new-decks', image: '/images/img13.jpeg', title: 'Custom deck design and build in Northern Virginia' },
     { page: '/screened-porch-builder-northern-virginia', image: '/images/img14.jpeg', title: 'Screened-in porch in Northern Virginia' },

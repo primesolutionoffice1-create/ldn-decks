@@ -1,7 +1,8 @@
 import React from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
-import { BUSINESS, formatServiceArea } from '@/lib/business';
+import { BUSINESS } from '@/lib/business';
+import { formatServiceArea } from '@/lib/serviceAreaCatalog';
 import styles from './TrustSection.module.css';
 
 const WORK = [

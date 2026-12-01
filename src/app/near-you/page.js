@@ -11,11 +11,15 @@ import Link from 'next/link';
 import styles from './NearYouPage.module.css';
 import { buildMetadata } from '@/lib/seo';
 import WebPageSchema from '@/components/WebPageSchema';
+import { COVERAGE_SENTENCE, formatServiceArea } from '@/lib/serviceAreaCatalog';
+
+const NEAR_YOU_TITLE = 'Deck Builder Near Me | Northern Virginia (5 Counties)';
+const NEAR_YOU_DESCRIPTION = 'Find a deck builder near you in Northern Virginia. County pages cover Loudoun, Fairfax, Prince William, Arlington, and Stafford.';
 
 export const metadata = buildMetadata({
   path: '/near-you',
-  title: 'Deck Builder Near Me | Northern Virginia (5 Counties)',
-  description: 'Find a trusted deck builder near you in Northern Virginia. Loudoun Decks serves Loudoun, Fairfax, Prince William, Arlington & Stafford counties — custom decks, patios & porches.',
+  title: NEAR_YOU_TITLE,
+  description: NEAR_YOU_DESCRIPTION,
   image: '/social/deck-builder-near-you-social.png',
 });
 
@@ -37,7 +41,7 @@ const chooseItems = [
 export default function NearYouPage() {
   return (
     <main>
-      <WebPageSchema dateModified="2026-06-01" url="https://ldndecks.com/near-you" name="Deck Builder Near Me | Northern Virginia (5 Counties)" description="Find a trusted deck builder near you in Northern Virginia. Loudoun Decks serves Loudoun, Fairfax, Prince William, Arlington &amp; Stafford counties — custom decks, patios &amp; porches." speakable />
+      <WebPageSchema dateModified="2026-06-01" url="https://ldndecks.com/near-you" name={NEAR_YOU_TITLE} description={NEAR_YOU_DESCRIPTION} speakable />
       <ServicesHeader
         subtext="Serving Northern Virginia"
         title="Deck Builder Near You"
@@ -75,8 +79,8 @@ export default function NearYouPage() {
           <div className={styles.countiesContent}>
             <h2 className={styles.sectionTitle}>Counties We Serve</h2>
             <p className={styles.sectionDesc}>
-              We proudly work throughout Northern Virginia, including Loudoun County, Fairfax County, Prince William County, Arlington County, and Stafford County.
-              If you live within these counties, our team can assist with deck builds, resurfacing, patios, pergolas, porches, and outdoor renovations.
+              {COVERAGE_SENTENCE}. The published area is {formatServiceArea()}.
+              If you live in one of those jurisdictions, our team can assist with deck builds, resurfacing, patios, pergolas, porches, and outdoor renovations.
             </p>
           </div>
         </div>

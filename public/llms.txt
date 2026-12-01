@@ -33,7 +33,7 @@ The site has a broad local service URL architecture, but only vetted city-servic
 - **Phone**: (571) 655-7207
 - **Email**: office@ldndecks.com
 - **Location**: Centreville, VA. The street address is published on https://ldndecks.com/contact and in the site footer.
-- **Service area**: Loudoun County, Fairfax County, Prince William County, Arlington County, Alexandria, Falls Church, and Stafford County, VA
+- **Service area**: Virginia only. Loudoun County, Fairfax County, Prince William County, Stafford County, Arlington, Alexandria, Fairfax City, Falls Church, Manassas, and Manassas Park. Towns inside those jurisdictions are listed at https://ldndecks.com/areas-we-serve. The street address in Centreville is the business location, not the service-area boundary. Washington, DC and Maryland are not in the service area.
 - **Manufacturer and trust references**: Trex, TimberTech, AZEK, BBB, Houzz, Yelp, NADRA, and Google profile links are surfaced where available; verify current status directly on the linked third-party profiles
 - **Reviews**: Public review profile links are available on the reviews hub; verify current count and rating directly on the live Google Business Profile
 - **Public trust pages**: Reviews hub, BBB accreditation page, Yelp public profile page, Houzz portfolio, and before-and-after gallery with verification notes

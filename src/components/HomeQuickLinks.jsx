@@ -1,6 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
 import styles from './HomeQuickLinks.module.css';
+import { SERVICE_AREA_CARD_LABEL } from '@/lib/serviceAreaCatalog';
 
 const links = [
   {
@@ -71,7 +72,7 @@ const links = [
   {
     href: '/areas-we-serve',
     title: 'Areas We Serve',
-    desc: 'Loudoun, Fairfax, Prince William, Arlington, Stafford, Alexandria, and Falls Church.',
+    desc: SERVICE_AREA_CARD_LABEL,
   },
   {
     href: '/screened-porch-builder-northern-virginia',

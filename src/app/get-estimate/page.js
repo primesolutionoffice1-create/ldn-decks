@@ -7,7 +7,7 @@ import WebPageSchema from '@/components/WebPageSchema';
 import RelatedGuides from '@/components/RelatedGuides';
 import NamedAuthor from '@/components/NamedAuthor';
 import { buildMetadata } from '@/lib/seo';
-import { formatServiceArea } from '@/lib/business';
+import { formatServiceArea } from '@/lib/serviceAreaCatalog';
 import CallLink from '@/components/CallLink';
 
 export const metadata = buildMetadata({

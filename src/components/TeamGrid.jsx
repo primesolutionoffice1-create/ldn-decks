@@ -3,7 +3,8 @@ import Image from 'next/image';
 import Link from 'next/link';
 import JsonLd from './JsonLd';
 import styles from './TeamGrid.module.css';
-import { BUSINESS, FOUNDER_ID, formatServiceArea } from '@/lib/business';
+import { BUSINESS, FOUNDER_ID } from '@/lib/business';
+import { areaServedSchema, formatServiceArea } from '@/lib/serviceAreaCatalog';
 
 const teamMembers = [
   {
@@ -82,13 +83,7 @@ export default function TeamGrid() {
         "recognizedBy": { "@type": "Organization", "name": "Virginia Department of Professional and Occupational Regulation (DPOR)" }
       }
     ],
-    "areaServed": [
-      { "@type": "AdministrativeArea", "name": "Loudoun County, VA" },
-      { "@type": "AdministrativeArea", "name": "Fairfax County, VA" },
-      { "@type": "AdministrativeArea", "name": "Prince William County, VA" },
-      { "@type": "AdministrativeArea", "name": "Arlington County, VA" },
-      { "@type": "AdministrativeArea", "name": "Stafford County, VA" }
-    ],
+    "areaServed": areaServedSchema(),
     ...(BUSINESS.founder.sameAs?.length ? { sameAs: BUSINESS.founder.sameAs } : {}),
   };
 

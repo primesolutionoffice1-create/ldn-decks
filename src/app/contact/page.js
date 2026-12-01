@@ -6,7 +6,8 @@ import ServicesFooterInfo from '@/components/ServicesFooterInfo';
 import ContactFAQ from '@/components/ContactFAQ';
 import WebPageSchema from '@/components/WebPageSchema';
 import { buildMetadata } from '@/lib/seo';
-import { BUSINESS_PHONE_DISPLAY, formatServiceArea } from '@/lib/business';
+import { BUSINESS_PHONE_DISPLAY } from '@/lib/business';
+import { formatServiceArea } from '@/lib/serviceAreaCatalog';
 
 const contactDescription = `Get a free deck estimate. Call ${BUSINESS_PHONE_DISPLAY}. Serving ${formatServiceArea().replaceAll(' County', '')}.`;
 
