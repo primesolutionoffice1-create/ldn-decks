@@ -249,6 +249,9 @@ export default async function sitemap() {
                 // Hand-authored insight. Listed here so a disabled Soro feed cannot drop it.
                 // The feed copy of the same slug is filtered out below.
                 { path: COVERED_DECK_DESIGN_GUIDE.path, priority: 0.72, lastMod: "2026-11-29", freq: "monthly" },
+                // Published 2026-12-01 and linked from /insights. Pinned so a disabled
+                // or stale Soro feed cannot drop it. The feed copy is filtered out below.
+                { path: "/insights/best-composite-decking-brands-for-northern-virginia", priority: 0.65, lastMod: "2026-12-01", freq: "monthly" },
                 { path: "/education",                    priority: 0.75, lastMod: TIER1, freq: "weekly" },
                 { path: "/contact",                      priority: 0.70, lastMod: TIER3, freq: "monthly" },
                 { path: "/referral-partners",            priority: 0.70, lastMod: TIER3, freq: "monthly" },
@@ -476,7 +479,11 @@ export default async function sitemap() {
         // (in staticPages above) is listed.
         const soroArticles = await getSoroArticles({ revalidate: false }).catch(() => []);
         const insightPaths = soroArticles
-                .filter((article) => `/insights/${article.slug}` !== COVERED_DECK_DESIGN_GUIDE.path)
+                .filter((article) => {
+                        const path = `/insights/${article.slug}`;
+                        return path !== COVERED_DECK_DESIGN_GUIDE.path
+                                && path !== "/insights/best-composite-decking-brands-for-northern-virginia";
+                })
                 .map(article => ({
                 path: `/insights/${article.slug}`,
                 priority: 0.65,
