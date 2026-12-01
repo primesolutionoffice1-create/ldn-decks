@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { buildMetadata } from '@/lib/seo';
 import { getSoroArticles, getSoroArticleBySlug, stripTags, insightDocumentTitle, fitInsightText } from '@/lib/soro';
+import { BEST_COMPOSITE_DECKING_BRANDS_INSIGHT } from '@/lib/localInsights';
 import { BUSINESS, ORG_ID, WEBSITE_ID } from '@/lib/business';
 import { OPEN_DECK_RANGE, QUOTE_LABEL, QUOTE_SOURCE, RESURFACE_QUOTED } from '@/lib/quotedPrices';
 import JsonLd from '@/components/JsonLd';
@@ -56,7 +57,9 @@ const COMPARISON_ANSWER =
 
 export async function generateStaticParams() {
   const articles = await getSoroArticles();
-  return articles.map(({ slug }) => ({ slug }));
+  const slugs = new Set(articles.map(({ slug }) => slug));
+  slugs.add(BEST_COMPOSITE_DECKING_BRANDS_INSIGHT.slug);
+  return [...slugs].map((slug) => ({ slug }));
 }
 
 export async function generateMetadata({ params }) {
