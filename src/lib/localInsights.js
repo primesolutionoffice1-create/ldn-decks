@@ -1,7 +1,12 @@
 // Hand-authored /insights articles. The Soro feed can publish the same slug,
 // and the feed is often empty at build time. These records keep the index
 // card and the sitemap entry available either way. The page component is the
-// article body.
+// article body. Feed-published articles that must stay reachable when the
+// feed is down live in sibling modules and are merged only as a fallback.
+
+import { BEST_COMPOSITE_DECKING_BRANDS_INSIGHT } from './bestCompositeDeckingBrandsInsight.js';
+
+export { BEST_COMPOSITE_DECKING_BRANDS_INSIGHT };
 
 export const COVERED_DECK_DESIGN_GUIDE = {
   slug: 'covered-deck-design-guide-for-northern-virginia',
@@ -14,6 +19,13 @@ export const COVERED_DECK_DESIGN_GUIDE = {
   image: '/images/composite-deck-screened-porch-lighting.jpg',
   categories: ['Covered decks', 'Design'],
 };
+
+export function localInsightFallback(slug) {
+  if (slug === BEST_COMPOSITE_DECKING_BRANDS_INSIGHT.slug) {
+    return BEST_COMPOSITE_DECKING_BRANDS_INSIGHT;
+  }
+  return null;
+}
 
 export function mergeLocalInsights(articles) {
   const slug = COVERED_DECK_DESIGN_GUIDE.slug;
@@ -31,7 +43,11 @@ export function mergeLocalInsights(articles) {
     categories: COVERED_DECK_DESIGN_GUIDE.categories,
     wordCount: 0,
   };
-  return [card, ...rest].sort((a, b) => {
+  const brandsSlug = BEST_COMPOSITE_DECKING_BRANDS_INSIGHT.slug;
+  const withBrands = rest.some((article) => article.slug === brandsSlug)
+    ? rest
+    : [BEST_COMPOSITE_DECKING_BRANDS_INSIGHT, ...rest];
+  return [card, ...withBrands].sort((a, b) => {
     const ta = a.date ? Date.parse(a.date) : 0;
     const tb = b.date ? Date.parse(b.date) : 0;
     return tb - ta;
