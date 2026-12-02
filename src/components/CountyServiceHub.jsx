@@ -38,6 +38,8 @@ export default function CountyServiceHub({
   permitLabel,
   serviceCityLinks = [],
   relatedLinks = [],
+  sections = [],
+  relatedServices,
   faqs,
   dateModified = '2026-11-01',
 }) {
@@ -60,6 +62,7 @@ export default function CountyServiceHub({
         serviceType={serviceType}
         category={category}
         areaServed={[{ '@type': 'AdministrativeArea', name: areaServedName }]}
+        relatedServices={relatedServices}
       />
       <section style={{ background: 'var(--color-dark)', color: '#fff', padding: '3.5rem 1.5rem' }}>
         <div style={{ maxWidth: 900, margin: '0 auto' }}>
@@ -84,6 +87,16 @@ export default function CountyServiceHub({
           <p key={paragraph.slice(0, 40)} style={{ lineHeight: 1.7, margin: '0 0 1rem' }}>
             {paragraph}
           </p>
+        ))}
+        {sections.map((section) => (
+          <div key={section.heading}>
+            <h2 style={{ fontSize: '1.45rem', margin: '1.5rem 0 0.75rem' }}>{section.heading}</h2>
+            {section.paragraphs.map((paragraph) => (
+              <p key={paragraph.slice(0, 48)} style={{ lineHeight: 1.7, margin: '0 0 1rem' }}>
+                {paragraph}
+              </p>
+            ))}
+          </div>
         ))}
         <h2 style={{ fontSize: '1.45rem', margin: '1.5rem 0 0.75rem' }}>Permit and HOA</h2>
         <p style={{ lineHeight: 1.7 }}>

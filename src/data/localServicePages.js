@@ -1,4 +1,5 @@
 import { counties, slugify } from '@/data/cityData';
+import { isCompetingCityServicePath } from '@/lib/consolidatedCityUrls';
 import { independentCityLabel } from '@/lib/serviceArea';
 
 export const targetCountySlugs = [
@@ -711,6 +712,7 @@ export const indexableLocalServiceKeys = new Set([
 ]);
 
 export function shouldIndexLocalServicePage(serviceKey, citySlug) {
+  if (isCompetingCityServicePath(serviceKey, citySlug)) return false;
   return indexableLocalServiceKeys.has(serviceKey) && indexableLocalServiceCities.has(citySlug);
 }
 

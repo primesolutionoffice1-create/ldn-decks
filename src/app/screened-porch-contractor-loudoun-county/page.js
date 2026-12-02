@@ -37,7 +37,6 @@ export default function Page() {
       serviceCityLinks={[
         { href: '/screened-porches/ashburn', label: 'Screened porches in Ashburn' },
         { href: '/screened-porches/leesburg', label: 'Screened porches in Leesburg' },
-        { href: '/screened-porches/sterling', label: 'Screened porches in Sterling' },
       ]}
       relatedLinks={[
         { href: '/screened-porch-builder-northern-virginia', label: 'Screened porch builder in Northern Virginia' },

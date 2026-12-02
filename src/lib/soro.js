@@ -571,5 +571,8 @@ export async function getSoroArticles(options = {}) {
 export async function getSoroArticleBySlug(slug, options) {
   if (!slug) return null;
   const articles = await getSoroArticles(options);
-  return articles.find((article) => article.slug === slug) || null;
+  const fromFeed = articles.find((article) => article.slug === slug);
+  if (fromFeed) return fromFeed;
+  const { localInsightFallback } = await import('./localInsights.js');
+  return localInsightFallback(slug);
 }

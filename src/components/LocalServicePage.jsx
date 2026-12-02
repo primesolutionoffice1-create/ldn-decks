@@ -8,8 +8,9 @@ import RelatedGuides from '@/components/RelatedGuides';
 import TrackedLink from '@/components/TrackedLink';
 import { ORG_ID } from '@/lib/business';
 import { SITE_URL } from '@/lib/seo';
-import { getVerifiedReviewSourceSnippets } from '@/lib/verifiedProof';
+import { publicProfileLinks } from '@/lib/publicProfiles';
 import { buildCityProfile, servicePageTypes } from '@/data/localServicePages';
+import { competingCityServiceDestination, competingCityServiceLinkLabel, deckBuilderPath } from '@/lib/consolidatedCityUrls';
 import { localServiceBuyerFaqs } from '@/data/localServiceBuyerFaqs';
 import styles from './LocalServicePage.module.css';
 
@@ -37,6 +38,10 @@ const STATIC_DECK_BUILDER_CITY_SLUGS = new Set([
   'reston',
   'south-riding',
   'springfield',
+  'lansdowne',
+  'broadlands',
+  'cascades',
+  'one-loudoun',
   'stafford',
   'sterling',
   'tysons',
@@ -195,15 +200,29 @@ export default function LocalServicePage({ city, serviceKey }) {
     href,
     label: labelForRelatedPath(href),
   }));
-  const publicReviewSources = getVerifiedReviewSourceSnippets();
-  const localServiceHref = (item) =>
-    item.path === 'service'
-      ? (STATIC_DECK_BUILDER_CITY_SLUGS.has(city.citySlug) ? `/deck-builder-${city.citySlug}-va` : `/service/${city.citySlug}`)
-      : `/${item.path}/${city.citySlug}`;
-  const siblingServiceLinks = allServices.map((item) => ({
-    href: localServiceHref(item),
-    label: `${item.label} in ${city.city}`,
-  }));
+  const publicReviewSources = publicProfileLinks();
+  const localServiceHref = (item) => {
+    const consolidated = competingCityServiceDestination(item.path, city.citySlug);
+    if (consolidated) return consolidated;
+    if (item.path === 'service') {
+      return STATIC_DECK_BUILDER_CITY_SLUGS.has(city.citySlug)
+        ? deckBuilderPath(city.citySlug)
+        : `/service/${city.citySlug}`;
+    }
+    return `/${item.path}/${city.citySlug}`;
+  };
+  const siblingServiceLinks = [];
+  const seenSiblingHrefs = new Set();
+  for (const item of allServices) {
+    const href = localServiceHref(item);
+    if (seenSiblingHrefs.has(href)) continue;
+    seenSiblingHrefs.add(href);
+    siblingServiceLinks.push({
+      href,
+      label: competingCityServiceLinkLabel(item.path, city.citySlug, city.city)
+        || `${item.label} in ${city.city}`,
+    });
+  }
   const pageContext = {
     city: city.city,
     county: city.county,
@@ -349,7 +368,7 @@ export default function LocalServicePage({ city, serviceKey }) {
           </div>
           <div className={styles.verificationGrid}>
             {publicReviewSources.map((source) => (
-              <a key={source.id} href={source.sourceUrl} target="_blank" rel="noopener noreferrer">
+              <a key={source.id} href={source.href} target="_blank" rel="noopener noreferrer">
                 <span>{source.label}</span>
                 <strong>Open public profile</strong>
               </a>
