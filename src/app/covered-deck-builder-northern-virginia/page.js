@@ -1,5 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import ServicesHeader from '@/components/ServicesHeader';
 import ServiceMain from '@/components/ServiceMain';
 import ServiceInclusions from '@/components/ServiceInclusions';
@@ -142,6 +143,33 @@ const pageGraph = {
   ],
 };
 
+const coveredPorchPhotos = [
+  {
+    src: '/images/projects/covered-porch/covered-porch-01.webp',
+    width: 1182,
+    height: 500,
+    alt: 'Covered porch with a white beadboard ceiling, a ceiling fan, white posts and rail, and composite decking.',
+  },
+  {
+    src: '/images/projects/covered-porch/covered-porch-02.webp',
+    width: 1182,
+    height: 525,
+    alt: 'Covered porch with a beadboard ceiling, a ceiling fan, white rail, and composite deck boards.',
+  },
+  {
+    src: '/images/projects/covered-porch/covered-porch-03.webp',
+    width: 665,
+    height: 1082,
+    alt: 'Covered porch looking toward the yard, with a beadboard ceiling, white rail, and composite decking.',
+  },
+  {
+    src: '/images/projects/covered-porch/covered-porch-04.webp',
+    width: 665,
+    height: 1182,
+    alt: 'Covered porch corner with a door, a beadboard ceiling, white rail, and composite decking.',
+  },
+];
+
 export default function CoveredDeckPage() {
   return (
     <main>
@@ -210,6 +238,46 @@ export default function CoveredDeckPage() {
             {' '}page. For the porch-or-deck choice, see{' '}
             <Link href="/porch-vs-deck-which-should-you-build" style={{ color: 'var(--color-primary)', fontWeight: 700 }}>porch vs deck</Link>.
           </p>
+        </div>
+      </section>
+
+      <section style={{ padding: '2.5rem 1.5rem', background: '#fff' }} aria-labelledby="covered-porch-photos-heading">
+        <div style={{ maxWidth: 900, margin: '0 auto' }}>
+          <h2 id="covered-porch-photos-heading" style={{ fontSize: '1.7rem', fontWeight: 800, marginBottom: '0.85rem' }}>
+            A covered porch we built
+          </h2>
+          <p style={{ lineHeight: 1.75, marginBottom: '1.25rem' }}>
+            These photos show a covered porch Loudoun Decks built. It has a beadboard ceiling, a ceiling fan, white posts and rail, and composite decking. The sides are open.
+          </p>
+          <div style={{ display: 'grid', gap: '0.75rem' }}>
+            {coveredPorchPhotos.slice(0, 2).map((photo, index) => (
+              <Image
+                key={photo.src}
+                src={photo.src}
+                alt={photo.alt}
+                width={photo.width}
+                height={photo.height}
+                sizes="(min-width: 900px) 900px, 100vw"
+                priority={index === 0}
+                loading={index === 0 ? 'eager' : 'lazy'}
+                style={{ width: '100%', height: 'auto', display: 'block', borderRadius: 8 }}
+              />
+            ))}
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 240px), 1fr))', gap: '0.75rem', alignItems: 'start' }}>
+              {coveredPorchPhotos.slice(2).map((photo) => (
+                <Image
+                  key={photo.src}
+                  src={photo.src}
+                  alt={photo.alt}
+                  width={photo.width}
+                  height={photo.height}
+                  sizes="(min-width: 900px) 440px, 100vw"
+                  loading="lazy"
+                  style={{ width: '100%', height: 'auto', display: 'block', borderRadius: 8 }}
+                />
+              ))}
+            </div>
+          </div>
         </div>
       </section>
 
