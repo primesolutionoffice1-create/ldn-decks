@@ -267,10 +267,10 @@ const allBlogPosts = [
     slug: 'deck-resurfacing-guide',
     image: '/images/img16.jpeg',
     date: 'February 22, 2026',
-    dateModified: '2026-10-31',
+    dateModified: 'December 3, 2026',
     author: 'Loudoun Decks Team',
     excerpt: 'Does your deck have structural integrity but a worn surface? Resurfacing might be the cost-effective solution to bring your outdoor space back to life.',
-    content: 'Many homeowners look at their splintering, faded, or warped deck surface and immediately assume they need to tear down the entire structure and start from scratch. However, if the underlying foundation—the posts, beams, joists, and concrete footings—are still structurally sound and free from widespread, deep-seated rot, deck resurfacing is an incredibly cost-effective alternative.\n\n## What Exactly is Deck Resurfacing?\n\nResurfacing involves taking a surgical approach to remodeling. We systematically remove the old top decking boards, the fascia, and the dilapidated railing system. We then thoroughly inspect the exposed skeleton of your deck. If the joists are healthy, we apply protective butyl joist tape to prevent future water intrusion and immediately begin laying down brand new material.\n\n### The Cost Benefits\n\nBecause you are salvaging the heavy pressure-treated lumber that makes up the foundation (which represents a massive percentage of a new deck’s material cost), resurfacing usually costs less than a full tear-down. In Loudoun Decks\' 2026 quoted prices (recent written quotes in Northern Virginia, September–October 2026), a Trex [deck resurfacing](/services/deck-resurfacing) was $9,020–$12,678. External benchmarks put deck resurfacing at about $15–$45 per square foot (LatestCost, updated September 25, 2026), while removing an old deck is a separate line item of about $5–$15 per square foot (Angi, updated September 29, 2026). These are quoted prices and benchmarks, not guarantees; the written estimate after a frame inspection is the only project price. Furthermore, migrating from an old wood surface to modern, zero-maintenance composite like TimberTech dramatically cuts down your long-term maintenance costs.\n\n## Is Your Deck a Candidate?\n\nNot every deck can be resurfaced. If your deck is over 30 years old, or was built prior to modern building safety codes, it may lack the proper ledger board flashing or joist hangers required by Loudoun County today. During our free evaluation, our master carpenters will probe the wood to ensure it can safely support new composite boards for the next 25 years.\n\n---\n\n**Related:** [Deck Resurfacing in Northern Virginia](/deck-resurfacing-northern-virginia) · [Resurfacing Services](/services/deck-resurfacing) · [Resurfacing vs Replacement Decision Guide](/deck-resurfacing-vs-replacement)'
+    content: 'Many homeowners look at their splintering, faded, or warped deck surface and immediately assume they need to tear down the entire structure and start from scratch. However, if the underlying foundation—the posts, beams, joists, and concrete footings—are still structurally sound and free from widespread, deep-seated rot, deck resurfacing is an incredibly cost-effective alternative.\n\n## What Exactly is Deck Resurfacing?\n\nResurfacing involves taking a surgical approach to remodeling. We systematically remove the old top decking boards, the fascia, and the dilapidated railing system. We then thoroughly inspect the exposed skeleton of your deck. If the joists are healthy, we apply protective butyl joist tape to prevent future water intrusion and immediately begin laying down brand new material.\n\n### The Cost Benefits\n\nBecause you are salvaging the heavy pressure-treated lumber that makes up the foundation (which represents a massive percentage of a new deck’s material cost), resurfacing usually costs less than a full tear-down. In Loudoun Decks\' 2026 quoted prices (recent written quotes in Northern Virginia, September–October 2026), a Trex [deck resurfacing](/services/deck-resurfacing) was $9,020–$12,678. External benchmarks put deck resurfacing at about $15–$45 per square foot (LatestCost, updated September 25, 2026), while removing an old deck is a separate line item of about $5–$15 per square foot (Angi, updated September 29, 2026). These are quoted prices and benchmarks, not guarantees; the written estimate after a frame inspection is the only project price. Furthermore, migrating from an old wood surface to modern, zero-maintenance composite like TimberTech dramatically cuts down your long-term maintenance costs.\n\n## Is Your Deck a Candidate?\n\nNot every deck can be resurfaced. If your deck is over 30 years old, or was built prior to modern building safety codes, it may lack the proper ledger board flashing or joist hangers required by Loudoun County today. During our free evaluation, our master carpenters will probe the wood to ensure it can safely support new composite boards for the next 25 years.\n\n---\n\n**Related:** [Deck Resurfacing in Northern Virginia](/deck-resurfacing-northern-virginia) · [Resurfacing Services](/services/deck-resurfacing) · [Resurfacing vs Replacement Decision Guide](/deck-resurfacing-vs-replacement) · [Deck repair in Northern Virginia](/services/deck-repair)'
   },
   {
     id: 5,
@@ -722,7 +722,7 @@ const allBlogPosts = [
     slug: 'choosing-deck-resurfacing-contractor-va',
     image: '/showcase/img05.jpeg',
     date: 'May 19, 2026',
-    dateModified: 'September 13, 2026',
+    dateModified: 'December 3, 2026',
     author: 'Nick - Loudoun Decks',
     metaTitle: 'Choosing a Deck Resurfacing Contractor in Virginia (Guide)',
     metaDescription: 'Compare deck resurfacing contractors in Northern Virginia with a structural review and quote checklist, local permit guidance and manufacturer installation sources.',
@@ -744,7 +744,7 @@ const allBlogPosts = [
 
 Sometimes, but a sound-looking surface is not proof of a sound structure. [Trex's resurfacing guidance](https://www.trex.com/build-your-deck/diy/resurface/) calls for checking joist spacing, framing condition and hardware before installing replacement decking. Ask for a documented assessment of the ledger attachment and flashing, joists, beams, posts, visible footing conditions, stairs and guard connections.
 
-The contractor should distinguish inspected areas from concealed ones. Localized damage may support a defined repair scope; widespread decay, movement or unsuitable connections may make replacement necessary. Uncertain load paths, inaccessible connections or proposed roof or hot-tub loads warrant further evaluation by an appropriately qualified professional. Neither age alone nor a new board warranty establishes the remaining life of an old frame.
+The contractor should distinguish inspected areas from concealed ones. Localized damage may support a defined repair scope; widespread decay, movement or unsuitable connections may make replacement necessary. For a repair scope across Northern Virginia, see the [deck repair service](/services/deck-repair). Uncertain load paths, inaccessible connections or proposed roof or hot-tub loads warrant further evaluation by an appropriately qualified professional. Neither age alone nor a new board warranty establishes the remaining life of an old frame.
 
 ## Does resurfacing require a permit?
 
@@ -3366,7 +3366,7 @@ We will determine whether the next construction step is an on-site deck inspecti
     image: '/images/blog/generated/how-to-inspect-deck-safety-checklist.jpg',
     imagePosition: 'center center',
     date: 'August 14, 2026',
-    dateModified: 'August 14, 2026',
+    dateModified: 'December 3, 2026',
     author: 'Nick - Loudoun Decks',
     metaTitle: 'Deck Replacement Checklist for Loudoun County Homes | LDN Decks',
     metaDescription: 'Use this Loudoun County deck replacement checklist to inspect framing, permits, railings, stairs, HOA review, and estimate readiness before rebuilding.',
@@ -3394,7 +3394,7 @@ Resurfacing may be practical when the joists are straight, properly supported, w
 
 For older Loudoun homes, especially decks built 15 to 30 years ago, the cheapest option on paper can become the most expensive option if new composite boards are installed over failing framing. Start with structure first, finish material second.
 
-Related: compare the decision in our [repair versus replacement guide](/blog/repair-vs-replace-deck-northern-virginia) and [deck resurfacing versus replacement guide](/deck-resurfacing-vs-replacement).
+Related: compare the decision in our [repair versus replacement guide](/blog/repair-vs-replace-deck-northern-virginia) and [deck resurfacing versus replacement guide](/deck-resurfacing-vs-replacement). For structural repair across Northern Virginia, start with the [deck repair service](/services/deck-repair).
 
 ## 2. Check the House Connection and Ledger Area
 

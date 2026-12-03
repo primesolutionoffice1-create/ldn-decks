@@ -1,5 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import ServicesHeader from '@/components/ServicesHeader';
 import ServiceMain from '@/components/ServiceMain';
 import ServiceInclusions from '@/components/ServiceInclusions';
@@ -7,21 +8,21 @@ import ServiceContentExpansion from '@/components/ServiceContentExpansion';
 import ProcessSteps from '@/components/ProcessSteps';
 import ServicesFAQ from '@/components/ServicesFAQ';
 import ContactHome from '@/components/ContactHome';
-import ServiceSchema from '@/components/ServiceSchema';
 import JsonLd from '@/components/JsonLd';
 import RelatedGuides from '@/components/RelatedGuides';
 import ServiceAreasGrid from '@/components/ServiceAreasGrid';
 import ServicesCallToAction from '@/components/ServicesCallToAction';
 import { buildMetadata } from '@/lib/seo';
-import WebPageSchema from '@/components/WebPageSchema';
 import NamedAuthor from '@/components/NamedAuthor';
 import GeoAnswerBlock from '@/components/GeoAnswerBlock';
 import DecisionSupportSection from '@/components/DecisionSupportSection';
-import ArticleSchema from '@/components/ArticleSchema';
+import { BUSINESS, FOUNDER_ID, ORG_ID, WEBSITE_ID } from '@/lib/business';
+import { OPEN_DECK_RANGE, QUOTE_LABEL, QUOTE_SOURCE } from '@/lib/quotedPrices';
 
 const PAGE_TITLE = 'Deck Repair Near Me in Northern Virginia | Loudoun Decks';
 const PAGE_DESCRIPTION = 'Deck repair in Loudoun, Fairfax, and Prince William. Inspection of rot, railings, and ledgers. Written estimate. Call (571) 655-7207.';
-const PAGE_UPDATED = '2026-11-25';
+const PAGE_UPDATED = '2026-12-03';
+const PAGE_URL = 'https://ldndecks.com/services/deck-repair';
 
 // buildMetadata trims descriptions to 155 characters. The published title and
 // description stay the full approved strings.
@@ -72,6 +73,24 @@ const repairInclusions = [
 ];
 
 const repairFAQs = [
+  {
+    q: 'Can a handyman rebuild a deck?',
+    a: 'A rebuild is structural work, not a small handyman repair. Loudoun Decks inspects posts, ledgers, joists, stairs, and railings first. Some deck repairs may not need permits when they are minor and non-structural, but structural repairs can trigger permit or inspection requirements. Ledger work, footings, stairs, guardrails, framing changes, and major load-bearing corrections should be reviewed under the county rules for that property before work begins. Widespread decay, movement, failing footings, or inadequate connections may require replacement or substantial rebuilding. The written estimate after that inspection is the project scope.',
+  },
+  {
+    q: 'Do I need a permit to build a deck in Virginia?',
+    a: 'This site does not publish one Virginia-wide deck permit rule. The county that reviews the property sets the requirement. Loudoun County states that all decks require both a building permit and a zoning permit, and incorporated towns can differ. Fairfax County requires a building permit for a deck attached to the house, over 200 square feet, more than 18 inches above grade, or within a setback or easement. Prince William County requires a permit when a deck is attached to the house, over 200 square feet, more than 30 inches above grade, or within a setback or easement. Arlington County requires a permit for any deck attached to the house, or any freestanding deck 30 inches or more above grade. Read the Loudoun County deck permit guide, the Fairfax County deck permit guide, the Prince William County deck permit guide, and the Arlington County deck permit guide, and confirm the current county instructions before work starts.',
+    links: [
+      { phrase: 'Loudoun County deck permit guide', href: '/deck-permit-loudoun-county-virginia' },
+      { phrase: 'Fairfax County deck permit guide', href: '/deck-permit-fairfax-county-virginia' },
+      { phrase: 'Prince William County deck permit guide', href: '/deck-permit-prince-william-county-virginia' },
+      { phrase: 'Arlington County deck permit guide', href: '/deck-permit-arlington-county-virginia' },
+    ],
+  },
+  {
+    q: 'What does it cost to build a deck in Virginia?',
+    a: `${QUOTE_LABEL}: ${OPEN_DECK_RANGE.replace('most around', 'most jobs around')} ${QUOTE_SOURCE}`,
+  },
   {
     q: "Can a rotted deck post be replaced without tearing down the whole deck?",
     a: "Yes. We use temporary structural bracing to support the deck while we remove the rotted post and install a new, code-compliant support system."
@@ -204,6 +223,171 @@ const structuralRepairTriageSchema = {
   ]
 };
 
+const rebuildPhotos = [
+  {
+    src: '/images/projects/fairfax-station-rebuild/context.jpeg',
+    width: 1600,
+    height: 1600,
+    alt: 'Deck in Fairfax Station during partial disassembly, with sections of framing exposed.',
+    caption: 'Fairfax Station. Partial disassembly, with framing exposed. Rebuild in progress.',
+  },
+  {
+    src: '/images/projects/fairfax-station-rebuild/detail.jpeg',
+    width: 1600,
+    height: 1600,
+    alt: 'Exposed wood with darkened, fragmented areas and visible material loss during work.',
+    caption: 'Fairfax Station. Exposed wood with darkened, fragmented areas during the rebuild.',
+  },
+  {
+    src: '/images/projects/fairfax-station-rebuild/progress-above.jpeg',
+    width: 5120,
+    height: 5120,
+    alt: 'View from above of exposed framing beside the house and outdoor kitchen. Rebuild in progress.',
+    caption: 'Fairfax Station. Exposed framing beside the house. Rebuild in progress.',
+  },
+  {
+    src: '/images/projects/fairfax-station-rebuild/progress-below.jpeg',
+    width: 5120,
+    height: 5120,
+    alt: 'View beneath the exposed wood framing during the ongoing rebuild.',
+    caption: 'Fairfax Station. View beneath the exposed framing during the ongoing rebuild.',
+  },
+  {
+    src: '/images/deck-post-replacement/completed.webp',
+    width: 675,
+    height: 1200,
+    alt: 'Loudoun Decks replacement wood post with metal base on a concrete support',
+    caption: 'Actual Loudoun Decks project. Completed post and base detail.',
+  },
+  {
+    src: '/images/img05.jpeg',
+    width: 1200,
+    height: 1600,
+    alt: 'Balcony reconstruction in Chantilly, November 2024.',
+    caption: 'Balcony reconstruction, Chantilly, November 2024.',
+  },
+];
+
+function buildRepairPageGraph() {
+  const triage = { ...structuralRepairTriageSchema };
+  delete triage['@context'];
+
+  return {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'WebPage',
+        '@id': `${PAGE_URL}#webpage`,
+        url: PAGE_URL,
+        name: PAGE_TITLE,
+        description: PAGE_DESCRIPTION,
+        dateModified: PAGE_UPDATED,
+        isPartOf: { '@id': WEBSITE_ID },
+        about: { '@id': ORG_ID },
+        publisher: { '@id': ORG_ID },
+        speakable: {
+          '@type': 'SpeakableSpecification',
+          cssSelector: ['h1', '[data-speakable]'],
+        },
+      },
+      {
+        '@type': 'Article',
+        '@id': `${PAGE_URL}#article`,
+        headline: 'Deck Repair in Northern Virginia',
+        description: 'Inspection-first deck repair guide for deciding when an unsafe or aging deck needs targeted structural repair, resurfacing, or full replacement.',
+        url: PAGE_URL,
+        image: {
+          '@type': 'ImageObject',
+          url: 'https://ldndecks.com/social/deck-repair-social.png',
+          width: 1600,
+          height: 1067,
+        },
+        author: [
+          {
+            '@type': 'Person',
+            '@id': FOUNDER_ID,
+            name: 'Nicolae Zugrav',
+            alternateName: 'Nick',
+            jobTitle: BUSINESS.founder.jobTitle,
+            url: 'https://ldndecks.com/team',
+          },
+          {
+            '@type': 'Organization',
+            '@id': ORG_ID,
+          },
+        ],
+        publisher: {
+          '@type': 'Organization',
+          '@id': ORG_ID,
+          name: 'Loudoun Decks',
+          logo: {
+            '@type': 'ImageObject',
+            url: 'https://ldndecks.com/ldndecks-logo.webp',
+          },
+        },
+        datePublished: '2026-06-02',
+        dateModified: PAGE_UPDATED,
+        mainEntityOfPage: {
+          '@type': 'WebPage',
+          '@id': PAGE_URL,
+        },
+        about: {
+          '@type': 'Thing',
+          name: 'Deck Building in Northern Virginia',
+        },
+        speakable: {
+          '@type': 'SpeakableSpecification',
+          cssSelector: [
+            '[data-speakable]',
+            '#deck-repair-answer',
+            '#deck-repair-triage',
+            '#deck-repair-structural-guides',
+            '#deck-repair-decision-resources',
+          ],
+        },
+        isAccessibleForFree: true,
+        inLanguage: 'en-US',
+      },
+      {
+        '@type': 'Service',
+        '@id': `${PAGE_URL}#service`,
+        name: 'Deck Repair & Structural Maintenance',
+        serviceType: 'Deck Repair & Structural Maintenance',
+        description: 'Inspection-first structural deck repair in Northern Virginia for rotted posts, sinking decks, unsafe railings, ledger issues, and failed-inspection items.',
+        url: PAGE_URL,
+        category: 'Deck Repair',
+        provider: { '@id': ORG_ID },
+        areaServed: BUSINESS.areaServed.map((name) => ({
+          '@type': 'AdministrativeArea',
+          name,
+        })),
+        isRelatedTo: [
+          'https://ldndecks.com/services/deck-inspection',
+          'https://ldndecks.com/services/deck-replacement',
+          'https://ldndecks.com/services/deck-resurfacing',
+        ].map((svcUrl) => ({
+          '@type': 'Service',
+          '@id': `${svcUrl}#service`,
+        })),
+      },
+      triage,
+      {
+        '@type': 'FAQPage',
+        '@id': `${PAGE_URL}#faq`,
+        mainEntity: repairFAQs.map((item, index) => ({
+          '@type': 'Question',
+          '@id': `${PAGE_URL}#faq-${index + 1}`,
+          name: item.q,
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: item.a,
+          },
+        })),
+      },
+    ],
+  };
+}
+
 const expansionSections = [
   {
     title: "Structural Integrity: Beyond Just Surface Aesthetics",
@@ -225,57 +409,7 @@ const expansionSections = [
 export default function DeckRepairPage() {
   return (
     <main>
-      <JsonLd data={structuralRepairTriageSchema} />
-      <WebPageSchema dateModified={PAGE_UPDATED} url="https://ldndecks.com/services/deck-repair" name={PAGE_TITLE} description={PAGE_DESCRIPTION} speakable />
-      <ArticleSchema
-        title="Deck Repair in Northern Virginia"
-        description="Inspection-first deck repair guide for deciding when an unsafe or aging deck needs targeted structural repair, resurfacing, or full replacement."
-        path="/services/deck-repair"
-        image="/social/deck-repair-social.png"
-        datePublished="2026-06-02"
-        dateModified={PAGE_UPDATED}
-        speakable={[
-          '[data-speakable]',
-          '#deck-repair-answer',
-          '#deck-repair-triage',
-          '#deck-repair-structural-guides',
-          '#deck-repair-decision-resources',
-        ]}
-        citableParts={[
-          {
-            id: 'deck-repair-answer',
-            name: 'Deck Repair Quick Answer',
-            text: 'Deck repair may be enough when an assessment confirms isolated damage and an otherwise suitable structure. Widespread decay, movement, failing footings or inadequate connections may require replacement or substantial rebuilding. Replacing surface boards does not resolve a structural problem. Ask for a written assessment that distinguishes reusable framing, required repairs and concealed conditions.',
-          },
-          ...repairGeoAnswers.map((item) => ({
-            id: item.id,
-            name: item.q,
-            text: item.a,
-          })),
-          {
-            id: 'deck-repair-triage',
-            name: 'Deck Repair Triage Decision Support',
-            text: 'Homeowners should inspect the load path before choosing repair, resurfacing, or replacement, and avoid cosmetic patching when rot, movement, weak footings, or unsafe ledger attachment affect the whole structure.',
-          },
-          {
-            id: 'deck-repair-structural-guides',
-            name: 'Structural Guides Before Deck Repair',
-            text: 'The page routes repair decisions through stair calculators, stair construction diagrams, stair safety checks, common inspection failures, ledger flashing guidance, and footing-depth planning.',
-          },
-          {
-            id: 'deck-repair-decision-resources',
-            name: 'Deck Repair Decision Resources',
-            text: 'Repair decision links connect homeowners to stair code, ledger flashing, footing code, resurfacing versus replacement, inspection service, deck replacement, deck resurfacing, permit guides, reviews, and estimate routing.',
-          },
-        ]}
-      />
-      <ServiceSchema
-        name="Deck Repair & Structural Maintenance"
-        description="Inspection-first structural deck repair in Northern Virginia for rotted posts, sinking decks, unsafe railings, ledger issues, and failed-inspection items."
-        url="https://ldndecks.com/services/deck-repair"
-        category="Deck Repair"
-        relatedServices={['https://ldndecks.com/services/deck-inspection', 'https://ldndecks.com/services/deck-replacement', 'https://ldndecks.com/services/deck-resurfacing']}
-      />
+      <JsonLd data={buildRepairPageGraph()} />
       <ServicesHeader
         subtext="Structural Integrity Specialist"
         title="Deck Repair & Structural Maintenance"
@@ -391,9 +525,48 @@ export default function DeckRepairPage() {
 
       <ProcessSteps />
 
-      <ServicesFAQ canonicalUrl="https://ldndecks.com/services/deck-repair"
+      <section id="repair-vs-rebuild" style={{ maxWidth: 1100, margin: '0 auto', padding: '24px 24px 8px', lineHeight: 1.7 }}>
+        <h2 style={{ fontSize: '30px', fontWeight: 800, marginBottom: '12px' }}>Repair vs rebuild: when we recommend a rebuild</h2>
+        <p>
+          Deck repair may be enough when an assessment confirms isolated damage and an otherwise suitable structure. Widespread decay, movement, failing footings or inadequate connections may require replacement or substantial rebuilding. Replacing surface boards does not resolve a structural problem.
+        </p>
+        <p>
+          Repair should turn into replacement when structural problems are widespread, repeated, or tied to the deck main load path. Serious ledger issues, failing footings, extensive rot, unstable stairs, leaning rail posts, or major framing movement usually point toward replacement or substantial rebuilding rather than cosmetic repair. That includes multiple joists, beams, posts, stairs, or the ledger connection showing rot, movement, or unsafe fastening, a deck pulling away from the house, shifting footings, or a frame that cannot safely support new composite boards.
+        </p>
+        <p>
+          If the frame is not sound, replacement is safer than covering old problems with new boards. On a Fairfax Station project, the original scope was a repair. Once the team began the work, they found deterioration and rot extensive enough that, in their judgment, continuing with repairs no longer made sense. The scope changed to a full rebuild, which is still underway. That describes the team&apos;s assessment of that project. It is not a formal structural safety determination, and it is not a claim that rebuilding cost less. Read the{' '}
+          <Link href="/blog/deck-repair-or-rebuild-fairfax-station" style={{ color: 'var(--color-primary)', fontWeight: 700 }}>Fairfax Station repair-to-rebuild project</Link>
+          {' '}and compare a full{' '}
+          <Link href="/services/deck-replacement" style={{ color: 'var(--color-primary)', fontWeight: 700 }}>deck replacement</Link>
+          {' '}when the load path is no longer a repair.
+        </p>
+        <p>
+          A deteriorated post can still be a repair when the rest of the frame is suitable. The post photograph is from a Loudoun Decks post-replacement project. The balcony photograph is the Chantilly balcony reconstruction from November 2024. See{' '}
+          <Link href="/services/deck-post-replacement" style={{ color: 'var(--color-primary)', fontWeight: 700 }}>deck post replacement</Link>
+          {' '}for that scope.
+        </p>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 240px), 1fr))', gap: '16px', marginTop: '18px' }}>
+          {rebuildPhotos.map((photo) => (
+            <figure key={photo.src} style={{ margin: 0 }}>
+              <Image
+                src={photo.src}
+                alt={photo.alt}
+                width={photo.width}
+                height={photo.height}
+                sizes="(max-width: 700px) 100vw, 320px"
+                style={{ width: '100%', height: 'auto', borderRadius: 8 }}
+              />
+              <figcaption style={{ fontSize: '0.92rem', color: '#444', marginTop: '8px' }}>{photo.caption}</figcaption>
+            </figure>
+          ))}
+        </div>
+      </section>
+
+      <ServicesFAQ
+        canonicalUrl="https://ldndecks.com/services/deck-repair"
         title="Deck Repair & Safety FAQs"
         faqs={repairFAQs}
+        withSchema={false}
       />
 
       <ServiceAreasGrid />
