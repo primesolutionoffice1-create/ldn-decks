@@ -1,6 +1,5 @@
 import React from 'react';
 import Link from 'next/link';
-import Image from 'next/image';
 import ServicesHeader from '@/components/ServicesHeader';
 import ServiceMain from '@/components/ServiceMain';
 import ServiceInclusions from '@/components/ServiceInclusions';
@@ -79,7 +78,7 @@ const expansionSections = [
 const faqs = [
   { q: "Do you build covered porches in Northern Virginia?", a: "We build covered porches for homeowners in Loudoun County, Fairfax County, and Prince William County. A covered porch is a roofed space that stays open on the sides, so you get shade and rain cover without screen walls. We also build covered decks and screened porches. The written estimate after a site visit is the price for your house." },
   { q: "What is the difference between a covered porch, a covered deck, and a screened porch?", a: "A covered porch and a covered deck both have a roof and open sides. In Northern Virginia, homeowners usually say covered porch when the roofed space reads as part of the house, and covered deck when it is a backyard platform for dining, grilling, and time in the yard. A screened porch adds screen walls. Screens help with insects and change how air moves through the space. They do not heat the room." },
-  { q: "How much does a porch with an attached deck cost in Northern Virginia?", a: "In Loudoun Decks' recent written quotes from September through October 2026, a roofed or screened porch with an attached open deck was $77,000–$112,500. Those are quoted prices, not a guarantee. The written estimate after a site visit is the only project price." },
+  { q: "How much does a porch with an attached deck cost in Northern Virginia?", a: "A porch with an attached deck is priced in a written estimate after a site visit. Size, roof design, and the deck that goes with the porch change the scope. The screened porch cost page explains what that estimate should cover. The written estimate is the only project price." },
   { q: "Can you add a roof to an existing deck to make a covered porch?", a: "Sometimes. We look at the framing, footings, and house attachment before we recommend a roof. The existing structure has to carry the roof load. In Loudoun, Fairfax, and Prince William counties, a new roof on a deck or porch generally needs a building permit. We do not treat an older deck as roof-ready until we see it on site." },
   { q: "What is the difference between a covered deck and a screened porch?", a: "A covered deck has a roof but remains open on the sides, which preserves airflow and supports outdoor kitchens, grills, and fire features more naturally. A screened porch has a roof and screen walls, which adds bug protection but changes ventilation and how the space is used." },
   { q: "How much does a covered deck cost in Northern Virginia?", a: "Most custom covered deck projects in Northern Virginia start around a written estimate and increase based on roof design, decking material, electrical scope, railing package, stairs, and site complexity. Premium outdoor living projects with kitchens or high-end finishes cost more." },
@@ -143,27 +142,6 @@ const pageGraph = {
   ],
 };
 
-const purcellvillePhotos = [
-  {
-    src: "/images/projects/purcellville-screened-porch/purcellville-screened-porch-01-retouched.png",
-    width: 1447,
-    height: 1087,
-    alt: "AI-retouched project photo: screened porch exterior with white trim and dark balusters in Purcellville.",
-  },
-  {
-    src: "/images/projects/purcellville-screened-porch/purcellville-screened-porch-02-retouched.png",
-    width: 1086,
-    height: 1448,
-    alt: "AI-retouched project photo: view across the open landing toward the screened porch entry.",
-  },
-  {
-    src: "/images/projects/purcellville-screened-porch/purcellville-screened-porch-04-retouched.png",
-    width: 1086,
-    height: 1448,
-    alt: "AI-retouched project photo: backyard stairs beside the screened porch and white lattice trim.",
-  },
-];
-
 export default function CoveredDeckPage() {
   return (
     <main>
@@ -216,10 +194,7 @@ export default function CoveredDeckPage() {
             A screened porch has a roof and screen walls. Choose it when mosquitoes and other insects matter more than cooking in the open. Screens change airflow. They do not heat the space or stop pollen.
           </p>
           <p style={{ lineHeight: 1.75, margin: '1.25rem 0 0' }}>
-            In Loudoun, Fairfax, and Prince William counties, a new roof on a porch or deck is a structural project. The county reviews the roof tie-in, footings, and load path. HOA review, when a community requires it, is separate from the county permit.
-          </p>
-          <p style={{ lineHeight: 1.75, margin: '1rem 0 0' }}>
-            In Loudoun Decks&apos; recent written quotes (September–October 2026), a roofed or screened porch with an attached open deck was $77,000–$112,500. Those are quoted prices, not a guarantee. The written estimate after a site visit is the only project price.
+            In Loudoun, Fairfax, and Prince William counties, a new roof on a porch or deck is a structural project. The county reviews the roof tie-in, footings, and load path. HOA review, when a community requires it, is separate from the county permit. The written estimate after a site visit is the project price.
           </p>
           <p style={{ lineHeight: 1.75, margin: '1rem 0 0' }}>
             Read the{' '}
@@ -244,25 +219,8 @@ export default function CoveredDeckPage() {
             A roofed porch we built in Purcellville
           </h2>
           <p style={{ lineHeight: 1.75, marginBottom: '1rem' }}>
-            The roofed project in our project photos is a screened porch in Purcellville, Virginia. It is a screened porch, with screen walls, not an open covered porch. The project pairs Trex Select decking with a roofed outdoor space, screened wall openings, and stairs to the backyard.
+            The documented roofed project is a screened porch in Purcellville, Virginia. It is a screened porch, with screen walls, not an open covered porch. The project pairs Trex Select decking with a roofed outdoor space, screened wall openings, and stairs to the backyard. Eze-Breeze is not installed.
           </p>
-          <p style={{ lineHeight: 1.75, marginBottom: '1.25rem' }}>
-            The photographs show a roof attached to the house, white trim, dark railing balusters, lattice below the deck, and an adjacent open landing. The stairs connect that landing to the lawn. Eze-Breeze is not installed. The photos were digitally retouched for presentation, and fine details may differ.
-          </p>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 240px), 1fr))', gap: '0.75rem', alignItems: 'start' }}>
-            {purcellvillePhotos.map((photo) => (
-              <figure key={photo.src} style={{ margin: 0, background: '#fff', border: '1px solid #eaded2', borderRadius: 8, overflow: 'hidden' }}>
-                <Image
-                  src={photo.src}
-                  alt={photo.alt}
-                  width={photo.width}
-                  height={photo.height}
-                  sizes="(min-width: 900px) 280px, 100vw"
-                  style={{ width: '100%', height: 'auto', display: 'block' }}
-                />
-              </figure>
-            ))}
-          </div>
           <p style={{ lineHeight: 1.7, margin: '1rem 0 0' }}>
             <Link href="/blog/screened-porch-trex-select-purcellville-va" style={{ color: 'var(--color-primary)', fontWeight: 700 }}>
               Read the Purcellville screened porch project
