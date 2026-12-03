@@ -3,6 +3,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { blogPosts } from '@/lib/blogData';
+import { getBlogPostPath } from '@/lib/blogRoutes';
 import { buildMetadata } from '@/lib/seo';
 import RelatedGuides from '@/components/RelatedGuides';
 import ServicesHome from '@/components/ServicesHome';
@@ -27,7 +28,7 @@ export async function generateMetadata({ params }) {
   const post = blogPosts.find(p => p.slug === resolvedParams.slug);
   if (!post) return { title: 'Post Not Found', robots: { index: false, follow: false } };
   const base = buildMetadata({
-    path: `/blog/${post.slug}`,
+    path: getBlogPostPath(post),
     title: post.metaTitle || `${post.title} | Loudoun Decks`,
     description: post.metaDescription || post.excerpt,
     image: post.image,
