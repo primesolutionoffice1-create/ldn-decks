@@ -25,7 +25,7 @@ const requiredArticles = [
 ];
 
 assert.deepEqual(Object.keys(ESTIMATE_ARTICLE_PLACEMENTS).sort(), [...requiredArticles].sort());
-assert.equal(ESTIMATE_CTA_TEXT, 'Free on-site estimate, Minimum project size: $2,400.');
+assert.equal(ESTIMATE_CTA_TEXT, 'Free on-site estimate. Minimum project size: $2,400.');
 for (const path of requiredArticles) {
   assert.equal(ESTIMATE_ARTICLE_PLACEMENTS[path].href.startsWith('/services/'), true, path);
 }
