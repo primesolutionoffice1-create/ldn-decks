@@ -192,6 +192,8 @@ const nextConfig = {
       { source: '/blog/deck-builder-herndon-va', destination: '/deck-builder-herndon-va', permanent: true },
       { source: '/blog/deck-builder-great-falls-va', destination: '/deck-builder-great-falls-va', permanent: true },
       { source: '/blog/deck-builder-centreville-va', destination: '/deck-builder-centreville-va', permanent: true },
+      { source: '/blog/deck-builder-annandale-va', destination: '/deck-builder-annandale-va', permanent: true },
+      { source: '/blog/deck-builder-clifton-va', destination: '/deck-builder-clifton-va', permanent: true },
       { source: '/blog/deck-builder-chantilly-va', destination: '/deck-builder-chantilly-va', permanent: true },
       { source: '/blog/deck-builder-fairfax-va', destination: '/deck-builder-fairfax-va', permanent: true },
       { source: '/blog/deck-builder-burke-va', destination: '/deck-builder-burke-va', permanent: true },
@@ -301,6 +303,10 @@ const nextConfig = {
       { source: '/near-you/mclean', destination: '/deck-builder-mclean-va', permanent: true },
       { source: '/near-you/centreville-va', destination: '/deck-builder-centreville-va', permanent: true },
       { source: '/near-you/centreville', destination: '/deck-builder-centreville-va', permanent: true },
+      { source: '/near-you/annandale-va', destination: '/deck-builder-annandale-va', permanent: true },
+      { source: '/near-you/annandale', destination: '/deck-builder-annandale-va', permanent: true },
+      { source: '/near-you/clifton-va', destination: '/deck-builder-clifton-va', permanent: true },
+      { source: '/near-you/clifton', destination: '/deck-builder-clifton-va', permanent: true },
 
       // Prince William County Cities
       { source: '/near-you/manassas-va', destination: '/deck-builder-manassas-va', permanent: true },
@@ -331,6 +337,8 @@ const nextConfig = {
       { source: '/near-you/fairfax-county/herndon', destination: '/deck-builder-herndon-va', permanent: true },
       { source: '/near-you/fairfax-county/mclean', destination: '/deck-builder-mclean-va', permanent: true },
       { source: '/near-you/fairfax-county/centreville', destination: '/deck-builder-centreville-va', permanent: true },
+      { source: '/near-you/fairfax-county/annandale', destination: '/deck-builder-annandale-va', permanent: true },
+      { source: '/near-you/fairfax-county/clifton', destination: '/deck-builder-clifton-va', permanent: true },
       { source: '/near-you/fairfax-county/chantilly', destination: '/deck-builder-chantilly-va', permanent: true },
       { source: '/near-you/fairfax-county/falls-church', destination: '/deck-builder-falls-church-va', permanent: true },
       { source: '/near-you/fairfax-county/burke', destination: '/deck-builder-burke-va', permanent: true },
@@ -381,7 +389,7 @@ const nextConfig = {
       { source: '/top-decks-build-near-you/deck-builder-in-great-falls', destination: '/deck-builder-great-falls-va', permanent: true },
       { source: '/top-decks-build-near-you/deck-builder-in-lorton', destination: '/deck-builder-lorton-va', permanent: true },
       { source: '/top-decks-build-near-you/deck-builder-in-tysons', destination: '/deck-builder-tysons-va', permanent: true },
-      { source: '/top-decks-build-near-you/deck-builder-in-annandale', destination: '/near-you/fairfax-county/annandale', permanent: true },
+      { source: '/top-decks-build-near-you/deck-builder-in-annandale', destination: '/deck-builder-annandale-va', permanent: true },
 
       // Prince William County cities
       { source: '/top-decks-build-near-you/deck-builder-in-manassas', destination: '/deck-builder-manassas-va', permanent: true },

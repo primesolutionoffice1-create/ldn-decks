@@ -358,6 +358,8 @@ export default async function sitemap() {
                 { path: "/best-deck-stain-sealer-virginia",             priority: 0.85, lastMod: TIER1, freq: "weekly" },
                 { path: "/outdoor-living-trends-northern-virginia-2026", priority: 0.85, lastMod: TIER1, freq: "weekly" },
                 { path: "/deck-builder-centreville-va",                 priority: 0.92, lastMod: TIER1, freq: "weekly" },
+                { path: "/deck-builder-annandale-va",                 priority: 0.88, lastMod: TIER1, freq: "weekly" },
+                { path: "/deck-builder-clifton-va",                   priority: 0.88, lastMod: TIER1, freq: "weekly" },
                 { path: "/deck-safety-inspection-checklist",            priority: 0.85, lastMod: TIER1, freq: "weekly" },
                 { path: "/deck-builder-herndon-va",                     priority: 0.90, lastMod: TIER1, freq: "weekly" },
                 { path: "/deck-builder-manassas-va",                    priority: 0.90, lastMod: TIER1, freq: "weekly" },

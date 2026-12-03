@@ -4,35 +4,58 @@ import { PORCH_QUOTED } from '@/lib/quotedPrices';
 import { buildMetadata } from '@/lib/seo';
 
 const path = '/screened-porch-contractor-arlington-county';
-const title = 'Screened Porch Contractor Arlington VA | Loudoun Decks';
-const description = 'Screened porch builder in Arlington County, VA. Class A contractor, founded in 2022, with a written workmanship warranty. Request a written estimate.';
+const title = 'Screened Porch & 3-Season Room Builder in Arlington, VA | Loudoun Decks';
+const description = 'Screened porch and 3-season room builder in Arlington, VA. Class A contractor, DPOR #2705191673. Call (571) 655-7207 or request a written estimate.';
+const h1 = 'Screened Porch & 3-Season Room Builder in Arlington, VA';
 
-export const metadata = buildMetadata({
+const metadataBase = buildMetadata({
   path,
   title,
   description,
 });
 
+export const metadata = {
+  ...metadataBase,
+  title,
+  description,
+  openGraph: {
+    ...metadataBase.openGraph,
+    title,
+    description,
+  },
+  twitter: {
+    ...metadataBase.twitter,
+    title,
+    description,
+  },
+};
+
 export default function Page() {
   return (
     <CountyServiceHub
       path={path}
-      name={title}
+      name={h1}
       description={description}
-      h1="Screened Porch Contractor in Arlington County, VA"
-      serviceName="Screened Porch Contractor in Arlington County"
-      serviceType="Screened porch contractor"
+      h1={h1}
+      serviceName="Screened porch and 3-season room builder in Arlington County"
+      serviceType="Screened porch and 3-season room construction"
       category="Screened Porch Construction"
       countyName="Arlington County"
       countySlug="arlington-county"
       areaServedName="Arlington County, VA"
-      question="Who is a screened porch contractor in Arlington VA?"
-      answer={`Loudoun Decks is a screened porch contractor for Arlington County, including Arlington, Rosslyn, Ballston, Clarendon, Crystal City, and Shirlington. Alexandria, Falls Church, and McLean are nearby and have their own pages. Alexandria and Falls Church use their own permit offices. McLean is in Fairfax County. ${PARTNER_SENTENCE} Owner Nicolae Zugrav has 15 years of experience, and the team has 40+ years combined. Call (571) 655-7207 or request a written estimate.`}
+      question="Who builds screened porches and 3-season rooms in Arlington, VA?"
+      answer={`Loudoun Decks builds screened porches and 3-season rooms for Arlington County, including Arlington, Rosslyn, Ballston, Clarendon, Crystal City, and Shirlington. A screened porch uses mesh and a roof. A 3-season room uses a roofed structure and adds enclosure panels. Alexandria, Falls Church, and McLean are nearby and have their own pages. Alexandria and Falls Church use their own permit offices. McLean is in Fairfax County. ${PARTNER_SENTENCE} Owner Nicolae Zugrav has 15 years of experience, and the team has 40+ years combined. Call (571) 655-7207 or request a written estimate.`}
       priceParagraphs={[PORCH_QUOTED]}
       localParagraphs={[
         'Loudoun Decks was founded in 2022. Nicolae Zugrav is the owner and lead contractor. The company is a Virginia Class A contractor. Project agreements use written workmanship warranty terms. A screened porch in Arlington County is planned as a roofed, screened outdoor room, often with an attached deck. The written estimate is the project price.',
       ]}
       sections={[
+        {
+          heading: '3-season rooms in Arlington County',
+          paragraphs: [
+            'A 3-season room on an Arlington County parcel is planned as a roofed porch with enclosure panels, often with an attached deck. The written estimate names the enclosure, the roof, and the deck boards. The Northern Virginia 3-season room page explains how that enclosure differs from mesh screening. This page does not add a permit timeline, because the homepage permit table has no Arlington County row.',
+          ],
+        },
         {
           heading: 'Screened porch builder in Arlington County',
           paragraphs: [
@@ -72,6 +95,7 @@ export default function Page() {
       ]}
       relatedLinks={[
         { href: '/screened-porch-builder-northern-virginia', label: 'Screened porch builder in Northern Virginia' },
+        { href: '/three-season-room-northern-virginia', label: '3-season rooms in Northern Virginia' },
         { href: '/services/porches', label: 'Porch services' },
         { href: '/get-estimate', label: 'Request a written estimate' },
         { href: '/near-you/arlington-county', label: 'Deck builder in Arlington County' },
