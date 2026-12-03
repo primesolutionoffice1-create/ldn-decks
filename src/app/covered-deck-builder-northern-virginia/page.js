@@ -18,7 +18,7 @@ import { BUSINESS, ORG_ID, WEBSITE_ID } from '@/lib/business';
 
 const PAGE_PATH = "/covered-deck-builder-northern-virginia";
 const PAGE_URL = "https://ldndecks.com/covered-deck-builder-northern-virginia";
-const PAGE_TITLE = "Covered Deck & Porch Builder in Northern Virginia";
+const PAGE_TITLE = "Covered Deck Builder Northern Virginia | Open-Air Outdoor Living";
 const PAGE_DESCRIPTION = "We build covered porches and covered decks in Northern Virginia. Compare a covered porch, covered deck, and screened porch before you request an estimate.";
 
 export const metadata = buildMetadata({
@@ -185,7 +185,7 @@ export default function CoveredDeckPage() {
       </ServicesHeader>
 
       <GeoAnswerBlock
-        question="What is a covered porch, and how is it different from a covered deck or screened porch?"
+        question="What is a roofed porch, and how does it differ from a covered deck or screened porch?"
         answer="We build covered porches. A covered porch is a roofed space that stays open on the sides and reads as part of the house. A covered deck is an open-sided roofed platform in the backyard, often used for dining and grilling. A screened porch adds screen walls for insects and changes the airflow. Roofed projects in Northern Virginia need structural planning and a county permit review."
         facts={[
           'We build covered porches, covered decks, and screened porches',
@@ -204,7 +204,7 @@ export default function CoveredDeckPage() {
       <section style={{ padding: '2.5rem 1.5rem', background: '#fff' }} aria-labelledby="porch-vs-deck-heading">
         <div style={{ maxWidth: 900, margin: '0 auto' }}>
           <h2 id="porch-vs-deck-heading" style={{ fontSize: '1.7rem', fontWeight: 800, marginBottom: '0.85rem' }}>
-            Covered porch vs covered deck vs screened porch
+            Roofed porch, covered deck, and screened porch
           </h2>
           <p style={{ lineHeight: 1.75, marginBottom: '1rem' }}>
             Northern Virginia homeowners use these three names for a roofed outdoor space. The difference is whether the sides stay open, and how the family uses the room.
@@ -326,7 +326,7 @@ export default function CoveredDeckPage() {
         description="Our end-to-end covered-deck projects are managed from engineering through final inspection."
         items={inclusions}
       />
-      <ServicesFAQ title="Covered Deck and Covered Porch FAQs" faqs={faqs} withSchema={false} />
+      <ServicesFAQ title="Covered Deck FAQs" faqs={faqs} withSchema={false} />
 
       <section style={{ padding: '40px 20px', background: '#f9f9f9', borderTop: '1px solid #eee' }}>
         <div style={{ maxWidth: '800px', margin: '0 auto', textAlign: 'center' }}>
