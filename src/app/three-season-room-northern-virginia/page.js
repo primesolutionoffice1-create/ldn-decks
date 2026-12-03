@@ -69,7 +69,7 @@ export default function ThreeSeasonRoomPage() {
 
           <h2 style={S.h2}>What Is a Three-Season Room?</h2>
           <p style={S.p}>A three-season room is a roofed outdoor room that takes a screened porch one step further. It uses the same structural framing and roofline, but instead of fixed insect screens it integrates lightweight, multi-track sliding window panels &mdash; typically a vinyl or acrylic system such as <strong>Eze-Breeze</strong>. The panels slide open to expose screen ventilation on beautiful days, then slide shut to seal the room against wind, rain, cold, and pollen.</p>
-          <p style={S.p}>For Northern Virginia, that is the difference between a space you use for five months and one you use for nine or ten. A standard screened porch becomes uncomfortable below 50&deg;F and during the spring pollen drop; a three-season room closes up and stays clean and usable from early March through late November. We compare the two in detail in our guide to <Link href="/blog/screened-porch-vs-three-season-room-virginia" style={{ color: 'var(--color-primary)' }}>screened porch vs. three-season room</Link>.</p>
+          <p style={S.p}>For Northern Virginia, that is the difference between a space you use for five months and one you use for nine or ten. A standard screened porch becomes uncomfortable below 50&deg;F and during the spring pollen drop; a three-season room closes up and stays clean and usable from early March through late November. We compare the two in detail in our guide to <Link href="/blog/screened-porch-vs-three-season-room-northern-virginia" style={{ color: 'var(--color-primary)' }}>screened porch vs. three-season room</Link>.</p>
 
           <h2 style={S.h2}>Three-Season Room Options</h2>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 250px), 1fr))', gap: '1rem', marginBottom: '2rem' }}>
@@ -147,7 +147,7 @@ export default function ThreeSeasonRoomPage() {
             {[
               ['/screened-porch-builder-northern-virginia', 'Screened Porch Builder'],
               ['/screened-porch-cost-northern-virginia', 'Screened Porch Cost Guide'],
-              ['/blog/screened-porch-vs-three-season-room-virginia', 'Screened Porch vs. Three-Season Room'],
+              ['/blog/screened-porch-vs-three-season-room-northern-virginia', 'Screened Porch vs. Three-Season Room'],
               ['/services/porches', 'Porch Services'],
               ['/outdoor-living-northern-virginia', 'Outdoor Living Contractor'],
               ['/louvered-pergola-northern-virginia', 'Louvered Pergola in Northern Virginia'],

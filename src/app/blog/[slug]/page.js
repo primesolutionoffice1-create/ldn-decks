@@ -144,6 +144,11 @@ function extractInternalMentions(content) {
   return mentions;
 }
 
+function withoutSchemaContext(node) {
+  const { '@context': _context, ...rest } = node;
+  return rest;
+}
+
 function buildBlogPostingSchema(post, clampedDate, clampedModifiedDate) {
   const postUrl = `${BUSINESS.url}/blog/${post.slug}`;
   const terms = [
@@ -216,7 +221,7 @@ export default async function SingleBlogPage({ params }) {
   const clampedDate = postDate > today ? today : postDate;
   const clampedModifiedDate = postModifiedDate > today ? today : postModifiedDate;
 
-  const articleSchema = buildBlogPostingSchema(post, clampedDate, clampedModifiedDate);
+  let articleSchema = buildBlogPostingSchema(post, clampedDate, clampedModifiedDate);
 
   const faqSchema = post.faq && post.faq.length > 0 ? {
     "@context": "https://schema.org",
@@ -232,10 +237,26 @@ export default async function SingleBlogPage({ params }) {
     })),
   } : null;
 
+  // This merged comparison is the canonical page. FAQPage and the article
+  // share one graph, and the author is the existing #founder Person node.
+  const singleGraph = post.slug === 'screened-porch-vs-three-season-room-northern-virginia' && faqSchema;
+  if (singleGraph) {
+    articleSchema = {
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          ...withoutSchemaContext(articleSchema),
+          author: { '@id': FOUNDER_ID },
+        },
+        withoutSchemaContext(faqSchema),
+      ],
+    };
+  }
+
   return (
     <article className={styles.articlePage}>
        <JsonLd data={articleSchema} />
-       {faqSchema && <JsonLd data={faqSchema} />}
+       {faqSchema && !singleGraph && <JsonLd data={faqSchema} />}
 
        {/* Hero Image Block */}
        <div className={styles.heroSection}>
