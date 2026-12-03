@@ -254,17 +254,17 @@ export default function SecondStoryDeckBuilderPage() {
 
           {[
             {
-              price: 'Varies with size and railing',
+              price: 'Varies by size and materials',
               desc: '320 sqft Trex Transcend, 9ft elevation — Ashburn/Brambleton-style scope',
               detail: 'Walkout-basement planning scenario with Trex Transcend-style decking, Signature-style railing, engineered 6x6 post system, diagonal lateral bracing, and a single straight staircase. Confirm PE-stamped plan requirements, Loudoun permit path, and timeline after site review.',
             },
             {
-              price: 'Varies with size and railing',
+              price: 'Varies by size and materials',
               desc: '400 sqft Trex Lineage + RainEscape — Leesburg-style scope',
               detail: 'Elevated composite planning scenario with Trex RainEscape-style under-deck drainage, cable railing allowance, wide cascading staircase, LED riser-light allowance, and dry-patio electrical planning. Verify drainage design, electrical scope, permit path, and owner evidence before publishing as a formal case study.',
             },
             {
-              price: 'Varies with size and railing',
+              price: 'Varies by size and materials',
               desc: '500 sqft multi-level + under-deck kitchen — Great Falls-style scope',
               detail: 'Two-level elevated-deck planning scenario with upper dining/grilling tier, lower lounge bump-out, full under-deck drainage allowance, and outdoor-kitchen finish planning. Confirm Fairfax engineering, permit path, specialty trades, photos, and final invoice evidence before using as a case study.',
             },

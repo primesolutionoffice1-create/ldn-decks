@@ -73,7 +73,7 @@ const projectExamples = [
 const faqItems = [
   {
     q: 'How much does a composite deck cost in Loudoun County?',
-    a: 'Most full composite deck projects in Loudoun County vary with size, height, railing, stairs, permits, and site access and commonly depend on the material line, the size, and site access, depending on size, height, stairs, railing type, lighting, demolition, and material line. Premium multi-level outdoor living projects can exceed that range. Your price comes from a written estimate after a site visit.',
+    a: 'A full composite deck in Loudoun County follows the size, the height, the railing, the stairs, and whether the old deck has to come out first. A multi-level outdoor-living project is a larger scope. Your price comes from a written estimate after a site visit.',
   },
   {
     q: 'Do I need a permit for a composite deck in Loudoun County?',
@@ -198,7 +198,7 @@ export default function CompositeDeckBuilderLoudounPage() {
               <Link href="/get-estimate" style={S.button}>Schedule My Free Composite Deck Consultation</Link>
               <CallLink style={{ ...S.outlineButton, color: '#fff', borderColor: 'rgba(255,255,255,.55)' }}>Call (571) 655-7207</CallLink>
             </div>
-            <p style={{ color: '#cdbfb5', fontSize: 14, margin: 0 }}>Full builds, replacements, and larger outdoor-living projects follow the size, the board line, and the railing. Your price comes from a written estimate after a site visit.</p>
+            <p style={{ color: '#cdbfb5', fontSize: 14, margin: 0 }}>Full builds, replacements, and larger outdoor-living projects follow the size, the board line, and the railing.</p>
           </div>
           <div style={{ position: 'relative', aspectRatio: '4 / 3', borderRadius: 8, overflow: 'hidden', boxShadow: '0 30px 70px rgba(0,0,0,.35)' }}>
             <Image src="/images/img13.jpeg" alt="Composite deck project by Loudoun Decks in Northern Virginia" fill priority sizes="(max-width: 900px) 100vw, 50vw" style={{ objectFit: 'cover' }} />
@@ -264,7 +264,7 @@ export default function CompositeDeckBuilderLoudounPage() {
             <h2 style={{ fontSize: 28, margin: '0 0 16px' }}>Project Fit</h2>
             <p style={{ ...S.p, fontSize: 16 }}>This page is for homeowners planning a full composite deck build, serious replacement, or outdoor living upgrade.</p>
             <ul style={{ margin: 0, paddingLeft: 20, color: '#333', lineHeight: 1.8 }}>
-              <li>A typical project follows the size, the board line, and the railing. Your price comes from a written estimate after a site visit.</li>
+              <li>A typical project follows the size, the board line, and the railing.</li>
               <li>Trex and TimberTech/AZEK options</li>
               <li>Permit and HOA support included</li>
               <li>Written workmanship warranty terms provided with the project agreement</li>

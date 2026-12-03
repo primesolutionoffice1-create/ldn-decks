@@ -265,7 +265,7 @@ export default function DeckReplacementPage() {
 
       <section style={{ maxWidth: 900, margin: '0 auto', padding: '1.5rem 1.5rem 0' }}>
         <p style={{ lineHeight: 1.7, margin: '0 0 1rem', color: '#333' }}>
-          If the frame can stay, compare <Link href="/services/deck-resurfacing">deck resurfacing</Link> before a full rebuild. County planning for this work is on the <Link href="/near-you/loudoun-county">Loudoun County</Link>, <Link href="/near-you/fairfax-county">Fairfax County</Link>, and <Link href="/near-you/prince-william-county">Prince William County</Link> hubs. The next step is <Link href="/get-estimate">Varies with size and railing</Link>.
+          If the frame can stay, compare <Link href="/services/deck-resurfacing">deck resurfacing</Link> before a full rebuild. County planning for this work is on the <Link href="/near-you/loudoun-county">Loudoun County</Link>, <Link href="/near-you/fairfax-county">Fairfax County</Link>, and <Link href="/near-you/prince-william-county">Prince William County</Link> hubs. The next step is <Link href="/get-estimate">Varies by size and materials</Link>.
         </p>
         <NamedAuthor context="Loudoun, Fairfax, and Prince William counties" lastUpdated="2026-11-05" />
       </section>

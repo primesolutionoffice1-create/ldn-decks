@@ -100,15 +100,15 @@ export default function DeckCost16x20Page() {
           <h2 style={S.h2}>What Drives the Final Price on a 16x20?</h2>
           <ol style={{ paddingLeft: '1.5rem', marginBottom: '2rem' }}>
             <li style={{ marginBottom: '0.6rem', lineHeight: 1.7 }}><strong>Elevation</strong> &mdash; a ground-level 16x20 is the cheapest case. Second-story decks for walkout-basement homes need 6x6 posts and taller footings, and the height, posts, and guardrails change the price. Your price comes from a written estimate after a site visit.</li>
-            <li style={{ marginBottom: '0.6rem', lineHeight: 1.7 }}><strong>Railing perimeter</strong> &mdash; a 16x20 with three open sides is about 52 linear feet of rail. Aluminum or cable railing changes the price over composite balusters. Your price comes from a written estimate after a site visit.</li>
-            <li style={{ marginBottom: '0.6rem', lineHeight: 1.7 }}><strong>Stair configuration</strong> &mdash; a single short stair is cheapest. Wide cascading stairs or a switchback change the price. Your price comes from a written estimate after a site visit.</li>
-            <li style={{ marginBottom: '0.6rem', lineHeight: 1.7 }}><strong>Picture-frame border</strong> &mdash; a contrasting border board around a 16x20 changes the material and the labor; it visually anchors the larger field. Your price comes from a written estimate after a site visit.</li>
-            <li style={{ marginBottom: '0.6rem', lineHeight: 1.7 }}><strong>Integrated lighting</strong> &mdash; stair riser and post-cap lights on a low-voltage transformer change the price. Your price comes from a written estimate after a site visit.</li>
-            <li style={{ marginBottom: '0.6rem', lineHeight: 1.7 }}><strong>Under-deck dry space</strong> &mdash; for elevated decks, an above-joist drainage system to keep the basement walkout dry changes the price. Your price comes from a written estimate after a site visit.</li>
+            <li style={{ marginBottom: '0.6rem', lineHeight: 1.7 }}><strong>Railing perimeter</strong> &mdash; a 16x20 with three open sides is about 52 linear feet of rail. Aluminum or cable railing changes the price over composite balusters.</li>
+            <li style={{ marginBottom: '0.6rem', lineHeight: 1.7 }}><strong>Stair configuration</strong> &mdash; a single short stair is cheapest. Wide cascading stairs or a switchback change the price.</li>
+            <li style={{ marginBottom: '0.6rem', lineHeight: 1.7 }}><strong>Picture-frame border</strong> &mdash; a contrasting border board around a 16x20 changes the material and the labor; it visually anchors the larger field.</li>
+            <li style={{ marginBottom: '0.6rem', lineHeight: 1.7 }}><strong>Integrated lighting</strong> &mdash; stair riser and post-cap lights on a low-voltage transformer change the price.</li>
+            <li style={{ marginBottom: '0.6rem', lineHeight: 1.7 }}><strong>Under-deck dry space</strong> &mdash; for elevated decks, an above-joist drainage system to keep the basement walkout dry changes the price.</li>
           </ol>
 
           <h2 style={S.h2}>Composite vs Pressure-Treated for a 16x20 &mdash; the 15-Year View</h2>
-          <p style={S.p}>On a 16x20, pressure-treated wood starts lower than composite. A deck this size is more wood to maintain: washing, sanding, and restaining about every two years, with board replacement often around year 10 to 12. Composite removes most of that upkeep. See the <Link href="/composite-deck-vs-wood-deck-virginia" style={{ color: 'var(--color-primary)' }}>composite vs wood deck guide</Link>. Your price comes from a written estimate after a site visit.</p>
+          <p style={S.p}>On a 16x20, pressure-treated wood starts lower than composite. A deck this size is more wood to maintain: washing, sanding, and restaining about every two years, with board replacement often around year 10 to 12. Composite removes most of that upkeep. See the <Link href="/composite-deck-vs-wood-deck-virginia" style={{ color: 'var(--color-primary)' }}>composite vs wood deck guide</Link>.</p>
 
           <h2 style={S.h2}>16x20 Deck Planning Scenarios to Verify Before Case Study Use</h2>
           <p style={S.p}>
@@ -119,7 +119,7 @@ export default function DeckCost16x20Page() {
           {[
             { price: 'Varies with size and railing', desc: '16x20 Trex Select, Ashburn-style scope', detail: 'Ground-level 16x20 planning scenario in Trex Select Pebble Gray with composite balusters, a single short stair set, and standard fascia. Verify Loudoun permit path and source evidence before use as a source-verified example.' },
             { price: 'Varies with size and railing', desc: '16x20 Trex Transcend, Reston-style scope', detail: 'Second-story 16x20 planning scenario in Trex Transcend Island Mist with a Charcoal picture-frame border, black aluminum balusters, and stair LED allowance. Verify Fairfax permit, timeline, and photos before publishing as a formal case study.' },
-            { price: 'Varies with size and railing', desc: '16x20 TimberTech AZEK Vintage, McLean-style scope', detail: 'Second-story 16x20 planning scenario using TimberTech AZEK Vintage-style PVC over an above-joist drainage system. Confirm engineering, drainage scope, permit status, and final owner evidence before treating as a source-verified work example.' },
+            { price: 'Varies by size and materials', desc: '16x20 TimberTech AZEK Vintage, McLean-style scope', detail: 'Second-story 16x20 planning scenario using TimberTech AZEK Vintage-style PVC over an above-joist drainage system. Confirm engineering, drainage scope, permit status, and final owner evidence before treating as a source-verified work example.' },
           ].map((p, i) => (
             <div key={i} style={{ background: '#f9f9f9', borderRadius: 8, padding: '1.5rem', marginBottom: '1rem' }}>
               <h3 style={{ fontSize: '1.1rem', fontWeight: 600, marginBottom: '0.5rem' }}>{p.price} &mdash; {p.desc}</h3>

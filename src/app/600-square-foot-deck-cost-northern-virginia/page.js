@@ -97,12 +97,12 @@ export default function SixHundredSqftDeckCostPage() {
                 </tr>
               </thead>
               <tbody>
-                <tr><td style={S.td}>Pressure-treated wood</td><td style={S.td}>Budget</td><td style={S.td}>Varies with size and railing</td><td style={S.td}>depends on size and material</td></tr>
-                <tr><td style={S.td}>Trex Enhance</td><td style={S.td}>Value composite</td><td style={S.td}>Varies with size and railing</td><td style={S.td}>depends on size and material</td></tr>
-                <tr><td style={S.td}>Trex Select</td><td style={S.td}>Mid composite</td><td style={S.td}>Varies with size and railing</td><td style={S.td}>depends on size and material</td></tr>
-                <tr><td style={S.td}>Trex Transcend</td><td style={S.td}>Mid-premium</td><td style={S.td}>Varies with size and railing</td><td style={S.td}>depends on size and material</td></tr>
-                <tr><td style={S.td}>TimberTech PRO</td><td style={S.td}>Mid-premium composite</td><td style={S.td}>Varies with size and railing</td><td style={S.td}>depends on size and material</td></tr>
-                <tr><td style={S.td}>TimberTech AZEK Vintage</td><td style={S.td}>Premium PVC</td><td style={S.td}>Varies with size and railing</td><td style={S.td}>depends on size and material</td></tr>
+                <tr><td style={S.td}>Pressure-treated wood</td><td style={S.td}>Budget</td><td style={S.td}>Varies by size and materials</td><td style={S.td}>depends on size and material</td></tr>
+                <tr><td style={S.td}>Trex Enhance</td><td style={S.td}>Value composite</td><td style={S.td}>Varies by size and materials</td><td style={S.td}>depends on size and material</td></tr>
+                <tr><td style={S.td}>Trex Select</td><td style={S.td}>Mid composite</td><td style={S.td}>Varies by size and materials</td><td style={S.td}>depends on size and material</td></tr>
+                <tr><td style={S.td}>Trex Transcend</td><td style={S.td}>Mid-premium</td><td style={S.td}>Varies by size and materials</td><td style={S.td}>depends on size and material</td></tr>
+                <tr><td style={S.td}>TimberTech PRO</td><td style={S.td}>Mid-premium composite</td><td style={S.td}>Varies by size and materials</td><td style={S.td}>depends on size and material</td></tr>
+                <tr><td style={S.td}>TimberTech AZEK Vintage</td><td style={S.td}>Premium PVC</td><td style={S.td}>Varies by size and materials</td><td style={S.td}>depends on size and material</td></tr>
               </tbody>
             </table>
           </div>
@@ -129,7 +129,7 @@ export default function SixHundredSqftDeckCostPage() {
           <p style={S.p}>Scale down to <Link href="/400-square-foot-deck-cost-northern-virginia" style={{ color: 'var(--color-primary)', fontWeight: 600 }}>400 sqft</Link> if your lot or HOA setbacks cap your footprint, or if your household uses outdoor space for a single purpose. Scale up to <Link href="/800-square-foot-deck-cost-northern-virginia" style={{ color: 'var(--color-primary)', fontWeight: 600 }}>800 sqft</Link> for estate-tier homes (Virginia Run, Belmont Country Club premium estates, Lansdowne Conservancy) where multi-level builds with full outdoor kitchens + pergolas + fire features are the expectation.</p>
 
           <h2 style={S.h2}>Permit + inspections (included)</h2>
-          <p style={S.p}>600 sqft triggers permit-ready + 3-inspection requirements in every NoVA county. Permit fees scale with construction valuation. Multi-level designs require additional structural drawings (load-path analysis for the elevated level), which we coordinate during structural planning. Your price comes from a written estimate after a site visit.</p>
+          <p style={S.p}>600 sqft triggers permit-ready + 3-inspection requirements in every NoVA county. Permit fees scale with construction valuation. Multi-level designs require additional structural drawings (load-path analysis for the elevated level), which we coordinate during structural planning.</p>
           <ul style={S.list}>
             <li style={S.listItem}><Link href="/deck-permit-loudoun-county-virginia" style={{ color: 'var(--color-primary)', fontWeight: 600 }}>Loudoun County permit guide</Link></li>
             <li style={S.listItem}><Link href="/deck-permit-fairfax-county-virginia" style={{ color: 'var(--color-primary)', fontWeight: 600 }}>Fairfax County permit guide</Link></li>

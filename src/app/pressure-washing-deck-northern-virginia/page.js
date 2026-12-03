@@ -41,7 +41,7 @@ export default function PressureWashingDeckPage() {
       <section style={{ background: '#fff3e0', borderLeft: '4px solid var(--color-primary)', padding: '1.5rem 0' }}>
         <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
           <p style={{ fontWeight: 600, marginBottom: '0.5rem' }}>Quick Answer:</p>
-          <p>Deck pressure washing covers most decks. It removes mold, mildew, pollen, and gray oxidation. Wood decks stay at 1,200-1,500 PSI with a fan tip. Composite gets a soft wash. In Virginia's humid climate, plan on a wash each year. Your price comes from a written estimate after a site visit.</p>
+          <p>Deck pressure washing covers most decks. It removes mold, mildew, pollen, and gray oxidation. Wood decks stay at 1,200-1,500 PSI with a fan tip. Composite gets a soft wash. In Virginia's humid climate, plan on a wash each year.</p>
         </div>
       </section>
 
@@ -122,7 +122,7 @@ export default function PressureWashingDeckPage() {
 
           <h2 style={{ ...S.h2, marginTop: '2.5rem' }}>FAQ</h2>
           {[
-            { q: "Cost to pressure wash a deck?", a: "The price depends on the deck size and how much prep the surface needs. A 200 to 400 square foot deck is a typical visit. Your price comes from a written estimate after a site visit." },
+            { q: "Cost to pressure wash a deck?", a: "The price depends on the deck size and how much prep the surface needs. A 200 to 400 square foot deck is a typical visit." },
             { q: "Can you pressure wash composite?", a: "Yes soft wash preferred (low pressure + cleaner). Max 1,500 PSI with fan tip. Never zero-degree nozzle." },
             { q: "How often in Virginia?", a: "Wood: annually (spring before stain). Composite: 1-2x yearly. Virginia humidity makes annual washing important." },
           ].map((faq, i) => (

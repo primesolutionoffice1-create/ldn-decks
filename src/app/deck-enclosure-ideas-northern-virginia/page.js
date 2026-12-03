@@ -41,7 +41,7 @@ export default function DeckEnclosurePage() {
       <section style={{ background: '#fff3e0', borderLeft: '4px solid var(--color-primary)', padding: '1.5rem 0' }}>
         <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
           <p style={{ fontWeight: 600, marginBottom: '0.5rem' }}>Quick Answer:</p>
-          <p>Three enclosure levels: <strong>Screen enclosure</strong> bugs out, breeze in. <strong>EZE-Breeze 3-season</strong> our most popular, extends season to 9–10 months. <strong>Full sunroom</strong> year-round, climate-controlled. Your price comes from a written estimate after a site visit.</p>
+          <p>Three enclosure levels: <strong>Screen enclosure</strong> bugs out, breeze in. <strong>EZE-Breeze 3-season</strong> our most popular, extends season to 9–10 months. <strong>Full sunroom</strong> year-round, climate-controlled.</p>
         </div>
       </section>
       <article style={{ padding: '4rem 0' }}>
@@ -90,7 +90,7 @@ export default function DeckEnclosurePage() {
 
           <h2 style={S.h2}>EZE-Breeze 3-Season Room</h2>
           <p style={S.p}><strong>Our most popular enclosure.</strong> EZE-Breeze vinyl-glazed panels replace traditional screens. They slide up like double-hung windows for full airflow in summer, then close tight for wind and rain protection in spring and fall. Extends your outdoor season from 6 months to 9–10 months.</p>
-          <p style={S.p}><strong>Includes:</strong> Everything in screen enclosure + EZE-Breeze 4-track vertical sliding panels, tongue-and-groove ceiling, recessed lighting, multiple electrical outlets. Optional: a ceiling heater for chilly evenings. Your price comes from a written estimate after a site visit.</p>
+          <p style={S.p}><strong>Includes:</strong> Everything in screen enclosure + EZE-Breeze 4-track vertical sliding panels, tongue-and-groove ceiling, recessed lighting, multiple electrical outlets. Optional: a ceiling heater for chilly evenings.</p>
           <p style={S.p}><strong>Why it&apos;s the sweet spot:</strong> This page does not publish an ROI percentage or a percentage savings versus a sunroom, and most Northern Virginia buyers specifically look for EZE-Breeze porches in listings.</p>
 
           <h2 style={S.h2}>Full Sunroom Conversion</h2>
@@ -110,7 +110,7 @@ export default function DeckEnclosurePage() {
 
           <h2 style={{ ...S.h2, marginTop: '2.5rem' }}>FAQ</h2>
           {[
-            { q: "How much to enclose a deck?", a: "Screens, an EZE-Breeze three-season room, and a full sunroom are different projects. The price follows the deck you already have and which enclosure you choose. Your price comes from a written estimate after a site visit." },
+            { q: "How much to enclose a deck?", a: "Screens, an EZE-Breeze three-season room, and a full sunroom are different projects. The price follows the deck you already have and which enclosure you choose." },
             { q: "Can I enclose my existing deck?", a: "Usually yes if framing supports the weight. We inspect first. Some need footing or joist upgrades." },
             { q: "Screen porch vs 3-season room?", a: "Screens keep bugs out but not wind/cold. EZE-Breeze panels close for wind/rain protection, extending use to 9-10 months. Most popular choice in NoVA." },
           ].map((faq, i) => (

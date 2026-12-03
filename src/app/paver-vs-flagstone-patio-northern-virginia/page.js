@@ -74,7 +74,7 @@ export default function PaverVsFlagstonePage() {
       <section style={{ background: '#fff3e0', borderLeft: '4px solid var(--color-primary)', padding: '1.5rem 0' }}>
         <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
           <p style={{ fontWeight: 600, marginBottom: '0.5rem' }}>Quick Answer:</p>
-          <p><strong>Pavers</strong> for: budget, uniform look, easy repair, pool surrounds (depends on size, material, and access). <strong>Flagstone</strong> for: natural aesthetic, unique character, premium properties (depends on size, material, and access). Both last 25–50+ years. We build both. Your price comes from a written estimate after a site visit.</p>
+          <p><strong>Pavers</strong> fit a uniform look, an easy repair, and a pool surround. <strong>Flagstone</strong> fits a natural, one-of-a-kind surface. We build both.</p>
         </div>
       </section>
       <article style={{ padding: '4rem 0' }}>
@@ -110,7 +110,7 @@ export default function PaverVsFlagstonePage() {
 
           <h2 style={S.h2}>When to Choose Pavers</h2>
           <ul style={{ paddingLeft: '1.5rem', marginBottom: '2rem' }}>
-            <li style={{ marginBottom: '0.5rem', lineHeight: 1.7 }}><strong>Budget priority:</strong> a different installed scope than flagstone for the same area. The price depends on the product line, the size, and the railing. Your price comes from a written estimate after a site visit.</li>
+            <li style={{ marginBottom: '0.5rem', lineHeight: 1.7 }}><strong>Budget priority:</strong> a different installed scope than flagstone for the same area. The price depends on the product line, the size, and the railing.</li>
             <li style={{ marginBottom: '0.5rem', lineHeight: 1.7 }}><strong>Pool surrounds:</strong> Uniform surface, excellent slip resistance, cool underfoot in lighter colors</li>
             <li style={{ marginBottom: '0.5rem', lineHeight: 1.7 }}><strong>Driveway extensions:</strong> Designed for vehicle weight, easy to repair</li>
             <li style={{ marginBottom: '0.5rem', lineHeight: 1.7 }}><strong>Modern/contemporary home:</strong> Geometric patterns complement clean architectural lines</li>
@@ -132,11 +132,11 @@ export default function PaverVsFlagstonePage() {
               <thead><tr style={{ background: '#f5f5f5' }}>{['Stone', 'Cost/sqft', 'Color', 'Best For'].map(h => <th key={h} style={S.th}>{h}</th>)}</tr></thead>
               <tbody>
                 {[
-                  ['PA Bluestone', 'Varies with size and railing', 'Blue-gray, natural', 'Most popular in NoVA classic, versatile'],
-                  ['Travertine', 'Varies with size and railing', 'Cream, tan, ivory', 'Pool surrounds, elegant patios'],
-                  ['Tennessee Fieldstone', 'Varies with size and railing', 'Tan, brown, warm', 'Rustic patios, garden paths'],
-                  ['Quartzite', 'Varies with size and railing', 'Gray, silver, gold', 'Modern natural look, very durable'],
-                  ['Concrete Pavers (Belgard/Unilock)', 'Varies with size and railing', 'Dozens of options', 'Best value, widest selection'],
+                  ['PA Bluestone', 'Varies by size and materials', 'Blue-gray, natural', 'Most popular in NoVA classic, versatile'],
+                  ['Travertine', 'Varies by size and materials', 'Cream, tan, ivory', 'Pool surrounds, elegant patios'],
+                  ['Tennessee Fieldstone', 'Varies by size and materials', 'Tan, brown, warm', 'Rustic patios, garden paths'],
+                  ['Quartzite', 'Varies by size and materials', 'Gray, silver, gold', 'Modern natural look, very durable'],
+                  ['Concrete Pavers (Belgard/Unilock)', 'Varies by size and materials', 'Dozens of options', 'Best value, widest selection'],
                 ].map((row, i) => (
                   <tr key={i} style={{ background: i % 2 ? '#fafafa' : '#fff' }}>
                     {row.map((cell, j) => <td key={j} style={{ ...S.td, fontWeight: j === 0 ? 600 : 400 }}>{cell}</td>)}

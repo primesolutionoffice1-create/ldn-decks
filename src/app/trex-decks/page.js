@@ -192,20 +192,20 @@ export default function TrexDecksPage() {
               <tbody>
                 <tr>
                   <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee', fontWeight: 700 }}>Trex Enhance</td>
-                  <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>Varies with size and railing</td>
-                  <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>Varies with size and railing</td>
+                  <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>Varies by size and materials</td>
+                  <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>Varies by size and materials</td>
                   <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>25-yr residential + 25-yr fade &amp; stain</td>
                 </tr>
                 <tr style={{ background: '#fafafa' }}>
                   <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee', fontWeight: 700 }}>Trex Transcend</td>
-                  <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>Varies with size and railing</td>
-                  <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>Varies with size and railing</td>
+                  <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>Varies by size and materials</td>
+                  <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>Varies by size and materials</td>
                   <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>25-yr residential + 25-yr fade &amp; stain</td>
                 </tr>
                 <tr>
                   <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee', fontWeight: 700 }}>Trex Signature</td>
-                  <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>Varies with size and railing</td>
-                  <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>Varies with size and railing</td>
+                  <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>Varies by size and materials</td>
+                  <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>Varies by size and materials</td>
                   <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>50-yr residential + 50-yr fade &amp; stain</td>
                 </tr>
               </tbody>

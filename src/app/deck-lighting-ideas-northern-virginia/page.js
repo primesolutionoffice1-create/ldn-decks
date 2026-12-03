@@ -61,9 +61,9 @@ export default function DeckLightingPage() {
                   ['Stair riser lights', 'Varies by size and materials', 'Low voltage', 'Safety, code compliance', 'Medium (wiring needed)'],
                   ['Under-rail LED strips', 'depends on the combined scope', 'Low voltage', 'Ambient, modern look', 'Medium'],
                   ['Recessed deck lights (in-board)', 'Varies by size and materials', 'Low voltage', 'Flush, minimal, pathway', 'Hard (install with deck)'],
-                  ['String lights / bistro lights', 'Varies with size and railing', 'Plug-in / Solar', 'Casual, festive, warm vibe', 'Easy (DIY)'],
+                  ['String lights / bistro lights', 'Varies by size and materials', 'Plug-in / Solar', 'Casual, festive, warm vibe', 'Easy (DIY)'],
                   ['Landscape spotlights (up-light)', 'Varies by size and materials', 'Low voltage', 'Drama, architectural accent', 'Medium (ground install)'],
-                  ['Under-deck soffit lights', 'Varies with size and railing', 'Line voltage', 'Light area below elevated deck', 'Hard (electrical permit)'],
+                  ['Under-deck soffit lights', 'Varies by size and materials', 'Line voltage', 'Light area below elevated deck', 'Hard (electrical permit)'],
                   ['Smart LED (color changing)', 'Varies by size and materials', 'Low voltage / WiFi', 'Party mode, holiday colors', 'Medium'],
                 ].map((row, i) => (
                   <tr key={i} style={{ background: i % 2 ? '#fafafa' : '#fff' }}>
@@ -77,9 +77,9 @@ export default function DeckLightingPage() {
           <h2 style={S.h2}>Our Recommended Lighting Packages</h2>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 260px), 1fr))', gap: '1rem', marginBottom: '2rem' }}>
             {[
-              { tier: 'Essential', price: 'Varies with size and railing', items: '4 post cap lights + 6 stair riser lights', desc: 'Safety + ambiance. Covers code requirements and looks great. Best for budget-conscious builds.' },
-              { tier: 'Popular', price: 'Varies with size and railing', items: 'Post caps + stair risers + under-rail LED strips', desc: 'The full package most clients choose. Warm ambient glow from every angle. Dramatic at night.' },
-              { tier: 'Premium', price: 'Varies with size and railing', items: 'All above + recessed deck lights + landscape spots + smart controls', desc: 'Total transformation. Dimmable, color-programmable, controlled from your phone. Showpiece-level deck.' },
+              { tier: 'Essential', price: 'Varies by size and materials', items: '4 post cap lights + 6 stair riser lights', desc: 'Safety + ambiance. Covers code requirements and looks great. Best for budget-conscious builds.' },
+              { tier: 'Popular', price: 'Varies by size and materials', items: 'Post caps + stair risers + under-rail LED strips', desc: 'The full package most clients choose. Warm ambient glow from every angle. Dramatic at night.' },
+              { tier: 'Premium', price: 'Varies by size and materials', items: 'All above + recessed deck lights + landscape spots + smart controls', desc: 'Total transformation. Dimmable, color-programmable, controlled from your phone. Showpiece-level deck.' },
             ].map((pkg) => (
               <div key={pkg.tier} style={{ background: pkg.tier === 'Popular' ? '#fff3e0' : '#f9f9f9', border: pkg.tier === 'Popular' ? '2px solid var(--color-primary)' : '1px solid #eee', borderRadius: 8, padding: '1.25rem' }}>
                 <p style={{ fontSize: '0.8rem', color: pkg.tier === 'Popular' ? 'var(--color-primary)' : '#888', fontWeight: 600 }}>{pkg.tier === 'Popular' ? 'Most Popular' : pkg.tier}</p>
@@ -104,7 +104,7 @@ export default function DeckLightingPage() {
 
           <h2 style={{ ...S.h2, marginTop: '2.5rem' }}>Frequently Asked Questions</h2>
           {[
-            { q: "How much does deck lighting cost?", a: "Post caps and stair lights are the basic package. Under-rail strips are the step up. Smart controls are the premium package. Your price comes from a written estimate after a site visit." },
+            { q: "How much does deck lighting cost?", a: "Post caps and stair lights are the basic package. Under-rail strips are the step up. Smart controls are the premium package." },
             { q: "What's the best deck lighting?", a: "Post cap lights + stair risers + under-rail LED strips our most-requested combo. Warm white (2700K) looks best on composite." },
             { q: "Can I add lights to an existing deck?", a: "Yes. Solar post caps need no wiring. Hardwired options require running low-voltage wire easier on composite decks." },
           ].map((faq, i) => (

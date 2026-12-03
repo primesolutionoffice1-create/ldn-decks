@@ -52,7 +52,7 @@ const alexandriaFAQs = [
   },
   {
     q: "What is the cost of a composite deck in Alexandria?",
-    a: "A professional composite deck in Alexandria depends on the material line, the size, the railing, the stairs, permits, and site access, depending on size, materials, multi-level design, and add-ons like screened porches. Your price comes from a written estimate after a site visit."
+    a: "A composite deck in Alexandria follows the size, the board, the railing, and whether you add a second level or a screened porch. Your price comes from a written estimate after a site visit."
   },
   {
     q: "Do you handle the Alexandria permitting process?",

@@ -259,7 +259,7 @@ export default function TrexDeckCostMonthlyPaymentPage() {
             <li><strong>Lighting:</strong> Post caps, stair risers, and recessed lights change the price with the fixture count.</li>
             <li><strong>Frame condition:</strong> A sound frame that can be reused is a different scope than new footings and new framing.</li>
             <li><strong>Picture-frame border:</strong> The border changes the price with its length and the board line.</li>
-            <li><strong>Permits and HOA:</strong> County review and the association process change the schedule and the price. Your price comes from a written estimate after a site visit.</li>
+            <li><strong>Permits and HOA:</strong> County review and the association process change the schedule and the price.</li>
           </ul>
 
           <h2 style={S.h2}>Trex Deck Financing in Northern Virginia</h2>

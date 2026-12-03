@@ -97,15 +97,15 @@ export default function DeckCost12x20Page() {
           <h2 style={S.h2}>What Drives the Final Price on a 12x20?</h2>
           <ol style={{ paddingLeft: '1.5rem', marginBottom: '2rem' }}>
             <li style={{ marginBottom: '0.6rem', lineHeight: 1.7 }}><strong>Elevation</strong> &mdash; a ground-level 12x20 is the cheapest case. A second-story 12x20 needs 6x6 support posts, taller footings, and full guardrails, and the height, posts, and guardrails change the price. Your price comes from a written estimate after a site visit.</li>
-            <li style={{ marginBottom: '0.6rem', lineHeight: 1.7 }}><strong>Stairs</strong> &mdash; a single short stair set is standard. Wide cascading stairs or a switchback change the price. Your price comes from a written estimate after a site visit.</li>
-            <li style={{ marginBottom: '0.6rem', lineHeight: 1.7 }}><strong>Railing system</strong> &mdash; basic composite balusters are baseline. Aluminum, cable, or glass rails add depends on the railing type and the length of the run. A 12x20 with three open sides is roughly 44 linear feet of rail. Your price comes from a written estimate after a site visit.</li>
-            <li style={{ marginBottom: '0.6rem', lineHeight: 1.7 }}><strong>Border / picture frame</strong> &mdash; a contrasting border board (e.g., Charcoal around Island Mist) changes the material and the labor but visually anchors the deck. Your price comes from a written estimate after a site visit.</li>
-            <li style={{ marginBottom: '0.6rem', lineHeight: 1.7 }}><strong>Integrated LED lighting</strong> &mdash; stair riser and post lighting tied to a low-voltage transformer changes the price. Your price comes from a written estimate after a site visit.</li>
+            <li style={{ marginBottom: '0.6rem', lineHeight: 1.7 }}><strong>Stairs</strong> &mdash; a single short stair set is standard. Wide cascading stairs or a switchback change the price.</li>
+            <li style={{ marginBottom: '0.6rem', lineHeight: 1.7 }}><strong>Railing system</strong> &mdash; basic composite balusters are baseline. Aluminum, cable, or glass rails add depends on the railing type and the length of the run. A 12x20 with three open sides is roughly 44 linear feet of rail.</li>
+            <li style={{ marginBottom: '0.6rem', lineHeight: 1.7 }}><strong>Border / picture frame</strong> &mdash; a contrasting border board (e.g., Charcoal around Island Mist) changes the material and the labor but visually anchors the deck.</li>
+            <li style={{ marginBottom: '0.6rem', lineHeight: 1.7 }}><strong>Integrated LED lighting</strong> &mdash; stair riser and post lighting tied to a low-voltage transformer changes the price.</li>
             <li style={{ marginBottom: '0.6rem', lineHeight: 1.7 }}><strong>HOA-required upgrades</strong> &mdash; some Loudoun communities require specific colors, hidden fasteners, or skirting that nudges the build into the premium tier.</li>
           </ol>
 
           <h2 style={S.h2}>Composite vs Pressure-Treated for a 12x20 &mdash; the 15-Year View</h2>
-          <p style={S.p}>On a 12x20, pressure-treated wood starts lower than composite. Virginia humidity and freeze-thaw mean wood needs washing, sanding, and restaining about every two years, and boards often need replacement around year 10 to 12. Composite removes most of that upkeep. See the <Link href="/composite-deck-vs-wood-deck-virginia" style={{ color: 'var(--color-primary)' }}>composite vs wood deck guide</Link>. Your price comes from a written estimate after a site visit.</p>
+          <p style={S.p}>On a 12x20, pressure-treated wood starts lower than composite. Virginia humidity and freeze-thaw mean wood needs washing, sanding, and restaining about every two years, and boards often need replacement around year 10 to 12. Composite removes most of that upkeep. See the <Link href="/composite-deck-vs-wood-deck-virginia" style={{ color: 'var(--color-primary)' }}>composite vs wood deck guide</Link>.</p>
 
           <h2 style={S.h2}>12x20 Deck Planning Scenarios to Verify Before Case Study Use</h2>
           <p style={S.p}>

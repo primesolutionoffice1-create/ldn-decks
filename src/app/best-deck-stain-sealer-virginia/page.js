@@ -37,7 +37,7 @@ const faqs = [
   },
   {
     q: "How much does professional deck staining cost in Northern Virginia?",
-    a: "Professional deck staining in Northern Virginia depends on the surface condition, the size, and how much prep is required, including pressure washing, prep, and two coats. A typical 300 sqft deck depends on the material line, the size, and site access depending on condition and product choice. DIY depends on the material line, the size, and site access for materials only. Your price comes from a written estimate after a site visit.",
+    a: "Professional staining includes the wash, the prep, and two coats. A 300 square foot deck is a typical visit, and the price moves with how weathered the boards are and which product we use. Doing it yourself covers materials only. Your price comes from a written estimate after a site visit.",
   },
   {
     q: "Should I stain or seal my new pressure-treated deck?",
@@ -126,16 +126,16 @@ export default function BestDeckStainSealerPage() {
               </thead>
               <tbody>
                 {[
-                  ['TWP 1500', 'Semi-Trans', 'Water', '200-300 sqft', '2-3 yrs', 'Varies with size and railing', 'Overall best for Virginia'],
-                  ['Defy Extreme', 'Semi-Trans', 'Water', '150-250 sqft', '2-3 yrs', 'Varies with size and railing', 'Best UV protection'],
-                  ['Benjamin Moore Arborcoat', 'Solid', 'Water', '250-350 sqft', '4-6 yrs', 'Varies with size and railing', 'Older/weathered wood'],
-                  ['Cabot Australian Timber Oil', 'Semi-Trans', 'Oil', '200-400 sqft', '2-3 yrs', 'Varies with size and railing', 'Hardwood decks (ipe, mahogany)'],
-                  ['Ready Seal', 'Semi-Trans', 'Oil', '150-250 sqft', '2-3 yrs', 'Varies with size and railing', 'Easiest DIY application'],
-                  ['DEFY Epoxy Fortified', 'Semi-Trans', 'Water', '150-250 sqft', '3-4 yrs', 'Varies with size and railing', 'High-traffic decks'],
-                  ['Sherwin-Williams SuperDeck', 'Semi-Trans', 'Water', '200-300 sqft', '2-3 yrs', 'Varies with size and railing', 'Wide color selection'],
-                  ['Thompson\'s WaterSeal Signature', 'Semi-Trans', 'Water', '200-300 sqft', '2-3 yrs', 'Varies with size and railing', 'Budget-friendly option'],
-                  ['Penofin Blue Label', 'Transparent', 'Oil', '300-500 sqft', '1-2 yrs', 'Varies with size and railing', 'Natural cedar look'],
-                  ['Olympic Elite', 'Semi-Trans', 'Water', '200-250 sqft', '2-3 yrs', 'Varies with size and railing', 'Pressure-treated pine'],
+                  ['TWP 1500', 'Semi-Trans', 'Water', '200-300 sqft', '2-3 yrs', 'Varies by size and materials', 'Overall best for Virginia'],
+                  ['Defy Extreme', 'Semi-Trans', 'Water', '150-250 sqft', '2-3 yrs', 'Varies by size and materials', 'Best UV protection'],
+                  ['Benjamin Moore Arborcoat', 'Solid', 'Water', '250-350 sqft', '4-6 yrs', 'Varies by size and materials', 'Older/weathered wood'],
+                  ['Cabot Australian Timber Oil', 'Semi-Trans', 'Oil', '200-400 sqft', '2-3 yrs', 'Varies by size and materials', 'Hardwood decks (ipe, mahogany)'],
+                  ['Ready Seal', 'Semi-Trans', 'Oil', '150-250 sqft', '2-3 yrs', 'Varies by size and materials', 'Easiest DIY application'],
+                  ['DEFY Epoxy Fortified', 'Semi-Trans', 'Water', '150-250 sqft', '3-4 yrs', 'Varies by size and materials', 'High-traffic decks'],
+                  ['Sherwin-Williams SuperDeck', 'Semi-Trans', 'Water', '200-300 sqft', '2-3 yrs', 'Varies by size and materials', 'Wide color selection'],
+                  ['Thompson\'s WaterSeal Signature', 'Semi-Trans', 'Water', '200-300 sqft', '2-3 yrs', 'Varies by size and materials', 'Budget-friendly option'],
+                  ['Penofin Blue Label', 'Transparent', 'Oil', '300-500 sqft', '1-2 yrs', 'Varies by size and materials', 'Natural cedar look'],
+                  ['Olympic Elite', 'Semi-Trans', 'Water', '200-250 sqft', '2-3 yrs', 'Varies by size and materials', 'Pressure-treated pine'],
                 ].map((row, i) => (
                   <tr key={i} style={{ background: i % 2 ? '#fafafa' : '#fff' }}>
                     {row.map((cell, j) => (
@@ -307,11 +307,11 @@ export default function BestDeckStainSealerPage() {
               </thead>
               <tbody>
                 {[
-                  ['Stain (2 gallons)', 'Varies with size and railing', 'Included'],
-                  ['Pressure washer rental', 'Varies with size and railing', 'Included'],
-                  ['Deck cleaner/brightener', 'Varies with size and railing', 'Included'],
-                  ['Brushes, rollers, tape', 'Varies with size and railing', 'Included'],
-                  ['Sander rental + sandpaper', 'Varies with size and railing', 'Included'],
+                  ['Stain (2 gallons)', 'Varies by size and materials', 'Included'],
+                  ['Pressure washer rental', 'Varies by size and materials', 'Included'],
+                  ['Deck cleaner/brightener', 'Varies by size and materials', 'Included'],
+                  ['Brushes, rollers, tape', 'Varies by size and materials', 'Included'],
+                  ['Sander rental + sandpaper', 'Varies by size and materials', 'Included'],
                   ['Labor', 'Varies by size and materials', 'Varies by size and materials'],
                   ['Total (300 sqft)', 'Not published', 'See the written estimate'],
                   ['Cost per sqft', 'Not published', 'See the written estimate'],

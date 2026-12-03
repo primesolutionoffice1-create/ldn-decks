@@ -103,7 +103,6 @@ export default function LansdowneHoaDeckRulesPage() {
             <li style={{ marginBottom: '0.5rem', lineHeight: 1.7 }}><strong>Deck and screened porch</strong> adds a roof, screens, and a second permit path on top of the open deck.</li>
             <li style={{ marginBottom: '0.5rem', lineHeight: 1.7 }}><strong>Full outdoor-living package</strong> adds a kitchen, a pergola, and a fire feature, so the price follows that whole scope.</li>
           </ul>
-          <p style={S.p}>Your price comes from a written estimate after a site visit.</p>
 
           <h2 style={S.h2}>How Loudoun Decks Handles Lansdowne Approvals</h2>
           <p style={S.p}>We prepare the full Lansdowne ARC packet with physical material samples and color cards, file the Loudoun County permit in parallel from contract day, manage every revision request, and coordinate footing + framing + final inspections. The homeowner never logs into LandMARC or makes an in-person ARC trip. See more on our <Link href="/deck-builder-leesburg-va" style={{ color: 'var(--color-primary)' }}>Leesburg deck builder page</Link> and <Link href="/near-you/loudoun-county" style={{ color: 'var(--color-primary)' }}>Loudoun County overview</Link>.</p>

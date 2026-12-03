@@ -22,7 +22,7 @@ const faqSchema = {
     { "@type": "Question", name: "How much does deck staining cost in Northern Virginia?", acceptedAnswer: { "@type": "Answer", text: "Professional deck staining depends on the deck size, the condition of the boards, the stain, and how much prep the surface needs. A 200 to 300 square foot deck is a typical visit. Your price comes from a written estimate after a site visit." } },
     { "@type": "Question", name: "How often should you stain a deck in Virginia?", acceptedAnswer: { "@type": "Answer", text: "Every 1-2 years for high-traffic decks, every 2-3 years for moderate use. Virginia's freeze-thaw cycles and UV exposure break down stain faster than milder climates. South-facing decks need more frequent treatment." } },
     { "@type": "Question", name: "What's the best time to stain a deck in Virginia?", acceptedAnswer: { "@type": "Answer", text: "Late spring (April-May) or early fall (September-October) when temperatures are 50-85°F with low humidity and no rain forecast for 48 hours. Avoid summer heat (stain dries too fast) and winter cold (won't cure)." } },
-    { "@type": "Question", name: "Should I stain or replace my old deck?", acceptedAnswer: { "@type": "Answer", text: "Stain if: boards are structurally sound, just faded or gray. Replace if: boards are soft, splintering badly, or rotting. If the boards are already soft, another stain is the wrong job. Consider resurfacing with composite. Your price comes from a written estimate after a site visit." } },
+    { "@type": "Question", name: "Should I stain or replace my old deck?", acceptedAnswer: { "@type": "Answer", text: "Stain if: boards are structurally sound, just faded or gray. Replace if: boards are soft, splintering badly, or rotting. If the boards are already soft, another stain is the wrong job. Consider resurfacing with composite." } },
   ],
 };
 
@@ -140,7 +140,7 @@ export default function DeckStainingPage() {
 
           <h2 style={{ ...S.h2, marginTop: '2.5rem' }}>Frequently Asked Questions</h2>
           {[
-            { q: "How much does deck staining cost?", a: "The price depends on the deck size, the condition of the boards, the stain, and how much washing and prep the surface needs. A 200 to 300 square foot deck is a typical visit. Your price comes from a written estimate after a site visit." },
+            { q: "How much does deck staining cost?", a: "The price depends on the deck size, the condition of the boards, the stain, and how much washing and prep the surface needs. A 200 to 300 square foot deck is a typical visit." },
             { q: "How often should I stain in Virginia?", a: "Every 1-3 years depending on stain type, sun exposure, and traffic. Semi-transparent every 2-3 years is the sweet spot." },
             { q: "Best time to stain?", a: "Late spring (April-May) or early fall (September-October). 50-85°F, low humidity, no rain for 48 hours." },
             { q: "Stain or replace?", a: "Stain if boards are sound but faded. Replace/resurface if boards are soft, rotting, or splintering badly." },

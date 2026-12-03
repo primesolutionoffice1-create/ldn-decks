@@ -47,7 +47,7 @@ const inclusions = [
 const viennaFAQs = [
   {
     q: "How much does a custom deck cost in Vienna, VA?",
-    a: "Most professional deck projects in Vienna depend on the material line, the size, and site access. Composite decks (Trex/AZEK) depend on the material line, the deck size, the railing, the stairs, and site access, depending on structural needs and railing choices. Your price comes from a written estimate after a site visit."
+    a: "Most Vienna decks follow the structure and the railing. Trex and AZEK are the usual boards. Your price comes from a written estimate after a site visit."
   },
   {
     q: "Do I need a permit for a deck in the Town of Vienna?",

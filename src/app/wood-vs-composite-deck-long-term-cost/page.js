@@ -22,12 +22,12 @@ export const metadata = buildMetadata({
 const PATH = '/wood-vs-composite-deck-long-term-cost';
 
 const fifteenYear = [
-  { item: 'Upfront cost (350 sqft)', wood: 'Varies with size and railing', composite: 'Varies with size and railing', diff: 'Composite depends on size and material' },
-  { item: 'Annual stain/seal (15 yrs)', wood: 'Varies by size and materials', composite: 'Varies with size and railing', diff: 'Varies by size and materials' },
-  { item: 'Sanding (every 5 yrs)', wood: 'Varies with size and railing', composite: 'Varies with size and railing', diff: 'Varies by size and materials' },
-  { item: 'Board replacement (years 8–15)', wood: 'Varies with size and railing', composite: 'Varies with size and railing', diff: 'Varies by size and materials' },
-  { item: 'Cleaning (15 yrs)', wood: 'Varies with size and railing', composite: 'Varies with size and railing', diff: 'Roughly equal' },
-  { item: 'TOTAL 15-year cost', wood: 'Varies with size and railing', composite: 'Varies with size and railing', diff: 'Composite often equal or LESS' },
+  { item: 'Upfront cost (350 sqft)', wood: 'Varies by size and materials', composite: 'Varies by size and materials', diff: 'Composite depends on size and material' },
+  { item: 'Annual stain/seal (15 yrs)', wood: 'Varies by size and materials', composite: 'Varies by size and materials', diff: 'Varies by size and materials' },
+  { item: 'Sanding (every 5 yrs)', wood: 'Varies by size and materials', composite: 'Varies by size and materials', diff: 'Varies by size and materials' },
+  { item: 'Board replacement (years 8–15)', wood: 'Varies by size and materials', composite: 'Varies by size and materials', diff: 'Varies by size and materials' },
+  { item: 'Cleaning (15 yrs)', wood: 'Varies by size and materials', composite: 'Varies by size and materials', diff: 'Roughly equal' },
+  { item: 'TOTAL 15-year cost', wood: 'Varies by size and materials', composite: 'Varies by size and materials', diff: 'Composite often equal or LESS' },
   { item: 'Lifespan after 15 yrs', wood: 'Near end of life', composite: '10–35 years remaining', diff: 'Composite wins long-term' },
   { item: 'Resale recoup', wood: 'Not published', composite: 'Not published', diff: 'Composite can change the resale price. This page does not publish a recovery percentage' },
 ];
@@ -39,7 +39,7 @@ const faqs = [
   },
   {
     q: 'How much does wood deck maintenance cost in Northern Virginia?',
-    a: 'Wood deck maintenance depends on the deck size, sun exposure, and how much prep the boards need. Stain and sealer are a recurring visit. Sanding comes around every five years. Boards between years 8 and 15 often need replacement. Your price comes from a written estimate after a site visit.',
+    a: 'Wood deck maintenance depends on the deck size, sun exposure, and how much prep the boards need. Stain and sealer are a recurring visit. Sanding comes around every five years. Boards between years 8 and 15 often need replacement.',
   },
   {
     q: 'How long does a wood deck last in Northern Virginia?',
@@ -55,7 +55,7 @@ const faqs = [
   },
   {
     q: 'Does the math change for short-term homeowners?',
-    a: 'Yes. If you\'re planning to sell within 5 years, the resale recoup difference (composite depends on size and material) often justifies the higher upfront cost. Wood is hardest to justify in the 5–10 year horizon — high upfront annual maintenance starts to compound right when you might sell. Your price comes from a written estimate after a site visit.',
+    a: 'Yes. If you\'re planning to sell within 5 years, the resale recoup difference (composite depends on size and material) often justifies the higher upfront cost. Wood is hardest to justify in the 5–10 year horizon — high upfront annual maintenance starts to compound right when you might sell.',
   },
 ];
 
@@ -121,7 +121,7 @@ export default function WoodVsCompositeLongTermPage() {
         <div style={S.container}>
           <p style={{ fontWeight: 600, marginBottom: '0.5rem' }}>Quick Answer:</p>
           <p data-speakable>
-            A 350 square foot wood deck and a composite deck of the same size start at different prices because of the material. Wood then needs stain, sealer, sanding, and board replacement over 15 years. Composite needs much less of that upkeep. The 15-year total is often close, and sometimes favors composite. Your price comes from a written estimate after a site visit.
+            A 350 square foot wood deck and a composite deck of the same size start at different prices because of the material. Wood then needs stain, sealer, sanding, and board replacement over 15 years. Composite needs much less of that upkeep. The 15-year total is often close, and sometimes favors composite.
           </p>
         </div>
       </section>

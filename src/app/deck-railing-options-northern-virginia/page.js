@@ -112,12 +112,12 @@ export default function DeckRailingPage() {
           <h3 style={S.h3}>For a pool surround</h3>
           <p style={S.p}>Glass panels (meet most pool barrier codes) or aluminum with self-closing gates. Check your county&apos;s pool fence requirements they&apos;re separate from deck railing codes.</p>
           <h3 style={S.h3}>For budget-conscious builds</h3>
-          <p style={S.p}>Aluminum railings offer the best value for a modern, maintenance-free look. The price depends on the railing type and the length of the run, and aluminum is the lower-upkeep choice next to cable or glass. Your price comes from a written estimate after a site visit.</p>
+          <p style={S.p}>Aluminum railings offer the best value for a modern, maintenance-free look. The price depends on the railing type and the length of the run, and aluminum is the lower-upkeep choice next to cable or glass.</p>
 
           <h2 style={{ ...S.h2, marginTop: '2.5rem' }}>Frequently Asked Questions</h2>
           {[
             { q: "What's the most popular railing in Northern Virginia?", a: "Composite (Trex Signature/TimberTech) matches decking, zero maintenance, HOA-friendly. Aluminum is second for modern looks." },
-            { q: "How much do railings cost?", a: "Railing price depends on the material, wood, composite, aluminum, cable, or glass, plus the deck height and the length of the run. A 60-foot perimeter is a common deck. Your price comes from a written estimate after a site visit." },
+            { q: "How much do railings cost?", a: "Railing price depends on the material, wood, composite, aluminum, cable, or glass, plus the deck height and the length of the run. A 60-foot perimeter is a common deck." },
             { q: "What's the code for deck railings in Virginia?", a: "Required if 30\"+ above grade. Min height 36\" (42\" in some areas). Baluster spacing max 4\". Must withstand 200 lbs." },
             { q: "Are cable railings HOA-approved?", a: "They meet building code if properly spaced, but some HOAs restrict them. We check your guidelines first." },
           ].map((faq, i) => (

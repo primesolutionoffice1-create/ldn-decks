@@ -24,7 +24,7 @@ const faqSchema = {
   mainEntity: [
     { "@type": "Question", name: "What is the best deck material for Virginia's climate?", acceptedAnswer: { "@type": "Answer", text: "Composite decking (Trex, TimberTech) is the best overall choice for Virginia's climate. It handles the freeze-thaw cycles, summer humidity, and UV exposure without the constant maintenance that wood requires. For premium builds, AZEK PVC is virtually impervious to moisture. For budget builds, pressure-treated pine works if you commit to annual maintenance." } },
     { "@type": "Question", name: "How much does each deck material cost per square foot?", acceptedAnswer: { "@type": "Answer", text: "Installed price depends on the material: pressure-treated wood, cedar, Trex Enhance, Trex Transcend, TimberTech AZEK, IPE, or aluminum. Deck size, railing, stairs, permits, and site access change the total. Open decks in recent quotes were about $61–$102 per square foot. Your price comes from a written estimate after a site visit." } },
-    { "@type": "Question", name: "Is composite decking worth the extra cost over wood?", acceptedAnswer: { "@type": "Answer", text: "Yes for most homeowners. Composite can cost more upfront, and it does not need staining, sealing, or routine board replacement. Over 15 years, that upkeep is what makes wood the more expensive material for many yards. Your price comes from a written estimate after a site visit." } },
+    { "@type": "Question", name: "Is composite decking worth the extra cost over wood?", acceptedAnswer: { "@type": "Answer", text: "Yes for most homeowners. Composite can cost more upfront, and it does not need staining, sealing, or routine board replacement. Over 15 years, that upkeep is what makes wood the more expensive material for many yards." } },
     { "@type": "Question", name: "What is the longest-lasting deck material?", acceptedAnswer: { "@type": "Answer", text: "AZEK PVC decking and IPE hardwood both last 50+ years with proper care. AZEK requires almost zero maintenance while IPE needs annual oiling. Among composites, Trex Lineage and TimberTech AZEK are the premium lines. Aluminum decking can last 50+ years but is uncommon in residential applications." } },
     { "@type": "Question", name: "Does composite decking get hot in the sun?", acceptedAnswer: { "@type": "Answer", text: "Yes, composite decking gets hotter than wood in direct sun — typically 20-40°F above ambient temperature. Lighter colors stay cooler. AZEK PVC runs slightly cooler than wood-plastic composites. For pool surrounds or full-sun decks, choose lighter colors or consider AZEK's cooler-touch technology." } },
     { "@type": "Question", name: "What deck material is best for a pool deck?", acceptedAnswer: { "@type": "Answer", text: "AZEK PVC decking is the best pool deck material because it contains zero wood content, resists moisture and pool chemicals, and won't splinter. Trex composite also works well but the PVC core of AZEK makes it superior for constant water exposure. Avoid untreated wood near pools — it warps, splinters, and harbors algae." } },
@@ -65,7 +65,7 @@ export default function DeckMaterialsComparisonPage() {
       <section data-speakable="true" style={{ background: '#fff3e0', borderLeft: '4px solid var(--color-primary)', padding: '1.5rem 0' }}>
         <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
           <p style={{ fontWeight: 600, marginBottom: '0.5rem' }}>Quick Answer:</p>
-          <p><strong>Composite decking wins for most Northern Virginia homeowners</strong> because it balances cost, lifespan, and upkeep better than the other common options. Pressure-treated pine is the lower upfront choice when the budget comes first. TimberTech AZEK and Trex Lineage are the premium lines when appearance and longevity come first. <CallLink style={{ color: 'var(--color-primary)', fontWeight: 600 }}>Call (571) 655-7207</CallLink> for a material recommendation for your yard. Your price comes from a written estimate after a site visit.</p>
+          <p><strong>Composite decking wins for most Northern Virginia homeowners</strong> because it balances cost, lifespan, and upkeep better than the other common options. Pressure-treated pine is the lower upfront choice when the budget comes first. TimberTech AZEK and Trex Lineage are the premium lines when appearance and longevity come first. <CallLink style={{ color: 'var(--color-primary)', fontWeight: 600 }}>Call (571) 655-7207</CallLink> for a material recommendation for your yard.</p>
         </div>
       </section>
 
@@ -102,14 +102,14 @@ export default function DeckMaterialsComparisonPage() {
               </thead>
               <tbody>
                 {[
-                  ['Pressure-Treated Pine', 'Varies with size and railing', '10–15 yrs', 'High', 'Low', 'Poor', 'Poor', 'None', 'Budget builds'],
-                  ['Cedar', 'Varies with size and railing', '15–20 yrs', 'Medium-High', 'Low', 'Poor', 'Fair', 'None', 'Natural look'],
-                  ['Redwood', 'Varies with size and railing', '20–25 yrs', 'Medium', 'Low', 'Fair', 'Fair', 'None', 'Premium natural'],
-                  ['Trex Composite', 'Varies with size and railing', '25–50 yrs', 'Very Low', 'Medium-High', 'Good', 'Good', '25–50 yr', 'Most homeowners'],
-                  ['TimberTech Composite', 'Varies with size and railing', '30 yrs', 'Very Low', 'Medium-High', 'Very Good', 'Good', '30 yr', 'Thicker cap preferred'],
-                  ['AZEK PVC', 'Varies with size and railing', '50+ yrs', 'Minimal', 'Medium', 'Excellent', 'Excellent', '50 yr', 'Pool/waterfront'],
-                  ['IPE Hardwood', 'Varies with size and railing', '50+ yrs', 'Medium', 'Low-Medium', 'Excellent', 'Fair*', 'Limited', 'Ultra-luxury'],
-                  ['Aluminum', 'Varies with size and railing', '50+ yrs', 'Minimal', 'High', 'Good', 'Good', '20–lifetime', 'Commercial/dock'],
+                  ['Pressure-Treated Pine', 'Varies by size and materials', '10–15 yrs', 'High', 'Low', 'Poor', 'Poor', 'None', 'Budget builds'],
+                  ['Cedar', 'Varies by size and materials', '15–20 yrs', 'Medium-High', 'Low', 'Poor', 'Fair', 'None', 'Natural look'],
+                  ['Redwood', 'Varies by size and materials', '20–25 yrs', 'Medium', 'Low', 'Fair', 'Fair', 'None', 'Premium natural'],
+                  ['Trex Composite', 'Varies by size and materials', '25–50 yrs', 'Very Low', 'Medium-High', 'Good', 'Good', '25–50 yr', 'Most homeowners'],
+                  ['TimberTech Composite', 'Varies by size and materials', '30 yrs', 'Very Low', 'Medium-High', 'Very Good', 'Good', '30 yr', 'Thicker cap preferred'],
+                  ['AZEK PVC', 'Varies by size and materials', '50+ yrs', 'Minimal', 'Medium', 'Excellent', 'Excellent', '50 yr', 'Pool/waterfront'],
+                  ['IPE Hardwood', 'Varies by size and materials', '50+ yrs', 'Medium', 'Low-Medium', 'Excellent', 'Fair*', 'Limited', 'Ultra-luxury'],
+                  ['Aluminum', 'Varies by size and materials', '50+ yrs', 'Minimal', 'High', 'Good', 'Good', '20–lifetime', 'Commercial/dock'],
                 ].map((row, i) => (
                   <tr key={i} style={{ background: i === 3 ? '#fff7ed' : (i % 2 ? '#fafafa' : '#fff') }}>
                     {row.map((cell, j) => (
@@ -127,7 +127,7 @@ export default function DeckMaterialsComparisonPage() {
           <p style={S.p}>Pressure-treated (PT) pine is the most common deck material in America and the default &ldquo;builder grade&rdquo; option. It&apos;s significantly less expensive than every other option on this list, which is both its greatest strength and the reason many homeowners eventually wish they&apos;d spent more upfront.</p>
           <h3 style={S.h3}>Pros</h3>
           <ul style={{ paddingLeft: '1.5rem', marginBottom: '1rem', lineHeight: 1.8 }}>
-            <li>Pressure-treated pine has the lowest upfront cost. Plan to wash and stain it on a regular cycle. Your price comes from a written estimate after a site visit.</li>
+            <li>Pressure-treated pine has the lowest upfront cost. Plan to wash and stain it on a regular cycle.</li>
             <li>Widely available at every lumber yard</li>
             <li>Can be stained any color</li>
             <li>Easy to repair (individual board replacement is simple)</li>
@@ -138,7 +138,7 @@ export default function DeckMaterialsComparisonPage() {
           </ul>
           <h3 style={S.h3}>Cons</h3>
           <ul style={{ paddingLeft: '1.5rem', marginBottom: '1rem', lineHeight: 1.8 }}>
-            <li>Requires staining/sealing every 1&ndash;2 years . Your price comes from a written estimate after a site visit.</li>
+            <li>Requires staining/sealing every 1&ndash;2 years .</li>
             <li>Splinters, warps, and cracks over time</li>
             <li>Susceptible to rot, especially in Virginia&apos;s humidity</li>
             <li>10&ndash;15 year realistic lifespan</li>
@@ -154,7 +154,7 @@ export default function DeckMaterialsComparisonPage() {
           <h3 style={S.h3}>Cedar</h3>
           <p style={S.p}>Western red cedar is the most popular natural wood upgrade in Northern Virginia. Its tight grain and warm reddish-brown color look beautiful when freshly stained. Cedar is naturally resistant to rot and insects thanks to its oil content, and it&apos;s lighter than PT pine (easier to handle during installation). The downside: cedar is softer than pine and dents/scratches more easily, and it grays rapidly without UV-protective stain. Expect to stain every 1&ndash;2 years to maintain color. Lifespan with maintenance: 15&ndash;20 years.</p>
           <h3 style={S.h3}>Redwood</h3>
-          <p style={S.p}>Redwood is denser and more durable than cedar with superior natural rot resistance. It&apos;s also increasingly expensive and harder to source on the East Coast (most redwood is harvested in California). The aesthetic is undeniably gorgeous, but at depends on size, material, and access, you&apos;re approaching Trex Transcend pricing without any warranty or maintenance advantage. For most Virginia homeowners, composite makes more financial sense at this price point. Your price comes from a written estimate after a site visit.</p>
+          <p style={S.p}>Redwood is denser and more durable than cedar with superior natural rot resistance. It&apos;s also increasingly expensive and harder to source on the East Coast (most redwood is harvested in California). The aesthetic is undeniably gorgeous, but at depends on size, material, and access, you&apos;re approaching Trex Transcend pricing without any warranty or maintenance advantage. For most Virginia homeowners, composite makes more financial sense at this price point.</p>
 
           {/* ===== SECTION 5: Trex Composite ===== */}
           <h2 style={{ ...S.h2, marginTop: '2.5rem' }}>Trex Composite: Common Premium Material Choice</h2>
@@ -194,7 +194,7 @@ export default function DeckMaterialsComparisonPage() {
           </ul>
           <h3 style={S.h3}>Cons</h3>
           <ul style={{ paddingLeft: '1.5rem', marginBottom: '1rem', lineHeight: 1.8 }}>
-            <li>depends on size, material, and access (highest material cost). Your price comes from a written estimate after a site visit.</li>
+            <li>depends on size, material, and access (highest material cost).</li>
             <li>Requires annual oiling to maintain color (will silver otherwise)</li>
             <li>Extremely dense &mdash; requires pre-drilling every screw hole</li>
             <li>Heavier than any other option (structural considerations)</li>
@@ -218,7 +218,7 @@ export default function DeckMaterialsComparisonPage() {
           <ul style={{ paddingLeft: '1.5rem', marginBottom: '1rem', lineHeight: 1.8 }}>
             <li>Gets very hot in direct sun (hotter than composite)</li>
             <li>Industrial appearance &mdash; doesn&apos;t look like wood</li>
-            <li>depends on size, material, and access. Your price comes from a written estimate after a site visit.</li>
+            <li>depends on size, material, and access.</li>
             <li>Limited color options</li>
             <li>Can be noisy in rain</li>
           </ul>
@@ -246,7 +246,6 @@ export default function DeckMaterialsComparisonPage() {
             <li><strong>Need dry space underneath?</strong> Aluminum or composite with a drainage system such as Trex RainEscape.</li>
             <li><strong>Selling within 2 years?</strong> Trex Transcend is the line most of these yards use.</li>
           </ul>
-          <p style={S.p}>Your price comes from a written estimate after a site visit.</p>
 
           {/* ===== SECTION 12: Virginia Climate Considerations ===== */}
           <h2 style={{ ...S.h2, marginTop: '2.5rem' }}>Virginia Climate Considerations</h2>
@@ -268,8 +267,8 @@ export default function DeckMaterialsComparisonPage() {
           <h2 style={{ ...S.h2, marginTop: '2.5rem' }}>Frequently Asked Questions</h2>
           {[
             { q: "What is the best deck material for Virginia's climate?", a: "Composite decking (Trex, TimberTech) is the best overall choice. It handles freeze-thaw cycles, humidity, and UV exposure without constant maintenance. For premium builds, AZEK PVC is virtually impervious to moisture. For budgets, pressure-treated pine works with annual maintenance commitment." },
-            { q: "How much does each deck material cost per square foot?", a: "Installed price depends on the material: pressure-treated wood, cedar, Trex Enhance, Trex Transcend, TimberTech AZEK, IPE, or aluminum. Deck size, railing, stairs, permits, and site access change the total. Open decks in recent quotes were about $61–$102 per square foot. Your price comes from a written estimate after a site visit." },
-            { q: "Is composite decking worth the extra cost over wood?", a: "Yes for most homeowners. Composite can cost more at the start, and it skips the staining and board replacement that wood needs. This page does not publish a resale recovery figure. Your price comes from a written estimate after a site visit." },
+            { q: "How much does each deck material cost per square foot?", a: "Installed price depends on the material: pressure-treated wood, cedar, Trex Enhance, Trex Transcend, TimberTech AZEK, IPE, or aluminum. Deck size, railing, stairs, permits, and site access change the total. Open decks in recent quotes were about $61–$102 per square foot." },
+            { q: "Is composite decking worth the extra cost over wood?", a: "Yes for most homeowners. Composite can cost more at the start, and it skips the staining and board replacement that wood needs. This page does not publish a resale recovery figure." },
             { q: "What is the longest-lasting deck material?", a: "AZEK PVC and IPE hardwood both last 50+ years. Among composites, Trex Lineage and TimberTech AZEK are the premium lines. Aluminum can last 50+ years but isn't common in residential applications." },
             { q: "Does composite decking get hot in the sun?", a: "Yes, 20-40°F above ambient in direct sun. Lighter colors stay cooler. AZEK PVC runs slightly cooler than wood-plastic composites. For full-sun decks, choose lighter colors or AZEK's cooler-touch technology." },
             { q: "What deck material is best for a pool deck?", a: "AZEK PVC — zero wood content, moisture-proof, chemical-resistant, and splinter-free. Trex composite also works well. Avoid untreated wood near pools — it warps, splinters, and harbors algae." },

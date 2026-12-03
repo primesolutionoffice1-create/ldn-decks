@@ -58,7 +58,7 @@ export default function StampedConcretePage() {
       <section style={{ background: '#fff3e0', borderLeft: '4px solid var(--color-primary)', padding: '1.5rem 0' }}>
         <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
           <p style={{ fontWeight: 600, marginBottom: '0.5rem' }}>Quick Answer:</p>
-          <p>A stamped concrete patio depends on the pattern, the patio size, the sealer, and site access. It is a poured slab rather than individual pavers. Patterns mimic slate, flagstone, brick, or wood plank. Reseal every 2-3 years in the Virginia climate. The surface can last 20-30 years. Your price comes from a written estimate after a site visit.</p>
+          <p>A stamped concrete patio depends on the pattern, the patio size, the sealer, and site access. It is a poured slab rather than individual pavers. Patterns mimic slate, flagstone, brick, or wood plank. Reseal every 2-3 years in the Virginia climate. The surface can last 20-30 years.</p>
         </div>
       </section>
       <article style={{ padding: '4rem 0' }}>
@@ -130,7 +130,7 @@ export default function StampedConcretePage() {
 
           <h2 style={{ ...S.h2, marginTop: '2.5rem' }}>FAQ</h2>
           {[
-            { q: "Cost of stamped concrete in NoVA?", a: "The price depends on the pattern, the patio size, the sealer, and site access. A 300 square foot patio is a typical project. Your price comes from a written estimate after a site visit." },
+            { q: "Cost of stamped concrete in NoVA?", a: "The price depends on the pattern, the patio size, the sealer, and site access. A 300 square foot patio is a typical project." },
             { q: "How long does it last?", a: "20-30 years with resealing every 2-3 years. Without maintenance: 10-15 years in Virginia." },
             { q: "Stamped concrete vs pavers?", a: "Stamped: a poured slab but needs resealing, harder to repair. Pavers: more durable in freeze-thaw, replaceable, no resealing." },
           ].map((faq, i) => (

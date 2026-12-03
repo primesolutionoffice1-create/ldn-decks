@@ -95,16 +95,16 @@ export default function PorchRepairPage() {
               <thead><tr style={{ background: '#f5f5f5' }}>{['Repair', 'Cost Range', 'Timeline'].map(h => <th key={h} style={S.th}>{h}</th>)}</tr></thead>
               <tbody>
                 {[
-                  ['Screen panel replacement (per panel)', 'Varies with size and railing', '1 day'],
-                  ['Full screen re-screening', 'Varies with size and railing', '1–2 days'],
-                  ['Floor board replacement (partial)', 'Varies with size and railing', '1–3 days'],
-                  ['Post repair/reinforcement', 'Varies with size and railing', '1–2 days'],
+                  ['Screen panel replacement (per panel)', 'Varies by size and materials', '1 day'],
+                  ['Full screen re-screening', 'Varies by size and materials', '1–2 days'],
+                  ['Floor board replacement (partial)', 'Varies by size and materials', '1–3 days'],
+                  ['Post repair/reinforcement', 'Varies by size and materials', '1–2 days'],
                   ['Railing repair/replacement', 'Varies with size and railing', '1–2 days'],
-                  ['Roof leak repair', 'Varies with size and railing', '1 day'],
-                  ['Ceiling repair/paint', 'Varies with size and railing', '1–2 days'],
-                  ['Floor staining/refinishing', 'Varies with size and railing', '2–3 days'],
-                  ['EZE-Breeze panel replacement', 'Varies with size and railing', '1 day'],
-                  ['Structural joist sister (reinforce)', 'Varies with size and railing', '2–3 days'],
+                  ['Roof leak repair', 'Varies by size and materials', '1 day'],
+                  ['Ceiling repair/paint', 'Varies by size and materials', '1–2 days'],
+                  ['Floor staining/refinishing', 'Varies by size and materials', '2–3 days'],
+                  ['EZE-Breeze panel replacement', 'Varies by size and materials', '1 day'],
+                  ['Structural joist sister (reinforce)', 'Varies by size and materials', '2–3 days'],
                 ].map((row, i) => (
                   <tr key={i} style={{ background: i % 2 ? '#fafafa' : '#fff' }}>
                     {row.map((cell, j) => <td key={j} style={{ ...S.td, fontWeight: j === 0 ? 600 : 400 }}>{cell}</td>)}
@@ -131,7 +131,7 @@ export default function PorchRepairPage() {
           <h2 style={{ ...S.h2, marginTop: '2.5rem' }}>FAQ</h2>
           {[
             { q: "Should I repair or replace my porch?", a: REPAIR_RULE },
-            { q: "How much does porch repair cost?", a: "Porch repair depends on the material line, the size, and site access after an inspection. Screen, board, post, and railing scope each change the quote. Compare that repair quote with a replacement quote for the same porch. Your price comes from a written estimate after a site visit." },
+            { q: "How much does porch repair cost?", a: "Porch repair depends on the material line, the size, and site access after an inspection. Screen, board, post, and railing scope each change the quote. Compare that repair quote with a replacement quote for the same porch." },
             { q: "How much for a new porch?", a: `${QUOTE_LABEL}: ${PORCH_RANGE} Those are quoted prices, not a repair total and not a guarantee. Open porches and demolition of an old structure are separate scope. The written estimate after a site visit is the only project price.` },
           ].map((faq, i) => (
             <details key={i} style={{ border: '1px solid #e5e5e5', borderRadius: 8, padding: '1.25rem', marginBottom: '0.75rem' }}>

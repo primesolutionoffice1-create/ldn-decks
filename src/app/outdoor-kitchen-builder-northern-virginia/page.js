@@ -75,10 +75,10 @@ export default function OutdoorKitchenPage() {
           <h2 style={S.h2}>What We Build</h2>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 220px), 1fr))', gap: '1rem', marginBottom: '2rem' }}>
             {[
-              { title: 'Grill Islands', desc: 'Built-in gas grills with stone or stucco surround, granite countertops, storage drawers', price: 'Varies with size and railing' },
-              { title: 'Kitchen + Bar', desc: 'L-shaped or U-shaped island with grill, sink, refrigerator, and bar-height seating', price: 'Varies with size and railing' },
-              { title: 'Full Outdoor Kitchen', desc: 'Complete kitchen: grill, side burner, pizza oven, sink, fridge, ice maker, trash pull-out, lighting', price: 'Varies with size and railing' },
-              { title: 'Pizza Ovens', desc: 'Wood-fired or gas pizza ovens standalone or integrated into island', price: 'Varies with size and railing' },
+              { title: 'Grill Islands', desc: 'Built-in gas grills with stone or stucco surround, granite countertops, storage drawers', price: 'Varies by size and materials' },
+              { title: 'Kitchen + Bar', desc: 'L-shaped or U-shaped island with grill, sink, refrigerator, and bar-height seating', price: 'Varies by size and materials' },
+              { title: 'Full Outdoor Kitchen', desc: 'Complete kitchen: grill, side burner, pizza oven, sink, fridge, ice maker, trash pull-out, lighting', price: 'Varies by size and materials' },
+              { title: 'Pizza Ovens', desc: 'Wood-fired or gas pizza ovens standalone or integrated into island', price: 'Varies by size and materials' },
             ].map((item) => (
               <div key={item.title} style={{ background: '#f9f9f9', borderRadius: 8, padding: '1.25rem' }}>
                 <h3 style={{ fontWeight: 600, marginBottom: '0.25rem' }}>{item.title}</h3>
@@ -94,11 +94,11 @@ export default function OutdoorKitchenPage() {
               <thead><tr style={{ background: '#f5f5f5' }}>{['Configuration', 'What\'s Included', 'Price Range'].map(h => <th key={h} style={S.th}>{h}</th>)}</tr></thead>
               <tbody>
                 {[
-                  ['Basic Grill Island', 'Built-in grill, stone surround, granite top, storage', 'Varies with size and railing'],
-                  ['Kitchen + Bar', 'Grill, sink, fridge, bar seating, lighting, gas line', 'Varies with size and railing'],
-                  ['Full Kitchen', 'Grill, burner, pizza oven, sink, fridge, ice maker, lighting, electrical', 'Varies with size and railing'],
-                  ['Add to Existing Deck', 'Grill island on reinforced deck section, fire-rated materials', 'Varies with size and railing'],
-                  ['Combo: Deck + Kitchen', 'New deck with integrated outdoor kitchen designed as one', 'Varies with size and railing'],
+                  ['Basic Grill Island', 'Built-in grill, stone surround, granite top, storage', 'Varies by size and materials'],
+                  ['Kitchen + Bar', 'Grill, sink, fridge, bar seating, lighting, gas line', 'Varies by size and materials'],
+                  ['Full Kitchen', 'Grill, burner, pizza oven, sink, fridge, ice maker, lighting, electrical', 'Varies by size and materials'],
+                  ['Add to Existing Deck', 'Grill island on reinforced deck section, fire-rated materials', 'Varies by size and materials'],
+                  ['Combo: Deck + Kitchen', 'New deck with integrated outdoor kitchen designed as one', 'Varies by size and materials'],
                 ].map((row, i) => (
                   <tr key={i} style={{ background: i % 2 ? '#fafafa' : '#fff' }}>
                     {row.map((cell, j) => <td key={j} style={{ ...S.td, fontWeight: j === 0 ? 600 : 400 }}>{cell}</td>)}
@@ -122,13 +122,13 @@ export default function OutdoorKitchenPage() {
 
           <h2 style={S.h2}>Combine with a Deck Package Pricing</h2>
           <p style={S.p}>Building your outdoor kitchen as part of a new deck project is 15–25% cheaper than adding one later. We design the deck framing to support the kitchen weight from the start, run utilities during construction (before decking goes on), and eliminate the cost of a second mobilization.</p>
-          <p style={S.p}><strong>Popular combo:</strong> 400 sqft Trex Transcend deck + built-in grill island with granite counter, sink, and bar seating is one project. Building the deck and the kitchen on separate trips is a different schedule. Your price comes from a written estimate after a site visit.</p>
+          <p style={S.p}><strong>Popular combo:</strong> 400 sqft Trex Transcend deck + built-in grill island with granite counter, sink, and bar seating is one project. Building the deck and the kitchen on separate trips is a different schedule.</p>
 
           <h2 style={S.h2}>Real Projects</h2>
           {[
-            { price: 'Varies with size and railing', desc: 'Grill Island, Ashburn', detail: 'L-shaped stone island with Bull 30" grill, granite counter, double storage doors, and LED under-counter lighting on existing paver patio.' },
-            { price: 'Varies with size and railing', desc: 'Kitchen + Bar, Leesburg', detail: 'U-shaped island: Blaze 32" grill, side burner, outdoor-rated fridge, farm sink, bar with 4 stools. Natural stone veneer, bluestone counter. New gas and water lines.' },
-            { price: 'Varies with size and railing', desc: 'Full Kitchen + Deck, Centreville', detail: 'Built as part of a 450 sqft Trex Transcend deck project. DCS grill, pizza oven, sink, fridge, ice maker, trash pull-out, can lighting under pergola cover. Total deck + kitchen project.' },
+            { price: 'Varies by size and materials', desc: 'Grill Island, Ashburn', detail: 'L-shaped stone island with Bull 30" grill, granite counter, double storage doors, and LED under-counter lighting on existing paver patio.' },
+            { price: 'Varies by size and materials', desc: 'Kitchen + Bar, Leesburg', detail: 'U-shaped island: Blaze 32" grill, side burner, outdoor-rated fridge, farm sink, bar with 4 stools. Natural stone veneer, bluestone counter. New gas and water lines.' },
+            { price: 'Varies by size and materials', desc: 'Full Kitchen + Deck, Centreville', detail: 'Built as part of a 450 sqft Trex Transcend deck project. DCS grill, pizza oven, sink, fridge, ice maker, trash pull-out, can lighting under pergola cover. Total deck + kitchen project.' },
           ].map((p, i) => (
             <div key={i} style={{ background: '#f9f9f9', borderRadius: 8, padding: '1.5rem', marginBottom: '1rem' }}>
               <h3 style={{ fontSize: '1.1rem', fontWeight: 600, marginBottom: '0.5rem' }}>{p.price} {p.desc}</h3>
@@ -138,7 +138,7 @@ export default function OutdoorKitchenPage() {
 
           <h2 style={{ ...S.h2, marginTop: '2.5rem' }}>Frequently Asked Questions</h2>
           {[
-            { q: "How much does an outdoor kitchen cost in Northern Virginia?", a: "A grill island, a full kitchen, and the kitchens in between are different projects. The price follows the appliances, the counter, and the deck underneath. Your price comes from a written estimate after a site visit." },
+            { q: "How much does an outdoor kitchen cost in Northern Virginia?", a: "A grill island, a full kitchen, and the kitchens in between are different projects. The price follows the appliances, the counter, and the deck underneath." },
             { q: "Do I need a permit?", a: "Gas, electrical, or plumbing work requires permits. Freestanding grill islands on existing patios may not. We determine and handle everything." },
             { q: "Can you build on an existing deck?", a: "Yes if the framing supports the weight. Fire-rated materials required around grills. We inspect first." },
             { q: "What materials survive Virginia winters?", a: "304 stainless steel appliances, granite/porcelain counters, CMU or steel frame. No wood framing near heat/water." },

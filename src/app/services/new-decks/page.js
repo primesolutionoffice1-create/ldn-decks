@@ -64,9 +64,9 @@ const expansionSections = [
       "Deck pricing depends on size, elevation, materials, railing, stairs, lighting, demolition scope and site access. We publish transparent cost data because homeowners deserve pricing context before the first conversation — not after three appointments. Here is how our recent Northern Virginia projects have landed:",
     ],
     listItems: [
-      { label: "Entry composite (300–400 sq ft)", text: "Single-level Trex Enhance or TimberTech Pro, aluminum railing, basic low-voltage lighting. The starting point for most first-time deck buyers. Your price comes from a written estimate after a site visit." },
-      { label: "Mid-range composite (400–600 sq ft)", text: "Trex Transcend or TimberTech AZEK, picture-frame border, upgraded railing, full lighting package, multi-level option. Your price comes from a written estimate after a site visit." },
-      { label: "Premium outdoor living", text: "Large multi-level deck with [screened porch](/screened-porch-builder-northern-virginia), [pergola](/louvered-pergola-northern-virginia), [outdoor kitchen](/outdoor-kitchen-builder-northern-virginia), built-in seating, or full electrical package. Your price comes from a written estimate after a site visit." },
+      { label: "Entry composite (300–400 sq ft)", text: "Single-level Trex Enhance or TimberTech Pro, aluminum railing, basic low-voltage lighting. The starting point for most first-time deck buyers." },
+      { label: "Mid-range composite (400–600 sq ft)", text: "Trex Transcend or TimberTech AZEK, picture-frame border, upgraded railing, full lighting package, multi-level option." },
+      { label: "Premium outdoor living", text: "Large multi-level deck with [screened porch](/screened-porch-builder-northern-virginia), [pergola](/louvered-pergola-northern-virginia), [outdoor kitchen](/outdoor-kitchen-builder-northern-virginia), built-in seating, or full electrical package." },
     ],
   },
   {

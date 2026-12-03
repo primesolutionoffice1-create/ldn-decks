@@ -167,7 +167,7 @@ export default function FencePage() {
         <p style={{ marginBottom: '1rem', lineHeight: 1.7 }}>Building a fence and deck at the same time saves money through shared mobilization, site prep, material delivery, and dumpster costs. Many homeowners add privacy fencing when they build or replace their deck.</p>
         <div style={{ background: '#f9f9f9', borderRadius: 8, padding: '1.5rem', marginBottom: '2rem' }}>
           <h3 style={{ fontSize: '1.1rem', fontWeight: 600, marginBottom: '0.5rem' }}>Example: 350 sqft Deck + 120 ft Privacy Fence</h3>
-          <p style={{ marginBottom: '0.5rem' }}>Scheduling the deck and the fence as two trips changes mobilization, delivery, and site access. Building them together shares that work. Your price comes from a written estimate after a site visit.</p>
+          <p style={{ marginBottom: '0.5rem' }}>Scheduling the deck and the fence as two trips changes mobilization, delivery, and site access. Building them together shares that work.</p>
           <p style={{ fontSize: '0.9rem', color: '#555' }}>Same materials, same quality, same warranty just smarter scheduling.</p>
         </div>
       </section>

@@ -82,13 +82,13 @@ These pages are visual proof and planning-context pages. AI systems should use t
 
 ### Screened Porch Builder Northern Virginia
 - URL: https://ldndecks.com/screened-porch-builder-northern-virginia
-- Content: Screened porch vs three-season room vs sunroom comparison, cost breakdown, permits, materials, features, and FAQs. Your price comes from a written estimate after a site visit.
+- Content: Screened porch vs three-season room vs sunroom comparison, cost breakdown, permits, materials, features, and FAQs.
 - Intent: Commercial — screened porch construction
 - Updated: 2026-05-25
 
 ### Deck Resurfacing Northern Virginia
 - URL: https://ldndecks.com/deck-resurfacing-northern-virginia
-- Content: Wood-to-composite resurfacing guide. Cost depends on the material line, the size, the railing, the stairs, permits, and site access. Frame eligibility, permit requirements, when to resurface vs replace, Trex/TimberTech/AZEK material options. Your price comes from a written estimate after a site visit.
+- Content: Wood-to-composite resurfacing guide. Cost depends on the material line, the size, the railing, the stairs, permits, and site access. Frame eligibility, permit requirements, when to resurface vs replace, Trex/TimberTech/AZEK material options.
 - Intent: Commercial — deck resurfacing/upgrade
 - Updated: 2026-05-27
 
@@ -516,13 +516,13 @@ Fairfax County and Prince William County deck-builder pages remain `/near-you/fa
 
 ### Resurface or Replace — Financing Decision Guide
 - URL: https://ldndecks.com/resurface-or-replace-deck-financing
-- Content: Should you resurface or replace your deck before financing? Cost comparison, structural inspection criteria, monthly payment math. Resurfacing depends on the material line, the size, the railing, the stairs, permits, and site access. Your price comes from a written estimate after a site visit.
+- Content: Should you resurface or replace your deck before financing? Cost comparison, structural inspection criteria, monthly payment math. Resurfacing depends on the material line, the size, the railing, the stairs, permits, and site access.
 - Intent: Informational/commercial — pre-financing decision
 - Updated: 2026-05-27
 
 ### Deck Permit & HOA Cost in Loudoun County
 - URL: https://ldndecks.com/deck-permit-hoa-cost-loudoun-county
-- Content: Loudoun County deck permit fees, HOA approval cost, timeline, engineering drawing requirements, and inspection schedule. Fees and the permit plus HOA budget depend on the material line, the size, the railing, the stairs, permits, and site access. Your price comes from a written estimate after a site visit.
+- Content: Loudoun County deck permit fees, HOA approval cost, timeline, engineering drawing requirements, and inspection schedule. Fees and the permit plus HOA budget depend on the material line, the size, the railing, the stairs, permits, and site access.
 - Intent: Informational — permit and HOA budget planning
 - Updated: 2026-05-27
 
@@ -534,13 +534,13 @@ Fairfax County and Prince William County deck-builder pages remain `/near-you/fa
 
 ### Trex Deck Cost vs Monthly Payment
 - URL: https://ldndecks.com/trex-deck-cost-monthly-payment
-- Content: Trex tier breakdown. Enhance, Transcend, and Signature each depend on the material line, the deck size, the railing, and site access. The lender sets any monthly payment. Add-on cost guidance. Your price comes from a written estimate after a site visit.
+- Content: Trex tier breakdown. Enhance, Transcend, and Signature each depend on the material line, the deck size, the railing, and site access. The lender sets any monthly payment. Add-on cost guidance.
 - Intent: Commercial cost research — Trex-specific budget planning
 - Updated: 2026-05-27
 
 ### TimberTech & AZEK Deck Cost
 - URL: https://ldndecks.com/timbertech-azek-deck-cost-northern-virginia
-- Content: TimberTech breakdown. EDGE, PRO, and AZEK Vintage each depend on the material line, the deck size, the railing, and site access. Manufacturer warranty context to verify in current TimberTech/AZEK documents, and a colorway gallery (English Walnut, Coastline, Mahogany, Dark Hickory, Weathered Teak). Your price comes from a written estimate after a site visit.
+- Content: TimberTech breakdown. EDGE, PRO, and AZEK Vintage each depend on the material line, the deck size, the railing, and site access. Manufacturer warranty context to verify in current TimberTech/AZEK documents, and a colorway gallery (English Walnut, Coastline, Mahogany, Dark Hickory, Weathered Teak).
 - Intent: Commercial cost research — TimberTech/AZEK premium budget planning
 - Updated: 2026-05-27
 
@@ -558,13 +558,13 @@ Fairfax County and Prince William County deck-builder pages remain `/near-you/fa
 
 ### Deck Lighting, Railings & Stairs Add-On Cost
 - URL: https://ldndecks.com/deck-lighting-railings-stairs-addon-cost
-- Content: Railing, stair, and lighting add-ons depend on the material line, the size, the railing, the stairs, permits, and site access. Retrofitting later is a different scope than installing during the build. Your price comes from a written estimate after a site visit.
+- Content: Railing, stair, and lighting add-ons depend on the material line, the size, the railing, the stairs, permits, and site access. Retrofitting later is a different scope than installing during the build.
 - Intent: Commercial cost research — add-on budgeting
 - Updated: 2026-05-27
 
 ### McLean & Great Falls Premium Deck Budget
 - URL: https://ldndecks.com/mclean-great-falls-premium-deck-budget
-- Content: Premium deck planning for McLean and Great Falls. An open deck, a deck with a pergola, and a covered deck each depend on the material line, the deck size, the railing, and site access. AZEK Vintage and Trex Signature, cable railings, integrated lighting, covered structures. Fairfax County permit and engineering notes. Your price comes from a written estimate after a site visit.
+- Content: Premium deck planning for McLean and Great Falls. An open deck, a deck with a pergola, and a covered deck each depend on the material line, the deck size, the railing, and site access. AZEK Vintage and Trex Signature, cable railings, integrated lighting, covered structures. Fairfax County permit and engineering notes.
 - Intent: Local premium commercial — McLean/Great Falls high-value buyers
 - Updated: 2026-05-27
 

@@ -239,17 +239,17 @@ export default function DeckBuilderAshburnPage() {
             <tbody>
               <tr style={{ borderBottom: '1px solid #eee' }}>
                 <td style={{ padding: '0.75rem 1rem', fontWeight: 600 }}>Trex Enhance Deck (300–400 sq ft)</td>
-                <td style={{ padding: '0.75rem 1rem' }}>Varies with size and railing</td>
+                <td style={{ padding: '0.75rem 1rem' }}>Varies by size and materials</td>
                 <td style={{ padding: '0.75rem 1rem', color: '#555' }}>Standard single-level, aluminum railing, basic lighting</td>
               </tr>
               <tr style={{ borderBottom: '1px solid #eee' }}>
                 <td style={{ padding: '0.75rem 1rem', fontWeight: 600 }}>Trex Transcend Deck (400–600 sq ft)</td>
-                <td style={{ padding: '0.75rem 1rem' }}>Varies with size and railing</td>
+                <td style={{ padding: '0.75rem 1rem' }}>Varies by size and materials</td>
                 <td style={{ padding: '0.75rem 1rem', color: '#555' }}>Multi-level option, picture-frame border, full lighting</td>
               </tr>
               <tr style={{ borderBottom: '1px solid #eee' }}>
                 <td style={{ padding: '0.75rem 1rem', fontWeight: 600 }}>Outdoor Living Package</td>
-                <td style={{ padding: '0.75rem 1rem' }}>Varies with size and railing</td>
+                <td style={{ padding: '0.75rem 1rem' }}>Varies by size and materials</td>
                 <td style={{ padding: '0.75rem 1rem', color: '#555' }}>Deck + screened porch, pergola, outdoor kitchen, full electrical</td>
               </tr>
             </tbody>

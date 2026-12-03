@@ -179,7 +179,7 @@ export default function ResurfacingVsReplacementPage() {
       <section id="resurface-replace-answer" data-speakable="resurface-replace-answer" style={{ background: '#fff3e0', borderLeft: '4px solid var(--color-primary)', padding: '1.5rem 0' }}>
         <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
           <p style={{ fontWeight: 600, marginBottom: '0.5rem' }}>Quick Answer:</p>
-          <p><strong>Resurface</strong> if your frame is solid and you want a full surface conversion with composite boards, railings, fascia, and stairs. <strong>Replace</strong> if joists are rotting, posts are leaning, footings shifted, or the deck feels bouncy. <strong>Small board, railing, or rot repairs are separate</strong> see our <Link href="/services/deck-repair" style={{ color: 'var(--color-primary)', fontWeight: 700 }}>deck repair service</Link>. Your price comes from a written estimate after a site visit.</p>
+          <p><strong>Resurface</strong> if your frame is solid and you want a full surface conversion with composite boards, railings, fascia, and stairs. <strong>Replace</strong> if joists are rotting, posts are leaning, footings shifted, or the deck feels bouncy. <strong>Small board, railing, or rot repairs are separate</strong> see our <Link href="/services/deck-repair" style={{ color: 'var(--color-primary)', fontWeight: 700 }}>deck repair service</Link>.</p>
         </div>
       </section>
       <div id="inspection-first-comparison" data-speakable="inspection-first-comparison">
@@ -278,7 +278,7 @@ export default function ResurfacingVsReplacementPage() {
                 <li style={{ marginBottom: '0.5rem' }}>Ledger: secure, flashing intact</li>
                 <li style={{ marginBottom: '0.5rem' }}>Beams: no cracks, no sag</li>
               </ul>
-              <p style={{ fontSize: '0.9rem', fontWeight: 600, marginTop: '0.75rem' }}>Resurfacing keeps the frame. Plan on one to two weeks, including permits and HOA review. Your price comes from a written estimate after a site visit.</p>
+              <p style={{ fontSize: '0.9rem', fontWeight: 600, marginTop: '0.75rem' }}>Resurfacing keeps the frame. Plan on one to two weeks, including permits and HOA review.</p>
             </div>
             <div style={{ background: '#ffebee', borderRadius: 8, padding: '1.5rem' }}>
               <h3 style={{ fontWeight: 700, color: '#c62828', marginBottom: '0.75rem' }}>REPLACE ✗ (frame fails)</h3>
@@ -289,7 +289,7 @@ export default function ResurfacingVsReplacementPage() {
                 <li style={{ marginBottom: '0.5rem' }}>Ledger: pulling away from house</li>
                 <li style={{ marginBottom: '0.5rem' }}>Deck: bounces when walked on</li>
               </ul>
-              <p style={{ fontSize: '0.9rem', fontWeight: 600, marginTop: '0.75rem' }}>Replacement rebuilds the frame. Plan on two to four weeks, including permits and HOA review. Your price comes from a written estimate after a site visit.</p>
+              <p style={{ fontSize: '0.9rem', fontWeight: 600, marginTop: '0.75rem' }}>Replacement rebuilds the frame. Plan on two to four weeks, including permits and HOA review.</p>
             </div>
           </div>
 
@@ -316,7 +316,7 @@ export default function ResurfacingVsReplacementPage() {
           {[
             { q: "What is deck resurfacing?", a: "Remove old boards and often railings, keep the frame only if it passes inspection, then install new composite or approved surface materials." },
             { q: "When to resurface vs replace?", a: "Resurface: frame is solid (joists, posts, footings OK). Replace: structural issues (rot, lean, bounce, shifting)." },
-            { q: "Cost difference?", a: "Resurfacing keeps a sound frame and replaces the boards and railings. Replacement rebuilds the structure. On the same footprint, that is the difference. Your price comes from a written estimate after a site visit." },
+            { q: "Cost difference?", a: "Resurfacing keeps a sound frame and replaces the boards and railings. Replacement rebuilds the structure. On the same footprint, that is the difference." },
             { q: "How long?", a: "Resurfacing can be faster when no framing or footing work is required. Replacement usually takes longer because demolition, framing, inspections, permits, and HOA timing may be involved." },
             { q: "Is small deck repair included?", a: "No. Small board swaps, railing tightening, and isolated rot repairs belong on the deck repair service, not the replacement or resurfacing path." },
           ].map((faq, i) => (

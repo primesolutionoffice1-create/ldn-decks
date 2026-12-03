@@ -151,7 +151,7 @@ export default function TrexTranscendReviewPage() {
           <p style={S.p}>From a contractor&apos;s perspective, Transcend boards are dimensionally stable, cut cleanly with standard carbide-tipped blades, and the hidden fastener system (Trex Hideaway) seats reliably. Board-to-board color consistency is excellent within a lot. We rarely encounter warped or defective boards Trex&apos;s quality control is among the best in the industry.</p>
 
           <h3 style={S.h3}>5. The Price-to-Performance Ratio Is Unmatched</h3>
-          <p style={S.p}>In Northern Virginia, Transcend is the premium composite line homeowners compare with TimberTech AZEK and Trex Lineage. The installed price depends on the deck size, the color, the railing, the stairs, and site access. See the <Link href="/composite-deck-cost-northern-virginia" style={{ color: 'var(--color-primary)', fontWeight: 600 }}>composite deck cost guide</Link>. Your price comes from a written estimate after a site visit.</p>
+          <p style={S.p}>In Northern Virginia, Transcend is the premium composite line homeowners compare with TimberTech AZEK and Trex Lineage. The installed price depends on the deck size, the color, the railing, the stairs, and site access. See the <Link href="/composite-deck-cost-northern-virginia" style={{ color: 'var(--color-primary)', fontWeight: 600 }}>composite deck cost guide</Link>.</p>
 
           {/* ===== What We Don't Like ===== */}
           <h2 style={{ ...S.h2, marginTop: '2.5rem' }}>What We Don&apos;t Like About Trex Transcend</h2>
@@ -221,7 +221,7 @@ export default function TrexTranscendReviewPage() {
               <ul style={{ paddingLeft: '1.2rem', lineHeight: 1.8 }}>
                 <li>Your deck borders a pool (consider AZEK for chlorine resistance)</li>
                 <li>You want maximum barefoot comfort in full sun (choose lighter colors or AZEK)</li>
-                <li>Budget depends on the material line, the size, the railing, the stairs, permits, and site access (Trex Enhance is better value at smaller sizes). Your price comes from a written estimate after a site visit.</li>
+                <li>Budget depends on the material line, the size, the railing, the stairs, permits, and site access (Trex Enhance is better value at smaller sizes).</li>
                 <li>You want the absolute most realistic wood look (Lineage)</li>
                 <li>You want the newer Lineage grain instead of the Transcend color set</li>
               </ul>
@@ -232,7 +232,7 @@ export default function TrexTranscendReviewPage() {
           <h2 style={{ ...S.h2, marginTop: '2.5rem' }}>Trex Transcend on Real Northern Virginia Projects</h2>
           {[
             { price: 'Varies with size and railing', color: 'Havana Gold', location: 'Ashburn', size: '350 sqft', detail: 'Single-level deck with picture-frame border and Trex Signature railings. Brambleton HOA approved. After 2 years: zero fade, zero staining, zero maintenance beyond seasonal washing.' },
-            { price: 'Varies with size and railing', color: 'Spiced Rum', location: 'Leesburg', size: '480 sqft (two-level)', detail: 'Multi-level deck with cascading stairs and integrated LED lighting. The warm Spiced Rum tone complements the home\'s stone facade perfectly. Homeowner reports using the deck daily from April through October.' },
+            { price: 'Varies by size and materials', color: 'Spiced Rum', location: 'Leesburg', size: '480 sqft (two-level)', detail: 'Multi-level deck with cascading stairs and integrated LED lighting. The warm Spiced Rum tone complements the home\'s stone facade perfectly. Homeowner reports using the deck daily from April through October.' },
             { price: 'Varies with size and railing', color: 'Island Mist', location: 'Reston', size: '400 sqft', detail: 'Modern deck with cable railings. Client chose Island Mist specifically for heat management their deck gets full afternoon sun. After 18 months: significantly cooler than their neighbor\'s dark composite and still looks brand new.' },
           ].map((p, i) => (
             <div key={i} style={{ background: '#f9f9f9', borderRadius: 8, padding: '1.5rem', marginBottom: '1rem' }}>
@@ -276,7 +276,7 @@ export default function TrexTranscendReviewPage() {
             { q: "How hot does Trex Transcend get in the sun?", a: "Dark colors reach 130-150°F in direct Virginia summer sun. Lighter colors (Island Mist, Rope Swing) stay 15-20 degrees cooler. For pool decks, consider AZEK." },
             { q: "How long does Trex Transcend last?", a: "25-year warranty. Real-world lifespan is 30-40+ years. Our earliest Northern Virginia installs (2019) still look excellent." },
             { q: "What's the difference between Transcend and Lineage?", a: "Lineage has a more realistic wood grain and sits above Transcend in the lineup. Both use the same shell technology." },
-            { q: "How much does a Trex Transcend deck cost?", a: "The price depends on the color, the deck size, the railing, the stairs, and site access. A 300 square foot deck and a 500 square foot deck are different scopes. Your price comes from a written estimate after a site visit." },
+            { q: "How much does a Trex Transcend deck cost?", a: "The price depends on the color, the deck size, the railing, the stairs, and site access. A 300 square foot deck and a 500 square foot deck are different scopes." },
           ].map((faq, i) => (
             <details key={i} style={{ border: '1px solid #e5e5e5', borderRadius: 8, padding: '1.25rem', marginBottom: '0.75rem' }}>
               <summary style={{ fontWeight: 600, cursor: 'pointer', fontSize: '1.05rem' }}>{faq.q}</summary>

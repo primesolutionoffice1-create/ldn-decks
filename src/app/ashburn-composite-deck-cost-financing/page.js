@@ -23,17 +23,17 @@ const PATH = '/ashburn-composite-deck-cost-financing';
 
 const neighborhoods = [
   { name: 'Ashburn Village', deck: 'Varies with size and railing', notes: 'Active architectural review committee; composite + aluminum railings common' },
-  { name: 'Brambleton', deck: 'Varies with size and railing', notes: 'Larger lot averages; covered decks and pergolas frequent' },
-  { name: 'Broadlands', deck: 'Varies with size and railing', notes: 'Mature trees affect joist span and lighting planning' },
-  { name: 'Belmont Country Club', deck: 'Varies with size and railing', notes: 'Premium tier preferred; AZEK Vintage common' },
+  { name: 'Brambleton', deck: 'Varies by size and materials', notes: 'Larger lot averages; covered decks and pergolas frequent' },
+  { name: 'Broadlands', deck: 'Varies by size and materials', notes: 'Mature trees affect joist span and lighting planning' },
+  { name: 'Belmont Country Club', deck: 'Varies by size and materials', notes: 'Premium tier preferred; AZEK Vintage common' },
   { name: 'One Loudoun', deck: 'Varies with size and railing', notes: 'Modern aesthetic — cable railings and dark composite popular' },
-  { name: 'Stone Ridge', deck: 'Varies with size and railing', notes: 'Newer construction; HOA submission via Inspirica portal' },
+  { name: 'Stone Ridge', deck: 'Varies by size and materials', notes: 'Newer construction; HOA submission via Inspirica portal' },
 ];
 
 const faqs = [
   {
     q: 'How much does a composite deck cost in Ashburn VA?',
-    a: 'A typical 300–400 sqft composite deck in Ashburn depends on the material line, the size, and site access depending on tier and neighborhood. Premium projects in Belmont Country Club or larger Brambleton lots go higher. Resurfacing on an existing frame depends on the material line, the size, and site access. Your price comes from a written estimate after a site visit.',
+    a: 'A typical Ashburn composite deck is 300 to 400 square feet. Belmont Country Club and the larger Brambleton lots usually take a higher board line. Resurfacing an existing frame is a smaller job than building new. Your price comes from a written estimate after a site visit.',
   },
   {
     q: 'Which HOA communities in Ashburn have strict deck rules?',
@@ -49,11 +49,11 @@ const faqs = [
   },
   {
     q: 'Do I need a permit for a deck in Ashburn?',
-    a: 'Yes. Ashburn is in Loudoun County — any deck attached to the house or higher than 30 inches above grade requires a county permit. Most Ashburn HOAs also require architectural review before permit submission. Permit and HOA review change the project with the county process and the association. Your price comes from a written estimate after a site visit.',
+    a: 'Yes. Ashburn is in Loudoun County — any deck attached to the house or higher than 30 inches above grade requires a county permit. Most Ashburn HOAs also require architectural review before permit submission. Permit and HOA review change the project with the county process and the association.',
   },
   {
     q: 'Can you build a covered deck in Ashburn?',
-    a: 'Yes. Covered decks are popular in Ashburn — particularly in Brambleton, Belmont, and One Loudoun where lot sizes accommodate the structure. HOA approval typically takes a bit longer for covered decks. Pricing depends on the material line, the size, and site access depending on roof type and finish. Your price comes from a written estimate after a site visit.',
+    a: 'Yes. Covered decks are common in Brambleton, Belmont, and One Loudoun, where the lots can hold the roof. HOA review usually takes longer once a roof is part of the drawings. The roof shape and the finish change the price.',
   },
 ];
 

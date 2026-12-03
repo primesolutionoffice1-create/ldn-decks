@@ -42,7 +42,7 @@ export default function CableRailingPage() {
       <section style={{ background: '#fff3e0', borderLeft: '4px solid var(--color-primary)', padding: '1.5rem 0' }}>
         <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
           <p style={{ fontWeight: 600, marginBottom: '0.5rem' }}>Quick Answer:</p>
-          <p>Cable railing follows the post material and the length of the run. It meets Virginia code when the cables stay within the spacing limit. It fits elevated decks where you want to keep the view. Check the HOA first, because some associations restrict cable. We install Feeney CableRail, Atlantis Rail, and custom stainless systems. Your price comes from a written estimate after a site visit.</p>
+          <p>Cable railing follows the post material and the length of the run. It meets Virginia code when the cables stay within the spacing limit. It fits elevated decks where you want to keep the view. Check the HOA first, because some associations restrict cable. We install Feeney CableRail, Atlantis Rail, and custom stainless systems.</p>
         </div>
       </section>
       <article style={{ padding: '4rem 0' }}>
@@ -132,7 +132,7 @@ export default function CableRailingPage() {
             <li style={{ marginBottom: '0.5rem', lineHeight: 1.7 }}>✅ Modern or contemporary home design</li>
             <li style={{ marginBottom: '0.5rem', lineHeight: 1.7 }}>✅ No small children (or choose vertical cables)</li>
             <li style={{ marginBottom: '0.5rem', lineHeight: 1.7 }}>✅ HOA approves cable railing</li>
-            <li style={{ marginBottom: '0.5rem', lineHeight: 1.7 }}>❌ Avoid if: small children, traditional HOA, a tight railing budget. Your price comes from a written estimate after a site visit.</li>
+            <li style={{ marginBottom: '0.5rem', lineHeight: 1.7 }}>❌ Avoid if: small children, traditional HOA, a tight railing budget.</li>
           </ul>
 
           <h2 style={S.h2}>Brands We Install</h2>
@@ -151,7 +151,7 @@ export default function CableRailingPage() {
 
           <h2 style={{ ...S.h2, marginTop: '2.5rem' }}>FAQ</h2>
           {[
-            { q: "How much does cable railing cost?", a: "Cable railing depends on the post material, the cable layout, and the length of the run. A 60-foot perimeter is a common deck. Your price comes from a written estimate after a site visit." },
+            { q: "How much does cable railing cost?", a: "Cable railing depends on the post material, the cable layout, and the length of the run. A 60-foot perimeter is a common deck." },
             { q: "Is it code-compliant in Virginia?", a: "Yes at ≤3\" cable spacing and 200-lb load rating. We ensure code compliance on every install." },
             { q: "HOA-approved?", a: "Varies. Some restrict cable rail. We check your HOA first. Aluminum is a good alternative if restricted." },
             { q: "Horizontal or vertical?", a: "Horizontal is more popular and 10-20% cheaper. Vertical is safer for homes with small children." },

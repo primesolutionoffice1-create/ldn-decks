@@ -128,7 +128,7 @@ export default function DeckResurfacingNorthernVirginiaPage() {
         <div style={S.container}>
           <p style={{ fontWeight: 600, marginBottom: '0.5rem' }}>Quick Answer:</p>
           <p>
-            <strong>Deck resurfacing</strong> in Northern Virginia replaces the boards and keeps a sound frame. Your price comes from a written estimate after a site visit.
+            <strong>Deck resurfacing</strong> in Northern Virginia replaces the boards and keeps a sound frame.
             for a 300–400 sqft deck. We strip the old boards and railings, inspect the frame, then install new{' '}
             composite or PVC decking with new railings, fascia, and stairs. If the frame fails inspection, we recommend{' '}
             <Link href="/deck-resurfacing-vs-replacement" style={{ color: 'var(--color-primary)', fontWeight: 700 }}>
@@ -269,7 +269,7 @@ export default function DeckResurfacingNorthernVirginiaPage() {
 
           <h2 style={S.h2}>FAQ</h2>
           {[
-            { q: 'How much does deck resurfacing cost in Northern Virginia?', a: 'Typical 300–400 sqft projects depend on the material line, the size, and site access depending on board tier, railing system, and stair count. Bigger or premium-tier projects go higher. Your price comes from a written estimate after a site visit.' },
+            { q: 'How much does deck resurfacing cost in Northern Virginia?', a: 'A typical 300 to 400 square foot resurfacing follows the board, the railing, and the stair count. A larger deck or a premium board goes higher.' },
             { q: "What's included?", a: 'Demolition of old boards and railings, frame inspection, new composite or PVC decking, new railings, fascia, stair treads, hidden fasteners, permits, and HOA submission.' },
             { q: 'Do I need a permit?', a: 'In Loudoun, Fairfax, Prince William, Arlington, and Alexandria, replacing the deck surface, railings, or stairs generally requires a permit. We handle the permit and HOA paperwork.' },
             { q: 'Can my deck be resurfaced?', a: 'Only if the frame passes structural inspection. Joists, beams, posts, footings, and ledger must all be sound. We offer free inspections.' },

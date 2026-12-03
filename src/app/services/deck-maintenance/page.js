@@ -91,7 +91,7 @@ const maintenanceExpansionSections = [
 const faqs = [
   {
     q: "How much does professional deck maintenance cost in Northern Virginia?",
-    a: "Deck maintenance in Loudoun County, Fairfax County, and Prince William County depends on the material line, the size, the railing, the stairs, permits, and site access depending on deck size, condition, and the services needed. A full clean, sand, and stain on a 400 sq ft wood deck depends on the system, the infill, and the length of the run. Your price comes from a written estimate after a site visit."
+    a: "Deck maintenance in Loudoun, Fairfax, and Prince William follows the deck size, how weathered it is, and whether the visit is a wash or a full clean, sand, and stain. A 400 square foot wood deck that needs all three is a full day. Your price comes from a written estimate after a site visit."
   },
   {
     q: "How often should I have my deck professionally maintained?",
