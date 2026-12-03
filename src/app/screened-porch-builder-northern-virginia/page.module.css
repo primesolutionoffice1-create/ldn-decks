@@ -26,7 +26,6 @@
 .proof { display: grid; gap: 1rem; margin-top: 2rem; padding: 1.5rem 0; border-top: 1px solid #cbd0c6; }
 .proof h2 { font-size: clamp(1.25rem, 2.2vw, 1.65rem); line-height: 1.3; margin: 0 0 .5rem; }
 .proof p:not(.eyebrow) { font-size: .92rem; line-height: 1.7; margin: 0 0 .65rem; max-width: 720px; }
-.proof p a { color: #173a40; font-weight: 800; text-decoration: underline; text-underline-offset: 3px; }
 .proof .eyebrow { margin-bottom: .45rem; }
 .proofLink { color: #173a40; font-weight: 800; font-size: .95rem; line-height: 1.5; text-decoration: underline; text-underline-offset: 4px; align-self: center; padding: .5rem 0; }
 .planning { background: #fff; padding: 2.5rem 0; }
