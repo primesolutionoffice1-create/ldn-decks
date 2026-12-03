@@ -12,6 +12,13 @@ import { localServiceBuyerFaqs } from '@/data/localServiceBuyerFaqs';
 import { publishedProjectCaseStudies } from '@/data/projectCaseStudies';
 import { BEST_COMPOSITE_DECKING_BRANDS_INSIGHT, COVERED_DECK_DESIGN_GUIDE } from '@/lib/localInsights';
 
+// Indexable insight published 2026-12-03 and linked from /insights.
+// sitemap.js reads the Soro feed once at build (revalidate: false), so an
+// article that appears after the last production build is missing from
+// sitemap.xml until something pins it. The live page is
+// /insights/deck-inspection-process-before-replacement (200, index,follow).
+const DECK_INSPECTION_PROCESS_PATH = '/insights/deck-inspection-process-before-replacement';
+
 // Tier dates are fallbacks for entries whose source file we cannot resolve
 // (blog posts, education articles, showcase projects come from data files,
 // not per-route page.js files). For static routes we resolve the actual
@@ -254,6 +261,8 @@ export default async function sitemap() {
                 // copy in src/lib/bestCompositeDeckingBrandsInsight.js. The feed copy
                 // of the same slug is filtered out below.
                 { path: BEST_COMPOSITE_DECKING_BRANDS_INSIGHT.path, priority: 0.65, lastMod: BEST_COMPOSITE_DECKING_BRANDS_INSIGHT.date.slice(0, 10), freq: "monthly" },
+                // Pinned 2026-12-03. The feed copy of the same path is filtered out below.
+                { path: DECK_INSPECTION_PROCESS_PATH, priority: 0.65, lastMod: "2026-12-03", freq: "monthly" },
                 { path: "/education",                    priority: 0.75, lastMod: TIER1, freq: "weekly" },
                 { path: "/contact",                      priority: 0.70, lastMod: TIER3, freq: "monthly" },
                 { path: "/referral-partners",            priority: 0.70, lastMod: TIER3, freq: "monthly" },
@@ -484,7 +493,8 @@ export default async function sitemap() {
                 .filter((article) => {
                         const path = `/insights/${article.slug}`;
                         return path !== COVERED_DECK_DESIGN_GUIDE.path
-                                && path !== BEST_COMPOSITE_DECKING_BRANDS_INSIGHT.path;
+                                && path !== BEST_COMPOSITE_DECKING_BRANDS_INSIGHT.path
+                                && path !== DECK_INSPECTION_PROCESS_PATH;
                 })
                 .map(article => ({
                 path: `/insights/${article.slug}`,
