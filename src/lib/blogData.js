@@ -49,7 +49,9 @@ const DECK_INSURANCE_CLAIM_SOURCE_LINKS = [
   { label: 'Ready.gov: Thunderstorms and Lightning safety guidance (retrieved July 15, 2026)', href: 'https://www.ready.gov/thunderstorms-lightning' },
 ];
 
-const DUPLICATE_POST_IDS = new Set([62, 98, 121, 127, 128, 129, 130]);
+// Hidden from listings, category feeds, related blocks, and the news sitemap.
+// 35 and 126 are the screened porch posts that 301 to their canonicals.
+const DUPLICATE_POST_IDS = new Set([35, 62, 98, 121, 126, 127, 128, 129, 130]);
 
 const GENERATED_BLOG_IMAGE_SLUGS = new Set([
   'outdoor-kitchen-roi-built-in-grill',
