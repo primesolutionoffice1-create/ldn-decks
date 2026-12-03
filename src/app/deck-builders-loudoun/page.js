@@ -55,7 +55,7 @@ const loudounFAQs = [
         },
         {
                 q: "What is the average cost of a custom composite deck in Ashburn?",
-                a: "A professional Trex deck in Ashburn generally ranges from the amount in a written estimate, depending on size, multi-level architecture, and integrated lighting."
+                a: "A professional Trex deck in Ashburn generally is priced in a written estimate after a site visit. The price depends on size, multi-level architecture, and integrated lighting."
         },
         {
                 q: "Can I review public feedback before hiring Loudoun Decks?",
@@ -115,7 +115,7 @@ const expansionSections = [
 export default function DeckBuildersLoudounPage() {
         return (
                 <main>
-      <WebPageSchema dateModified="2026-10-18" url="https://ldndecks.com/deck-builders-loudoun" name="Custom Deck Builder in Loudoun County, VA | Loudoun Decks" description="Local deck builder in Loudoun County, VA. Composite deck planning, BBB profile links, screened porches, pergolas, and written estimates." speakable />
+      <WebPageSchema dateModified="2026-12-03" url="https://ldndecks.com/deck-builders-loudoun" name="Custom Deck Builder in Loudoun County, VA | Loudoun Decks" description="Local deck builder in Loudoun County, VA. Composite deck planning, BBB profile links, screened porches, pergolas, and written estimates." speakable />
                         <ServiceSchema
         name="Custom Deck Building in Loudoun County"
         description="Custom composite and wood deck construction across Loudoun County — Ashburn, Leesburg, Sterling, Brambleton. Trex product-line planning, HOA and permit planning."

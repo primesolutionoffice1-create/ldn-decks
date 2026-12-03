@@ -50,7 +50,7 @@ const woodbridgeFAQs = [
   },
   {
     q: "What is the cost of a composite deck in Woodbridge?",
-    a: "A professional composite deck in Woodbridge typically ranges from the amount in a written estimate, depending on size, materials, multi-level design, and add-ons like screened porches."
+    a: "A professional composite deck in Woodbridge typically is priced in a written estimate after a site visit. The price depends on size, materials, multi-level design, and add-ons like screened porches."
   },
   {
     q: "Do Woodbridge HOAs approve composite deck designs?",
@@ -89,7 +89,7 @@ const expansionSections = [
   {
     title: "Composite Decking Specialists for Woodbridge Homes",
     paragraphs: [
-      "The humidity and seasonal weather changes near the Potomac River make composite decking the ideal choice for Woodbridge homeowners. We plan Trex, TimberTech, and AZEK decking options with low-maintenance boards selected for Virginia humidity and freeze-thaw exposure. Projects typically start around a written estimate and scale based on your specific design requirements.",
+      "The humidity and seasonal weather changes near the Potomac River make composite decking the ideal choice for Woodbridge homeowners. We plan Trex, TimberTech, and AZEK decking options with low-maintenance boards selected for Virginia humidity and freeze-thaw exposure. Projects typically are priced in a written estimate after a site visit and scale based on your specific design requirements.",
       "We specialize in designing decks that maximize the usable outdoor space of your property, whether you have a steep sloped yard in Lake Ridge or a flat lot. Integrated lighting, custom railings, and built-in seating are standard requests that we execute flawlessly.",
       "Every composite deck proposal in Woodbridge includes manufacturer warranty information for the selected product line and installation practices aligned with published manufacturer guidance."
     ],
@@ -114,7 +114,7 @@ export default function DeckBuilderWoodbridgePage() {
   return (
     <main>
       <LocalBusinessSchema city="Woodbridge" url="https://ldndecks.com/deck-builder-woodbridge-va" />
-      <WebPageSchema dateModified="2026-11-01" url="https://ldndecks.com/deck-builder-woodbridge-va" name="Deck Builder in Woodbridge, VA | Composite Decks | Loudoun Decks" description="Trusted deck builder in Woodbridge, VA. Trex product-line planning &amp; TimberTech and AZEK product planning. Custom composite decks, screened porches &amp; pergolas. Free estimate  -  call (571) 655-7207." speakable />
+      <WebPageSchema dateModified="2026-12-03" url="https://ldndecks.com/deck-builder-woodbridge-va" name="Deck Builder in Woodbridge, VA | Composite Decks | Loudoun Decks" description="Trusted deck builder in Woodbridge, VA. Trex product-line planning &amp; TimberTech and AZEK product planning. Custom composite decks, screened porches &amp; pergolas. Free estimate  -  call (571) 655-7207." speakable />
       <ServicesHeader
         subtext="Woodbridge, VA's Trusted Deck Company"
         title="Custom Deck Builder in Woodbridge, VA"
@@ -123,7 +123,7 @@ export default function DeckBuilderWoodbridgePage() {
       <ServiceMain
         subtitle="Prince William's Choice"
         title="Deck Builder Woodbridge VA  -  Premium Craftsmanship"
-        description="We build the outdoor spaces Woodbridge homeowners love. Custom designs, HOA-ready plans, and premium composite materials starting at a written estimate."
+        description="We build the outdoor spaces Woodbridge homeowners love. Custom designs, HOA-ready plans, and premium composite materials priced in a written estimate after a site visit."
         listItems={[
           "Trex, TimberTech and AZEK material planning",
           "Full Prince William HOA & Permit management",

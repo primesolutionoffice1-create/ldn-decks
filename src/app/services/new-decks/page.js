@@ -18,7 +18,7 @@ import { buildMetadata } from '@/lib/seo';
 export const metadata = buildMetadata({
   path: "/services/new-decks",
   title: "New Deck Design and Construction | Loudoun Decks",
-  description: "Custom deck design and construction in Northern Virginia. Trex, TimberTech, wood, permit planning, HOA support, footings and framing from a written estimate.",
+  description: "Custom deck design and construction in Northern Virginia. Trex, TimberTech, wood, permit planning, HOA support, footings and framing priced in a written estimate after a site visit.",
   image: "/social/new-decks-social.png",
 });
 
@@ -45,7 +45,7 @@ const expansionSections = [
       "Northern Virginia's climate — 90°F+ summers with 70%+ humidity, 50–80 freeze-thaw cycles per winter, heavy pollen in spring — punishes low-quality decking. Material selection is not a style decision; it is a performance decision. We install three categories of decking and guide homeowners to the right one based on budget, maintenance tolerance and aesthetic goals.",
     ],
     listItems: [
-      { label: "Trex composite", text: "A common premium composite choice. Capped polymer shell resists scratching, staining and fading. Transcend, Enhance and Select tiers from a written estimate. 25-year residential warranty. See the full [Trex product guide](/trex-decks)." },
+      { label: "Trex composite", text: "A common premium composite choice. Capped polymer shell resists scratching, staining and fading. Transcend, Enhance and Select tiers priced in a written estimate after a site visit. 25-year residential warranty. See the full [Trex product guide](/trex-decks)." },
       { label: "TimberTech / AZEK", text: "Premium PVC and composite lines with deeper wood-grain textures and the lowest moisture absorption in the category. AZEK Vintage is the gold standard for shaded or wooded lots. See our [TimberTech page](/timbertech-decks)." },
       { label: "Pressure-treated wood", text: "Still the right choice for budget-conscious projects where the homeowner accepts annual staining. We use #1 grade Southern Yellow Pine with ground-contact-rated posts and hot-dipped galvanized hardware. See our [composite vs wood comparison](/composite-deck-vs-wood-deck-virginia)." },
     ],
@@ -148,10 +148,10 @@ const authorityLinks = [
 export default function NewDecksPage() {
   return (
     <main>
-      <WebPageSchema dateModified="2026-10-18"
+      <WebPageSchema dateModified="2026-12-03"
         url="https://ldndecks.com/services/new-decks"
         name="New Deck Design and Construction | Loudoun Decks"
-        description="Custom deck design and construction in Northern Virginia. Trex, TimberTech, wood, permit planning, HOA support, footings and framing from a written estimate."
+        description="Custom deck design and construction in Northern Virginia. Trex, TimberTech, wood, permit planning, HOA support, footings and framing priced in a written estimate after a site visit."
         speakable
       />
       <ServiceSchema
@@ -175,7 +175,7 @@ export default function NewDecksPage() {
       <section style={{ backgroundColor: '#fff5f2', padding: '24px 20px', borderBottom: '1px solid #ffdbd1' }}>
         <div style={{ maxWidth: '900px', margin: '0 auto', textAlign: 'center' }}>
           <p data-speakable="true" style={{ fontSize: '16px', color: '#d14817', margin: 0, fontWeight: '500' }}>
-            <strong style={{ color: '#111', fontSize: '18px' }}>Custom deck projects from a written estimate</strong>
+            <strong style={{ color: '#111', fontSize: '18px' }}>Custom deck projects are priced in a written estimate after a site visit</strong>
             <br />
             Materials, size, elevation and design complexity affect pricing.{' '}
             <Link href="/deck-payment-estimator" style={{ color: '#d14817', textDecoration: 'underline', fontWeight: 600 }}>Estimate monthly payments</Link>{' · '}

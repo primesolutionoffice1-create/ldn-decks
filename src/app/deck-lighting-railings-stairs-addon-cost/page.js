@@ -30,19 +30,19 @@ const railings = [
 ];
 
 const stairs = [
-  { type: 'Single straight flight (3–4 risers)', range: 'a written estimate', notes: 'Most common — backyard ground transition' },
-  { type: 'Single straight flight (5–7 risers)', range: 'a written estimate', notes: 'Elevated deck with longer drop to grade' },
-  { type: 'L-shape stairs with landing', range: 'a written estimate', notes: 'Multi-direction descent; common for side-yard exits' },
-  { type: 'Wide entertainment stairs (6+ ft)', range: 'a written estimate', notes: 'Architectural focal point; doubles as casual seating' },
-  { type: 'Wraparound or cascading stairs', range: 'a written estimate', notes: 'Premium feature; common in McLean / Great Falls / Belmont' },
+  { type: 'Single straight flight (3–4 risers)', range: 'Written estimate after a site visit', notes: 'Most common — backyard ground transition' },
+  { type: 'Single straight flight (5–7 risers)', range: 'Written estimate after a site visit', notes: 'Elevated deck with longer drop to grade' },
+  { type: 'L-shape stairs with landing', range: 'Written estimate after a site visit', notes: 'Multi-direction descent; common for side-yard exits' },
+  { type: 'Wide entertainment stairs (6+ ft)', range: 'Written estimate after a site visit', notes: 'Architectural focal point; doubles as casual seating' },
+  { type: 'Wraparound or cascading stairs', range: 'Written estimate after a site visit', notes: 'Premium feature; common in McLean / Great Falls / Belmont' },
 ];
 
 const lighting = [
-  { name: 'Post-cap LED lights (4 corners)', range: 'a written estimate', notes: 'Basic safety/aesthetic lighting' },
-  { name: 'Riser lights (full stair set)', range: 'a written estimate', notes: 'Safety lighting for stairs; significant nighttime improvement' },
-  { name: 'Under-rail LED strip', range: 'a written estimate', notes: 'Continuous accent lighting around perimeter' },
-  { name: 'Recessed deck lights (8–16 fixtures)', range: 'a written estimate', notes: 'Premium ambient lighting in the deck surface' },
-  { name: 'Smart-controlled system w/ app', range: 'a written estimate', notes: 'Multi-zone control; color-changing; integrates with home automation' },
+  { name: 'Post-cap LED lights (4 corners)', range: 'Written estimate after a site visit', notes: 'Basic safety/aesthetic lighting' },
+  { name: 'Riser lights (full stair set)', range: 'Written estimate after a site visit', notes: 'Safety lighting for stairs; significant nighttime improvement' },
+  { name: 'Under-rail LED strip', range: 'Written estimate after a site visit', notes: 'Continuous accent lighting around perimeter' },
+  { name: 'Recessed deck lights (8–16 fixtures)', range: 'Written estimate after a site visit', notes: 'Premium ambient lighting in the deck surface' },
+  { name: 'Smart-controlled system w/ app', range: 'Written estimate after a site visit', notes: 'Multi-zone control; color-changing; integrates with home automation' },
 ];
 
 const faqs = [
@@ -117,9 +117,9 @@ export default function DeckAddOnCostPage() {
         path={PATH}
         image="/showcase/light-img.jpeg"
         datePublished="2026-05-27"
-        dateModified="2026-10-18"
+        dateModified="2026-12-03"
       />
-      <WebPageSchema dateModified="2026-10-18" url={`https://ldndecks.com${PATH}`} name="Deck Lighting, Railings &amp; Stairs: Add-On Cost Guide (2026)" description="Real cost for deck lighting, railings, and stairs in Northern Virginia. Per-linear-foot pricing, full package examples, and impact on monthly payment." speakable />
+      <WebPageSchema dateModified="2026-12-03" url={`https://ldndecks.com${PATH}`} name="Deck Lighting, Railings &amp; Stairs: Add-On Cost Guide (2026)" description="Real cost for deck lighting, railings, and stairs in Northern Virginia. Per-linear-foot pricing, full package examples, and impact on monthly payment." speakable />
 
       <section style={{ background: 'var(--color-dark)', color: '#fff', padding: '4rem 0' }}>
         <div style={S.container}>
@@ -200,7 +200,7 @@ export default function DeckAddOnCostPage() {
 
           <h2 style={S.h2}>How Add-Ons Move the Monthly Payment</h2>
           <p style={S.p}>
-            Each add-on category typically adds a written estimate to project amount, which translates to roughly
+            Each add-on category typically adds an amount in the written estimate to project amount, which translates to roughly
             a payment the lender calculates in financing at typical rates over 10 years. A premium package (upgraded railings + full
             lighting + entertainment stairs) can add a written estimate, which is a payment the lender calculates. Build the budget
             knowing the financing impact, not just the sticker price.

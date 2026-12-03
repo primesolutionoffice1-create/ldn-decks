@@ -15,7 +15,7 @@ import { buildMetadata } from '@/lib/seo';
 export const metadata = buildMetadata({
   path: '/mclean-great-falls-premium-deck-budget',
   title: 'McLean & Great Falls Premium Deck Budget Guide (2026)',
-  description: 'Premium deck cost in McLean and Great Falls VA — typical a written estimate projects with AZEK Vintage, cable railings, integrated lighting, and covered structures.',
+  description: 'Premium decks in McLean and Great Falls, including AZEK Vintage, cable railings, integrated lighting, and covered structures. Priced in a written estimate after a site visit.',
   image: '/social/mclean-great-falls-premium-deck-budget-social.png',
 });
 
@@ -24,19 +24,19 @@ const PATH = '/mclean-great-falls-premium-deck-budget';
 const tiers = [
   {
     name: 'Premium Open Deck',
-    range: 'a written estimate',
+    range: 'Written estimate after a site visit',
     desc: '500–700 sqft AZEK Vintage or Trex Signature with aluminum or cable railings and full lighting package',
     monthly: 'a payment the lender calculates (10y)',
   },
   {
     name: 'Premium with Pergola',
-    range: 'a written estimate',
+    range: 'Written estimate after a site visit',
     desc: 'Premium deck with louvered or cedar pergola, integrated lighting, picture-frame border, and high-end railings',
     monthly: 'a payment the lender calculates (10y)',
   },
   {
     name: 'Covered Premium Deck',
-    range: 'a written estimate',
+    range: 'Written estimate after a site visit',
     desc: 'Full hip or gable roof matching the house, AZEK Vintage or wide-plank PVC, integrated audio/lighting/heating',
     monthly: 'a payment the lender calculates (10y)',
   },
@@ -94,13 +94,13 @@ export default function MclenGreatFallsPremiumPage() {
       <JsonLd data={faqSchema} />
       <ArticleSchema
         title="McLean & Great Falls Premium Deck Budget Guide (2026)"
-        description="Premium deck cost in McLean and Great Falls VA — typical a written estimate projects with AZEK Vintage, cable railings, integrated lighting, and covered structures."
+        description="Premium decks in McLean and Great Falls, including AZEK Vintage, cable railings, integrated lighting, and covered structures. Priced in a written estimate after a site visit."
         path={PATH}
         image="/showcase/img20.jpg"
         datePublished="2026-05-27"
-        dateModified="2026-10-18"
+        dateModified="2026-12-03"
       />
-      <WebPageSchema dateModified="2026-10-18" url={`https://ldndecks.com${PATH}`} name="McLean &amp; Great Falls Premium Deck Budget Guide (2026)" description="Premium deck cost in McLean and Great Falls VA — typical a written estimate projects with AZEK Vintage, cable railings, integrated lighting, and covered structures." speakable />
+      <WebPageSchema dateModified="2026-12-03" url={`https://ldndecks.com${PATH}`} name="McLean &amp; Great Falls Premium Deck Budget Guide (2026)" description="Premium decks in McLean and Great Falls, including AZEK Vintage, cable railings, integrated lighting, and covered structures. Priced in a written estimate after a site visit." speakable />
 
       <section style={{ background: 'var(--color-dark)', color: '#fff', padding: '4rem 0' }}>
         <div style={S.container}>
@@ -168,7 +168,7 @@ export default function MclenGreatFallsPremiumPage() {
           <h2 style={S.h2}>What Drives Premium Pricing in These Markets</h2>
           <ul style={{ paddingLeft: '1.25rem', marginBottom: '1.5rem', lineHeight: 1.85 }}>
             <li><strong>Material:</strong> AZEK Vintage or Trex Signature (priced in a written estimate) rather than entry composite</li>
-            <li><strong>Railings:</strong> Aluminum or cable rather than composite — adds a written estimate/linear ft</li>
+            <li><strong>Railings:</strong> Aluminum or cable rather than composite — adds an amount in the written estimate/linear ft</li>
             <li><strong>Lighting:</strong> Recessed deck lights, smart-controlled stair lights, integrated post lighting</li>
             <li><strong>Structure:</strong> Often a pergola or covered roof rather than open deck</li>
             <li><strong>Finish details:</strong> Picture-frame borders, multi-color inlays, built-in seating, planter benches</li>
@@ -192,7 +192,7 @@ export default function MclenGreatFallsPremiumPage() {
           <h2 style={S.h2}>Permit and Timeline Notes</h2>
           <p style={S.p}>
             Fairfax County permit review for premium and covered decks runs 3–6 weeks. Premium projects almost always
-            require engineering drawings (a written estimate), particularly for covered structures, steel framing, or sloped
+            require engineering drawings (priced in a written estimate after a site visit), particularly for covered structures, steel framing, or sloped
             sites. We coordinate the structural review and coordinate the permit submission. HOA review, where
             applicable, runs in parallel.
           </p>

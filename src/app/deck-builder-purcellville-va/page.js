@@ -108,7 +108,7 @@ export default function PurcellvilleDeckBuilderPage() {
   return (
     <main>
       <LocalBusinessSchema city="Purcellville" url="https://ldndecks.com/deck-builder-purcellville-va" />
-      <WebPageSchema dateModified="2026-11-01" url="https://ldndecks.com/deck-builder-purcellville-va" name="Deck Builder in Purcellville, VA | Custom Trex & Cedar Decks" description="Deck builder in Purcellville, VA. Composite and cedar decks for western Loudoun's larger lots and mountain views. Cable railings, pergolas, multi-level designs. Loudoun County permits handled. Free estimate." speakable />
+      <WebPageSchema dateModified="2026-12-03" url="https://ldndecks.com/deck-builder-purcellville-va" name="Deck Builder in Purcellville, VA | Custom Trex & Cedar Decks" description="Deck builder in Purcellville, VA. Composite and cedar decks for western Loudoun's larger lots and mountain views. Cable railings, pergolas, multi-level designs. Loudoun County permits handled. Free estimate." speakable />
       <ServicesHeader
         subtext="Purcellville, VA's Trusted Deck Company"
         title="Custom Deck Builder in Purcellville, VA"
@@ -117,7 +117,7 @@ export default function PurcellvilleDeckBuilderPage() {
       <ServiceMain
         subtitle="Built for Western Loudoun's Larger Lots"
         title="Deck Builder Purcellville VA  -  Premium Craftsmanship"
-        description="We design decks that match western Loudoun's rural character and mountain views. Composite, cedar and IPE on lots from half an acre to multi-acre properties. From a written estimate."
+        description="We design decks that match western Loudoun's rural character and mountain views. Composite, cedar and IPE on lots from half an acre to multi-acre properties. Priced in a written estimate after a site visit."
         listItems={[
           "Trex, TimberTech and AZEK material planning  -  plus cedar and IPE builds",
           "Cable & glass railing for Blue Ridge mountain views",

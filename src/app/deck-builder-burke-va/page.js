@@ -107,7 +107,7 @@ export default function DeckBuilderBurkePage() {
   return (
     <main>
       <LocalBusinessSchema city="Burke" url="https://ldndecks.com/deck-builder-burke-va" />
-      <WebPageSchema dateModified="2026-11-01" url="https://ldndecks.com/deck-builder-burke-va" name="Deck Builder in Burke, VA | Composite Decks | Loudoun Decks" description="Deck builder in Burke, VA. Custom Trex composite decks replacing aging wood in Burke Centre, Lakewood Hills &amp; Rolling Valley. Fairfax County permits handled. Free estimate  -  (571) 655-7207." speakable />
+      <WebPageSchema dateModified="2026-12-03" url="https://ldndecks.com/deck-builder-burke-va" name="Deck Builder in Burke, VA | Composite Decks | Loudoun Decks" description="Deck builder in Burke, VA. Custom Trex composite decks replacing aging wood in Burke Centre, Lakewood Hills &amp; Rolling Valley. Fairfax County permits handled. Free estimate  -  (571) 655-7207." speakable />
       <ServicesHeader
         subtext="Burke, VA's Trusted Deck Company"
         title="Custom Deck Builder in Burke, VA"
@@ -116,7 +116,7 @@ export default function DeckBuilderBurkePage() {
       <ServiceMain
         subtitle="Established Neighborhoods, Modern Decks"
         title="Deck Builder Burke VA  -  Premium Quality"
-        description="Burke's mature neighborhoods deserve decks built to last. We replace 20-30+ year-old wood decks with Trex and TimberTech composite, engineered for Burke's shaded lots and heavy tree canopy. Projects from a written estimate."
+        description="Burke's mature neighborhoods deserve decks built to last. We replace 20-30+ year-old wood decks with Trex and TimberTech composite, engineered for Burke's shaded lots and heavy tree canopy. Priced in a written estimate after a site visit."
         listItems={[
           "Trex, TimberTech and AZEK material planning",
           "Full deck replacement  -  footings to finish",

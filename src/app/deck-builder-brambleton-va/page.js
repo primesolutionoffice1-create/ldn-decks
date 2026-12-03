@@ -112,7 +112,7 @@ export default function BrambletonDeckBuilderPage() {
   return (
     <main>
       <LocalBusinessSchema city="Brambleton" url="https://ldndecks.com/deck-builder-brambleton-va" />
-      <WebPageSchema dateModified="2026-11-01" url="https://ldndecks.com/deck-builder-brambleton-va" name="Deck Builder in Brambleton, VA | Custom Trex Decks" description="Deck builder in Brambleton, VA. Composite decks built for Brambleton Community Association (BCA) Design Review Board approval. Builder-grade upgrades, composite railings, post cap lights. Loudoun County permits handled. Free estimate." speakable />
+      <WebPageSchema dateModified="2026-12-03" url="https://ldndecks.com/deck-builder-brambleton-va" name="Deck Builder in Brambleton, VA | Custom Trex Decks" description="Deck builder in Brambleton, VA. Composite decks built for Brambleton Community Association (BCA) Design Review Board approval. Builder-grade upgrades, composite railings, post cap lights. Loudoun County permits handled. Free estimate." speakable />
       <ServicesHeader
         subtext="Brambleton, VA's Trusted Deck Company"
         title="Custom Deck Builder in Brambleton, VA"
@@ -121,7 +121,7 @@ export default function BrambletonDeckBuilderPage() {
       <ServiceMain
         subtitle="Built for Brambleton's DRB Standards"
         title="Deck Builder Brambleton VA  -  Premium Craftsmanship"
-        description="We replace aging builder-grade PT decks with composite and handle the BCA Design Review Board process from drawings to approval. Most projects a written estimate."
+        description="We replace aging builder-grade PT decks with composite and handle the BCA Design Review Board process from drawings to approval. Each project is priced in a written estimate after a site visit."
         listItems={[
           "Trex, TimberTech and AZEK material planning",
           "BCA Design Review Board submissions prepared and timed",

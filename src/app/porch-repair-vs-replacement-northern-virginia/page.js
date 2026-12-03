@@ -16,7 +16,7 @@ const REPAIR_RULE = 'Repair when the damage is limited to surface boards, screen
 export const metadata = buildMetadata({
   path: '/porch-repair-vs-replacement-northern-virginia',
   title: 'Porch Repair vs Replacement: Costs & Inspection in NoVA',
-  description: 'Repair your porch for a written estimate or replace for a written estimate. When each makes sense, inspection checklist, and cost comparison for Northern Virginia.',
+  description: 'Compare porch repair and replacement. Each scope is priced in a written estimate after a site visit. When each makes sense, inspection checklist, and cost comparison for Northern Virginia.',
   image: '/social/porch-repair-vs-replacement-social.png',
 });
 
@@ -35,7 +35,7 @@ export default function PorchRepairPage() {
   return (
     <>
       <JsonLd data={faqSchema} />
-      <WebPageSchema dateModified="2026-11-01" url="https://ldndecks.com/porch-repair-vs-replacement-northern-virginia" name="Porch Repair vs Replacement" description="Repair your porch for a written estimate or replace for a written estimate. When each makes sense, inspection checklist, and cost comparison for Northern Virginia." speakable />
+      <WebPageSchema dateModified="2026-12-03" url="https://ldndecks.com/porch-repair-vs-replacement-northern-virginia" name="Porch Repair vs Replacement" description="Compare porch repair and replacement. Each scope is priced in a written estimate after a site visit. When each makes sense, inspection checklist, and cost comparison for Northern Virginia." speakable />
       <section style={{ background: 'var(--color-dark)', color: '#fff', padding: '4rem 0' }}>
         <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
           <h1 style={{ fontSize: '2.5rem', fontWeight: 700, marginBottom: '1rem' }}>Porch Repair vs Replacement: Which Saves You Money?</h1>
@@ -64,7 +64,7 @@ export default function PorchRepairPage() {
           <h2 style={S.h2}>The &apos;Pick-Test&apos; How to Check Your Porch&apos;s Structural Integrity</h2>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 280px), 1fr))', gap: '1rem', marginBottom: '2rem' }}>
             <div style={{ background: '#e8f5e9', borderRadius: 8, padding: '1.5rem' }}>
-              <h3 style={{ fontWeight: 700, color: '#2e7d32', marginBottom: '0.75rem' }}>REPAIR ✓ (a written estimate)</h3>
+              <h3 style={{ fontWeight: 700, color: '#2e7d32', marginBottom: '0.75rem' }}>REPAIR ✓ (priced in a written estimate after a site visit)</h3>
               <ul style={{ paddingLeft: '1.25rem', fontSize: '0.95rem' }}>
                 <li style={{ marginBottom: '0.5rem' }}>Torn or damaged screens (replace panels)</li>
                 <li style={{ marginBottom: '0.5rem' }}>Worn/faded floor boards but frame is solid</li>
@@ -76,7 +76,7 @@ export default function PorchRepairPage() {
               </ul>
             </div>
             <div style={{ background: '#ffebee', borderRadius: 8, padding: '1.5rem' }}>
-              <h3 style={{ fontWeight: 700, color: '#c62828', marginBottom: '0.75rem' }}>REPLACE ✗ (a written estimate)</h3>
+              <h3 style={{ fontWeight: 700, color: '#c62828', marginBottom: '0.75rem' }}>REPLACE ✗ (priced in a written estimate after a site visit)</h3>
               <ul style={{ paddingLeft: '1.25rem', fontSize: '0.95rem' }}>
                 <li style={{ marginBottom: '0.5rem' }}>Posts rotting at base (structural failure risk)</li>
                 <li style={{ marginBottom: '0.5rem' }}>Roof sagging or rafters cracked</li>
@@ -95,16 +95,16 @@ export default function PorchRepairPage() {
               <thead><tr style={{ background: '#f5f5f5' }}>{['Repair', 'Cost Range', 'Timeline'].map(h => <th key={h} style={S.th}>{h}</th>)}</tr></thead>
               <tbody>
                 {[
-                  ['Screen panel replacement (per panel)', 'a written estimate', '1 day'],
-                  ['Full screen re-screening', 'a written estimate', '1–2 days'],
-                  ['Floor board replacement (partial)', 'a written estimate', '1–3 days'],
-                  ['Post repair/reinforcement', 'a written estimate', '1–2 days'],
-                  ['Railing repair/replacement', 'a written estimate', '1–2 days'],
-                  ['Roof leak repair', 'a written estimate', '1 day'],
-                  ['Ceiling repair/paint', 'a written estimate', '1–2 days'],
-                  ['Floor staining/refinishing', 'a written estimate', '2–3 days'],
-                  ['EZE-Breeze panel replacement', 'a written estimate/panel', '1 day'],
-                  ['Structural joist sister (reinforce)', 'a written estimate', '2–3 days'],
+                  ['Screen panel replacement (per panel)', 'Written estimate after a site visit', '1 day'],
+                  ['Full screen re-screening', 'Written estimate after a site visit', '1–2 days'],
+                  ['Floor board replacement (partial)', 'Written estimate after a site visit', '1–3 days'],
+                  ['Post repair/reinforcement', 'Written estimate after a site visit', '1–2 days'],
+                  ['Railing repair/replacement', 'Written estimate after a site visit', '1–2 days'],
+                  ['Roof leak repair', 'Written estimate after a site visit', '1 day'],
+                  ['Ceiling repair/paint', 'Written estimate after a site visit', '1–2 days'],
+                  ['Floor staining/refinishing', 'Written estimate after a site visit', '2–3 days'],
+                  ['EZE-Breeze panel replacement', 'priced per panel in the written estimate', '1 day'],
+                  ['Structural joist sister (reinforce)', 'Written estimate after a site visit', '2–3 days'],
                 ].map((row, i) => (
                   <tr key={i} style={{ background: i % 2 ? '#fafafa' : '#fff' }}>
                     {row.map((cell, j) => <td key={j} style={{ ...S.td, fontWeight: j === 0 ? 600 : 400 }}>{cell}</td>)}

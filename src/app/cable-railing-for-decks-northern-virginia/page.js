@@ -12,7 +12,7 @@ import NamedAuthor from '@/components/NamedAuthor';
 export const metadata = buildMetadata({
   path: '/cable-railing-for-decks-northern-virginia',
   title: 'Cable Railing for Decks (NoVA)',
-  description: 'Cable railing a written estimate/linear ft in Northern Virginia. Horizontal vs vertical, VA code requirements & HOA considerations. We install all types.',
+  description: 'Cable railing in Northern Virginia. Priced in a written estimate after a site visit. Horizontal vs vertical, VA code requirements & HOA considerations. We install all types.',
   image: '/social/cable-railing-decks-northern-virginia-social.png',
 });
 
@@ -32,7 +32,7 @@ export default function CableRailingPage() {
   return (
     <>
       <JsonLd data={faqSchema} />
-      <WebPageSchema dateModified="2026-10-18" url="https://ldndecks.com/cable-railing-for-decks-northern-virginia" name="Cable Railing for Decks (NoVA)" description="Cable railing a written estimate/linear ft in Northern Virginia. Horizontal vs vertical, VA code requirements &amp; HOA considerations. We install all types." speakable />
+      <WebPageSchema dateModified="2026-12-03" url="https://ldndecks.com/cable-railing-for-decks-northern-virginia" name="Cable Railing for Decks (NoVA)" description="Cable railing in Northern Virginia. Priced in a written estimate after a site visit. Horizontal vs vertical, VA code requirements &amp; HOA considerations. We install all types." speakable />
       <section style={{ background: 'var(--color-dark)', color: '#fff', padding: '4rem 0' }}>
         <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
           <h1 style={{ fontSize: '2.5rem', fontWeight: 700, marginBottom: '1rem' }}>Cable Railing for Decks in Northern Virginia</h1>
@@ -42,7 +42,7 @@ export default function CableRailingPage() {
       <section style={{ background: '#fff3e0', borderLeft: '4px solid var(--color-primary)', padding: '1.5rem 0' }}>
         <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
           <p style={{ fontWeight: 600, marginBottom: '0.5rem' }}>Quick Answer:</p>
-          <p>Cable railing costs <strong>a written estimate/linear ft installed</strong> (a written estimate for a typical deck). Meets Virginia code at ≤3&quot; spacing. Best for: elevated decks with scenic views. Check HOA first some restrict cable rail. We install Feeney CableRail, Atlantis Rail, and custom stainless systems.</p>
+          <p>Cable railing is <strong>priced in a written estimate after a site visit</strong>, including a typical deck. Meets Virginia code at ≤3&quot; spacing. Best for: elevated decks with scenic views. Check HOA first some restrict cable rail. We install Feeney CableRail, Atlantis Rail, and custom stainless systems.</p>
         </div>
       </section>
       <article style={{ padding: '4rem 0' }}>
@@ -132,7 +132,7 @@ export default function CableRailingPage() {
             <li style={{ marginBottom: '0.5rem', lineHeight: 1.7 }}>✅ Modern or contemporary home design</li>
             <li style={{ marginBottom: '0.5rem', lineHeight: 1.7 }}>✅ No small children (or choose vertical cables)</li>
             <li style={{ marginBottom: '0.5rem', lineHeight: 1.7 }}>✅ HOA approves cable railing</li>
-            <li style={{ marginBottom: '0.5rem', lineHeight: 1.7 }}>❌ Avoid if: small children, traditional HOA, budget under a written estimate for railings</li>
+            <li style={{ marginBottom: '0.5rem', lineHeight: 1.7 }}>❌ Avoid if: small children, traditional HOA, a tight railing budget. The price is in a written estimate after a site visit</li>
           </ul>
 
           <h2 style={S.h2}>Brands We Install</h2>
@@ -151,7 +151,7 @@ export default function CableRailingPage() {
 
           <h2 style={{ ...S.h2, marginTop: '2.5rem' }}>FAQ</h2>
           {[
-            { q: "How much does cable railing cost?", a: "a written estimate/linear ft installed. Typical 60ft deck: a written estimate." },
+            { q: "How much does cable railing cost?", a: "priced in a written estimate after a site visit installed. Typical 60ft deck: priced in a written estimate after a site visit." },
             { q: "Is it code-compliant in Virginia?", a: "Yes at ≤3\" cable spacing and 200-lb load rating. We ensure code compliance on every install." },
             { q: "HOA-approved?", a: "Varies. Some restrict cable rail. We check your HOA first. Aluminum is a good alternative if restricted." },
             { q: "Horizontal or vertical?", a: "Horizontal is more popular and 10-20% cheaper. Vertical is safer for homes with small children." },

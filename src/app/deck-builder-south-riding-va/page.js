@@ -82,7 +82,7 @@ const expansionSections = [
     paragraphs: [
       "South Riding was built in phases from 1998 through 2015, and nearly every home came with a basic pressure-treated wood deck. Those early decks are now 10 to 25 years old  -  graying, splintering, and past the point where annual staining makes economic sense. The community is in the middle of a generational upgrade cycle, and composite decking is the standard replacement.",
       "The typical South Riding upgrade replaces the old PT boards with Trex Enhance or Transcend composite, swaps out the original wood railings for aluminum or composite railings, and adds hidden fasteners for a clean surface. If the existing frame is structurally sound  -  and on decks under 15 years old it often is  -  resurfacing keeps a sound frame instead of rebuilding it compared to a full tear-down and rebuild.",
-      "What makes South Riding projects predictable is lot consistency. Most homes sit on similar suburban lots with similar deck footprints (300-500 sqft), similar floor heights and similar access paths. That consistency lets us estimate accurately and build efficiently, keeping most projects in the a written estimate range."
+      "What makes South Riding projects predictable is lot consistency. Most homes sit on similar suburban lots with similar deck footprints (300-500 sqft), similar floor heights and similar access paths. That consistency lets us estimate accurately and build efficiently, keeping most projects in a range that is priced in a written estimate after a site visit."
     ]
   },
   {
@@ -112,7 +112,7 @@ export default function SouthRidingDeckBuilderPage() {
   return (
     <main>
       <LocalBusinessSchema city="South Riding" url="https://ldndecks.com/deck-builder-south-riding-va" />
-      <WebPageSchema dateModified="2026-11-01" url="https://ldndecks.com/deck-builder-south-riding-va" name="Deck Builder in South Riding, VA | Custom Trex Decks" description="Deck builder in South Riding, VA. Composite decks built for South Riding Proprietary (SRP) Design Review Committee approval. Builder-grade upgrades, under-deck drainage, aluminum railings. Loudoun County permit planning support. Free estimate." speakable />
+      <WebPageSchema dateModified="2026-12-03" url="https://ldndecks.com/deck-builder-south-riding-va" name="Deck Builder in South Riding, VA | Custom Trex Decks" description="Deck builder in South Riding, VA. Composite decks built for South Riding Proprietary (SRP) Design Review Committee approval. Builder-grade upgrades, under-deck drainage, aluminum railings. Loudoun County permit planning support. Free estimate." speakable />
       <ServicesHeader
         subtext="South Riding, VA's Trusted Deck Company"
         title="Custom Deck Builder in South Riding, VA"
@@ -121,7 +121,7 @@ export default function SouthRidingDeckBuilderPage() {
       <ServiceMain
         subtitle="Built for South Riding's DRC Standards"
         title="Deck Builder South Riding VA  -  Premium Craftsmanship"
-        description="We replace aging builder-grade PT decks with composite and handle the SRP Design Review Committee process from drawings to approval. Most projects a written estimate."
+        description="We replace aging builder-grade PT decks with composite and handle the SRP Design Review Committee process from drawings to approval. Each project is priced in a written estimate after a site visit."
         listItems={[
           "Trex, TimberTech and AZEK material planning",
           "SRP Design Review Committee submissions prepared and timed",

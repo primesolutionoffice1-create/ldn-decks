@@ -106,7 +106,7 @@ const expansionSections = [
 const lightingFaqs = [
   {
     q: "How much does deck stair lighting cost in Northern Virginia?",
-    a: "A typical low-voltage LED stair lighting package for a residential deck in Loudoun, Fairfax, or Prince William County ranges from the amount in a written estimate installed, depending on the number of fixtures and whether wiring is pre-run during construction or retrofitted."
+    a: "A typical low-voltage LED stair lighting package for a residential deck in Loudoun, Fairfax, or Prince William County is priced in a written estimate after a site visit. The price depends installed, depending on the number of fixtures and whether wiring is pre-run during construction or retrofitted."
   },
   {
     q: "How long does a deck lighting installation take?",
@@ -133,7 +133,7 @@ const lightingFaqs = [
 export default function DeckStairLightingPage() {
   return (
     <main>
-      <WebPageSchema dateModified="2026-10-18" url="https://ldndecks.com/services/deck-stair-lighting" name="Deck Stair Lighting Loudoun VA | LDN Decks" description="Custom-built LED lighting systems installed directly into your deck stairs - clean, modern, and built to last in Loudoun, Fairfax &amp; Prince William County." speakable />
+      <WebPageSchema dateModified="2026-12-03" url="https://ldndecks.com/services/deck-stair-lighting" name="Deck Stair Lighting Loudoun VA | LDN Decks" description="Custom-built LED lighting systems installed directly into your deck stairs - clean, modern, and built to last in Loudoun, Fairfax &amp; Prince William County." speakable />
       <ServiceSchema
         name="Deck & Stair Lighting"
         description="Integrated LED deck lighting, stair riser lights, post cap lights, and under-rail strips for Northern Virginia decks."
