@@ -174,11 +174,11 @@ export default function GazeboPergolaPage() {
             </thead>
             <tbody>
               {[
-                ['Basic attached', '8x10 to 12x14', 'Pressure-treated wood', 'priced in a written estimate after a site visit', 'Budget shade over deck'],
-                ['Standard attached', '10x12 to 14x16', 'Vinyl/composite/cedar', 'priced in a written estimate after a site visit', 'Most popular low maintenance'],
-                ['Freestanding', '10x10 to 16x20', 'Vinyl/composite/wood', 'priced in a written estimate after a site visit', 'Garden focal point, patio shade'],
-                ['Louvered roof (motorized)', '10x12 to 16x20', 'Aluminum + composite', 'priced in a written estimate after a site visit', 'Adjustable shade + rain protection'],
-                ['Pergola + deck combo', 'Varies', 'Matches deck material', 'priced in a written estimate after a site visit total', 'Complete outdoor room'],
+                ['Basic attached', '8x10 to 12x14', 'Pressure-treated wood', 'depends on size, material line, railing, height, stairs, permits, and access', 'Budget shade over deck'],
+                ['Standard attached', '10x12 to 14x16', 'Vinyl/composite/cedar', 'depends on size, material line, railing, height, stairs, permits, and access', 'Most popular low maintenance'],
+                ['Freestanding', '10x10 to 16x20', 'Vinyl/composite/wood', 'depends on size, material line, railing, height, stairs, permits, and access', 'Garden focal point, patio shade'],
+                ['Louvered roof (motorized)', '10x12 to 16x20', 'Aluminum + composite', 'depends on size, material line, railing, height, stairs, permits, and access', 'Adjustable shade + rain protection'],
+                ['Pergola + deck combo', 'Varies', 'Matches deck material', 'depends on the combined scope', 'Complete outdoor room'],
               ].map((row, i) => (
                 <tr key={i} style={{ background: i % 2 ? '#fafafa' : '#fff' }}>
                   {row.map((cell, j) => (

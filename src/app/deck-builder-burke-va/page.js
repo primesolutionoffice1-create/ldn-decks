@@ -45,7 +45,7 @@ const inclusions = [
 const burkeFAQs = [
   {
     q: "How much does a new deck cost in Burke, VA?",
-    a: "Burke composite deck projects are typically priced in a written estimate, depending on size, material tier and site conditions. A standard 300-400 sqft Trex Transcend deck with aluminum railings is priced in a written estimate installed. Full replacements that require new footings and framing sit at the higher end. We provide itemized estimates after a site visit  -  no ballpark numbers over the phone."
+    a: "Burke composite deck projects depend on size, material, and access, depending on size, material tier and site conditions. A standard 300-400 sqft Trex Transcend deck with aluminum railings depends on the material line, the size, and site access installed. Full replacements that require new footings and framing sit at the higher end. We provide itemized estimates after a site visit  -  no ballpark numbers over the phone. Your price comes from a written estimate after a site visit."
   },
   {
     q: "Does Burke Centre HOA allow composite decking?",
@@ -82,7 +82,7 @@ const expansionSections = [
     title: "Fairfax County Permits for Burke Properties",
     paragraphs: [
       "Burke is unincorporated Fairfax County, so all deck permits run through the county's Land Development Services office. A standard deck permit requires a site plan, structural drawings showing footing size and spacing, ledger connection details and guardrail specifications. Plan review currently runs 3-6 weeks, with occasional longer waits during peak season.",
-      "We prepare the full submission package  -  engineered drawings that meet Fairfax County's requirements  -  and file it electronically. Once approved, three inspections follow: footing, framing and final. Our crew schedules each inspection at the appropriate build phase so there is no idle time between steps. The permit fee for a typical Burke deck is priced in a written estimate depending on project valuation."
+      "We prepare the full submission package  -  engineered drawings that meet Fairfax County's requirements  -  and file it electronically. Once approved, three inspections follow: footing, framing and final. Our crew schedules each inspection at the appropriate build phase so there is no idle time between steps. The permit fee for a typical Burke deck depends on the material line, the size, and site access depending on project valuation."
     ]
   },
   {
@@ -98,7 +98,7 @@ const expansionSections = [
     paragraphs: [
       "A screened porch paired with an open deck is one of the most common builds we do in Burke. The combination gives homeowners a bug-free dining or seating area under roof and an open section for grilling and sun. In Burke's tree-heavy lots, the screened section also keeps falling debris off the furniture.",
       "Structurally, we frame the screened porch into the deck from the start. The posts, headers and roof tie-in are part of the original engineering, not an afterthought. This means one permit, one build schedule and a finished product that looks intentional rather than added on. The roof pitch is set to clear the home's existing roofline and drain properly  -  a detail that matters on Burke's tight-setback lots.",
-      "Cost for a combined deck-and-screened-porch build in Burke typically is priced in a written estimate depending on total square footage and finish level. It is a larger investment than a deck alone, but it effectively adds a three-season room to the home at a fraction of what an interior addition would cost."
+      "Cost for a combined deck-and-screened-porch build in Burke depends on the material line, the size, and site access depending on total square footage and finish level. It is a larger investment than a deck alone, but it effectively adds a three-season room to the home at a fraction of what an interior addition would cost."
     ]
   }
 ];
@@ -116,7 +116,7 @@ export default function DeckBuilderBurkePage() {
       <ServiceMain
         subtitle="Established Neighborhoods, Modern Decks"
         title="Deck Builder Burke VA  -  Premium Quality"
-        description="Burke's mature neighborhoods deserve decks built to last. We replace 20-30+ year-old wood decks with Trex and TimberTech composite, engineered for Burke's shaded lots and heavy tree canopy. Projects priced in a written estimate after a site visit."
+        description="Burke's mature neighborhoods deserve decks built to last. We replace 20-30+ year-old wood decks with Trex and TimberTech composite, engineered for Burke's shaded lots and heavy tree canopy. Projects depends on size, material line, railing, height, stairs, permits, and access."
         listItems={[
           "Trex, TimberTech and AZEK material planning",
           "Full deck replacement  -  footings to finish",

@@ -12,17 +12,17 @@ import NamedAuthor from '@/components/NamedAuthor';
 export const metadata = buildMetadata({
   path: '/deck-staining-northern-virginia',
   title: 'Deck Staining in Northern Virginia',
-  description: 'Professional deck staining in Northern Virginia. Priced in a written estimate. Protects against Virginia freeze-thaw, UV, and humidity. Free estimate. Call (571) 655-7207.',
+  description: 'Professional deck staining in Northern Virginia. Depends on size, material, and access. Protects against Virginia freeze-thaw, UV, and humidity. Free estimate. Call (571) 655-7207.',
   image: '/social/deck-staining-northern-virginia-social.png',
 });
 
 const faqSchema = {
   "@context": "https://schema.org", "@type": "FAQPage",
   mainEntity: [
-    { "@type": "Question", name: "How much does deck staining cost in Northern Virginia?", acceptedAnswer: { "@type": "Answer", text: "Professional deck staining in Northern Virginia is priced in a written estimate per square foot, or priced in a written estimate after a site visit for a typical 200-300 sqft deck. Price depends on deck condition, stain type, and prep work required." } },
+    { "@type": "Question", name: "How much does deck staining cost in Northern Virginia?", acceptedAnswer: { "@type": "Answer", text: "Professional deck staining depends on the deck size, the condition of the boards, the stain, and how much prep the surface needs. A 200 to 300 square foot deck is a typical visit. Your price comes from a written estimate after a site visit." } },
     { "@type": "Question", name: "How often should you stain a deck in Virginia?", acceptedAnswer: { "@type": "Answer", text: "Every 1-2 years for high-traffic decks, every 2-3 years for moderate use. Virginia's freeze-thaw cycles and UV exposure break down stain faster than milder climates. South-facing decks need more frequent treatment." } },
     { "@type": "Question", name: "What's the best time to stain a deck in Virginia?", acceptedAnswer: { "@type": "Answer", text: "Late spring (April-May) or early fall (September-October) when temperatures are 50-85°F with low humidity and no rain forecast for 48 hours. Avoid summer heat (stain dries too fast) and winter cold (won't cure)." } },
-    { "@type": "Question", name: "Should I stain or replace my old deck?", acceptedAnswer: { "@type": "Answer", text: "Stain if: boards are structurally sound, just faded or gray. Replace if: boards are soft, splintering badly, or rotting. If you're spending priced in a written estimate after a site visit on staining an old deck, consider resurfacing with composite the last stain job you'll ever need." } },
+    { "@type": "Question", name: "Should I stain or replace my old deck?", acceptedAnswer: { "@type": "Answer", text: "Stain if: boards are structurally sound, just faded or gray. Replace if: boards are soft, splintering badly, or rotting. If you're spending depends on size, material line, railing, height, stairs, permits, and access on staining an old deck, consider resurfacing with composite the last stain job you'll ever need. Your price comes from a written estimate after a site visit." } },
   ],
 };
 
@@ -32,7 +32,7 @@ export default function DeckStainingPage() {
   return (
     <>
       <JsonLd data={faqSchema} />
-      <WebPageSchema dateModified="2026-10-18" url="https://ldndecks.com/deck-staining-northern-virginia" name="Deck Staining in Northern Virginia" description="Professional deck staining in Northern Virginia. Priced in a written estimate. Protects against Virginia freeze-thaw, UV, and humidity. Free estimate. Call (571) 655-7207." speakable />
+      <WebPageSchema dateModified="2026-10-18" url="https://ldndecks.com/deck-staining-northern-virginia" name="Deck Staining in Northern Virginia" description="Professional deck staining in Northern Virginia. The price depends on size, material, and access. Protects against Virginia freeze-thaw, UV, and humidity. Free estimate. Call (571) 655-7207." speakable />
 
       <section style={{ background: 'var(--color-dark)', color: '#fff', padding: '4rem 0' }}>
         <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
@@ -140,7 +140,7 @@ export default function DeckStainingPage() {
 
           <h2 style={{ ...S.h2, marginTop: '2.5rem' }}>Frequently Asked Questions</h2>
           {[
-            { q: "How much does deck staining cost?", a: "priced in a written estimate, or priced in a written estimate after a site visit for a typical 200-300 sqft deck including power washing and prep." },
+            { q: "How much does deck staining cost?", a: "The price depends on the deck size, the condition of the boards, the stain, and how much washing and prep the surface needs. A 200 to 300 square foot deck is a typical visit. Your price comes from a written estimate after a site visit." },
             { q: "How often should I stain in Virginia?", a: "Every 1-3 years depending on stain type, sun exposure, and traffic. Semi-transparent every 2-3 years is the sweet spot." },
             { q: "Best time to stain?", a: "Late spring (April-May) or early fall (September-October). 50-85°F, low humidity, no rain for 48 hours." },
             { q: "Stain or replace?", a: "Stain if boards are sound but faded. Replace/resurface if boards are soft, rotting, or splintering badly." },

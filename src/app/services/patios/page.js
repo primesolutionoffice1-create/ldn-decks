@@ -47,7 +47,7 @@ const patioCostRows = [
 const materialComparison = [
   {
     name: 'Concrete Pavers',
-    cost: 'priced in a written estimate',
+    cost: 'depends on size, material, and access',
     durability: '30+ years',
     freezeThaw: 'Excellent — individually flexible',
     look: 'Uniform, engineered',
@@ -56,16 +56,16 @@ const materialComparison = [
   },
   {
     name: 'Stamped Concrete',
-    cost: 'priced in a written estimate',
+    cost: 'depends on size, material, and access',
     durability: '15–25 years',
     freezeThaw: 'Vulnerable — cracks if base settles',
     look: 'Mimics stone or brick patterns',
     repair: 'Patch and re-stamp; rarely invisible',
-    bestFor: 'Larger footprints, budgets priced in a written estimate after a site visit, walkway connectors',
+    bestFor: 'Larger footprints, budgets depends on size, material line, railing, height, stairs, permits, and access, walkway connectors',
   },
   {
     name: 'Natural Stone (Bluestone / Flagstone)',
-    cost: 'priced in a written estimate',
+    cost: 'depends on size, material, and access',
     durability: '50+ years',
     freezeThaw: 'Excellent — natural stone, replaceable piece by piece',
     look: 'Premium, distinctive, color depth no synthetic can match',
@@ -74,7 +74,7 @@ const materialComparison = [
   },
   {
     name: 'Travertine',
-    cost: 'priced in a written estimate',
+    cost: 'depends on size, material, and access',
     durability: '40+ years',
     freezeThaw: 'Excellent — naturally cool, low absorption when sealed',
     look: 'European, soft cream to walnut tones',
@@ -96,7 +96,7 @@ const patioProcess = [
 const patioFAQs = [
   {
     question: 'How much does a patio cost in Northern Virginia in 2026?',
-    answer: 'A custom patio in Loudoun, Fairfax, or Prince William County is priced in a written estimate. The only patio total in the September–October 2026 quote set is one under-deck concrete patio, 7×12, quoted at $5,215. That is a quoted price, not a fixed contract price, and not a paver, flagstone, or stamped-concrete range. Material and footprint change the scope. The written estimate after an on-site visit is the only project price.'
+    answer: 'A custom patio in Loudoun, Fairfax, or Prince William County depends on the material line, the size, and site access. The only patio total in the September–October 2026 quote set is one under-deck concrete patio, 7×12, quoted at $5,215. That is a quoted price, not a fixed contract price, and not a paver, flagstone, or stamped-concrete range. Material and footprint change the scope. The written estimate after an on-site visit is the only project price.'
   },
   {
     question: 'Pavers vs stamped concrete vs natural stone — which is best for NoVA?',
@@ -194,7 +194,7 @@ export default function PatiosPage() {
           <div style={S.callout}>
             <strong style={{ display: 'block', marginBottom: '0.5rem', fontSize: '1.05rem' }}>Quick Answer</strong>
             <p style={{ margin: 0, lineHeight: 1.7 }} data-speakable>
-              A custom patio in Northern Virginia is priced in a written estimate. Material, footprint, and drainage change the scope. Loudoun Decks is a Virginia Class A contractor. The estimate is itemized after an on-site visit. Service area: Loudoun, Fairfax, Prince William, and Arlington counties.
+              A custom patio in Northern Virginia depends on the material line, the size, and site access. Material, footprint, and drainage change the scope. Loudoun Decks is a Virginia Class A contractor. The estimate is itemized after an on-site visit. Service area: Loudoun, Fairfax, Prince William, and Arlington counties. Your price comes from a written estimate after a site visit.
             </p>
           </div>
 

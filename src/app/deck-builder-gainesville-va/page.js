@@ -49,7 +49,7 @@ const gainesvilleFAQs = [
   },
   {
     q: "What is the cost of a composite deck in Gainesville?",
-    a: "A professional composite deck in Gainesville typically is priced in a written estimate after a site visit, depending on size, materials, multi-level design, and add-ons like screened porches."
+    a: "A professional composite deck in Gainesville depends on the material line, the size, the railing, the stairs, permits, and site access, depending on size, materials, multi-level design, and add-ons like screened porches. Your price comes from a written estimate after a site visit."
   },
   {
     q: "Do you handle the Gainesville permitting process?",
@@ -88,7 +88,7 @@ const expansionSections = [
   {
     title: "Composite Decking Specialists for Gainesville Homes",
     paragraphs: [
-      "The humid Virginia summers make composite decking the ideal choice for Gainesville homeowners. We plan Trex, TimberTech, and AZEK decking options with low-maintenance boards selected for Virginia humidity and freeze-thaw exposure. Projects typically start priced in a written estimate after a site visit and scale based on your specific design requirements.",
+      "The humid Virginia summers make composite decking the ideal choice for Gainesville homeowners. We plan Trex, TimberTech, and AZEK decking options with low-maintenance boards selected for Virginia humidity and freeze-thaw exposure. Projects scale with the design, the deck height, the railing, and site access.",
       "We specialize in designing decks that maximize the usable outdoor space of your property. Integrated lighting, custom railings, and built-in seating are standard requests that we execute flawlessly.",
       "Every composite deck proposal in Gainesville includes manufacturer warranty information for the selected product line and installation practices aligned with published manufacturer guidance."
     ],
@@ -122,7 +122,7 @@ export default function DeckBuilderGainesvillePage() {
       <ServiceMain
         subtitle="Prince William County Craftsmanship"
         title="Deck Builder Gainesville VA  -  Premium Quality"
-        description="We build the outdoor spaces Gainesville homeowners love. Custom designs, HOA-ready plans, and premium composite materials priced in a written estimate after a site visit."
+        description="We build the outdoor spaces Gainesville homeowners love. Custom designs, HOA-ready plans, and premium composite materials depends on size, material line, railing, height, stairs, permits, and access."
         listItems={[
           "Trex, TimberTech and AZEK material planning",
           "Full Gainesville & Prince William County Permit management",

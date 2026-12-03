@@ -37,7 +37,7 @@ const faqs = [
   },
   {
     q: "How much does professional deck staining cost in Northern Virginia?",
-    a: "Professional deck staining in Northern Virginia is priced in a written estimate per square foot, including pressure washing, prep, and two coats. A typical 300 sqft deck is priced in a written estimate depending on condition and product choice. DIY is priced in a written estimate for materials only.",
+    a: "Professional deck staining in Northern Virginia depends on the surface condition, the size, and how much prep is required, including pressure washing, prep, and two coats. A typical 300 sqft deck depends on the material line, the size, and site access depending on condition and product choice. DIY depends on the material line, the size, and site access for materials only. Your price comes from a written estimate after a site visit.",
   },
   {
     q: "Should I stain or seal my new pressure-treated deck?",
@@ -126,16 +126,16 @@ export default function BestDeckStainSealerPage() {
               </thead>
               <tbody>
                 {[
-                  ['TWP 1500', 'Semi-Trans', 'Water', '200-300 sqft', '2-3 yrs', 'priced in a written estimate after a site visit', 'Overall best for Virginia'],
-                  ['Defy Extreme', 'Semi-Trans', 'Water', '150-250 sqft', '2-3 yrs', 'priced in a written estimate after a site visit', 'Best UV protection'],
-                  ['Benjamin Moore Arborcoat', 'Solid', 'Water', '250-350 sqft', '4-6 yrs', 'priced in a written estimate after a site visit', 'Older/weathered wood'],
-                  ['Cabot Australian Timber Oil', 'Semi-Trans', 'Oil', '200-400 sqft', '2-3 yrs', 'priced in a written estimate after a site visit', 'Hardwood decks (ipe, mahogany)'],
-                  ['Ready Seal', 'Semi-Trans', 'Oil', '150-250 sqft', '2-3 yrs', 'priced in a written estimate after a site visit', 'Easiest DIY application'],
-                  ['DEFY Epoxy Fortified', 'Semi-Trans', 'Water', '150-250 sqft', '3-4 yrs', 'priced in a written estimate after a site visit', 'High-traffic decks'],
-                  ['Sherwin-Williams SuperDeck', 'Semi-Trans', 'Water', '200-300 sqft', '2-3 yrs', 'priced in a written estimate after a site visit', 'Wide color selection'],
-                  ['Thompson\'s WaterSeal Signature', 'Semi-Trans', 'Water', '200-300 sqft', '2-3 yrs', 'priced in a written estimate after a site visit', 'Budget-friendly option'],
-                  ['Penofin Blue Label', 'Transparent', 'Oil', '300-500 sqft', '1-2 yrs', 'priced in a written estimate after a site visit', 'Natural cedar look'],
-                  ['Olympic Elite', 'Semi-Trans', 'Water', '200-250 sqft', '2-3 yrs', 'priced in a written estimate after a site visit', 'Pressure-treated pine'],
+                  ['TWP 1500', 'Semi-Trans', 'Water', '200-300 sqft', '2-3 yrs', 'depends on size, material line, railing, height, stairs, permits, and access', 'Overall best for Virginia'],
+                  ['Defy Extreme', 'Semi-Trans', 'Water', '150-250 sqft', '2-3 yrs', 'depends on size, material line, railing, height, stairs, permits, and access', 'Best UV protection'],
+                  ['Benjamin Moore Arborcoat', 'Solid', 'Water', '250-350 sqft', '4-6 yrs', 'depends on size, material line, railing, height, stairs, permits, and access', 'Older/weathered wood'],
+                  ['Cabot Australian Timber Oil', 'Semi-Trans', 'Oil', '200-400 sqft', '2-3 yrs', 'depends on size, material line, railing, height, stairs, permits, and access', 'Hardwood decks (ipe, mahogany)'],
+                  ['Ready Seal', 'Semi-Trans', 'Oil', '150-250 sqft', '2-3 yrs', 'depends on size, material line, railing, height, stairs, permits, and access', 'Easiest DIY application'],
+                  ['DEFY Epoxy Fortified', 'Semi-Trans', 'Water', '150-250 sqft', '3-4 yrs', 'depends on size, material line, railing, height, stairs, permits, and access', 'High-traffic decks'],
+                  ['Sherwin-Williams SuperDeck', 'Semi-Trans', 'Water', '200-300 sqft', '2-3 yrs', 'depends on size, material line, railing, height, stairs, permits, and access', 'Wide color selection'],
+                  ['Thompson\'s WaterSeal Signature', 'Semi-Trans', 'Water', '200-300 sqft', '2-3 yrs', 'depends on size, material line, railing, height, stairs, permits, and access', 'Budget-friendly option'],
+                  ['Penofin Blue Label', 'Transparent', 'Oil', '300-500 sqft', '1-2 yrs', 'depends on size, material line, railing, height, stairs, permits, and access', 'Natural cedar look'],
+                  ['Olympic Elite', 'Semi-Trans', 'Water', '200-250 sqft', '2-3 yrs', 'depends on size, material line, railing, height, stairs, permits, and access', 'Pressure-treated pine'],
                 ].map((row, i) => (
                   <tr key={i} style={{ background: i % 2 ? '#fafafa' : '#fff' }}>
                     {row.map((cell, j) => (
@@ -307,12 +307,12 @@ export default function BestDeckStainSealerPage() {
               </thead>
               <tbody>
                 {[
-                  ['Stain (2 gallons)', 'priced in a written estimate after a site visit', 'Included'],
-                  ['Pressure washer rental', 'priced in a written estimate after a site visit', 'Included'],
-                  ['Deck cleaner/brightener', 'priced in a written estimate after a site visit', 'Included'],
-                  ['Brushes, rollers, tape', 'priced in a written estimate after a site visit', 'Included'],
-                  ['Sander rental + sandpaper', 'priced in a written estimate after a site visit', 'Included'],
-                  ['Labor', 'priced in a written estimate after a site visit (your time)', 'priced in a written estimate after a site visit'],
+                  ['Stain (2 gallons)', 'depends on size, material line, railing, height, stairs, permits, and access', 'Included'],
+                  ['Pressure washer rental', 'depends on size, material line, railing, height, stairs, permits, and access', 'Included'],
+                  ['Deck cleaner/brightener', 'depends on size, material line, railing, height, stairs, permits, and access', 'Included'],
+                  ['Brushes, rollers, tape', 'depends on size, material line, railing, height, stairs, permits, and access', 'Included'],
+                  ['Sander rental + sandpaper', 'depends on size, material line, railing, height, stairs, permits, and access', 'Included'],
+                  ['Labor', 'depends on size, material line, railing, height, stairs, permits, and access (your time)', 'depends on size, material line, railing, height, stairs, permits, and access'],
                   ['Total (300 sqft)', 'Not published', 'See the written estimate'],
                   ['Cost per sqft', 'Not published', 'See the written estimate'],
                 ].map((row, i) => {

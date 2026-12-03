@@ -20,7 +20,7 @@ export const metadata = buildMetadata({
 const faqSchema = {
   "@context": "https://schema.org", "@type": "FAQPage",
   mainEntity: [
-    { "@type": "Question", name: "Is a composite deck cheaper than wood in the long run?", acceptedAnswer: { "@type": "Answer", text: "Yes. Over 15 years, composite is priced in a written estimate in total maintenance vs priced in a written estimate after a site visit for wood. The upfront premium is not given a published payback period." } },
+    { "@type": "Question", name: "Is a composite deck cheaper than wood in the long run?", acceptedAnswer: { "@type": "Answer", text: "Yes. Over 15 years, composite depends on the material line, the size, and site access in total maintenance vs depends on size, material line, railing, height, stairs, permits, and access for wood. The upfront premium is not given a published payback period. Your price comes from a written estimate after a site visit." } },
     { "@type": "Question", name: "How long does a composite deck last vs wood?", acceptedAnswer: { "@type": "Answer", text: "Composite: 25-50 years. Pressure-treated wood: 10-15 years with annual maintenance. Cedar: 15-20 years with maintenance." } },
     { "@type": "Question", name: "Which is better for Virginia's climate?", acceptedAnswer: { "@type": "Answer", text: "Composite. Virginia's freeze-thaw cycles and humid summers accelerate wood deterioration. Capped composites are impervious to moisture penetration." } },
     { "@type": "Question", name: "Does composite or wood have better resale value?", acceptedAnswer: { "@type": "Answer", text: "Resale recovery is not a fixed percentage, and this page does not publish one for composite or for wood. Buyers prefer composite because it signals low maintenance." } },
@@ -52,7 +52,7 @@ export default function CompositeVsWoodPage() {
       <section data-speakable="true" style={{ background: '#fff3e0', borderLeft: '4px solid var(--color-primary)', padding: '1.5rem 0' }}>
         <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
           <p style={{ fontWeight: 600, marginBottom: '0.5rem' }}>Bottom Line:</p>
-          <p data-speakable>Wood costs less upfront (priced in a written estimate vs priced in a written estimate), but composite is cheaper over 15 years when you add maintenance. Composite lasts 2–3x longer, requires zero staining, and has better resale value. For Virginia&apos;s climate, composite wins.</p>
+          <p data-speakable>Wood costs less upfront (depends on size, material, and access vs depends on size, material, and access), but composite is cheaper over 15 years when you add maintenance. Composite lasts 2–3x longer, requires zero staining, and has better resale value. For Virginia&apos;s climate, composite wins. Your price comes from a written estimate after a site visit.</p>
         </div>
       </section>
 
@@ -77,8 +77,8 @@ export default function CompositeVsWoodPage() {
               <thead><tr style={{ background: '#f5f5f5' }}>{['Factor', 'Pressure-Treated Wood', 'Composite (Trex/TimberTech)'].map(h => <th key={h} style={S.th}>{h}</th>)}</tr></thead>
               <tbody>
                 {[
-                  ['Upfront cost', 'priced in a written estimate', 'priced in a written estimate'],
-                  ['Annual maintenance', 'priced in a written estimate after a site visit', 'priced in a written estimate after a site visit'],
+                  ['Upfront cost', 'depends on size, material, and access', 'depends on size, material, and access'],
+                  ['Annual maintenance', 'depends on size, material line, railing, height, stairs, permits, and access', 'depends on size, material line, railing, height, stairs, permits, and access'],
                   ['15-year total (300 sqft)', 'Not published', 'See the written estimate'],
                   ['Lifespan', '10–15 years', '25–50 years'],
                   ['Maintenance', 'Stain/seal every 1–2 yrs, sand, replace rotted boards', 'Occasional soap & water wash'],
@@ -126,7 +126,7 @@ export default function CompositeVsWoodPage() {
               </tbody>
             </table>
           </div>
-          <p style={S.p}>At year 15, the wood deck needs full replacement (priced in a written estimate after a site visit). The composite deck has 10–35 years of life remaining.</p>
+          <p style={S.p}>At year 15, the wood deck needs full replacement (depends on size, material line, railing, height, stairs, permits, and access). The composite deck has 10–35 years of life remaining. Your price comes from a written estimate after a site visit.</p>
 
           <h2 style={{ ...S.h2, marginTop: '2.5rem' }}>Virginia Climate: Why It Matters</h2>
           <p style={S.p}><strong>Freeze-thaw (Dec–Mar):</strong> Wood absorbs water. When it freezes, it expands and cracks. After 50–80 cycles per winter, untreated boards split within 3–4 years. Composite&apos;s capped surface prevents moisture entry entirely.</p>
@@ -135,7 +135,7 @@ export default function CompositeVsWoodPage() {
 
           <h2 style={{ ...S.h2, marginTop: '2.5rem' }}>When Wood Still Makes Sense</h2>
           <ul style={{ paddingLeft: '1.5rem', marginBottom: '2rem' }}>
-            <li style={{ marginBottom: '0.5rem', lineHeight: 1.7 }}><strong>Tight budget (priced in a written estimate after a site visit):</strong> If budget is the primary constraint and you need a functional deck now.</li>
+            <li style={{ marginBottom: '0.5rem', lineHeight: 1.7 }}><strong>Tight budget (depends on size, material line, railing, height, stairs, permits, and access):</strong> If budget is the primary constraint and you need a functional deck now. Your price comes from a written estimate after a site visit.</li>
             <li style={{ marginBottom: '0.5rem', lineHeight: 1.7 }}><strong>Temporary (under 5 years):</strong> Selling soon or planning to replace later.</li>
             <li style={{ marginBottom: '0.5rem', lineHeight: 1.7 }}><strong>Natural wood preference:</strong> Some homeowners genuinely prefer real wood and are willing to maintain it. Cedar is better than PT in this case.</li>
           
@@ -145,7 +145,7 @@ export default function CompositeVsWoodPage() {
 
           <h2 style={{ ...S.h2, marginTop: '2.5rem' }}>Frequently Asked Questions</h2>
           {[
-            { q: "Is composite cheaper than wood long-term?", a: "Yes. Over 15 years, composite is priced in a written estimate in maintenance vs priced in a written estimate after a site visit for wood. The upfront premium is not given a published payback period." },
+            { q: "Is composite cheaper than wood long-term?", a: "Yes. Over 15 years, composite depends on the material line, the size, and site access in maintenance vs depends on size, material line, railing, height, stairs, permits, and access for wood. The upfront premium is not given a published payback period. Your price comes from a written estimate after a site visit." },
             { q: "How long does composite last vs wood?", a: "Composite: 25-50 years. PT wood: 10-15 years with annual maintenance, 5-8 years without. Cedar: 15-20 years." },
             { q: "Which has better resale value?", a: "Resale recovery is not a fixed percentage, and this page does not publish one for composite or for wood. Buyers prefer composite because it signals low maintenance." },
             { q: "Which is better for Virginia?", a: "Composite. Freeze-thaw cycles and humidity accelerate wood deterioration. Capped composites are impervious to moisture." },

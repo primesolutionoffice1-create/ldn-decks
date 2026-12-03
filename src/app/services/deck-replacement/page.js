@@ -246,7 +246,7 @@ export default function DeckReplacementPage() {
       />
       <div id="deck-replacement-estimate" style={{ scrollMarginTop: '24px' }}>
         <ServicesHeader
-          subtext="Projects priced in a written estimate after a site visit"
+          subtext="Projects depends on size, material line, railing, height, stairs, permits, and access"
           title="Deck Replacement in Northern Virginia"
           description="Don't let an aging, splintering deck hold you back. We inspect old structures, separate repair from replacement, and build low-maintenance outdoor retreats with permit and HOA planning included in the written scope."
           estimateHref="#deck-replacement-estimate"
@@ -265,7 +265,7 @@ export default function DeckReplacementPage() {
 
       <section style={{ maxWidth: 900, margin: '0 auto', padding: '1.5rem 1.5rem 0' }}>
         <p style={{ lineHeight: 1.7, margin: '0 0 1rem', color: '#333' }}>
-          If the frame can stay, compare <Link href="/services/deck-resurfacing">deck resurfacing</Link> before a full rebuild. County planning for this work is on the <Link href="/near-you/loudoun-county">Loudoun County</Link>, <Link href="/near-you/fairfax-county">Fairfax County</Link>, and <Link href="/near-you/prince-william-county">Prince William County</Link> hubs. The next step is <Link href="/get-estimate">priced in a written estimate after a site visit</Link>.
+          If the frame can stay, compare <Link href="/services/deck-resurfacing">deck resurfacing</Link> before a full rebuild. County planning for this work is on the <Link href="/near-you/loudoun-county">Loudoun County</Link>, <Link href="/near-you/fairfax-county">Fairfax County</Link>, and <Link href="/near-you/prince-william-county">Prince William County</Link> hubs. The next step is <Link href="/get-estimate">depends on size, material line, railing, height, stairs, permits, and access</Link>.
         </p>
         <NamedAuthor context="Loudoun, Fairfax, and Prince William counties" lastUpdated="2026-11-05" />
       </section>
@@ -383,7 +383,7 @@ export default function DeckReplacementPage() {
       <section style={{ backgroundColor: '#fff5f2', padding: '24px 20px', borderBottom: '1px solid #ffdbd1' }}>
         <div style={{ maxWidth: '900px', margin: '0 auto', textAlign: 'center' }}>
           <p style={{ fontSize: '16px', color: '#d14817', margin: 0, fontWeight: '500' }}>
-            <strong style={{ color: '#111', fontSize: '18px' }}>Full deck replacement projects priced in a written estimate after a site visit</strong>
+            <strong style={{ color: '#111', fontSize: '18px' }}>Full deck replacement projects depends on size, material line, railing, height, stairs, permits, and access</strong>
             <br />
             On this page we focus on <strong style={{ color: '#111' }}>full tear-down and rebuild projects</strong>. Looking for board replacement, railing or structural fixes on an otherwise sound deck? See our <a href="/services/deck-repair" style={{ color: '#d14817', textDecoration: 'underline', fontWeight: 600 }}>deck repair service</a>.
           </p>
@@ -401,7 +401,7 @@ export default function DeckReplacementPage() {
         <div style={{ maxWidth: '900px', margin: '0 auto', textAlign: 'center' }}>
           <p style={{ fontSize: '16px', color: '#555', margin: 0 }}>
             <strong style={{ color: '#222' }}>{QUOTE_LABEL}: {OPEN_DECK_RANGE}</strong>
-            {' '}A full replacement is still priced in a written estimate after the site visit. Deck size, structural condition, materials, and railing upgrades change that estimate.{' '}
+            {' '}A full replacement is still depends on size, material, and access after the site visit. Deck size, structural condition, materials, and railing upgrades change that estimate.{' '}
             <strong>Structural evaluation, permit guidance, and HOA coordination are confirmed in the written project scope.</strong>
           </p>
         </div>

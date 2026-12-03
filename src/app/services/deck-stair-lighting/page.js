@@ -98,7 +98,7 @@ const expansionSections = [
       { label: "Surface-mount fixtures", text: "Post cap lights, rail-mounted fixtures, and fascia lights can be added without removing any decking. Wiring is routed along the underside of the frame or inside hollow railing channels." },
       { label: "Partial-access retrofit", text: "When the underside of the deck is accessible, low-voltage wire can be fished through joists and up through small holes drilled in stair risers for a fully recessed look." },
       { label: "Battery and solar alternatives", text: "For decks where running wire is impractical, battery-powered riser lights and solar post caps provide a no-wire option with easy seasonal replacement." },
-      { label: "Typical cost range", text: "Retrofit lighting on an existing Northern Virginia deck typically is priced in a written estimate depending on fixture count, power source, and accessibility. A pre-wired installation during construction saves roughly 30 to 40 percent." },
+      { label: "Typical cost range", text: "Retrofit lighting on an existing Northern Virginia deck depends on the material line, the size, and site access depending on fixture count, power source, and accessibility. A pre-wired installation during construction saves roughly 30 to 40 percent. Your price comes from a written estimate after a site visit." },
     ]
   },
 ];
@@ -106,7 +106,7 @@ const expansionSections = [
 const lightingFaqs = [
   {
     q: "How much does deck stair lighting cost in Northern Virginia?",
-    a: "A typical low-voltage LED stair lighting package for a residential deck in Loudoun, Fairfax, or Prince William County is priced in a written estimate after a site visit installed, depending on the number of fixtures and whether wiring is pre-run during construction or retrofitted."
+    a: "A typical low-voltage LED stair lighting package for a residential deck in Loudoun, Fairfax, or Prince William County depends on the material line, the size, the railing, the stairs, permits, and site access installed, depending on the number of fixtures and whether wiring is pre-run during construction or retrofitted. Your price comes from a written estimate after a site visit."
   },
   {
     q: "How long does a deck lighting installation take?",

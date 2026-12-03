@@ -19,7 +19,7 @@ export const metadata = buildMetadata({
 const faqs = [
   {
     q: "Is a paver or flagstone patio cheaper?",
-    a: "Concrete pavers are often a different installed scope than natural flagstone. Pavers: priced in a written estimate. Flagstone: priced in a written estimate. A patio in either material is priced in a written estimate after a site visit.",
+    a: "Concrete pavers are often a different installed scope than natural flagstone. Pavers: depends on size, material, and access. Flagstone: depends on size, material, and access. A patio in either material depends on the material line, the size, the railing, the stairs, permits, and site access. Your price comes from a written estimate after a site visit.",
   },
   {
     q: "Which lasts longer pavers or flagstone?",
@@ -74,7 +74,7 @@ export default function PaverVsFlagstonePage() {
       <section style={{ background: '#fff3e0', borderLeft: '4px solid var(--color-primary)', padding: '1.5rem 0' }}>
         <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
           <p style={{ fontWeight: 600, marginBottom: '0.5rem' }}>Quick Answer:</p>
-          <p><strong>Pavers</strong> for: budget, uniform look, easy repair, pool surrounds (priced in a written estimate). <strong>Flagstone</strong> for: natural aesthetic, unique character, premium properties (priced in a written estimate). Both last 25–50+ years. We build both.</p>
+          <p><strong>Pavers</strong> for: budget, uniform look, easy repair, pool surrounds (depends on size, material, and access). <strong>Flagstone</strong> for: natural aesthetic, unique character, premium properties (depends on size, material, and access). Both last 25–50+ years. We build both. Your price comes from a written estimate after a site visit.</p>
         </div>
       </section>
       <article style={{ padding: '4rem 0' }}>
@@ -110,7 +110,7 @@ export default function PaverVsFlagstonePage() {
 
           <h2 style={S.h2}>When to Choose Pavers</h2>
           <ul style={{ paddingLeft: '1.5rem', marginBottom: '2rem' }}>
-            <li style={{ marginBottom: '0.5rem', lineHeight: 1.7 }}><strong>Budget priority:</strong> a different installed scope than flagstone for the same area. The price is in a written estimate after a site visit.</li>
+            <li style={{ marginBottom: '0.5rem', lineHeight: 1.7 }}><strong>Budget priority:</strong> a different installed scope than flagstone for the same area. The price depends on the product line, the size, and the railing. Your price comes from a written estimate after a site visit.</li>
             <li style={{ marginBottom: '0.5rem', lineHeight: 1.7 }}><strong>Pool surrounds:</strong> Uniform surface, excellent slip resistance, cool underfoot in lighter colors</li>
             <li style={{ marginBottom: '0.5rem', lineHeight: 1.7 }}><strong>Driveway extensions:</strong> Designed for vehicle weight, easy to repair</li>
             <li style={{ marginBottom: '0.5rem', lineHeight: 1.7 }}><strong>Modern/contemporary home:</strong> Geometric patterns complement clean architectural lines</li>
@@ -132,11 +132,11 @@ export default function PaverVsFlagstonePage() {
               <thead><tr style={{ background: '#f5f5f5' }}>{['Stone', 'Cost/sqft', 'Color', 'Best For'].map(h => <th key={h} style={S.th}>{h}</th>)}</tr></thead>
               <tbody>
                 {[
-                  ['PA Bluestone', 'priced in a written estimate after a site visit', 'Blue-gray, natural', 'Most popular in NoVA classic, versatile'],
-                  ['Travertine', 'priced in a written estimate after a site visit', 'Cream, tan, ivory', 'Pool surrounds, elegant patios'],
-                  ['Tennessee Fieldstone', 'priced in a written estimate after a site visit', 'Tan, brown, warm', 'Rustic patios, garden paths'],
-                  ['Quartzite', 'priced in a written estimate after a site visit', 'Gray, silver, gold', 'Modern natural look, very durable'],
-                  ['Concrete Pavers (Belgard/Unilock)', 'priced in a written estimate after a site visit', 'Dozens of options', 'Best value, widest selection'],
+                  ['PA Bluestone', 'depends on size, material line, railing, height, stairs, permits, and access', 'Blue-gray, natural', 'Most popular in NoVA classic, versatile'],
+                  ['Travertine', 'depends on size, material line, railing, height, stairs, permits, and access', 'Cream, tan, ivory', 'Pool surrounds, elegant patios'],
+                  ['Tennessee Fieldstone', 'depends on size, material line, railing, height, stairs, permits, and access', 'Tan, brown, warm', 'Rustic patios, garden paths'],
+                  ['Quartzite', 'depends on size, material line, railing, height, stairs, permits, and access', 'Gray, silver, gold', 'Modern natural look, very durable'],
+                  ['Concrete Pavers (Belgard/Unilock)', 'depends on size, material line, railing, height, stairs, permits, and access', 'Dozens of options', 'Best value, widest selection'],
                 ].map((row, i) => (
                   <tr key={i} style={{ background: i % 2 ? '#fafafa' : '#fff' }}>
                     {row.map((cell, j) => <td key={j} style={{ ...S.td, fontWeight: j === 0 ? 600 : 400 }}>{cell}</td>)}

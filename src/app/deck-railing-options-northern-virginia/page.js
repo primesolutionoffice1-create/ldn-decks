@@ -12,7 +12,7 @@ import NamedAuthor from '@/components/NamedAuthor';
 export const metadata = buildMetadata({
   path: '/deck-railing-options-northern-virginia',
   title: 'Deck Railing Options for Northern Virginia',
-  description: 'Compare deck railing options: composite, aluminum, cable, glass, and wood. Prices priced in a written estimate after a site visit/linear ft installed. Virginia code requirements included.',
+  description: 'Compare deck railing options: composite, aluminum, cable, glass, and wood. Prices depend on the railing type and the length of the run. Virginia code requirements included.',
   image: '/social/deck-railing-options-northern-virginia-social.png',
 });
 
@@ -20,7 +20,7 @@ const faqSchema = {
   "@context": "https://schema.org", "@type": "FAQPage",
   mainEntity: [
     { "@type": "Question", name: "What is the most popular deck railing in Northern Virginia?", acceptedAnswer: { "@type": "Answer", text: "Composite railings (Trex Signature, TimberTech) are the most popular they match composite decking, require zero maintenance, and meet all Virginia building codes. Aluminum is the second most popular for modern/clean aesthetics." } },
-    { "@type": "Question", name: "How much do deck railings cost?", acceptedAnswer: { "@type": "Answer", text: "Deck railing costs in Northern Virginia: pressure-treated wood priced in a written estimate after a site visit, composite priced in a written estimate after a site visit, aluminum priced in a written estimate after a site visit, cable rail priced in a written estimate after a site visit, glass panel priced in a written estimate after a site visit. For a typical 60 linear ft deck, railings add priced in a written estimate after a site visit." } },
+    { "@type": "Question", name: "How much do deck railings cost?", acceptedAnswer: { "@type": "Answer", text: "Deck railing costs in Northern Virginia: pressure-treated wood depends on size, material line, railing, height, stairs, permits, and access, composite depends on size, material line, railing, height, stairs, permits, and access, aluminum depends on size, material line, railing, height, stairs, permits, and access, cable rail depends on size, material line, railing, height, stairs, permits, and access, glass panel depends on size, material line, railing, height, stairs, permits, and access. For a typical 60 linear ft deck, railings change the price. Your price comes from a written estimate after a site visit." } },
     { "@type": "Question", name: "What is the Virginia building code for deck railings?", acceptedAnswer: { "@type": "Answer", text: "Virginia requires railings on any deck surface 30 inches or more above grade. Minimum railing height: 36 inches (42 inches if deck is more than 30 inches above grade in some jurisdictions). Baluster spacing: maximum 4 inches apart (no sphere larger than 4 inches can pass through)." } },
     { "@type": "Question", name: "Are cable railings allowed in Northern Virginia?", acceptedAnswer: { "@type": "Answer", text: "Cable railings meet Virginia building code if cables are spaced no more than 3 inches apart and the system passes a 200-lb load test. However, some HOAs restrict cable railings for aesthetic reasons. We check your HOA guidelines before recommending cable rail." } },
   ],
@@ -32,7 +32,7 @@ export default function DeckRailingPage() {
   return (
     <>
       <JsonLd data={faqSchema} />
-      <WebPageSchema dateModified="2026-10-18" url="https://ldndecks.com/deck-railing-options-northern-virginia" name="Deck Railing Options for Northern Virginia" description="Compare deck railing options: composite, aluminum, cable, glass, and wood. Prices priced in a written estimate after a site visit/linear ft installed. Virginia code requirements included." speakable />
+      <WebPageSchema dateModified="2026-10-18" url="https://ldndecks.com/deck-railing-options-northern-virginia" name="Deck Railing Options for Northern Virginia" description="Compare deck railing options: composite, aluminum, cable, glass, and wood. Prices depend on the railing type and the length of the run. Virginia code requirements included." speakable />
 
       <section style={{ background: 'var(--color-dark)', color: '#fff', padding: '4rem 0' }}>
         <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
@@ -112,12 +112,12 @@ export default function DeckRailingPage() {
           <h3 style={S.h3}>For a pool surround</h3>
           <p style={S.p}>Glass panels (meet most pool barrier codes) or aluminum with self-closing gates. Check your county&apos;s pool fence requirements they&apos;re separate from deck railing codes.</p>
           <h3 style={S.h3}>For budget-conscious builds</h3>
-          <p style={S.p}>Aluminum railings offer the best value for a modern, maintenance-free look. Priced in a written estimate after a site visit per linear foot, and that price is significantly less than cable or glass, with zero upkeep.</p>
+          <p style={S.p}>Aluminum railings offer the best value for a modern, maintenance-free look. The price depends on the railing type and the length of the run, and aluminum is the lower-upkeep choice next to cable or glass. Your price comes from a written estimate after a site visit.</p>
 
           <h2 style={{ ...S.h2, marginTop: '2.5rem' }}>Frequently Asked Questions</h2>
           {[
             { q: "What's the most popular railing in Northern Virginia?", a: "Composite (Trex Signature/TimberTech) matches decking, zero maintenance, HOA-friendly. Aluminum is second for modern looks." },
-            { q: "How much do railings cost?", a: "Wood: priced in a written estimate after a site visit. Composite: priced in a written estimate after a site visit. Aluminum: priced in a written estimate after a site visit. Cable: priced in a written estimate after a site visit. Glass: priced in a written estimate after a site visit. Typical 60ft deck: priced in a written estimate after a site visit." },
+            { q: "How much do railings cost?", a: "Railing price depends on the material, wood, composite, aluminum, cable, or glass, plus the deck height and the length of the run. A 60-foot perimeter is a common deck. Your price comes from a written estimate after a site visit." },
             { q: "What's the code for deck railings in Virginia?", a: "Required if 30\"+ above grade. Min height 36\" (42\" in some areas). Baluster spacing max 4\". Must withstand 200 lbs." },
             { q: "Are cable railings HOA-approved?", a: "They meet building code if properly spaced, but some HOAs restrict them. We check your guidelines first." },
           ].map((faq, i) => (

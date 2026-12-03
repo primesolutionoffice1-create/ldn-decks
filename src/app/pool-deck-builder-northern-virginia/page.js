@@ -13,14 +13,14 @@ import CallLink from '@/components/CallLink';
 export const metadata = buildMetadata({
   path: '/pool-deck-builder-northern-virginia',
   title: 'Pool Deck Builder in Northern Virginia | Composite & Paver Pool Decks',
-  description: 'Custom pool decks NoVA: composite (priced in a written estimate), pavers (priced in a written estimate), stamped concrete (priced in a written estimate). Code-compliant. Free estimate.',
+  description: 'Custom pool decks NoVA: composite (depends on size, material, and access), pavers (depends on size, material, and access), stamped concrete (depends on size, material, and access). Code-compliant. Free estimate.',
   image: '/social/pool-deck-builder-northern-virginia-social.png',
 });
 
 const faqSchema = {
   "@context": "https://schema.org", "@type": "FAQPage",
   mainEntity: [
-    { "@type": "Question", name: "How much does a pool deck cost in Northern Virginia?", acceptedAnswer: { "@type": "Answer", text: "Pool deck costs in Northern Virginia: composite decking priced in a written estimate, paver patios priced in a written estimate, stamped concrete priced in a written estimate. A typical 400-600 sqft pool deck is priced in a written estimate depending on material and complexity." } },
+    { "@type": "Question", name: "How much does a pool deck cost in Northern Virginia?", acceptedAnswer: { "@type": "Answer", text: "Pool deck costs in Northern Virginia: composite decking depends on size, material, and access, paver patios depends on size, material, and access, stamped concrete depends on size, material, and access. A typical 400-600 sqft pool deck depends on the material line, the size, and site access depending on material and complexity. Your price comes from a written estimate after a site visit." } },
     { "@type": "Question", name: "What is the best material for a pool deck?", acceptedAnswer: { "@type": "Answer", text: "For barefoot comfort and heat: pavers or light-colored composite (Trex Transcend or TimberTech AZEK stay 20-30°F cooler). For budget: stamped concrete. Avoid dark-colored materials they absorb heat and become uncomfortable in Virginia summers." } },
     { "@type": "Question", name: "Do I need a fence around my pool deck in Virginia?", acceptedAnswer: { "@type": "Answer", text: "Yes. Virginia building code requires a barrier (fence, wall, or approved railing) at least 48 inches high around all residential pools. Gates must be self-closing and self-latching. Your pool deck design must incorporate code-compliant barriers." } },
   ],
@@ -32,7 +32,7 @@ export default function PoolDeckPage() {
   return (
     <>
       <JsonLd data={faqSchema} />
-      <WebPageSchema dateModified="2026-10-18" url="https://ldndecks.com/pool-deck-builder-northern-virginia" name="Pool Deck Builder in Northern Virginia | Composite &amp; Paver Pool Decks" description="Custom pool decks NoVA: composite (priced in a written estimate), pavers (priced in a written estimate), stamped concrete (priced in a written estimate). Code-compliant. Free estimate." speakable />
+      <WebPageSchema dateModified="2026-10-18" url="https://ldndecks.com/pool-deck-builder-northern-virginia" name="Pool Deck Builder in Northern Virginia | Composite &amp; Paver Pool Decks" description="Custom pool decks NoVA: composite (depend on size, material, and access), pavers (depend on size, material, and access), stamped concrete (depend on size, material, and access). Code-compliant. Free estimate." speakable />
       <section style={{ background: 'var(--color-dark)', color: '#fff', padding: '4rem 0' }}>
         <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
           <div style={{ position: 'relative', width: '100%', height: '400px', borderRadius: '12px', overflow: 'hidden', marginBottom: '2rem' }}>
@@ -97,10 +97,10 @@ export default function PoolDeckPage() {
           <p style={S.p}>The most impactful pool deck projects combine the pool surround with outdoor living features:</p>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 220px), 1fr))', gap: '1rem', marginBottom: '2rem' }}>
             {[
-              { title: 'Pool Deck + Outdoor Kitchen', range: 'priced in a written estimate after a site visit', desc: 'Grill island with bar seating overlooking the pool' },
-              { title: 'Pool Deck + Pergola', range: 'priced in a written estimate after a site visit', desc: 'Shade structure for lounging near the pool' },
-              { title: 'Pool Deck + Fire Pit', range: 'priced in a written estimate after a site visit', desc: 'Evening gathering spot next to the pool area' },
-              { title: 'Pool Deck + Composite Deck', range: 'priced in a written estimate after a site visit', desc: 'Elevated composite dining deck connected to ground-level pool surround' },
+              { title: 'Pool Deck + Outdoor Kitchen', range: 'depends on size, material line, railing, height, stairs, permits, and access', desc: 'Grill island with bar seating overlooking the pool' },
+              { title: 'Pool Deck + Pergola', range: 'depends on size, material line, railing, height, stairs, permits, and access', desc: 'Shade structure for lounging near the pool' },
+              { title: 'Pool Deck + Fire Pit', range: 'depends on size, material line, railing, height, stairs, permits, and access', desc: 'Evening gathering spot next to the pool area' },
+              { title: 'Pool Deck + Composite Deck', range: 'depends on size, material line, railing, height, stairs, permits, and access', desc: 'Elevated composite dining deck connected to ground-level pool surround' },
             ].map((combo) => (
               <div key={combo.title} style={{ background: '#f9f9f9', borderRadius: 8, padding: '1.25rem' }}>
                 <h3 style={{ fontWeight: 600, marginBottom: '0.25rem', fontSize: '1rem' }}>{combo.title}</h3>
@@ -112,7 +112,7 @@ export default function PoolDeckPage() {
 
           <h2 style={{ ...S.h2, marginTop: '2.5rem' }}>FAQ</h2>
           {[
-            { q: "How much does a pool deck cost?", a: "Pavers: priced in a written estimate. Composite: priced in a written estimate. Stamped concrete: priced in a written estimate. Typical 500 sqft pool deck: priced in a written estimate after a site visit." },
+            { q: "How much does a pool deck cost?", a: "Pavers: depends on size, material, and access. Composite: depends on size, material, and access. Stamped concrete: depends on size, material, and access. Typical 500 sqft pool deck: depends on size, material line, railing, height, stairs, permits, and access. Your price comes from a written estimate after a site visit." },
             { q: "Best material for a pool deck?", a: "Pavers for most cool, slip-resistant, replaceable. AZEK for elevated pool decks. Stamped concrete for budget." },
             { q: "Do I need a fence around my pool?", a: "Yes Virginia requires 48\" barrier with self-closing/self-latching gate. We integrate barriers into the deck design." },
           ].map((faq, i) => (

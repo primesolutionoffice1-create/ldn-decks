@@ -12,14 +12,14 @@ import NamedAuthor from '@/components/NamedAuthor';
 export const metadata = buildMetadata({
   path: '/pressure-washing-deck-northern-virginia',
   title: 'Deck Pressure Washing in Northern Virginia | LDN Decks',
-  description: 'Pro deck pressure washing in Northern Virginia. Priced in a written estimate after a site visit for most decks. Removes mold, mildew, oxidation. Safe PSI for wood & composite.',
+  description: 'Pro deck pressure washing in Northern Virginia. Depends on size, material, and access after a site visit for most decks. Removes mold, mildew, oxidation. Safe PSI for wood & composite.',
   image: '/social/pressure-washing-deck-northern-virginia-social.png',
 });
 
 const faqSchema = {
   "@context": "https://schema.org", "@type": "FAQPage",
   mainEntity: [
-    { "@type": "Question", name: "How much does deck pressure washing cost in Northern Virginia?", acceptedAnswer: { "@type": "Answer", text: "Professional deck pressure washing is priced in a written estimate in Northern Virginia depending on deck size. Small (under 200 sqft): priced in a written estimate after a site visit. Medium (200-400 sqft): priced in a written estimate after a site visit. Large (400+ sqft): priced in a written estimate after a site visit. Includes prep, washing, and rinse." } },
+    { "@type": "Question", name: "How much does deck pressure washing cost in Northern Virginia?", acceptedAnswer: { "@type": "Answer", text: "Professional deck pressure washing depends on the deck size, the surface, and how much mold or oxidation has to come off. A small deck, a 200 to 400 square foot deck, and a larger deck are different visits. The work includes prep, washing, and a rinse. Your price comes from a written estimate after a site visit." } },
     { "@type": "Question", name: "Can you pressure wash a composite deck?", acceptedAnswer: { "@type": "Answer", text: "Yes, but with caution. Composite decks should only be washed at 1,500 PSI max with a fan tip (40-degree). Higher pressure or direct nozzle can damage the cap surface. We recommend soft washing (low pressure + cleaning solution) for composite safer and equally effective." } },
     { "@type": "Question", name: "How often should I pressure wash my deck in Virginia?", acceptedAnswer: { "@type": "Answer", text: "Wood decks: wash annually (spring recommended) before staining. Composite decks: wash once or twice yearly to remove pollen, mold from organic debris. Virginia's humidity makes annual washing important for both materials." } },
   ],
@@ -31,7 +31,7 @@ export default function PressureWashingDeckPage() {
   return (
     <>
       <JsonLd data={faqSchema} />
-      <WebPageSchema dateModified="2026-10-18" url="https://ldndecks.com/pressure-washing-deck-northern-virginia" name="Deck Pressure Washing in Northern Virginia | LDN Decks" description="Pro deck pressure washing in Northern Virginia. Priced in a written estimate after a site visit for most decks. Removes mold, mildew, oxidation. Safe PSI for wood &amp; composite." speakable />
+      <WebPageSchema dateModified="2026-10-18" url="https://ldndecks.com/pressure-washing-deck-northern-virginia" name="Deck Pressure Washing in Northern Virginia | LDN Decks" description="Pro deck pressure washing in Northern Virginia. The price depends on size, material, railing, and access for most decks. Removes mold, mildew, oxidation. Safe PSI for wood &amp; composite." speakable />
       <section style={{ background: 'var(--color-dark)', color: '#fff', padding: '4rem 0' }}>
         <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
           <h1 style={{ fontSize: '2.5rem', fontWeight: 700, marginBottom: '1rem' }}>Deck Pressure Washing in Northern Virginia</h1>
@@ -41,7 +41,7 @@ export default function PressureWashingDeckPage() {
       <section style={{ background: '#fff3e0', borderLeft: '4px solid var(--color-primary)', padding: '1.5rem 0' }}>
         <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
           <p style={{ fontWeight: 600, marginBottom: '0.5rem' }}>Quick Answer:</p>
-          <p>Deck pressure washing: <strong>priced in a written estimate after a site visit</strong> for most decks. Removes mold, mildew, pollen, gray oxidation. Wood decks: 1,200-1,500 PSI max with fan tip. Composite: soft wash (low pressure + cleaner) recommended. Annual washing in Virginia&apos;s humid climate.</p>
+          <p>Deck pressure washing: <strong>The price depends on size, material line, railing, height, stairs, permits, and access</strong> for most decks. Removes mold, mildew, pollen, gray oxidation. Wood decks: 1,200-1,500 PSI max with fan tip. Composite: soft wash (low pressure + cleaner) recommended. Annual washing in Virginia&apos;s humid climate. Your price comes from a written estimate after a site visit.</p>
         </div>
       </section>
 
@@ -122,7 +122,7 @@ export default function PressureWashingDeckPage() {
 
           <h2 style={{ ...S.h2, marginTop: '2.5rem' }}>FAQ</h2>
           {[
-            { q: "Cost to pressure wash a deck?", a: "priced in a written estimate after a site visit depending on size. Medium deck (200-400 sqft): priced in a written estimate after a site visit." },
+            { q: "Cost to pressure wash a deck?", a: "The price depends on the deck size and how much prep the surface needs. A 200 to 400 square foot deck is a typical visit. Your price comes from a written estimate after a site visit." },
             { q: "Can you pressure wash composite?", a: "Yes soft wash preferred (low pressure + cleaner). Max 1,500 PSI with fan tip. Never zero-degree nozzle." },
             { q: "How often in Virginia?", a: "Wood: annually (spring before stain). Composite: 1-2x yearly. Virginia humidity makes annual washing important." },
           ].map((faq, i) => (

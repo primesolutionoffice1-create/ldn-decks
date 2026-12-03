@@ -28,7 +28,7 @@ const PATH = '/trex-deck-cost-monthly-payment';
 const faqs = [
   {
     q: 'How much does a Trex deck cost in Northern Virginia?',
-    a: 'A Trex deck in Northern Virginia typically is priced in a written estimate per square foot installed, depending on tier. A 350 sqft Trex Enhance project lands priced in a written estimate after a site visit; Trex Transcend usually is priced in a written estimate; Trex Signature composite decking usually is priced in a written estimate for the same size.',
+    a: 'A Trex deck price depends on the tier, the deck size, the railing, the stairs, and site access. Enhance, Transcend, and Signature are different lines, so the same 350 square foot footprint does not land on the same price. Open decks in recent quotes were about $61–$102 per square foot. Your price comes from a written estimate after a site visit.',
   },
   {
     q: 'What is the monthly payment on a Trex deck?',
@@ -81,28 +81,28 @@ const tiers = [
   {
     name: 'Trex Enhance',
     sub: 'Naturals & Basics — budget tier',
-    range: 'Priced in a written estimate',
+    range: 'Depends on size, material, and access',
     warranty: 'See the manufacturer warranty. This page does not state a term.',
-    project350: 'Written estimate',
-    project500: 'Written estimate',
+    project350: 'Depends on the material line and the railing',
+    project500: 'Depends on the material line and the railing',
     monthly: 'Set by the lender',
   },
   {
     name: 'Trex Transcend',
     sub: 'Premium composite tier — deeper grain and stronger warranty coverage',
-    range: 'Priced in a written estimate',
+    range: 'Depends on size, material, and access',
     warranty: 'See the manufacturer warranty. This page does not state a term.',
-    project350: 'Written estimate',
-    project500: 'Written estimate',
+    project350: 'Depends on the material line and the railing',
+    project500: 'Depends on the material line and the railing',
     monthly: 'Set by the lender',
   },
   {
     name: 'Trex Signature',
     sub: 'Luxury composite tier — newest high-end board profile',
-    range: 'Priced in a written estimate',
+    range: 'Depends on size, material, and access',
     warranty: 'See the manufacturer warranty. This page does not state a term.',
-    project350: 'Written estimate',
-    project500: 'Written estimate',
+    project350: 'Depends on the material line and the railing',
+    project500: 'Depends on the material line and the railing',
     monthly: 'Set by the lender',
   },
 ];
@@ -113,7 +113,7 @@ export default function TrexDeckCostMonthlyPaymentPage() {
       <JsonLd data={faqSchema} />
       <ArticleSchema
         title="Trex Deck Cost vs Monthly Payment: 2026 Budget Guide"
-        description="Trex decks in Northern Virginia are priced in a written estimate. This page does not publish an example APR, a warranty term, or a monthly payment."
+        description="Trex decks in Northern Virginia depend on the material line, the size, and site access. This page does not publish an example APR, a warranty term, or a monthly payment."
         path={PATH}
         image="/showcase/img11.jpeg"
         datePublished="2026-05-27"
@@ -239,7 +239,7 @@ export default function TrexDeckCostMonthlyPaymentPage() {
           <h2 style={S.h2}>How Trex Compares to Other Composite Brands</h2>
           <p style={S.p}>
             Trex is one of three premium composite brands we install regularly in Northern Virginia. TimberTech (AZEK
-            Vintage) and Fiberon are the others. Trex Transcend and TimberTech PRO are usually within priced in a written estimate of
+            Vintage) and Fiberon are the others. Trex Transcend and TimberTech PRO are usually close to each other. The gap depends on the line and the size of
             each other. For a side-by-side brand comparison, see{' '}
             <Link href="/trex-vs-timbertech-vs-azek" style={{ color: 'var(--color-primary)', fontWeight: 600 }}>
               Trex vs TimberTech vs AZEK
@@ -254,12 +254,12 @@ export default function TrexDeckCostMonthlyPaymentPage() {
           <ul style={{ paddingLeft: '1.25rem', marginBottom: '1.5rem', lineHeight: 1.85 }}>
             <li><strong>Tier:</strong> Enhance vs Transcend vs Signature composite decking — biggest single driver</li>
             <li><strong>Size:</strong> Per-square-foot cost is roughly linear up to ~500 sqft</li>
-            <li><strong>Railings:</strong> Trex Select composite vs Signature aluminum vs cable — priced in a written estimate after a site visit per linear foot</li>
-            <li><strong>Stairs:</strong> Each stair flight adds a price in priced in a written estimate after a site visit depending on width and rise</li>
-            <li><strong>Lighting:</strong> Post-cap + riser + recessed adds a price in priced in a written estimate after a site visit</li>
-            <li><strong>Frame condition:</strong> Reusing a sound frame priced in a written estimate after a site visit</li>
-            <li><strong>Picture-frame border:</strong> priced in a written estimate after a site visit per typical deck</li>
-            <li><strong>Permits & HOA:</strong> priced in a written estimate after a site visit depending on county and HOA process</li>
+            <li><strong>Railings:</strong> Trex Select composite, Signature aluminum, and cable change the price with the system and the length of the run.</li>
+            <li><strong>Stairs:</strong> Each flight changes the price with the width and the rise.</li>
+            <li><strong>Lighting:</strong> Post caps, stair risers, and recessed lights change the price with the fixture count.</li>
+            <li><strong>Frame condition:</strong> A sound frame that can be reused is a different scope than new footings and new framing.</li>
+            <li><strong>Picture-frame border:</strong> The border changes the price with its length and the board line.</li>
+            <li><strong>Permits and HOA:</strong> County review and the association process change the schedule and the price. Your price comes from a written estimate after a site visit.</li>
           </ul>
 
           <h2 style={S.h2}>Trex Deck Financing in Northern Virginia</h2>

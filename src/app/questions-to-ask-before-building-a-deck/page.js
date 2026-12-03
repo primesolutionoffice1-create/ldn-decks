@@ -19,7 +19,7 @@ export const metadata = buildMetadata({
 const faqs = [
   {
     q: "What is the first thing to consider before building a deck?",
-    a: "Budget. Know your realistic range before talking to contractors. In Northern Virginia, composite decks are priced in a written estimate for 300-500 sqft. This sets the scope for everything else: size, materials, and features.",
+    a: "Budget. Know your realistic range before talking to contractors. In Northern Virginia, composite decks depend on the material line, the size, and site access for 300-500 sqft. This sets the scope for everything else: size, materials, and features. Your price comes from a written estimate after a site visit.",
   },
   {
     q: "Do I need a permit to build a deck?",
@@ -44,7 +44,7 @@ const faqSchema = {
 const questions = [
   {
     category: 'Budget & Planning', items: [
-      { q: 'What is my realistic budget?', a: 'Composite decks in NoVA: priced in a written estimate after a site visit for 300-500 sqft. Include railings, stairs, lighting, permits in your number not just the deck surface.', link: '/composite-deck-cost-northern-virginia' },
+      { q: 'What is my realistic budget?', a: 'Composite decks in NoVA: depends on size, material line, railing, height, stairs, permits, and access for 300-500 sqft. Include railings, stairs, lighting, permits in your number not just the deck surface.. Your price comes from a written estimate after a site visit.', link: '/composite-deck-cost-northern-virginia' },
       { q: 'Should I finance or pay cash?', a: 'Financing options may be available for eligible deck projects, subject to approval and provider terms. Compare your project scope, cash flow, and long-term priorities before choosing.', link: '/deck-financing' },
       { q: 'What size deck do I need?', a: 'Couples: 150-200 sqft. Families: 300-400 sqft. Entertainers: 500+. Don\'t exceed 20-25% of your backyard.', link: '/what-size-deck-should-i-build' },
       { q: 'When is the best time to build?', a: 'Feb-Apr for best pricing. May-Aug is peak with 4-6 week waits. Start 2-3 months before desired completion.', link: '/best-time-to-build-a-deck-northern-virginia' },
@@ -52,10 +52,10 @@ const questions = [
   },
   {
     category: 'Materials', items: [
-      { q: 'Composite or wood?', a: 'Composite costs more upfront but less over 15 years. Zero maintenance, 25-50 year lifespan, better resale ROI. Wood only makes sense for tight budgets priced in a written estimate after a site visit.', link: '/composite-deck-vs-wood-deck-virginia' },
+      { q: 'Composite or wood?', a: 'Composite costs more upfront but less over 15 years. Zero maintenance, 25-50 year lifespan, better resale ROI. Wood only makes sense for tight budgets depends on size, material line, railing, height, stairs, permits, and access.. Your price comes from a written estimate after a site visit.', link: '/composite-deck-vs-wood-deck-virginia' },
       { q: 'Which composite brand?', a: 'Trex Transcend = best overall. TimberTech AZEK = premium. Trex Enhance = budget. All are excellent for Virginia climate.', link: '/trex-vs-timbertech-vs-azek' },
-      { q: 'What railing should I choose?', a: 'Composite (priced in a written estimate after a site visit) = most popular. Aluminum (priced in a written estimate after a site visit) = modern clean. Cable (priced in a written estimate after a site visit) = best view. Check HOA before choosing.', link: '/deck-railing-options-northern-virginia' },
-      { q: 'Do I need lighting?', a: 'Strongly recommended. Post caps + stair risers (priced in a written estimate after a site visit) are essential for safety and ambiance. Include in initial build different from adding it later.', link: '/deck-lighting-ideas-northern-virginia' },
+      { q: 'What railing should I choose?', a: 'Composite (depends on size, material line, railing, height, stairs, permits, and access) = most popular. Aluminum (depends on size, material line, railing, height, stairs, permits, and access) = modern clean. Cable (depends on size, material line, railing, height, stairs, permits, and access) = best view. Check HOA before choosing.. Your price comes from a written estimate after a site visit.', link: '/deck-railing-options-northern-virginia' },
+      { q: 'Do I need lighting?', a: 'Strongly recommended. Post caps + stair risers (depends on size, material line, railing, height, stairs, permits, and access) are essential for safety and ambiance. Include in initial build different from adding it later.. Your price comes from a written estimate after a site visit.', link: '/deck-lighting-ideas-northern-virginia' },
     ]
   },
   {
@@ -79,7 +79,7 @@ const questions = [
       { q: 'Should I add a screened porch?', a: 'If bugs or weather limit your outdoor time: yes. Extends season from 5 months to 9-10. Resale recovery is not a fixed percentage, and this page does not publish one. Many combine open deck + screened section.', link: '/screened-porch-cost-northern-virginia' },
       { q: 'Will my deck add home value?', a: 'Resale recovery is not a fixed percentage, and this page does not publish one for composite or for a screened porch. In NoVA\'s competitive market, outdoor living space sells homes faster.', link: '/does-a-deck-add-value-to-your-home' },
       { q: 'Do I need stairs?', a: 'If deck is above grade: yes (code requirement for egress). Wider stairs (4 ft) feel more generous. Include lighting on every staircase.' },
-      { q: 'What about the space under an elevated deck?', a: 'Add an under-deck ceiling/drainage system (priced in a written estimate after a site visit) to create a dry patio, storage, or hot tub area below. Doubles your outdoor space.', link: '/under-deck-ceiling-ideas' },
+      { q: 'What about the space under an elevated deck?', a: 'Add an under-deck ceiling/drainage system (depends on size, material line, railing, height, stairs, permits, and access) to create a dry patio, storage, or hot tub area below. Doubles your outdoor space.. Your price comes from a written estimate after a site visit.', link: '/under-deck-ceiling-ideas' },
     ]
   },
 ];

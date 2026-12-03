@@ -13,14 +13,14 @@ import CallLink from '@/components/CallLink';
 export const metadata = buildMetadata({
   path: '/multi-level-deck-builder-northern-virginia',
   title: 'Multi-Level Deck Builder Northern Virginia | LDN Decks',
-  description: 'Custom multi-level decks in Northern Virginia priced in a written estimate after a site visit. Perfect for sloped lots and walkout basements. Trex & TimberTech. Free design consultation.',
+  description: 'Custom multi-level decks in Northern Virginia depends on size, material line, railing, height, stairs, permits, and access. Perfect for sloped lots and walkout basements. Trex & TimberTech. Free design consultation.',
   image: '/social/multi-level-deck-builder-northern-virginia-social.png',
 });
 
 const faqSchema = {
   "@context": "https://schema.org", "@type": "FAQPage",
   mainEntity: [
-    { "@type": "Question", name: "How much does a multi-level deck cost in Northern Virginia?", acceptedAnswer: { "@type": "Answer", text: "Multi-level composite decks in Northern Virginia are priced in a written estimate depending on total square footage, number of levels, materials, and features. A typical two-level deck (400-600 sqft total) is priced in a written estimate with Trex Transcend and standard railings." } },
+    { "@type": "Question", name: "How much does a multi-level deck cost in Northern Virginia?", acceptedAnswer: { "@type": "Answer", text: "Multi-level composite decks in Northern Virginia depend on the material line, the size, and site access depending on total square footage, number of levels, materials, and features. A typical two-level deck (400-600 sqft total) depends on the material line, the size, and site access with Trex Transcend and standard railings. Your price comes from a written estimate after a site visit." } },
     { "@type": "Question", name: "Are multi-level decks good for sloped yards?", acceptedAnswer: { "@type": "Answer", text: "Yes multi-level decks are the ideal solution for sloped lots, which are common in Northern Virginia. Instead of fighting the grade with retaining walls, the deck follows the natural slope with stepped levels connected by stairs. This turns unusable hillside into functional outdoor living space." } },
     { "@type": "Question", name: "How long does a multi-level deck take to build?", acceptedAnswer: { "@type": "Answer", text: "3-5 weeks of construction time for most two-level decks. Three-level or larger projects: 4-6 weeks. Total timeline including design, permits, and construction: 8-14 weeks." } },
   ],
@@ -32,7 +32,7 @@ export default function MultiLevelDeckPage() {
   return (
     <>
       <JsonLd data={faqSchema} />
-      <WebPageSchema dateModified="2026-10-18" url="https://ldndecks.com/multi-level-deck-builder-northern-virginia" name="Multi-Level Deck Builder NoVA" description="Custom multi-level decks in Northern Virginia priced in a written estimate after a site visit. Perfect for sloped lots and walkout basements. Trex &amp; TimberTech. Free design consultation." speakable />
+      <WebPageSchema dateModified="2026-10-18" url="https://ldndecks.com/multi-level-deck-builder-northern-virginia" name="Multi-Level Deck Builder NoVA" description="Custom multi-level decks in Northern Virginia depend on size, material, railing, and access. Perfect for sloped lots and walkout basements. Trex &amp; TimberTech. Free design consultation." speakable />
       <section style={{ background: 'var(--color-dark)', color: '#fff', padding: '4rem 0' }}>
         <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
           <div style={{ position: 'relative', width: '100%', height: '400px', borderRadius: '12px', overflow: 'hidden', marginBottom: '2rem' }}>
@@ -64,10 +64,10 @@ export default function MultiLevelDeckPage() {
           <h2 style={S.h2}>Multi-Level Deck Configurations</h2>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 250px), 1fr))', gap: '1rem', marginBottom: '2rem' }}>
             {[
-              { title: 'Two-Level Step-Down', desc: 'Upper level off the house (dining/grill), lower level 2-4 steps down (lounge/seating). Most common and cost-effective.', range: 'priced in a written estimate after a site visit', size: '350–500 sqft' },
-              { title: 'Cascading Three-Level', desc: 'Follows the slope of a hillside with 3 distinct platforms. Ideal for steep grades. Each level can have its own purpose.', range: 'priced in a written estimate after a site visit', size: '500–800 sqft' },
-              { title: 'Walkout Basement Deck', desc: 'Second-story deck off main floor with stairs down to a ground-level patio or lower deck near the walkout basement.', range: 'priced in a written estimate after a site visit', size: '400–600 sqft' },
-              { title: 'Wrap-Around Multi-Level', desc: 'Deck wraps around 2+ sides of the house with level changes to follow the home\'s footprint and grade changes.', range: 'priced in a written estimate after a site visit', size: '600–1,000 sqft' },
+              { title: 'Two-Level Step-Down', desc: 'Upper level off the house (dining/grill), lower level 2-4 steps down (lounge/seating). Most common and cost-effective.', range: 'depends on size, material line, railing, height, stairs, permits, and access', size: '350–500 sqft' },
+              { title: 'Cascading Three-Level', desc: 'Follows the slope of a hillside with 3 distinct platforms. Ideal for steep grades. Each level can have its own purpose.', range: 'depends on size, material line, railing, height, stairs, permits, and access', size: '500–800 sqft' },
+              { title: 'Walkout Basement Deck', desc: 'Second-story deck off main floor with stairs down to a ground-level patio or lower deck near the walkout basement.', range: 'depends on size, material line, railing, height, stairs, permits, and access', size: '400–600 sqft' },
+              { title: 'Wrap-Around Multi-Level', desc: 'Deck wraps around 2+ sides of the house with level changes to follow the home\'s footprint and grade changes.', range: 'depends on size, material line, railing, height, stairs, permits, and access', size: '600–1,000 sqft' },
             ].map((config) => (
               <div key={config.title} style={{ background: '#f9f9f9', borderRadius: 8, padding: '1.25rem' }}>
                 <h3 style={{ fontWeight: 600, marginBottom: '0.25rem' }}>{config.title}</h3>
@@ -95,7 +95,7 @@ export default function MultiLevelDeckPage() {
               </tbody>
             </table>
           </div>
-          <p style={{ fontSize: '0.85rem', color: '#888', fontStyle: 'italic' }}>A multi-level deck adds stairs, framing transitions, and support structure, so it costs more than a single-level deck of the same footprint. The price is in a written estimate after a site visit. <Link href="/composite-deck-cost-northern-virginia" style={{ color: 'var(--color-primary)' }}>Full pricing guide →</Link></p>
+          <p style={{ fontSize: '0.85rem', color: '#888', fontStyle: 'italic' }}>A multi-level deck adds stairs, framing transitions, and support structure, so it costs more than a single-level deck of the same footprint. The price depends on the product line, the size, and the railing. <Link href="/composite-deck-cost-northern-virginia" style={{ color: 'var(--color-primary)' }}>Full pricing guide →</Link>. Your price comes from a written estimate after a site visit.</p>
 
           <h2 style={S.h2}>Design Considerations for Multi-Level Decks</h2>
           <ul style={{ paddingLeft: '1.5rem', marginBottom: '2rem' }}>
@@ -109,9 +109,9 @@ export default function MultiLevelDeckPage() {
 
           <h2 style={S.h2}>Real Multi-Level Projects</h2>
           {[
-            { price: 'priced in a written estimate after a site visit', desc: '450 sqft Two-Level, Ashburn (Broadlands)', detail: 'Upper dining level (250 sqft) off kitchen slider + lower lounge (200 sqft) with built-in bench. Trex Transcend Island Mist, Trex Signature railings, 8 stair lights. Loudoun County permit. 3.5-week build.' },
-            { price: 'priced in a written estimate after a site visit', desc: '550 sqft Three-Level Cascade, Leesburg', detail: 'Three-level deck following a steep hillside grade. Top level dining (200 sqft), mid-level conversation (200 sqft), ground-level fire pit pad (150 sqft). TimberTech PRO in Dark Roast. Cable railings on upper levels. 4.5-week build.' },
-            { price: 'priced in a written estimate after a site visit', desc: '700 sqft Wrap-Around + Screened Porch, McLean', detail: 'L-shaped multi-level wrapping two sides of the house. Upper screened porch (250 sqft) + open deck dining (250 sqft) + lower walkout level (200 sqft). AZEK Vintage in Dark Hickory. 6-week build.' },
+            { price: 'depends on size, material line, railing, height, stairs, permits, and access', desc: '450 sqft Two-Level, Ashburn (Broadlands)', detail: 'Upper dining level (250 sqft) off kitchen slider + lower lounge (200 sqft) with built-in bench. Trex Transcend Island Mist, Trex Signature railings, 8 stair lights. Loudoun County permit. 3.5-week build.' },
+            { price: 'depends on size, material line, railing, height, stairs, permits, and access', desc: '550 sqft Three-Level Cascade, Leesburg', detail: 'Three-level deck following a steep hillside grade. Top level dining (200 sqft), mid-level conversation (200 sqft), ground-level fire pit pad (150 sqft). TimberTech PRO in Dark Roast. Cable railings on upper levels. 4.5-week build.' },
+            { price: 'depends on size, material line, railing, height, stairs, permits, and access', desc: '700 sqft Wrap-Around + Screened Porch, McLean', detail: 'L-shaped multi-level wrapping two sides of the house. Upper screened porch (250 sqft) + open deck dining (250 sqft) + lower walkout level (200 sqft). AZEK Vintage in Dark Hickory. 6-week build.' },
           ].map((p, i) => (
             <div key={i} style={{ background: '#f9f9f9', borderRadius: 8, padding: '1.5rem', marginBottom: '1rem' }}>
               <h3 style={{ fontSize: '1.1rem', fontWeight: 600, marginBottom: '0.5rem' }}>{p.price} {p.desc}</h3>
@@ -121,7 +121,7 @@ export default function MultiLevelDeckPage() {
 
           <h2 style={{ ...S.h2, marginTop: '2.5rem' }}>FAQ</h2>
           {[
-            { q: "How much does a multi-level deck cost?", a: "A two-level deck and a three-level deck are each priced in a written estimate after a site visit. Extra stairs and framing transitions make a multi-level deck cost more than a single-level deck of the same footprint." },
+            { q: "How much does a multi-level deck cost?", a: "A two-level deck and a three-level deck each depend on the material line, the deck size, the railing, and site access. Extra stairs and framing transitions make a multi-level deck cost more than a single-level deck of the same footprint. Your price comes from a written estimate after a site visit." },
             { q: "Good for sloped yards?", a: "Ideal. Multi-level follows the natural grade instead of fighting it. Turns unusable hillside into functional space." },
             { q: "How long to build?", a: "Two-level: 3-5 weeks. Three-level or larger: 4-6 weeks. Total with permits: 8-14 weeks." },
           ].map((faq, i) => (

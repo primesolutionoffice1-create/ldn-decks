@@ -55,7 +55,7 @@ const loudounFAQs = [
         },
         {
                 q: "What is the average cost of a custom composite deck in Ashburn?",
-                a: "A professional Trex deck in Ashburn generally is priced in a written estimate after a site visit, depending on size, multi-level architecture, and integrated lighting."
+                a: "A professional Trex deck in Ashburn generally depends on the material line, the size, the railing, the stairs, permits, and site access, depending on size, multi-level architecture, and integrated lighting. Your price comes from a written estimate after a site visit."
         },
         {
                 q: "Can I review public feedback before hiring Loudoun Decks?",

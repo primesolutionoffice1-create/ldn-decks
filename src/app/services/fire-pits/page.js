@@ -76,7 +76,7 @@ const whyLdnDecks = [
 const faqs = [
   {
     q: "How much does a custom fire pit cost in Northern Virginia?",
-    a: "Custom fire pit installations in Loudoun County and Fairfax County typically priced in a written estimate depending on size, materials, and fuel type. Gas fire pits with natural stone and integrated seating walls are on the higher end, while simple wood-burning paver designs start priced in a written estimate after a site visit."
+    a: "Custom fire pit installations in Loudoun County and Fairfax County depends on size, material, and access depending on size, materials, and fuel type. Gas fire pits with natural stone and integrated seating walls are on the higher end, while simple wood-burning paver designs vary with size, height, railing, stairs, permits, and site access. Your price comes from a written estimate after a site visit."
   },
   {
     q: "Do I need a permit to install a fire pit in Northern Virginia?",
@@ -148,13 +148,13 @@ export default function FirePitsPage() {
             </thead>
             <tbody>
               {[
-                ['Portable fire bowl/table', 'priced in a written estimate after a site visit', 'Propane/gas', 'Flexibility, rentals, small spaces'],
-                ['Built-in gas fire pit', 'priced in a written estimate after a site visit', 'Natural gas line', 'Clean, instant, deck-adjacent'],
-                ['Stone surround (wood-burning)', 'priced in a written estimate after a site visit', 'Wood logs', 'Large lots, campfire experience'],
-                ['Fire pit + seating wall', 'priced in a written estimate after a site visit', 'Gas or wood', 'Gathering spot, entertaining'],
-                ['Fire pit + paver patio combo', 'priced in a written estimate after a site visit', 'Gas or wood', 'Complete outdoor room at grade'],
-                ['Fire table (rectangular)', 'priced in a written estimate after a site visit', 'Propane/natural gas', 'Dining integration, modern look'],
-                ['Deck-integrated gas feature', 'priced in a written estimate after a site visit', 'Natural gas', 'Built into deck with non-combustible pad'],
+                ['Portable fire bowl/table', 'depends on size, material line, railing, height, stairs, permits, and access', 'Propane/gas', 'Flexibility, rentals, small spaces'],
+                ['Built-in gas fire pit', 'depends on size, material line, railing, height, stairs, permits, and access', 'Natural gas line', 'Clean, instant, deck-adjacent'],
+                ['Stone surround (wood-burning)', 'depends on size, material line, railing, height, stairs, permits, and access', 'Wood logs', 'Large lots, campfire experience'],
+                ['Fire pit + seating wall', 'depends on size, material line, railing, height, stairs, permits, and access', 'Gas or wood', 'Gathering spot, entertaining'],
+                ['Fire pit + paver patio combo', 'depends on size, material line, railing, height, stairs, permits, and access', 'Gas or wood', 'Complete outdoor room at grade'],
+                ['Fire table (rectangular)', 'depends on size, material line, railing, height, stairs, permits, and access', 'Propane/natural gas', 'Dining integration, modern look'],
+                ['Deck-integrated gas feature', 'depends on size, material line, railing, height, stairs, permits, and access', 'Natural gas', 'Built into deck with non-combustible pad'],
               ].map((row, i) => (
                 <tr key={i} style={{ background: i % 2 ? '#fafafa' : '#fff' }}>
                   {row.map((cell, j) => (

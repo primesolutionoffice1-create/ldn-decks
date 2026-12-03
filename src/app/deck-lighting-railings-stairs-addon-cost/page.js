@@ -22,45 +22,45 @@ export const metadata = buildMetadata({
 const PATH = '/deck-lighting-railings-stairs-addon-cost';
 
 const railings = [
-  { name: 'Composite (Trex Select / TimberTech RadianceRail)', range: 'priced in a written estimate after a site visit /linear ft', notes: 'Most popular; HOA-friendly; matches deck color' },
-  { name: 'Aluminum (Trex Signature / TimberTech Impression)', range: 'priced in a written estimate after a site visit /linear ft', notes: 'Modern look; thin profile; durable; common in McLean / Great Falls' },
-  { name: 'Cable Rail', range: 'priced in a written estimate after a site visit /linear ft', notes: 'View-preserving; some HOAs restrict; high-end aesthetic' },
-  { name: 'Glass Panel', range: 'priced in a written estimate after a site visit /linear ft', notes: 'Premium; unobstructed view; HOA-restricted in some Loudoun communities' },
-  { name: 'Pressure-Treated Wood', range: 'priced in a written estimate after a site visit /linear ft', notes: 'Cheapest; requires annual stain/seal; ages poorly in NoVA climate' },
+  { name: 'Composite (Trex Select / TimberTech RadianceRail)', range: 'depends on size, material line, railing, height, stairs, permits, and access /linear ft', notes: 'Most popular; HOA-friendly; matches deck color' },
+  { name: 'Aluminum (Trex Signature / TimberTech Impression)', range: 'depends on size, material line, railing, height, stairs, permits, and access /linear ft', notes: 'Modern look; thin profile; durable; common in McLean / Great Falls' },
+  { name: 'Cable Rail', range: 'depends on size, material line, railing, height, stairs, permits, and access /linear ft', notes: 'View-preserving; some HOAs restrict; high-end aesthetic' },
+  { name: 'Glass Panel', range: 'depends on size, material line, railing, height, stairs, permits, and access /linear ft', notes: 'Premium; unobstructed view; HOA-restricted in some Loudoun communities' },
+  { name: 'Pressure-Treated Wood', range: 'depends on size, material line, railing, height, stairs, permits, and access /linear ft', notes: 'Cheapest; requires annual stain/seal; ages poorly in NoVA climate' },
 ];
 
 const stairs = [
-  { type: 'Single straight flight (3–4 risers)', range: 'priced in a written estimate after a site visit', notes: 'Most common — backyard ground transition' },
-  { type: 'Single straight flight (5–7 risers)', range: 'priced in a written estimate after a site visit', notes: 'Elevated deck with longer drop to grade' },
-  { type: 'L-shape stairs with landing', range: 'priced in a written estimate after a site visit', notes: 'Multi-direction descent; common for side-yard exits' },
-  { type: 'Wide entertainment stairs (6+ ft)', range: 'priced in a written estimate after a site visit', notes: 'Architectural focal point; doubles as casual seating' },
-  { type: 'Wraparound or cascading stairs', range: 'priced in a written estimate after a site visit', notes: 'Premium feature; common in McLean / Great Falls / Belmont' },
+  { type: 'Single straight flight (3–4 risers)', range: 'depends on size, material line, railing, height, stairs, permits, and access', notes: 'Most common — backyard ground transition' },
+  { type: 'Single straight flight (5–7 risers)', range: 'depends on size, material line, railing, height, stairs, permits, and access', notes: 'Elevated deck with longer drop to grade' },
+  { type: 'L-shape stairs with landing', range: 'depends on size, material line, railing, height, stairs, permits, and access', notes: 'Multi-direction descent; common for side-yard exits' },
+  { type: 'Wide entertainment stairs (6+ ft)', range: 'depends on size, material line, railing, height, stairs, permits, and access', notes: 'Architectural focal point; doubles as casual seating' },
+  { type: 'Wraparound or cascading stairs', range: 'depends on size, material line, railing, height, stairs, permits, and access', notes: 'Premium feature; common in McLean / Great Falls / Belmont' },
 ];
 
 const lighting = [
-  { name: 'Post-cap LED lights (4 corners)', range: 'priced in a written estimate after a site visit', notes: 'Basic safety/aesthetic lighting' },
-  { name: 'Riser lights (full stair set)', range: 'priced in a written estimate after a site visit', notes: 'Safety lighting for stairs; significant nighttime improvement' },
-  { name: 'Under-rail LED strip', range: 'priced in a written estimate after a site visit', notes: 'Continuous accent lighting around perimeter' },
-  { name: 'Recessed deck lights (8–16 fixtures)', range: 'priced in a written estimate after a site visit', notes: 'Premium ambient lighting in the deck surface' },
-  { name: 'Smart-controlled system w/ app', range: 'priced in a written estimate after a site visit', notes: 'Multi-zone control; color-changing; integrates with home automation' },
+  { name: 'Post-cap LED lights (4 corners)', range: 'depends on size, material line, railing, height, stairs, permits, and access', notes: 'Basic safety/aesthetic lighting' },
+  { name: 'Riser lights (full stair set)', range: 'depends on size, material line, railing, height, stairs, permits, and access', notes: 'Safety lighting for stairs; significant nighttime improvement' },
+  { name: 'Under-rail LED strip', range: 'depends on size, material line, railing, height, stairs, permits, and access', notes: 'Continuous accent lighting around perimeter' },
+  { name: 'Recessed deck lights (8–16 fixtures)', range: 'depends on size, material line, railing, height, stairs, permits, and access', notes: 'Premium ambient lighting in the deck surface' },
+  { name: 'Smart-controlled system w/ app', range: 'depends on size, material line, railing, height, stairs, permits, and access', notes: 'Multi-zone control; color-changing; integrates with home automation' },
 ];
 
 const faqs = [
   {
     q: 'How much do composite railings cost per linear foot in Northern Virginia?',
-    a: 'Composite railings (Trex Select, TimberTech RadianceRail) are priced in a written estimate per linear foot installed in Northern Virginia. A 300 sqft deck typically needs 60–80 linear feet of railing, so the railing portion is usually priced in a written estimate after a site visit of the total project. Aluminum is priced in a written estimate; cable is priced in a written estimate.',
+    a: 'Composite railings such as Trex Select and TimberTech RadianceRail depend on the post material, the infill, and the length of the run. A 300 square foot deck often needs 60 to 80 linear feet of railing, so the railing is its own part of the project. Aluminum and cable are different systems and different prices. Your price comes from a written estimate after a site visit.',
   },
   {
     q: 'How much do deck stairs cost?',
-    a: 'A standard 3–4 riser stair flight is priced in a written estimate in Northern Virginia. A 5–7 riser flight (for elevated decks) is priced in a written estimate. L-shape stairs with a landing are priced in a written estimate. Wide entertainment stairs (6+ ft) are priced in a written estimate and become an architectural feature.',
+    a: 'A standard 3–4 riser stair flight depends on the material line, the size, and site access in Northern Virginia. A 5–7 riser flight (for elevated decks) depends on the material line, the size, and site access. L-shape stairs with a landing depend on the material line, the size, and site access. Wide entertainment stairs (6+ ft) depend on the material line, the size, and site access and become an architectural feature. Your price comes from a written estimate after a site visit.',
   },
   {
     q: 'How much does deck lighting cost?',
-    a: 'Basic post-cap lighting (4 corners) is priced in a written estimate. A full stair riser-light set is priced in a written estimate. A premium package with under-rail LED, recessed deck lights, and smart control is priced in a written estimate. Lighting is 30–50% cheaper installed during the initial build than retrofitted later.',
+    a: 'Basic post-cap lighting (4 corners) depends on the material line, the size, and site access. A full stair riser-light set depends on the material line, the size, and site access. A premium package with under-rail LED, recessed deck lights, and smart control depends on the material line, the size, and site access. Lighting is 30–50% cheaper installed during the initial build than retrofitted later. Your price comes from a written estimate after a site visit.',
   },
   {
     q: 'Which add-on changes the monthly payment the most?',
-    a: 'Lighting packages and premium railing upgrades each add priced in a written estimate after a site visit to project amount — about a payment the lender calculates in financing at typical rates. Wraparound or cascading stairs can add priced in a written estimate after a site visit, which moves monthly payment priced in a written estimate after a site visit. Plan add-ons knowing the financing impact upfront.',
+    a: 'Lighting packages and premium railing upgrades each change the price to project amount — about a payment the lender calculates in financing at typical rates. Wraparound or cascading stairs can change the price, which moves monthly payment depends on size, material line, railing, height, stairs, permits, and access. Plan add-ons knowing the financing impact upfront. Your price comes from a written estimate after a site visit.',
   },
   {
     q: 'Should I add lighting at build time or wait?',
@@ -148,9 +148,9 @@ export default function DeckAddOnCostPage() {
         <div style={S.container}>
           <p style={{ fontWeight: 600, marginBottom: '0.5rem' }}>Quick Answer:</p>
           <p data-speakable>
-            In Northern Virginia: <strong>railings</strong> are priced in a written estimate per linear ft depending on material (composite,
-            aluminum, cable, glass). <strong>Stairs</strong> are priced in a written estimate depending on configuration.{' '}
-            <strong>Lighting packages</strong> are priced in a written estimate from basic post-caps to full smart-controlled systems.
+            In Northern Virginia: <strong>railings</strong> depend on the material line, the size, and site access per linear ft depending on material (composite,. Your price comes from a written estimate after a site visit.
+            aluminum, cable, glass). <strong>Stairs</strong> depend on the material line, the size, and site access depending on configuration.{'  Your price comes from a written estimate after a site visit.'}
+            <strong>Lighting packages</strong> depend on the material line, the size, and site access from basic post-caps to full smart-controlled systems. Your price comes from a written estimate after a site visit.
             These add-ons are 30–50% cheaper installed at build time than retrofitted.
           </p>
         </div>
@@ -200,10 +200,7 @@ export default function DeckAddOnCostPage() {
 
           <h2 style={S.h2}>How Add-Ons Move the Monthly Payment</h2>
           <p style={S.p}>
-            Each add-on category typically adds a price in priced in a written estimate after a site visit to project amount, which translates to roughly
-            a payment the lender calculates in financing at typical rates over 10 years. A premium package (upgraded railings + full
-            lighting + entertainment stairs) can add priced in a written estimate after a site visit, which is a payment the lender calculates. Build the budget
-            knowing the financing impact, not just the sticker price.
+            Each add-on changes the project with the railing, the lighting, and the stairs. The lender sets any monthly payment from that scope. A premium package of upgraded railings, full lighting, and wide stairs changes the price again. Your price comes from a written estimate after a site visit.
           </p>
 
           <h2 style={S.h2}>Build-Time vs Retrofit</h2>

@@ -16,7 +16,7 @@ import { COVERAGE_SENTENCE } from '@/lib/serviceArea';
 export const metadata = buildMetadata({
   path: '/deck-resurfacing-northern-virginia',
   title: 'Deck Resurfacing in Northern Virginia',
-  description: 'Premium deck resurfacing in Northern Virginia. Keep your existing frame, install new composite boards & railings. Each project is priced in a written estimate after a site visit. Free inspection.',
+  description: 'Premium deck resurfacing in Northern Virginia. Keep your existing frame, install new composite boards & railings. Each project depends on the material line, the size, the railing, the stairs, permits, and site access. Free inspection.',
   image: '/social/deck-resurfacing-northern-virginia-social.png',
 });
 
@@ -29,7 +29,7 @@ const faqSchema = {
       name: 'How much does deck resurfacing cost in Northern Virginia?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Premium deck resurfacing in Northern Virginia typically is priced in a written estimate for a 300–400 sqft deck. Pricing depends on board tier (Trex Enhance, Transcend, Signature or TimberTech AZEK), railing system, stair count, and lighting. Resurfacing keeps the existing frame, so the scope is smaller than a full rebuild.',
+        text: 'Premium deck resurfacing in Northern Virginia depends on the material line, the size, and site access for a 300–400 sqft deck. Pricing depends on board tier (Trex Enhance, Transcend, Signature or TimberTech AZEK), railing system, stair count, and lighting. Resurfacing keeps the existing frame, so the scope is smaller than a full rebuild. Your price comes from a written estimate after a site visit.',
       },
     },
     {
@@ -97,7 +97,7 @@ export default function DeckResurfacingNorthernVirginiaPage() {
       <WebPageSchema dateModified="2026-10-18"
         url="https://ldndecks.com/deck-resurfacing-northern-virginia"
         name="Deck Resurfacing in Northern Virginia"
-        description="Premium deck resurfacing in Northern Virginia. Keep your existing frame, install new composite boards & railings. Each project is priced in a written estimate after a site visit. Free inspection."
+        description="Premium deck resurfacing in Northern Virginia. Keep your existing frame, install new composite boards & railings. Each project depends on the material line, the size, the railing, the stairs, permits, and site access. Free inspection."
         speakable
       />
 
@@ -128,7 +128,7 @@ export default function DeckResurfacingNorthernVirginiaPage() {
         <div style={S.container}>
           <p style={{ fontWeight: 600, marginBottom: '0.5rem' }}>Quick Answer:</p>
           <p>
-            <strong>Deck resurfacing</strong> in Northern Virginia typically runs <strong>priced in a written estimate after a site visit</strong>{' '}
+            <strong>Deck resurfacing</strong> in Northern Virginia typically runs <strong>The price depends on size, material line, railing, height, stairs, permits, and access</strong>{'  Your price comes from a written estimate after a site visit.'}
             for a 300–400 sqft deck. We strip the old boards and railings, inspect the frame, then install new{' '}
             composite or PVC decking with new railings, fascia, and stairs. If the frame fails inspection, we recommend{' '}
             <Link href="/deck-resurfacing-vs-replacement" style={{ color: 'var(--color-primary)', fontWeight: 700 }}>
@@ -253,10 +253,10 @@ export default function DeckResurfacingNorthernVirginiaPage() {
             month/year, signed scope, before/after photos, permit or HOA status, and final estimate or invoice.
           </p>
           {[
-            { price: 'priced in a written estimate after a site visit', loc: 'South Riding-style scope', detail: '280 sqft resurfacing scenario for an older pressure-treated surface with a sound frame after inspection. Budget assumes Trex Enhance Naturals, aluminum railings, stair-light allowance, and permit/HOA/timeline verification after scope review.' },
-            { price: 'priced in a written estimate after a site visit', loc: 'Brambleton-style scope', detail: '300 sqft resurfacing scenario with mid-tier composite decking and composite railings. Use this for budget planning only until HOA status, inspection notes, and final material selections are verified.' },
-            { price: 'priced in a written estimate after a site visit', loc: 'Ashburn-style scope', detail: '380 sqft premium resurfacing scenario using TimberTech AZEK Vintage-style PVC, black aluminum railing, recessed stair lighting, and a picture-frame border. Verify site access, framing condition, HOA status, and material quote before publishing as a source-verified example.' },
-            { price: 'priced in a written estimate after a site visit', loc: 'Fairfax-style scope', detail: '420 sqft resurfacing scenario with two stair flights and mixed railing zones. County permit triggers, final inspection path, and project timeline must be confirmed from owner evidence before this becomes a formal case study.' },
+            { price: 'depends on size, material line, railing, height, stairs, permits, and access', loc: 'South Riding-style scope', detail: '280 sqft resurfacing scenario for an older pressure-treated surface with a sound frame after inspection. Budget assumes Trex Enhance Naturals, aluminum railings, stair-light allowance, and permit/HOA/timeline verification after scope review.' },
+            { price: 'depends on size, material line, railing, height, stairs, permits, and access', loc: 'Brambleton-style scope', detail: '300 sqft resurfacing scenario with mid-tier composite decking and composite railings. Use this for budget planning only until HOA status, inspection notes, and final material selections are verified.' },
+            { price: 'depends on size, material line, railing, height, stairs, permits, and access', loc: 'Ashburn-style scope', detail: '380 sqft premium resurfacing scenario using TimberTech AZEK Vintage-style PVC, black aluminum railing, recessed stair lighting, and a picture-frame border. Verify site access, framing condition, HOA status, and material quote before publishing as a source-verified example.' },
+            { price: 'depends on size, material line, railing, height, stairs, permits, and access', loc: 'Fairfax-style scope', detail: '420 sqft resurfacing scenario with two stair flights and mixed railing zones. County permit triggers, final inspection path, and project timeline must be confirmed from owner evidence before this becomes a formal case study.' },
           ].map((p, i) => (
             <div key={i} style={{ background: '#f9f9f9', borderRadius: 8, padding: '1.5rem', marginBottom: '1rem', borderLeft: '4px solid var(--color-primary)' }}>
               <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '0.5rem', flexWrap: 'wrap', gap: '0.5rem' }}>
@@ -269,7 +269,7 @@ export default function DeckResurfacingNorthernVirginiaPage() {
 
           <h2 style={S.h2}>FAQ</h2>
           {[
-            { q: 'How much does deck resurfacing cost in Northern Virginia?', a: 'Typical 300–400 sqft projects are priced in a written estimate depending on board tier, railing system, and stair count. Bigger or premium-tier projects go higher.' },
+            { q: 'How much does deck resurfacing cost in Northern Virginia?', a: 'Typical 300–400 sqft projects depend on the material line, the size, and site access depending on board tier, railing system, and stair count. Bigger or premium-tier projects go higher. Your price comes from a written estimate after a site visit.' },
             { q: "What's included?", a: 'Demolition of old boards and railings, frame inspection, new composite or PVC decking, new railings, fascia, stair treads, hidden fasteners, permits, and HOA submission.' },
             { q: 'Do I need a permit?', a: 'In Loudoun, Fairfax, Prince William, Arlington, and Alexandria, replacing the deck surface, railings, or stairs generally requires a permit. We handle the permit and HOA paperwork.' },
             { q: 'Can my deck be resurfaced?', a: 'Only if the frame passes structural inspection. Joists, beams, posts, footings, and ledger must all be sound. We offer free inspections.' },

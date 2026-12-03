@@ -47,7 +47,7 @@ const inclusions = [
 const mcleanFAQs = [
   {
     q: "How much does a custom deck cost in McLean, VA?",
-    a: "Many serious McLean composite deck replacements and outdoor living projects plan around priced in a written estimate after a site visit, depending on size, framing condition, material tier, railing, lighting, stairs, drainage, and whether the scope includes a screened porch or covered structure. Smaller repair-only work should be evaluated separately."
+    a: "Many serious McLean composite deck replacements and outdoor living projects plan around depends on size, material line, railing, height, stairs, permits, and access, depending on size, framing condition, material tier, railing, lighting, stairs, drainage, and whether the scope includes a screened porch or covered structure. Smaller repair-only work should be evaluated separately. Your price comes from a written estimate after a site visit."
   },
   {
     q: "Do I need HOA approval for a deck in McLean?",
@@ -121,17 +121,17 @@ const expansionSections = [
 const projectScenarios = [
   {
     title: "Code-reset composite replacement",
-    range: "priced in a written estimate after a site visit planning range",
+    range: "depends on size, material line, railing, height, stairs, permits, and access planning range",
     details: "Best for older pressure-treated decks where ledger, footings, stairs, and guardrails need inspection before reuse is considered. Typical upgrades include Trex or TimberTech decking, aluminum railing, code-compliant stairs, lighting, and a cleaner access plan."
   },
   {
     title: "Estate outdoor living deck",
-    range: "priced in a written estimate after a site visit planning range",
+    range: "depends on size, material line, railing, height, stairs, permits, and access planning range",
     details: "Best for larger McLean homes that need a 500-800 sqft entertainment deck, AZEK or premium composite boards, glass/cable/aluminum railing, low-voltage lighting, privacy planning, under-deck drainage, and slope-aware layout."
   },
   {
     title: "Deck + screened porch or covered structure",
-    range: "priced in a written estimate after a site visit planning range",
+    range: "depends on size, material line, railing, height, stairs, permits, and access planning range",
     details: "Best when the deck is part of a larger outdoor room with roof tie-in, screened porch, heaters, fan, fireplace, or covered dining zone. These projects need early review for structure, drainage, RPA exposure, and Fairfax County permit path."
   }
 ];
@@ -152,7 +152,7 @@ export default function McLeanDeckBuilderPage() {
       <section style={{ backgroundColor: '#fff5f2', padding: '24px 20px', borderBottom: '1px solid #ffdbd1' }}>
         <div style={{ maxWidth: '900px', margin: '0 auto', textAlign: 'center' }}>
           <p style={{ fontSize: '16px', color: '#d14817', margin: 0, fontWeight: '500' }}>
-            <strong style={{ color: '#111', fontSize: '18px' }}>McLean premium planning range: most serious projects start priced in a written estimate after a site visit</strong>
+            <strong style={{ color: '#111', fontSize: '18px' }}>McLean premium planning range: most serious projects vary with size, height, railing, stairs, permits, and site access</strong>
             <br />
             We focus on <strong style={{ color: '#111' }}>full replacement, composite, screened porch, and outdoor living scopes</strong>. Need a repair instead? Visit our <a href="/services/deck-repair" style={{ color: '#d14817', textDecoration: 'underline', fontWeight: 600 }}>deck repair service</a> for board replacement, railings, and structural fixes.
           </p>

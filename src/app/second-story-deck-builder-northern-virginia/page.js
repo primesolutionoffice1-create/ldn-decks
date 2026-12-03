@@ -27,7 +27,7 @@ const SAFETY_ANSWER = "Absolutely, when properly engineered and built to code. M
 export const metadata = buildMetadata({
   path: '/second-story-deck-builder-northern-virginia',
   title: 'Second Story Deck Builder | Elevated Decks in NoVA',
-  description: 'Custom second-story and elevated deck construction in Northern Virginia. Engineering, permits, costs (priced in a written estimate after a site visit), and safety requirements explained.',
+  description: 'Custom second-story and elevated deck construction in Northern Virginia. Engineering, permits, costs (depends on size, material line, railing, height, stairs, permits, and access), and safety requirements explained.',
   image: '/social/second-story-deck-builder-northern-virginia-social.png',
 });
 
@@ -56,7 +56,7 @@ export default function SecondStoryDeckBuilderPage() {
   return (
     <>
       <JsonLd data={faqSchema} />
-      <WebPageSchema dateModified="2026-11-01" url="https://ldndecks.com/second-story-deck-builder-northern-virginia" name="Second Story Deck Builder | Elevated Decks in NoVA" description="Custom second-story and elevated deck construction in Northern Virginia. Engineering, permits, costs (priced in a written estimate after a site visit), and safety requirements explained." speakable />
+      <WebPageSchema dateModified="2026-11-01" url="https://ldndecks.com/second-story-deck-builder-northern-virginia" name="Second Story Deck Builder | Elevated Decks in NoVA" description="Custom second-story and elevated deck construction in Northern Virginia. Engineering, permits, costs (depend on size, material, railing, and access), and safety requirements explained." speakable />
       <ArticleSchema
         title="Second Story Deck Builder in Northern Virginia: Elevated Decks Explained"
         description="Everything you need to know about building a second-story or elevated deck in Northern Virginia. Engineering, permits, costs, safety, and under-deck living."
@@ -254,17 +254,17 @@ export default function SecondStoryDeckBuilderPage() {
 
           {[
             {
-              price: 'priced in a written estimate after a site visit',
+              price: 'depends on size, material line, railing, height, stairs, permits, and access',
               desc: '320 sqft Trex Transcend, 9ft elevation — Ashburn/Brambleton-style scope',
               detail: 'Walkout-basement planning scenario with Trex Transcend-style decking, Signature-style railing, engineered 6x6 post system, diagonal lateral bracing, and a single straight staircase. Confirm PE-stamped plan requirements, Loudoun permit path, and timeline after site review.',
             },
             {
-              price: 'priced in a written estimate after a site visit',
+              price: 'depends on size, material line, railing, height, stairs, permits, and access',
               desc: '400 sqft Trex Lineage + RainEscape — Leesburg-style scope',
               detail: 'Elevated composite planning scenario with Trex RainEscape-style under-deck drainage, cable railing allowance, wide cascading staircase, LED riser-light allowance, and dry-patio electrical planning. Verify drainage design, electrical scope, permit path, and owner evidence before publishing as a formal case study.',
             },
             {
-              price: 'priced in a written estimate after a site visit',
+              price: 'depends on size, material line, railing, height, stairs, permits, and access',
               desc: '500 sqft multi-level + under-deck kitchen — Great Falls-style scope',
               detail: 'Two-level elevated-deck planning scenario with upper dining/grilling tier, lower lounge bump-out, full under-deck drainage allowance, and outdoor-kitchen finish planning. Confirm Fairfax engineering, permit path, specialty trades, photos, and final invoice evidence before using as a case study.',
             },
