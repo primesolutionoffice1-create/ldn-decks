@@ -120,7 +120,7 @@ const expansionSections = [
 export default function TrexDecksPage() {
   return (
     <main>
-      <WebPageSchema dateModified="2026-12-03" url="https://ldndecks.com/trex-decks" name="Trex Deck Builder Northern Virginia" description="Trex product-line planning in Northern Virginia. Trex Transcend, Select and Enhance installations with manufacturer warranty." speakable />
+      <WebPageSchema dateModified="2026-10-18" url="https://ldndecks.com/trex-decks" name="Trex Deck Builder Northern Virginia" description="Trex product-line planning in Northern Virginia. Trex Transcend, Select and Enhance installations with manufacturer warranty." speakable />
       <ServiceSchema
         name="Trex Deck Installation"
         description="Trex product-line planning installer in Northern Virginia. Trex Enhance, Select, and Transcend product lines. manufacturer warranty."
@@ -162,7 +162,7 @@ export default function TrexDecksPage() {
       <section style={{ backgroundColor: '#fff5f2', padding: '24px 20px', borderBottom: '1px solid #ffdbd1' }}>
         <div style={{ maxWidth: '900px', margin: '0 auto', textAlign: 'center' }}>
           <p style={{ fontSize: '16px', color: '#d14817', margin: 0, fontWeight: '500' }}>
-            <strong style={{ color: '#111', fontSize: '18px' }}>New Trex deck projects are priced in a written estimate after a site visit</strong>
+            <strong style={{ color: '#111', fontSize: '18px' }}>New Trex deck projects priced in a written estimate after a site visit</strong>
             <br />
             On this page we focus on <strong style={{ color: '#111' }}>full contractor-installed Trex deck projects</strong>, not board-only retail purchases. Use the <Link href="/deck-payment-estimator" style={{ color: '#d14817', textDecoration: 'underline', fontWeight: 600 }}>payment estimator tool</Link> to model monthly payments, or see our <Link href="/services/deck-repair" style={{ color: '#d14817', textDecoration: 'underline', fontWeight: 600 }}>deck repair service</Link> for repair work, board replacement, railing, or structural fixes.
           </p>
@@ -192,20 +192,20 @@ export default function TrexDecksPage() {
               <tbody>
                 <tr>
                   <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee', fontWeight: 700 }}>Trex Enhance</td>
-                  <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>Written estimate after a site visit</td>
-                  <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>Written estimate after a site visit</td>
+                  <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>priced in a written estimate after a site visit</td>
+                  <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>priced in a written estimate after a site visit</td>
                   <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>25-yr residential + 25-yr fade &amp; stain</td>
                 </tr>
                 <tr style={{ background: '#fafafa' }}>
                   <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee', fontWeight: 700 }}>Trex Transcend</td>
-                  <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>Written estimate after a site visit</td>
-                  <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>Written estimate after a site visit</td>
+                  <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>priced in a written estimate after a site visit</td>
+                  <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>priced in a written estimate after a site visit</td>
                   <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>25-yr residential + 25-yr fade &amp; stain</td>
                 </tr>
                 <tr>
                   <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee', fontWeight: 700 }}>Trex Signature</td>
-                  <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>Written estimate after a site visit</td>
-                  <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>Written estimate after a site visit</td>
+                  <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>priced in a written estimate after a site visit</td>
+                  <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>priced in a written estimate after a site visit</td>
                   <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>50-yr residential + 50-yr fade &amp; stain</td>
                 </tr>
               </tbody>

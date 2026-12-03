@@ -23,7 +23,7 @@ const faqs = [
   },
   {
     q: 'How does Fiberon compare to Trex in price?',
-    a: 'Fiberon Symmetry (their mid-range line) runs an amount in the written estimate per linear foot for decking boards — similar to Trex Enhance. Fiberon Concordia (their premium) is priced near Trex Transcend at a written estimate per linear foot. Installed costs in Northern Virginia are comparable for similarly sized projects.',
+    a: 'Fiberon Symmetry (their mid-range line) runs priced in a written estimate after a site visit per linear foot for decking boards — similar to Trex Enhance. Fiberon Concordia (their premium) is priced near Trex Transcend at priced in a written estimate after a site visit per linear foot. Installed costs in Northern Virginia are comparable for similarly sized projects.',
   },
   {
     q: 'Is Fiberon decking good for the Northern Virginia climate?',
@@ -43,7 +43,7 @@ export default function FiberonReviewPage() {
   return (
     <main>
       <WebPageSchema
-        dateModified="2026-12-03"
+        dateModified="2026-10-18"
         url="https://ldndecks.com/fiberon-decking-review-northern-virginia"
         name="Fiberon Decking Review 2026 | How It Compares in Northern Virginia"
         description="Honest Fiberon composite decking review for Northern Virginia homeowners. How Fiberon Symmetry and Good Life compare to Trex and TimberTech in cost, heat, and durability."
@@ -132,9 +132,9 @@ export default function FiberonReviewPage() {
               </tr>
               <tr style={{ background: '#fafafa' }}>
                 <td style={{ padding: '9px', borderBottom: '1px solid #eee' }}>Board Price (mat.)</td>
-                <td style={{ padding: '9px', borderBottom: '1px solid #eee' }}>a written estimate / lin. ft.</td>
-                <td style={{ padding: '9px', borderBottom: '1px solid #eee' }}>a written estimate / lin. ft.</td>
-                <td style={{ padding: '9px', borderBottom: '1px solid #eee' }}>a written estimate / lin. ft.</td>
+                <td style={{ padding: '9px', borderBottom: '1px solid #eee' }}>priced in a written estimate after a site visit / lin. ft.</td>
+                <td style={{ padding: '9px', borderBottom: '1px solid #eee' }}>priced in a written estimate after a site visit / lin. ft.</td>
+                <td style={{ padding: '9px', borderBottom: '1px solid #eee' }}>priced in a written estimate after a site visit / lin. ft.</td>
               </tr>
               <tr>
                 <td style={{ padding: '9px', borderBottom: '1px solid #eee' }}>NoVA Supplier Availability</td>

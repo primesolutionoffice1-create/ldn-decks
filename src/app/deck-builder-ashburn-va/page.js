@@ -157,7 +157,7 @@ const expansionSections = [
 export default function DeckBuilderAshburnPage() {
   return (
     <main>
-      <WebPageSchema dateModified="2026-12-03" url="https://ldndecks.com/deck-builder-ashburn-va" name="Deck Builder in Ashburn, VA | Loudoun Decks" description="Custom composite deck builder in Ashburn serving Brambleton, Broadlands, Ashburn Village and One Loudoun. Trex product-line planning." speakable />
+      <WebPageSchema dateModified="2026-11-01" url="https://ldndecks.com/deck-builder-ashburn-va" name="Deck Builder in Ashburn, VA | Loudoun Decks" description="Custom composite deck builder in Ashburn serving Brambleton, Broadlands, Ashburn Village and One Loudoun. Trex product-line planning." speakable />
       <LocalBusinessSchema city="Ashburn" url="https://ldndecks.com/deck-builder-ashburn-va" />
       <ServicesHeader
         subtext="Ashburn, VA Deck Builder"
@@ -167,7 +167,7 @@ export default function DeckBuilderAshburnPage() {
       <ServiceMain
         subtitle="Ashburn's Trusted Choice"
         title="Deck Builder Ashburn VA  -  Premium Craftsmanship"
-        description="We upgrade builder-grade Ashburn decks into outdoor spaces homeowners are proud to show off. Discuss HOA planning, material options and a written estimate with our team."
+        description="We upgrade builder-grade Ashburn decks into outdoor spaces homeowners are proud to show off. Discuss HOA planning, material options and priced in a written estimate after a site visit with our team."
         listItems={[
           "Trex, TimberTech and AZEK material planning",
           "Brambleton, Broadlands & Ashburn Village ARC submissions handled",
@@ -225,7 +225,7 @@ export default function DeckBuilderAshburnPage() {
         </div>
         <h2 style={{ fontSize: '2.2rem', fontWeight: 700, marginBottom: '1rem', color: 'var(--color-primary)' }}>Deck Cost in Ashburn, VA (2026 Pricing)</h2>
         <p style={{ color: '#555', lineHeight: 1.7, marginBottom: '1.5rem' }}>
-          Ashburn deck pricing reflects the community standards in Brambleton, Broadlands and <Link href="/deck-builder-one-loudoun-va" style={{ color: 'var(--color-primary)', fontWeight: 600 }}>One Loudoun</Link> — most homeowners choose mid-to-premium composite materials. The examples below illustrate different project scopes; request a written estimate for your property.
+          Ashburn deck pricing reflects the community standards in Brambleton, Broadlands and <Link href="/deck-builder-one-loudoun-va" style={{ color: 'var(--color-primary)', fontWeight: 600 }}>One Loudoun</Link> — most homeowners choose mid-to-premium composite materials. The examples below illustrate different project scopes; request priced in a written estimate after a site visit for your property.
         </p>
         <div style={{ overflowX: 'auto', marginBottom: '2rem' }}>
           <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.95rem' }}>
@@ -239,17 +239,17 @@ export default function DeckBuilderAshburnPage() {
             <tbody>
               <tr style={{ borderBottom: '1px solid #eee' }}>
                 <td style={{ padding: '0.75rem 1rem', fontWeight: 600 }}>Trex Enhance Deck (300–400 sq ft)</td>
-                <td style={{ padding: '0.75rem 1rem' }}>Written estimate after a site visit</td>
+                <td style={{ padding: '0.75rem 1rem' }}>priced in a written estimate after a site visit</td>
                 <td style={{ padding: '0.75rem 1rem', color: '#555' }}>Standard single-level, aluminum railing, basic lighting</td>
               </tr>
               <tr style={{ borderBottom: '1px solid #eee' }}>
                 <td style={{ padding: '0.75rem 1rem', fontWeight: 600 }}>Trex Transcend Deck (400–600 sq ft)</td>
-                <td style={{ padding: '0.75rem 1rem' }}>Written estimate after a site visit</td>
+                <td style={{ padding: '0.75rem 1rem' }}>priced in a written estimate after a site visit</td>
                 <td style={{ padding: '0.75rem 1rem', color: '#555' }}>Multi-level option, picture-frame border, full lighting</td>
               </tr>
               <tr style={{ borderBottom: '1px solid #eee' }}>
                 <td style={{ padding: '0.75rem 1rem', fontWeight: 600 }}>Outdoor Living Package</td>
-                <td style={{ padding: '0.75rem 1rem' }}>Written estimate after a site visit</td>
+                <td style={{ padding: '0.75rem 1rem' }}>priced in a written estimate after a site visit</td>
                 <td style={{ padding: '0.75rem 1rem', color: '#555' }}>Deck + screened porch, pergola, outdoor kitchen, full electrical</td>
               </tr>
             </tbody>

@@ -25,7 +25,7 @@ const PATH = '/timbertech-azek-deck-cost-northern-virginia';
 const faqs = [
   {
     q: 'How much does a TimberTech or AZEK deck cost in Northern Virginia?',
-    a: 'Installed cost in Northern Virginia: TimberTech EDGE Prime+ is priced in a written estimate, TimberTech PRO Reserve is priced in a written estimate, and TimberTech AZEK Vintage (full PVC) is priced in a written estimate. A 350 sqft AZEK Vintage project typically is priced in a written estimate after a site visit.',
+    a: 'Installed cost in Northern Virginia: TimberTech EDGE Prime+ is priced in a written estimate, TimberTech PRO Reserve is priced in a written estimate, and TimberTech AZEK Vintage (full PVC) is priced in a written estimate. A 350 sqft AZEK Vintage project typically lands a written estimate.',
   },
   {
     q: "What's the difference between TimberTech PRO and AZEK Vintage?",
@@ -122,9 +122,9 @@ export default function TimberTechAzekDeckCostPage() {
         path={PATH}
         image="/showcase/img22.jpg"
         datePublished="2026-05-27"
-        dateModified="2026-12-03"
+        dateModified="2026-10-18"
       />
-      <WebPageSchema dateModified="2026-12-03" url={`https://ldndecks.com${PATH}`} name="TimberTech &amp; AZEK Deck Cost: Premium PVC Budget Guide (2026)" description="TimberTech and AZEK decks are priced in a written estimate. This page does not publish an APR, a warranty term, or a monthly payment." speakable />
+      <WebPageSchema dateModified="2026-10-18" url={`https://ldndecks.com${PATH}`} name="TimberTech &amp; AZEK Deck Cost: Premium PVC Budget Guide (2026)" description="TimberTech and AZEK decks are priced in a written estimate. This page does not publish an APR, a warranty term, or a monthly payment." speakable />
 
       <section style={{ background: 'var(--color-dark)', color: '#fff', padding: '4rem 0' }}>
         <div style={S.container}>
@@ -167,9 +167,9 @@ export default function TimberTechAzekDeckCostPage() {
         question="How much does a TimberTech or AZEK deck cost per month in Northern Virginia?"
         answer="This page does not publish a TimberTech or AZEK project total, an example APR, or a monthly payment. The written estimate names the collection and includes railing, stairs, lighting, frame work, permits, and HOA scope when those items apply. The lender sets the rate and the term."
         facts={[
-          'TimberTech EDGE planning range: priced in a written estimate after a site visit per sqft installed',
-          'TimberTech PRO planning range: priced in a written estimate after a site visit per sqft installed',
-          'TimberTech AZEK Vintage planning range: priced in a written estimate after a site visit per sqft installed',
+          'TimberTech EDGE planning range: a written estimate per sqft installed',
+          'TimberTech PRO planning range: a written estimate per sqft installed',
+          'TimberTech AZEK Vintage planning range: a written estimate per sqft installed',
         ]}
         links={[
           { href: '/deck-payment-estimator', label: 'Deck payment estimator' },

@@ -52,7 +52,7 @@ const alexandriaFAQs = [
   },
   {
     q: "What is the cost of a composite deck in Alexandria?",
-    a: "A professional composite deck in Alexandria typically is priced in a written estimate after a site visit. The price depends on size, materials, multi-level design, and add-ons like screened porches."
+    a: "A professional composite deck in Alexandria typically is priced in a written estimate after a site visit, depending on size, materials, multi-level design, and add-ons like screened porches."
   },
   {
     q: "Do you handle the Alexandria permitting process?",
@@ -91,7 +91,7 @@ const expansionSections = [
   {
     title: "Composite Decking Specialists for Alexandria Homes",
     paragraphs: [
-      "The humid Virginia summers make composite decking the ideal choice for Alexandria homeowners. We plan Trex, TimberTech, and AZEK decking options with low-maintenance boards selected for Virginia humidity and freeze-thaw exposure. Projects typically are priced in a written estimate after a site visit and scale based on your specific design requirements.",
+      "The humid Virginia summers make composite decking the ideal choice for Alexandria homeowners. We plan Trex, TimberTech, and AZEK decking options with low-maintenance boards selected for Virginia humidity and freeze-thaw exposure. Projects typically start priced in a written estimate after a site visit and scale based on your specific design requirements.",
       "We specialize in designing decks that maximize the usable outdoor space of your property, even on tight townhome lots. Integrated lighting, custom railings, and built-in seating are standard requests that we execute flawlessly.",
       "Every composite deck proposal in Alexandria includes manufacturer warranty information for the selected product line and installation practices aligned with published manufacturer guidance."
     ],
@@ -123,7 +123,7 @@ export default function DeckBuilderAlexandriaPage() {
   return (
     <main>
       <LocalBusinessSchema city="Alexandria" url="https://ldndecks.com/deck-builder-alexandria-va" />
-      <WebPageSchema dateModified="2026-12-03" url="https://ldndecks.com/deck-builder-alexandria-va" name="Deck Builder in Alexandria VA | Composite Decks | Loudoun Decks" description="Trusted Alexandria, VA deck builder. Trex, TimberTech, and AZEK material planning. Custom composite decks, porches &amp; pergolas. Virginia Class A Contractor, Lic. #2705191673. Free written estimate — (571) 655-7207." speakable />
+      <WebPageSchema dateModified="2026-11-01" url="https://ldndecks.com/deck-builder-alexandria-va" name="Deck Builder in Alexandria VA | Composite Decks | Loudoun Decks" description="Trusted Alexandria, VA deck builder. Trex, TimberTech, and AZEK material planning. Custom composite decks, porches &amp; pergolas. Virginia Class A Contractor, Lic. #2705191673. Free written estimate — (571) 655-7207." speakable />
       <ServicesHeader
         subtext="Alexandria, VA's Trusted Deck Company"
         title="Custom Deck Builder in Alexandria, VA"
@@ -179,7 +179,7 @@ export default function DeckBuilderAlexandriaPage() {
       />
       <GeoAnswerBlock
         question="What should Alexandria homeowners check before planning a deck?"
-        answer="Alexandria deck projects should start by confirming whether the property follows City of Alexandria, Fairfax County, HOA, or historic-area requirements. Homeowners should also review lot access, drainage, privacy, railing style, screened porch options, and whether composite resurfacing or full deck replacement is the safer path before approving a written estimate."
+        answer="Alexandria deck projects should start by confirming whether the property follows City of Alexandria, Fairfax County, HOA, or historic-area requirements. Homeowners should also review lot access, drainage, privacy, railing style, screened porch options, and whether composite resurfacing or full deck replacement is the safer path before approving priced in a written estimate after a site visit."
         facts={[
           'Primary buyer intent: Alexandria deck builder, historic or HOA planning, composite replacement, and screened porches.',
           'Conversion path: permit planning, material comparison, and written estimate.'

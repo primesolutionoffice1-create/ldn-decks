@@ -32,7 +32,7 @@ export default function PoolDeckPage() {
   return (
     <>
       <JsonLd data={faqSchema} />
-      <WebPageSchema dateModified="2026-12-03" url="https://ldndecks.com/pool-deck-builder-northern-virginia" name="Pool Deck Builder in Northern Virginia | Composite &amp; Paver Pool Decks" description="Custom pool decks NoVA: composite (priced in a written estimate), pavers (priced in a written estimate), stamped concrete (priced in a written estimate). Code-compliant. Free estimate." speakable />
+      <WebPageSchema dateModified="2026-10-18" url="https://ldndecks.com/pool-deck-builder-northern-virginia" name="Pool Deck Builder in Northern Virginia | Composite &amp; Paver Pool Decks" description="Custom pool decks NoVA: composite (priced in a written estimate), pavers (priced in a written estimate), stamped concrete (priced in a written estimate). Code-compliant. Free estimate." speakable />
       <section style={{ background: 'var(--color-dark)', color: '#fff', padding: '4rem 0' }}>
         <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
           <div style={{ position: 'relative', width: '100%', height: '400px', borderRadius: '12px', overflow: 'hidden', marginBottom: '2rem' }}>
@@ -97,10 +97,10 @@ export default function PoolDeckPage() {
           <p style={S.p}>The most impactful pool deck projects combine the pool surround with outdoor living features:</p>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 220px), 1fr))', gap: '1rem', marginBottom: '2rem' }}>
             {[
-              { title: 'Pool Deck + Outdoor Kitchen', range: 'Written estimate after a site visit', desc: 'Grill island with bar seating overlooking the pool' },
-              { title: 'Pool Deck + Pergola', range: 'Written estimate after a site visit', desc: 'Shade structure for lounging near the pool' },
-              { title: 'Pool Deck + Fire Pit', range: 'Written estimate after a site visit', desc: 'Evening gathering spot next to the pool area' },
-              { title: 'Pool Deck + Composite Deck', range: 'Written estimate after a site visit', desc: 'Elevated composite dining deck connected to ground-level pool surround' },
+              { title: 'Pool Deck + Outdoor Kitchen', range: 'priced in a written estimate after a site visit', desc: 'Grill island with bar seating overlooking the pool' },
+              { title: 'Pool Deck + Pergola', range: 'priced in a written estimate after a site visit', desc: 'Shade structure for lounging near the pool' },
+              { title: 'Pool Deck + Fire Pit', range: 'priced in a written estimate after a site visit', desc: 'Evening gathering spot next to the pool area' },
+              { title: 'Pool Deck + Composite Deck', range: 'priced in a written estimate after a site visit', desc: 'Elevated composite dining deck connected to ground-level pool surround' },
             ].map((combo) => (
               <div key={combo.title} style={{ background: '#f9f9f9', borderRadius: 8, padding: '1.25rem' }}>
                 <h3 style={{ fontWeight: 600, marginBottom: '0.25rem', fontSize: '1rem' }}>{combo.title}</h3>

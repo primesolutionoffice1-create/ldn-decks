@@ -49,7 +49,7 @@ export const metadata = {
                                                         },
                                                           {
                                                               q: "How much does a custom deck cost in Northern Virginia in 2026?",
-                                                                  a: "A custom composite deck in Northern Virginia is priced in a written estimate after a site visit. The price depends in 2026 depending on size and configuration. 400 sqft single-level: priced in a written estimate after a site visit. 600 sqft multi-level (the most common configuration): priced in a written estimate after a site visit. 800 sqft estate-tier with outdoor kitchen: priced in a written estimate after a site visit. See our size-specific cost pages for brand-by-brand totals (Trex Enhance through TimberTech AZEK Vintage Mahogany)."
+                                                                  a: "A custom composite deck in Northern Virginia is priced in a written estimate after a site visit in 2026 depending on size and configuration. 400 sqft single-level: priced in a written estimate after a site visit. 600 sqft multi-level (the most common configuration): priced in a written estimate after a site visit. 800 sqft estate-tier with outdoor kitchen: priced in a written estimate after a site visit. See our size-specific cost pages for brand-by-brand totals (Trex Enhance through TimberTech AZEK Vintage Mahogany)."
                                                                     },
                                                                       {
                                                                           q: "What deck materials are most popular in Northern Virginia?",
@@ -119,14 +119,14 @@ export const metadata = {
                                                                                                                                                                                                                                                                                                 return (
                                                                                                                                                                                                                                                                                                     <main>
                                                                                                                                                                                                                                                                                                           <JsonLd data={faqSchema} />
-      <WebPageSchema dateModified="2026-12-03" url="https://ldndecks.com/deck-design-ideas-northern-virginia-2026" name="Deck Design Ideas Northern Virginia 2026" description="Top deck design ideas for Northern Virginia homeowners in 2026. Composite decks, multi-level builds, screened porches &amp; pergolas. Free estimate." speakable />
+      <WebPageSchema dateModified="2026-10-18" url="https://ldndecks.com/deck-design-ideas-northern-virginia-2026" name="Deck Design Ideas Northern Virginia 2026" description="Top deck design ideas for Northern Virginia homeowners in 2026. Composite decks, multi-level builds, screened porches &amp; pergolas. Free estimate." speakable />
           <ArticleSchema
             title="Deck Design Ideas Northern Virginia 2026"
             description="Top deck design trends for 2026 in Northern Virginia. Multi-level composites, outdoor kitchens, screened porches, and pergolas."
             path="/deck-design-ideas-northern-virginia-2026"
             image="/images/img36.jpeg"
             datePublished="2025-09-01"
-            dateModified="2026-12-03"
+            dateModified="2026-10-18"
           />
                                                                                                                                                                                                                                                                                                                 <ServicesHeader
                                                                                                                                                                                                                                                                                                                         subtext="Northern Virginia's #1 Rated Deck Builder"

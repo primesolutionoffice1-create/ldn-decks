@@ -67,14 +67,14 @@ export default function BestDeckStainSealerPage() {
   return (
     <>
       <JsonLd data={faqSchema} />
-      <WebPageSchema dateModified="2026-12-03" url="https://ldndecks.com/best-deck-stain-sealer-virginia" name="Best Deck Stain &amp; Sealer for Virginia Weather (2026)" description="Top deck stains and sealers tested in Virginia\'s climate. Oil vs water-based, transparent vs solid. Expert picks for pressure-treated and cedar decks." speakable />
+      <WebPageSchema dateModified="2026-11-16" url="https://ldndecks.com/best-deck-stain-sealer-virginia" name="Best Deck Stain &amp; Sealer for Virginia Weather (2026)" description="Top deck stains and sealers tested in Virginia\'s climate. Oil vs water-based, transparent vs solid. Expert picks for pressure-treated and cedar decks." speakable />
       <ArticleSchema
         title="Best Deck Stain & Sealer for Virginia Weather (2026)"
         description="Top deck stains and sealers tested in Virginia's climate. Oil vs water-based, transparent vs solid. Expert picks for pressure-treated and cedar decks."
         path="/best-deck-stain-sealer-virginia"
         image="/images/img29.jpeg"
         datePublished="2026-04-23"
-        dateModified="2026-12-03"
+        dateModified="2026-11-16"
       />
 
       {/* Hero */}
@@ -126,16 +126,16 @@ export default function BestDeckStainSealerPage() {
               </thead>
               <tbody>
                 {[
-                  ['TWP 1500', 'Semi-Trans', 'Water', '200-300 sqft', '2-3 yrs', 'Written estimate after a site visit', 'Overall best for Virginia'],
-                  ['Defy Extreme', 'Semi-Trans', 'Water', '150-250 sqft', '2-3 yrs', 'Written estimate after a site visit', 'Best UV protection'],
-                  ['Benjamin Moore Arborcoat', 'Solid', 'Water', '250-350 sqft', '4-6 yrs', 'Written estimate after a site visit', 'Older/weathered wood'],
-                  ['Cabot Australian Timber Oil', 'Semi-Trans', 'Oil', '200-400 sqft', '2-3 yrs', 'Written estimate after a site visit', 'Hardwood decks (ipe, mahogany)'],
-                  ['Ready Seal', 'Semi-Trans', 'Oil', '150-250 sqft', '2-3 yrs', 'Written estimate after a site visit', 'Easiest DIY application'],
-                  ['DEFY Epoxy Fortified', 'Semi-Trans', 'Water', '150-250 sqft', '3-4 yrs', 'Written estimate after a site visit', 'High-traffic decks'],
-                  ['Sherwin-Williams SuperDeck', 'Semi-Trans', 'Water', '200-300 sqft', '2-3 yrs', 'Written estimate after a site visit', 'Wide color selection'],
-                  ['Thompson\'s WaterSeal Signature', 'Semi-Trans', 'Water', '200-300 sqft', '2-3 yrs', 'Written estimate after a site visit', 'Budget-friendly option'],
-                  ['Penofin Blue Label', 'Transparent', 'Oil', '300-500 sqft', '1-2 yrs', 'Written estimate after a site visit', 'Natural cedar look'],
-                  ['Olympic Elite', 'Semi-Trans', 'Water', '200-250 sqft', '2-3 yrs', 'Written estimate after a site visit', 'Pressure-treated pine'],
+                  ['TWP 1500', 'Semi-Trans', 'Water', '200-300 sqft', '2-3 yrs', 'priced in a written estimate after a site visit', 'Overall best for Virginia'],
+                  ['Defy Extreme', 'Semi-Trans', 'Water', '150-250 sqft', '2-3 yrs', 'priced in a written estimate after a site visit', 'Best UV protection'],
+                  ['Benjamin Moore Arborcoat', 'Solid', 'Water', '250-350 sqft', '4-6 yrs', 'priced in a written estimate after a site visit', 'Older/weathered wood'],
+                  ['Cabot Australian Timber Oil', 'Semi-Trans', 'Oil', '200-400 sqft', '2-3 yrs', 'priced in a written estimate after a site visit', 'Hardwood decks (ipe, mahogany)'],
+                  ['Ready Seal', 'Semi-Trans', 'Oil', '150-250 sqft', '2-3 yrs', 'priced in a written estimate after a site visit', 'Easiest DIY application'],
+                  ['DEFY Epoxy Fortified', 'Semi-Trans', 'Water', '150-250 sqft', '3-4 yrs', 'priced in a written estimate after a site visit', 'High-traffic decks'],
+                  ['Sherwin-Williams SuperDeck', 'Semi-Trans', 'Water', '200-300 sqft', '2-3 yrs', 'priced in a written estimate after a site visit', 'Wide color selection'],
+                  ['Thompson\'s WaterSeal Signature', 'Semi-Trans', 'Water', '200-300 sqft', '2-3 yrs', 'priced in a written estimate after a site visit', 'Budget-friendly option'],
+                  ['Penofin Blue Label', 'Transparent', 'Oil', '300-500 sqft', '1-2 yrs', 'priced in a written estimate after a site visit', 'Natural cedar look'],
+                  ['Olympic Elite', 'Semi-Trans', 'Water', '200-250 sqft', '2-3 yrs', 'priced in a written estimate after a site visit', 'Pressure-treated pine'],
                 ].map((row, i) => (
                   <tr key={i} style={{ background: i % 2 ? '#fafafa' : '#fff' }}>
                     {row.map((cell, j) => (
@@ -307,12 +307,12 @@ export default function BestDeckStainSealerPage() {
               </thead>
               <tbody>
                 {[
-                  ['Stain (2 gallons)', 'Written estimate after a site visit', 'Included'],
-                  ['Pressure washer rental', 'priced per day in the written estimate', 'Included'],
-                  ['Deck cleaner/brightener', 'Written estimate after a site visit', 'Included'],
-                  ['Brushes, rollers, tape', 'Written estimate after a site visit', 'Included'],
-                  ['Sander rental + sandpaper', 'Written estimate after a site visit', 'Included'],
-                  ['Labor', 'a written estimate (your time)', 'Written estimate after a site visit'],
+                  ['Stain (2 gallons)', 'priced in a written estimate after a site visit', 'Included'],
+                  ['Pressure washer rental', 'priced in a written estimate after a site visit', 'Included'],
+                  ['Deck cleaner/brightener', 'priced in a written estimate after a site visit', 'Included'],
+                  ['Brushes, rollers, tape', 'priced in a written estimate after a site visit', 'Included'],
+                  ['Sander rental + sandpaper', 'priced in a written estimate after a site visit', 'Included'],
+                  ['Labor', 'priced in a written estimate after a site visit (your time)', 'priced in a written estimate after a site visit'],
                   ['Total (300 sqft)', 'Not published', 'See the written estimate'],
                   ['Cost per sqft', 'Not published', 'See the written estimate'],
                 ].map((row, i) => {

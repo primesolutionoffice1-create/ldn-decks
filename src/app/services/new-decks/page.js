@@ -64,9 +64,9 @@ const expansionSections = [
       "Deck pricing depends on size, elevation, materials, railing, stairs, lighting, demolition scope and site access. We publish transparent cost data because homeowners deserve pricing context before the first conversation — not after three appointments. Here is how our recent Northern Virginia projects have landed:",
     ],
     listItems: [
-      { label: "Entry composite (300–400 sq ft)", text: "a written estimate. Single-level Trex Enhance or TimberTech Pro, aluminum railing, basic low-voltage lighting. The starting point for most first-time deck buyers." },
-      { label: "Mid-range composite (400–600 sq ft)", text: "a written estimate. Trex Transcend or TimberTech AZEK, picture-frame border, upgraded railing, full lighting package, multi-level option." },
-      { label: "Premium outdoor living", text: "a written estimate. Large multi-level deck with [screened porch](/screened-porch-builder-northern-virginia), [pergola](/louvered-pergola-northern-virginia), [outdoor kitchen](/outdoor-kitchen-builder-northern-virginia), built-in seating, or full electrical package." },
+      { label: "Entry composite (300–400 sq ft)", text: "priced in a written estimate after a site visit. Single-level Trex Enhance or TimberTech Pro, aluminum railing, basic low-voltage lighting. The starting point for most first-time deck buyers." },
+      { label: "Mid-range composite (400–600 sq ft)", text: "priced in a written estimate after a site visit. Trex Transcend or TimberTech AZEK, picture-frame border, upgraded railing, full lighting package, multi-level option." },
+      { label: "Premium outdoor living", text: "priced in a written estimate after a site visit. Large multi-level deck with [screened porch](/screened-porch-builder-northern-virginia), [pergola](/louvered-pergola-northern-virginia), [outdoor kitchen](/outdoor-kitchen-builder-northern-virginia), built-in seating, or full electrical package." },
     ],
   },
   {
@@ -148,7 +148,7 @@ const authorityLinks = [
 export default function NewDecksPage() {
   return (
     <main>
-      <WebPageSchema dateModified="2026-12-03"
+      <WebPageSchema dateModified="2026-10-18"
         url="https://ldndecks.com/services/new-decks"
         name="New Deck Design and Construction | Loudoun Decks"
         description="Custom deck design and construction in Northern Virginia. Trex, TimberTech, wood, permit planning, HOA support, footings and framing priced in a written estimate after a site visit."
@@ -175,7 +175,7 @@ export default function NewDecksPage() {
       <section style={{ backgroundColor: '#fff5f2', padding: '24px 20px', borderBottom: '1px solid #ffdbd1' }}>
         <div style={{ maxWidth: '900px', margin: '0 auto', textAlign: 'center' }}>
           <p data-speakable="true" style={{ fontSize: '16px', color: '#d14817', margin: 0, fontWeight: '500' }}>
-            <strong style={{ color: '#111', fontSize: '18px' }}>Custom deck projects are priced in a written estimate after a site visit</strong>
+            <strong style={{ color: '#111', fontSize: '18px' }}>Custom deck projects priced in a written estimate after a site visit</strong>
             <br />
             Materials, size, elevation and design complexity affect pricing.{' '}
             <Link href="/deck-payment-estimator" style={{ color: '#d14817', textDecoration: 'underline', fontWeight: 600 }}>Estimate monthly payments</Link>{' · '}

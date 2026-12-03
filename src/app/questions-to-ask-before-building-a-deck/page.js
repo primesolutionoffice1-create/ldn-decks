@@ -19,7 +19,7 @@ export const metadata = buildMetadata({
 const faqs = [
   {
     q: "What is the first thing to consider before building a deck?",
-    a: "Budget. Know your realistic range before talking to contractors. In Northern Virginia, composite decks are priced in priced in a written estimate after a site visit for 300-500 sqft. This sets the scope for everything else: size, materials, and features.",
+    a: "Budget. Know your realistic range before talking to contractors. In Northern Virginia, composite decks are priced in a written estimate for 300-500 sqft. This sets the scope for everything else: size, materials, and features.",
   },
   {
     q: "Do I need a permit to build a deck?",
@@ -52,7 +52,7 @@ const questions = [
   },
   {
     category: 'Materials', items: [
-      { q: 'Composite or wood?', a: 'Composite costs more upfront but less over 15 years. Zero maintenance, 25-50 year lifespan, better resale ROI. Wood only makes sense when the budget is tight. That price is in a written estimate after a site visit.', link: '/composite-deck-vs-wood-deck-virginia' },
+      { q: 'Composite or wood?', a: 'Composite costs more upfront but less over 15 years. Zero maintenance, 25-50 year lifespan, better resale ROI. Wood only makes sense for tight budgets priced in a written estimate after a site visit.', link: '/composite-deck-vs-wood-deck-virginia' },
       { q: 'Which composite brand?', a: 'Trex Transcend = best overall. TimberTech AZEK = premium. Trex Enhance = budget. All are excellent for Virginia climate.', link: '/trex-vs-timbertech-vs-azek' },
       { q: 'What railing should I choose?', a: 'Composite (priced in a written estimate after a site visit) = most popular. Aluminum (priced in a written estimate after a site visit) = modern clean. Cable (priced in a written estimate after a site visit) = best view. Check HOA before choosing.', link: '/deck-railing-options-northern-virginia' },
       { q: 'Do I need lighting?', a: 'Strongly recommended. Post caps + stair risers (priced in a written estimate after a site visit) are essential for safety and ambiance. Include in initial build different from adding it later.', link: '/deck-lighting-ideas-northern-virginia' },
@@ -88,7 +88,7 @@ export default function QuestionsPage() {
   return (
     <>
       <JsonLd data={faqSchema} />
-      <WebPageSchema dateModified="2026-12-03" url="https://ldndecks.com/questions-to-ask-before-building-a-deck" name="20 Questions Before Building a Deck (2026)" description="20 questions every homeowner should answer before building a deck: budget, materials, permits, HOA, timeline. From a trusted NoVA builder." speakable />
+      <WebPageSchema dateModified="2026-11-14" url="https://ldndecks.com/questions-to-ask-before-building-a-deck" name="20 Questions Before Building a Deck (2026)" description="20 questions every homeowner should answer before building a deck: budget, materials, permits, HOA, timeline. From a trusted NoVA builder." speakable />
       <section style={{ background: 'var(--color-dark)', color: '#fff', padding: '4rem 0' }}>
         <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
           <div style={{ position: 'relative', width: '100%', height: '400px', borderRadius: '12px', overflow: 'hidden', marginBottom: '2rem' }}>

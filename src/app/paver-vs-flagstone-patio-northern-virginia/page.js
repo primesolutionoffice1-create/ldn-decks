@@ -19,7 +19,7 @@ export const metadata = buildMetadata({
 const faqs = [
   {
     q: "Is a paver or flagstone patio cheaper?",
-    a: "Concrete pavers and natural flagstone are different installed scopes. A 300 sqft patio in either material is priced in a written estimate after a site visit. Pavers are 30-50% cheaper for the same area.",
+    a: "Concrete pavers are often a different installed scope than natural flagstone. Pavers: priced in a written estimate. Flagstone: priced in a written estimate. For a 300 sqft patio, that's priced in a written estimate after a site visit for pavers vs priced in a written estimate after a site visit for flagstone. Pavers are 30-50% cheaper for the same area.",
   },
   {
     q: "Which lasts longer pavers or flagstone?",
@@ -47,7 +47,7 @@ export default function PaverVsFlagstonePage() {
   return (
     <>
       <JsonLd data={faqSchema} />
-      <WebPageSchema dateModified="2026-12-03" url="https://ldndecks.com/paver-vs-flagstone-patio-northern-virginia" name="Paver Patio vs Flagstone Patio Northern Virginia | 2026" description="Paver patio contractor vs flagstone — cost, durability, maintenance, freeze-thaw performance in NoVA. 2026 installed pricing for Loudoun, Fairfax, Prince William. We build both." speakable />
+      <WebPageSchema dateModified="2026-11-13" url="https://ldndecks.com/paver-vs-flagstone-patio-northern-virginia" name="Paver Patio vs Flagstone Patio Northern Virginia | 2026" description="Paver patio contractor vs flagstone — cost, durability, maintenance, freeze-thaw performance in NoVA. 2026 installed pricing for Loudoun, Fairfax, Prince William. We build both." speakable />
       {/* Full-width Hero Image Section */}
       <section style={{ position: 'relative', width: '100%', height: '70vh', minHeight: '500px', overflow: 'hidden' }}>
         <Image
@@ -132,11 +132,11 @@ export default function PaverVsFlagstonePage() {
               <thead><tr style={{ background: '#f5f5f5' }}>{['Stone', 'Cost/sqft', 'Color', 'Best For'].map(h => <th key={h} style={S.th}>{h}</th>)}</tr></thead>
               <tbody>
                 {[
-                  ['PA Bluestone', 'Written estimate after a site visit', 'Blue-gray, natural', 'Most popular in NoVA classic, versatile'],
-                  ['Travertine', 'Written estimate after a site visit', 'Cream, tan, ivory', 'Pool surrounds, elegant patios'],
-                  ['Tennessee Fieldstone', 'Written estimate after a site visit', 'Tan, brown, warm', 'Rustic patios, garden paths'],
-                  ['Quartzite', 'Written estimate after a site visit', 'Gray, silver, gold', 'Modern natural look, very durable'],
-                  ['Concrete Pavers (Belgard/Unilock)', 'Written estimate after a site visit', 'Dozens of options', 'Best value, widest selection'],
+                  ['PA Bluestone', 'priced in a written estimate after a site visit', 'Blue-gray, natural', 'Most popular in NoVA classic, versatile'],
+                  ['Travertine', 'priced in a written estimate after a site visit', 'Cream, tan, ivory', 'Pool surrounds, elegant patios'],
+                  ['Tennessee Fieldstone', 'priced in a written estimate after a site visit', 'Tan, brown, warm', 'Rustic patios, garden paths'],
+                  ['Quartzite', 'priced in a written estimate after a site visit', 'Gray, silver, gold', 'Modern natural look, very durable'],
+                  ['Concrete Pavers (Belgard/Unilock)', 'priced in a written estimate after a site visit', 'Dozens of options', 'Best value, widest selection'],
                 ].map((row, i) => (
                   <tr key={i} style={{ background: i % 2 ? '#fafafa' : '#fff' }}>
                     {row.map((cell, j) => <td key={j} style={{ ...S.td, fontWeight: j === 0 ? 600 : 400 }}>{cell}</td>)}

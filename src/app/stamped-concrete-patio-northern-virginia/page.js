@@ -12,16 +12,16 @@ import NamedAuthor from '@/components/NamedAuthor';
 export const metadata = buildMetadata({
   path: '/stamped-concrete-patio-northern-virginia',
   title: 'Stamped Concrete Patio Contractor Northern Virginia | 2026',
-  description: 'Stamped concrete patio contractor in Northern Virginia. Priced in a written estimate after a site visit across Loudoun, Fairfax & Prince William. Slate, flagstone, brick, wood plank patterns. Freeze-thaw realities explained.',
+  description: 'Stamped concrete patio contractor in Northern Virginia. 2026 cost: priced in a written estimate across Loudoun, Fairfax & Prince William. Slate, flagstone, brick, wood plank patterns. Freeze-thaw realities explained.',
   image: '/social/stamped-concrete-patio-northern-virginia-social.png',
 });
 
 const faqSchema = {
   "@context": "https://schema.org", "@type": "FAQPage",
   mainEntity: [
-    { "@type": "Question", name: "How much does a stamped concrete patio cost in Northern Virginia?", acceptedAnswer: { "@type": "Answer", text: "Stamped concrete patios are priced in a written estimate per square foot installed in Northern Virginia. A typical 300 sqft patio: priced in a written estimate after a site visit. Stamped concrete is a poured slab. Pavers are individual units. Each scope is priced in a written estimate after a site visit." } },
+    { "@type": "Question", name: "How much does a stamped concrete patio cost in Northern Virginia?", acceptedAnswer: { "@type": "Answer", text: "Stamped concrete patios are priced in a written estimate per square foot installed in Northern Virginia. A typical 300 sqft patio: priced in a written estimate after a site visit. Stamped concrete is a poured slab rather than individual pavers." } },
     { "@type": "Question", name: "How long does stamped concrete last in Virginia?", acceptedAnswer: { "@type": "Answer", text: "Stamped concrete lasts 20-30 years with proper installation and maintenance. Reseal every 2-3 years to protect against Virginia's freeze-thaw cycles. Without resealing, the surface can crack and the color can fade within 5-8 years." } },
-    { "@type": "Question", name: "Stamped concrete vs pavers which is better?", acceptedAnswer: { "@type": "Answer", text: "Stamped concrete is one poured slab, so a damaged area is repaired as a slab, and it needs resealing. Pavers are individual units, so one unit can be replaced, and the joints move with freeze-thaw. Each scope is priced in a written estimate after a site visit." } },
+    { "@type": "Question", name: "Stamped concrete vs pavers which is better?", acceptedAnswer: { "@type": "Answer", text: "Stamped concrete is a poured slab but has higher maintenance (resealing) and is harder to repair (can't replace one section). Pavers cost more but are more durable in freeze-thaw, individual pavers are replaceable, and they don't need resealing. For budget: stamped concrete. For longevity: pavers." } },
   ],
 };
 
@@ -31,7 +31,7 @@ export default function StampedConcretePage() {
   return (
     <>
       <JsonLd data={faqSchema} />
-      <WebPageSchema dateModified="2026-12-03" url="https://ldndecks.com/stamped-concrete-patio-northern-virginia" name="Stamped Concrete Patio Contractor Northern Virginia | 2026" description="Stamped concrete patio contractor in Northern Virginia. Priced in a written estimate after a site visit across Loudoun, Fairfax &amp; Prince William. Slate, flagstone, brick, wood plank patterns. Freeze-thaw realities explained." speakable />
+      <WebPageSchema dateModified="2026-10-18" url="https://ldndecks.com/stamped-concrete-patio-northern-virginia" name="Stamped Concrete Patio Contractor Northern Virginia | 2026" description="Stamped concrete patio contractor in Northern Virginia. 2026 cost: priced in a written estimate across Loudoun, Fairfax &amp; Prince William. Slate, flagstone, brick, wood plank patterns. Freeze-thaw realities explained." speakable />
       {/* Full-width Hero Image Section */}
       <section style={{ position: 'relative', width: '100%', height: '70vh', minHeight: '500px', overflow: 'hidden' }}>
         <Image
@@ -130,9 +130,9 @@ export default function StampedConcretePage() {
 
           <h2 style={{ ...S.h2, marginTop: '2.5rem' }}>FAQ</h2>
           {[
-            { q: "Cost of stamped concrete in NoVA?", a: "A stamped concrete patio, including a 300 sqft patio, is priced in a written estimate after a site visit. Request it at https://ldndecks.com/get-estimate." },
+            { q: "Cost of stamped concrete in NoVA?", a: "priced in a written estimate. 300 sqft: priced in a written estimate after a site visit. Most affordable patio option." },
             { q: "How long does it last?", a: "20-30 years with resealing every 2-3 years. Without maintenance: 10-15 years in Virginia." },
-            { q: "Stamped concrete vs pavers?", a: "Stamped concrete is one poured slab and needs resealing. A crack is repaired in the slab. Pavers are individual units that can be replaced one at a time, and the joints move with freeze-thaw." },
+            { q: "Stamped concrete vs pavers?", a: "Stamped: a poured slab but needs resealing, harder to repair. Pavers: more durable in freeze-thaw, replaceable, no resealing." },
           ].map((faq, i) => (
             <details key={i} style={{ border: '1px solid #e5e5e5', borderRadius: 8, padding: '1.25rem', marginBottom: '0.75rem' }}>
               <summary style={{ fontWeight: 600, cursor: 'pointer', fontSize: '1.05rem' }}>{faq.q}</summary>

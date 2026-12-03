@@ -81,7 +81,7 @@ const whyLdnDecks = [
 const faqs = [
   {
     q: "How much do Trex railings cost in Northern Virginia?",
-    a: "Trex railing installation in Loudoun County and Fairfax County typically is priced in a written estimate after a site visit. The price depends per linear foot installed, including labor. A standard 40-linear-foot deck railing project with cocktail top averages a written estimate depending on the Trex system (Transcend vs. Select) and infill style chosen."
+    a: "Trex railing installation in Loudoun County and Fairfax County typically is priced in a written estimate after a site visit per linear foot installed, including labor. A standard 40-linear-foot deck railing project with cocktail top averages priced in a written estimate after a site visit depending on the Trex system (Transcend vs. Select) and infill style chosen."
   },
   {
     q: "What is the difference between cable, composite, and aluminum railings?",
@@ -108,7 +108,7 @@ const faqs = [
 export default function TrexRailingsPage() {
   return (
     <main>
-      <WebPageSchema dateModified="2026-12-03" url="https://ldndecks.com/services/trex-railings" name="Trex Railings With Cocktail Top Loudoun VA | Custom Deck Upgrades" description="Upgrade your deck with modern Trex railing systems and a custom cocktail top in Northern Virginia. Perfect for entertaining and adding a premium finish." speakable />
+      <WebPageSchema dateModified="2026-10-18" url="https://ldndecks.com/services/trex-railings" name="Trex Railings With Cocktail Top Loudoun VA | Custom Deck Upgrades" description="Upgrade your deck with modern Trex railing systems and a custom cocktail top in Northern Virginia. Perfect for entertaining and adding a premium finish." speakable />
       <ServiceSchema
         name="Trex Railing Installation"
         description="Trex composite and aluminum railing systems for Northern Virginia decks. Signature, Select, and Transcend rail lines."

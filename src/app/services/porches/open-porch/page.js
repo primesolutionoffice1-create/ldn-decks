@@ -57,7 +57,7 @@ const expansionSections = [
     paragraphs: [
       "Every open porch project in Northern Virginia requires a building permit. Any roofed structure attached to your home changes its load path and must be reviewed by your county's building department. The permit process in Loudoun County typically takes 3-6 weeks; Fairfax County is similar. We submit all required documentation — structural drawings, site plans, energy compliance — and coordinate directly with the building department so you never have to.",
       "Once permits are approved, construction of a typical attached open porch takes 2-4 weeks depending on complexity. A detached pavilion or freestanding structure can be completed in 1-3 weeks. We coordinate all inspections required during the framing, electrical rough-in, and final inspection phases, and we do not hand over a project until it has received its certificate of occupancy.",
-      "Pricing for custom open porches in Northern Virginia typically starts at a written estimate for a basic covered porch with simple roofline, composite decking, and basic electrical. Integrated outdoor kitchens, stone flooring, premium timber framing, or complex architectural rooflines increase project scope and cost. We provide itemized estimates during your free on-site consultation."
+      "Pricing for custom open porches in Northern Virginia typically priced in a written estimate after a site visit for a basic covered porch with simple roofline, composite decking, and basic electrical. Integrated outdoor kitchens, stone flooring, premium timber framing, or complex architectural rooflines increase project scope and cost. We provide itemized estimates during your free on-site consultation."
     ]
   },
   {
@@ -92,7 +92,7 @@ const faqSchema = {
 export default function OpenPorchPage() {
   return (
     <main>
-      <WebPageSchema dateModified="2026-12-03" url="https://ldndecks.com/services/porches/open-porch" name="Open Porch Builder &amp; Design | Northern Virginia" description="Custom open porch design and construction in Northern Virginia. We build covered open-air porches, pavilions, and outdoor living rooms. Free estimates." speakable />
+      <WebPageSchema dateModified="2026-10-18" url="https://ldndecks.com/services/porches/open-porch" name="Open Porch Builder &amp; Design | Northern Virginia" description="Custom open porch design and construction in Northern Virginia. We build covered open-air porches, pavilions, and outdoor living rooms. Free estimates." speakable />
       <ServiceSchema
         name="Open Porch Construction"
         description="Open-air porch design and build in Northern Virginia. Covered or uncovered with composite or wood decking."

@@ -73,7 +73,7 @@ const projectExamples = [
 const faqItems = [
   {
     q: 'How much does a composite deck cost in Loudoun County?',
-    a: 'Most full composite deck projects in Loudoun County are priced in a written estimate after a site visit. Size, height, stairs, railing type, lighting, demolition, and material line change the price. Request it at https://ldndecks.com/get-estimate.',
+    a: 'Most full composite deck projects in Loudoun County start priced in a written estimate after a site visit and commonly are priced in a written estimate, depending on size, height, stairs, railing type, lighting, demolition, and material line. Premium multi-level outdoor living projects can exceed that range.',
   },
   {
     q: 'Do I need a permit for a composite deck in Loudoun County?',
@@ -172,7 +172,7 @@ export default function CompositeDeckBuilderLoudounPage() {
   return (
     <main>
       {schema.map((item, index) => <JsonLd key={index} data={item} />)}
-      <WebPageSchema dateModified="2026-12-03" url="https://ldndecks.com/composite-deck-builder-loudoun" name="Composite Deck Builder Loudoun County, VA | Loudoun Decks" description="Premium composite deck builder in Loudoun County, VA. Trex and TimberTech decks, HOA support, permits, replacements, railings, stairs, and free estimates." speakable />
+      <WebPageSchema dateModified="2026-10-18" url="https://ldndecks.com/composite-deck-builder-loudoun" name="Composite Deck Builder Loudoun County, VA | Loudoun Decks" description="Premium composite deck builder in Loudoun County, VA. Trex and TimberTech decks, HOA support, permits, replacements, railings, stairs, and free estimates." speakable />
       <ServiceSchema
         name="Composite Deck Building in Loudoun County"
         description="Custom composite and wood deck construction across Loudoun County — Ashburn, Leesburg, Sterling, Brambleton and beyond. Trex product-line planning."
@@ -221,7 +221,7 @@ export default function CompositeDeckBuilderLoudounPage() {
           <p style={S.eyebrow}>Trust verification</p>
           <h2 style={S.h2}>Verify Loudoun Decks before planning a composite deck</h2>
           <p style={{ ...S.p, maxWidth: 820 }}>
-            We do not publish unsourced customer stories on this page. Homeowners can verify current review text, profile details, and project photos directly through the public review and portfolio pages before requesting a written estimate.
+            We do not publish unsourced customer stories on this page. Homeowners can verify current review text, profile details, and project photos directly through the public review and portfolio pages before requesting priced in a written estimate after a site visit.
           </p>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 260px), 1fr))', gap: 18, marginTop: 28 }}>
             {[
@@ -264,7 +264,7 @@ export default function CompositeDeckBuilderLoudounPage() {
             <h2 style={{ fontSize: 28, margin: '0 0 16px' }}>Project Fit</h2>
             <p style={{ ...S.p, fontSize: 16 }}>This page is for homeowners planning a full composite deck build, serious replacement, or outdoor living upgrade.</p>
             <ul style={{ margin: 0, paddingLeft: 20, color: '#333', lineHeight: 1.8 }}>
-              <li>Typical projects are priced in a written estimate after a site visit</li>
+              <li>Typical projects priced in a written estimate after a site visit</li>
               <li>Trex and TimberTech/AZEK options</li>
               <li>Permit and HOA support included</li>
               <li>Written workmanship warranty terms provided with the project agreement</li>
@@ -382,9 +382,9 @@ export default function CompositeDeckBuilderLoudounPage() {
               </thead>
               <tbody>
                 {[
-                  ['Straightforward composite deck', 'Written estimate after a site visit', 'Ground-level or modest raised deck with standard railing.'],
-                  ['Deck replacement with stairs/railings', 'Written estimate after a site visit', 'Older wood deck removed and rebuilt with composite surfaces.'],
-                  ['Premium outdoor living deck', 'Written estimate after a site visit', 'Larger layout, upgraded railing, lighting, privacy, pergola, or porch tie-in.'],
+                  ['Straightforward composite deck', 'priced in a written estimate after a site visit', 'Ground-level or modest raised deck with standard railing.'],
+                  ['Deck replacement with stairs/railings', 'priced in a written estimate after a site visit', 'Older wood deck removed and rebuilt with composite surfaces.'],
+                  ['Premium outdoor living deck', 'priced in a written estimate after a site visit', 'Larger layout, upgraded railing, lighting, privacy, pergola, or porch tie-in.'],
                 ].map((row) => (
                   <tr key={row[0]} style={{ borderTop: '1px solid #eee' }}>
                     {row.map((cell) => <td key={cell} style={{ padding: 18, color: '#333', lineHeight: 1.55 }}>{cell}</td>)}

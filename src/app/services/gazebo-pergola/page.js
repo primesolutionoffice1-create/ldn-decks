@@ -122,7 +122,7 @@ export default function GazeboPergolaPage() {
   return (
     <main>
       <JsonLd data={faqSchemaData} />
-      <WebPageSchema dateModified="2026-12-03" url="https://ldndecks.com/services/gazebo-pergola" name="Gazebo &amp; Pergola Builder | Loudoun VA | LDN Decks" description="Add shade and stunning architectural character to your backyard with custom gazebos and pergolas in Northern Virginia. Expert design and build services." speakable />
+      <WebPageSchema dateModified="2026-10-18" url="https://ldndecks.com/services/gazebo-pergola" name="Gazebo &amp; Pergola Builder | Loudoun VA | LDN Decks" description="Add shade and stunning architectural character to your backyard with custom gazebos and pergolas in Northern Virginia. Expert design and build services." speakable />
       <ServiceSchema
         name="Custom Gazebos and Pergolas"
         description="Custom design and build services for luxury pergolas, gazebos, and outdoor shade structures in Northern Virginia."
@@ -174,11 +174,11 @@ export default function GazeboPergolaPage() {
             </thead>
             <tbody>
               {[
-                ['Basic attached', '8x10 to 12x14', 'Pressure-treated wood', 'Written estimate after a site visit', 'Budget shade over deck'],
-                ['Standard attached', '10x12 to 14x16', 'Vinyl/composite/cedar', 'Written estimate after a site visit', 'Most popular low maintenance'],
-                ['Freestanding', '10x10 to 16x20', 'Vinyl/composite/wood', 'Written estimate after a site visit', 'Garden focal point, patio shade'],
-                ['Louvered roof (motorized)', '10x12 to 16x20', 'Aluminum + composite', 'Written estimate after a site visit', 'Adjustable shade + rain protection'],
-                ['Pergola + deck combo', 'Varies', 'Matches deck material', 'a written estimate total', 'Complete outdoor room'],
+                ['Basic attached', '8x10 to 12x14', 'Pressure-treated wood', 'priced in a written estimate after a site visit', 'Budget shade over deck'],
+                ['Standard attached', '10x12 to 14x16', 'Vinyl/composite/cedar', 'priced in a written estimate after a site visit', 'Most popular low maintenance'],
+                ['Freestanding', '10x10 to 16x20', 'Vinyl/composite/wood', 'priced in a written estimate after a site visit', 'Garden focal point, patio shade'],
+                ['Louvered roof (motorized)', '10x12 to 16x20', 'Aluminum + composite', 'priced in a written estimate after a site visit', 'Adjustable shade + rain protection'],
+                ['Pergola + deck combo', 'Varies', 'Matches deck material', 'priced in a written estimate after a site visit total', 'Complete outdoor room'],
               ].map((row, i) => (
                 <tr key={i} style={{ background: i % 2 ? '#fafafa' : '#fff' }}>
                   {row.map((cell, j) => (

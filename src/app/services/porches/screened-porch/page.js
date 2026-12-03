@@ -45,7 +45,7 @@ const inclusions = [
 const faqs = [
   {
     q: "How much does a screened-in porch cost in Northern Virginia?",
-    a: "Most screened porch builds in Loudoun, Fairfax and Prince William counties are priced in a written estimate for a 200–350 sqft footprint with a shed or gable roof, composite deck floor, fiberglass screen and standard lighting. Four-season EZE-Breeze conversions, vaulted ceilings with tongue-and-groove cladding, or attached fireplaces push complete projects into a range that is priced in a written estimate after a site visit. We send a written, itemized cost letter with every estimate."
+    a: "Most screened porch builds in Loudoun, Fairfax and Prince William counties are priced in a written estimate for a 200–350 sqft footprint with a shed or gable roof, composite deck floor, fiberglass screen and standard lighting. Four-season EZE-Breeze conversions, vaulted ceilings with tongue-and-groove cladding, or attached fireplaces push complete projects into a range. We send a written, itemized cost letter with every estimate."
   },
   {
     q: "Do you need a permit for a screened porch in Fairfax County?",
@@ -74,16 +74,16 @@ const faqs = [
 ];
 
 const screenedPorchCostRows = [
-  ['Basic screened porch (200 sqft)', 'Shed roof, fiberglass screen, composite floor, standard lighting', 'Written estimate after a site visit'],
-  ['Standard screened porch (250–300 sqft)', 'Gable roof, premium screen, ceiling fan, recessed LEDs, knee wall', 'Written estimate after a site visit'],
-  ['Premium screened porch (300–400 sqft)', 'Vaulted ceiling with T&G cladding, motorized retractable screens, fireplace', 'Written estimate after a site visit'],
-  ['EZE-Breeze four-season porch (300 sqft)', 'Panelized acrylic walls, screen mode + closed mode, infrared heaters', 'Written estimate after a site visit'],
+  ['Basic screened porch (200 sqft)', 'Shed roof, fiberglass screen, composite floor, standard lighting', 'priced in a written estimate after a site visit'],
+  ['Standard screened porch (250–300 sqft)', 'Gable roof, premium screen, ceiling fan, recessed LEDs, knee wall', 'priced in a written estimate after a site visit'],
+  ['Premium screened porch (300–400 sqft)', 'Vaulted ceiling with T&G cladding, motorized retractable screens, fireplace', 'priced in a written estimate after a site visit'],
+  ['EZE-Breeze four-season porch (300 sqft)', 'Panelized acrylic walls, screen mode + closed mode, infrared heaters', 'priced in a written estimate after a site visit'],
 ];
 
 export default function ScreenedPorchPage() {
     return (
       <main>
-      <WebPageSchema dateModified="2026-12-03" url="https://ldndecks.com/services/porches/screened-porch" name="Screened Porch Builder &amp; Contractor | Northern Virginia" description="Screened-in porch construction in Loudoun, Fairfax, Prince William VA. NoVA-licensed screened porch contractor. EZE-Breeze, motorized screens, four-season conversions. Priced in a written estimate after a site visit." speakable />
+      <WebPageSchema dateModified="2026-10-18" url="https://ldndecks.com/services/porches/screened-porch" name="Screened Porch Builder &amp; Contractor | Northern Virginia" description="Screened-in porch construction in Loudoun, Fairfax, Prince William VA. NoVA-licensed screened porch contractor. EZE-Breeze, motorized screens, four-season conversions. Priced in a written estimate after a site visit." speakable />
         <ServiceSchema
         name="Screened Porch Construction"
         description="Custom screened porches in Northern Virginia with EZE-Breeze, four-season options, composite floor planning, permit planning, and written project scope."

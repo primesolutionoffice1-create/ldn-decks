@@ -12,7 +12,7 @@ import NamedAuthor from '@/components/NamedAuthor';
 export const metadata = buildMetadata({
   path: '/pressure-washing-deck-northern-virginia',
   title: 'Deck Pressure Washing in Northern Virginia | LDN Decks',
-  description: 'Pro deck pressure washing in Northern Virginia. Most decks are priced in a written estimate after a site visit. Removes mold, mildew, and oxidation. Safe PSI for wood and composite.',
+  description: 'Pro deck pressure washing in Northern Virginia. Priced in a written estimate after a site visit for most decks. Removes mold, mildew, oxidation. Safe PSI for wood & composite.',
   image: '/social/pressure-washing-deck-northern-virginia-social.png',
 });
 
@@ -31,7 +31,7 @@ export default function PressureWashingDeckPage() {
   return (
     <>
       <JsonLd data={faqSchema} />
-      <WebPageSchema dateModified="2026-12-03" url="https://ldndecks.com/pressure-washing-deck-northern-virginia" name="Deck Pressure Washing in Northern Virginia | LDN Decks" description="Pro deck pressure washing in Northern Virginia. Most decks are priced in a written estimate after a site visit. Removes mold, mildew, and oxidation. Safe PSI for wood and composite." speakable />
+      <WebPageSchema dateModified="2026-10-18" url="https://ldndecks.com/pressure-washing-deck-northern-virginia" name="Deck Pressure Washing in Northern Virginia | LDN Decks" description="Pro deck pressure washing in Northern Virginia. Priced in a written estimate after a site visit for most decks. Removes mold, mildew, oxidation. Safe PSI for wood &amp; composite." speakable />
       <section style={{ background: 'var(--color-dark)', color: '#fff', padding: '4rem 0' }}>
         <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
           <h1 style={{ fontSize: '2.5rem', fontWeight: 700, marginBottom: '1rem' }}>Deck Pressure Washing in Northern Virginia</h1>
@@ -41,7 +41,7 @@ export default function PressureWashingDeckPage() {
       <section style={{ background: '#fff3e0', borderLeft: '4px solid var(--color-primary)', padding: '1.5rem 0' }}>
         <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
           <p style={{ fontWeight: 600, marginBottom: '0.5rem' }}>Quick Answer:</p>
-          <p>Deck pressure washing: <strong>Written estimate after a site visit</strong> for most decks. Removes mold, mildew, pollen, gray oxidation. Wood decks: 1,200-1,500 PSI max with fan tip. Composite: soft wash (low pressure + cleaner) recommended. Annual washing in Virginia&apos;s humid climate.</p>
+          <p>Deck pressure washing: <strong>priced in a written estimate after a site visit</strong> for most decks. Removes mold, mildew, pollen, gray oxidation. Wood decks: 1,200-1,500 PSI max with fan tip. Composite: soft wash (low pressure + cleaner) recommended. Annual washing in Virginia&apos;s humid climate.</p>
         </div>
       </section>
 
@@ -122,7 +122,7 @@ export default function PressureWashingDeckPage() {
 
           <h2 style={{ ...S.h2, marginTop: '2.5rem' }}>FAQ</h2>
           {[
-            { q: "Cost to pressure wash a deck?", a: "a written estimate depending on size. Medium deck (200-400 sqft): priced in a written estimate after a site visit." },
+            { q: "Cost to pressure wash a deck?", a: "priced in a written estimate after a site visit depending on size. Medium deck (200-400 sqft): priced in a written estimate after a site visit." },
             { q: "Can you pressure wash composite?", a: "Yes soft wash preferred (low pressure + cleaner). Max 1,500 PSI with fan tip. Never zero-degree nozzle." },
             { q: "How often in Virginia?", a: "Wood: annually (spring before stain). Composite: 1-2x yearly. Virginia humidity makes annual washing important." },
           ].map((faq, i) => (

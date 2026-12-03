@@ -94,7 +94,7 @@ export default function DeckResurfacingNorthernVirginiaPage() {
   return (
     <>
       <JsonLd data={faqSchema} />
-      <WebPageSchema dateModified="2026-12-03"
+      <WebPageSchema dateModified="2026-10-18"
         url="https://ldndecks.com/deck-resurfacing-northern-virginia"
         name="Deck Resurfacing in Northern Virginia"
         description="Premium deck resurfacing in Northern Virginia. Keep your existing frame, install new composite boards & railings. Each project is priced in a written estimate after a site visit. Free inspection."
@@ -107,7 +107,7 @@ export default function DeckResurfacingNorthernVirginiaPage() {
             Deck Resurfacing in Northern Virginia
           </h1>
           <p style={{ color: '#ccc', fontSize: '1.15rem', lineHeight: 1.6 }}>
-            Keep your existing deck frame and install new composite boards and railings. The frame stays, so this is a smaller scope than a full rebuild. {COVERAGE_SENTENCE}
+            Keep your existing deck frame and install new composite boards and railings. The existing frame stays, so this is a smaller scope than a full rebuild. {COVERAGE_SENTENCE}
           </p>
         </div>
       </section>
@@ -128,7 +128,7 @@ export default function DeckResurfacingNorthernVirginiaPage() {
         <div style={S.container}>
           <p style={{ fontWeight: 600, marginBottom: '0.5rem' }}>Quick Answer:</p>
           <p>
-            <strong>Deck resurfacing</strong> in Northern Virginia typically runs <strong>Written estimate after a site visit</strong>{' '}
+            <strong>Deck resurfacing</strong> in Northern Virginia typically runs <strong>priced in a written estimate after a site visit</strong>{' '}
             for a 300–400 sqft deck. We strip the old boards and railings, inspect the frame, then install new{' '}
             composite or PVC decking with new railings, fascia, and stairs. If the frame fails inspection, we recommend{' '}
             <Link href="/deck-resurfacing-vs-replacement" style={{ color: 'var(--color-primary)', fontWeight: 700 }}>
@@ -253,10 +253,10 @@ export default function DeckResurfacingNorthernVirginiaPage() {
             month/year, signed scope, before/after photos, permit or HOA status, and final estimate or invoice.
           </p>
           {[
-            { price: 'Written estimate after a site visit', loc: 'South Riding-style scope', detail: '280 sqft resurfacing scenario for an older pressure-treated surface with a sound frame after inspection. Budget assumes Trex Enhance Naturals, aluminum railings, stair-light allowance, and permit/HOA/timeline verification after scope review.' },
-            { price: 'Written estimate after a site visit', loc: 'Brambleton-style scope', detail: '300 sqft resurfacing scenario with mid-tier composite decking and composite railings. Use this for budget planning only until HOA status, inspection notes, and final material selections are verified.' },
-            { price: 'Written estimate after a site visit', loc: 'Ashburn-style scope', detail: '380 sqft premium resurfacing scenario using TimberTech AZEK Vintage-style PVC, black aluminum railing, recessed stair lighting, and a picture-frame border. Verify site access, framing condition, HOA status, and material quote before publishing as a source-verified example.' },
-            { price: 'Written estimate after a site visit', loc: 'Fairfax-style scope', detail: '420 sqft resurfacing scenario with two stair flights and mixed railing zones. County permit triggers, final inspection path, and project timeline must be confirmed from owner evidence before this becomes a formal case study.' },
+            { price: 'priced in a written estimate after a site visit', loc: 'South Riding-style scope', detail: '280 sqft resurfacing scenario for an older pressure-treated surface with a sound frame after inspection. Budget assumes Trex Enhance Naturals, aluminum railings, stair-light allowance, and permit/HOA/timeline verification after scope review.' },
+            { price: 'priced in a written estimate after a site visit', loc: 'Brambleton-style scope', detail: '300 sqft resurfacing scenario with mid-tier composite decking and composite railings. Use this for budget planning only until HOA status, inspection notes, and final material selections are verified.' },
+            { price: 'priced in a written estimate after a site visit', loc: 'Ashburn-style scope', detail: '380 sqft premium resurfacing scenario using TimberTech AZEK Vintage-style PVC, black aluminum railing, recessed stair lighting, and a picture-frame border. Verify site access, framing condition, HOA status, and material quote before publishing as a source-verified example.' },
+            { price: 'priced in a written estimate after a site visit', loc: 'Fairfax-style scope', detail: '420 sqft resurfacing scenario with two stair flights and mixed railing zones. County permit triggers, final inspection path, and project timeline must be confirmed from owner evidence before this becomes a formal case study.' },
           ].map((p, i) => (
             <div key={i} style={{ background: '#f9f9f9', borderRadius: 8, padding: '1.5rem', marginBottom: '1rem', borderLeft: '4px solid var(--color-primary)' }}>
               <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '0.5rem', flexWrap: 'wrap', gap: '0.5rem' }}>

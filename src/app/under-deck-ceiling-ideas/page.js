@@ -14,7 +14,7 @@ import { PVC_QUOTED, QUOTE_SOURCE, REVIEWED_ISO, REVIEWED_LABEL } from '@/lib/qu
 export const metadata = buildMetadata({
   path: '/under-deck-ceiling-ideas',
   title: 'Under-Deck Ceiling Ideas (5 Options)',
-  description: 'Turn the space under your elevated deck into usable living area. Under-deck drainage systems, ceiling panels, lighting. a written estimate in Northern Virginia.',
+  description: 'Turn the space under your elevated deck into usable living area. Under-deck drainage systems, ceiling panels, lighting. Priced in a written estimate after a site visit in Northern Virginia.',
   image: '/social/under-deck-ceiling-ideas-social.png',
 });
 
@@ -63,11 +63,11 @@ export default function UnderDeckPage() {
 
           <div style={{ marginBottom: '2rem' }}>
             {[
-              { num: '1', title: 'Trex RainEscape (Drainage Only)', cost: 'Written estimate after a site visit', desc: 'A trough-and-tape system installed above the joists, between the deck boards and the framing. Channels water to gutters and downspouts. Invisible from below you see the bare joists. Best for: homeowners who want dry space below without finishing the ceiling.', pros: 'Affordable, hidden, compatible with any deck board', cons: 'No finished look joists still visible below' },
-              { num: '2', title: 'Vinyl Ceiling Panels (Zip-UP, Under Deck Oasis)', cost: 'Written estimate after a site visit', desc: 'Interlocking vinyl panels that snap between joists. Serve as both ceiling and drainage water runs through channels to the perimeter. Creates a clean, white ceiling appearance below.', pros: 'Clean finished look, drainage + ceiling in one, DIY-friendly', cons: 'Limited colors (mostly white), can yellow over time' },
-              { num: '3', title: 'Aluminum Ceiling System', cost: 'Written estimate after a site visit', desc: 'Premium aluminum panels in multiple colors and profiles. The best-looking option resembles a finished interior ceiling. Integrated drainage, recessed lighting compatible, and lasts indefinitely.', pros: 'Best appearance, lighting integration, no yellowing, lifetime durability', cons: 'Higher cost, professional install required' },
-              { num: '4', title: 'Tongue-and-Groove Wood Ceiling', cost: 'Written estimate after a site visit', desc: 'Cedar or pine boards installed across the joist bottoms with a waterproof membrane above. Beautiful natural look but requires separate drainage system (like RainEscape above).', pros: 'Warm natural aesthetic, paintable/stainable', cons: 'Needs separate drainage, wood maintenance over time' },
-              { num: '5', title: 'Corrugated Metal Ceiling', cost: 'Written estimate after a site visit', desc: 'Galvanized or painted metal panels mounted to joists at a slight angle for drainage. Industrial/modern aesthetic. Simple, effective, and extremely durable.', pros: 'Durable, unique look, good drainage, affordable', cons: 'Louder in rain, limited aesthetic appeal' },
+              { num: '1', title: 'Trex RainEscape (Drainage Only)', cost: 'priced in a written estimate after a site visit', desc: 'A trough-and-tape system installed above the joists, between the deck boards and the framing. Channels water to gutters and downspouts. Invisible from below you see the bare joists. Best for: homeowners who want dry space below without finishing the ceiling.', pros: 'Affordable, hidden, compatible with any deck board', cons: 'No finished look joists still visible below' },
+              { num: '2', title: 'Vinyl Ceiling Panels (Zip-UP, Under Deck Oasis)', cost: 'priced in a written estimate after a site visit', desc: 'Interlocking vinyl panels that snap between joists. Serve as both ceiling and drainage water runs through channels to the perimeter. Creates a clean, white ceiling appearance below.', pros: 'Clean finished look, drainage + ceiling in one, DIY-friendly', cons: 'Limited colors (mostly white), can yellow over time' },
+              { num: '3', title: 'Aluminum Ceiling System', cost: 'priced in a written estimate after a site visit', desc: 'Premium aluminum panels in multiple colors and profiles. The best-looking option resembles a finished interior ceiling. Integrated drainage, recessed lighting compatible, and lasts indefinitely.', pros: 'Best appearance, lighting integration, no yellowing, lifetime durability', cons: 'Higher cost, professional install required' },
+              { num: '4', title: 'Tongue-and-Groove Wood Ceiling', cost: 'priced in a written estimate after a site visit', desc: 'Cedar or pine boards installed across the joist bottoms with a waterproof membrane above. Beautiful natural look but requires separate drainage system (like RainEscape above).', pros: 'Warm natural aesthetic, paintable/stainable', cons: 'Needs separate drainage, wood maintenance over time' },
+              { num: '5', title: 'Corrugated Metal Ceiling', cost: 'priced in a written estimate after a site visit', desc: 'Galvanized or painted metal panels mounted to joists at a slight angle for drainage. Industrial/modern aesthetic. Simple, effective, and extremely durable.', pros: 'Durable, unique look, good drainage, affordable', cons: 'Louder in rain, limited aesthetic appeal' },
             ].map((opt) => (
               <div key={opt.num} style={{ background: '#f9f9f9', borderRadius: 8, padding: '1.5rem', marginBottom: '1rem' }}>
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', marginBottom: '0.5rem' }}>
@@ -92,7 +92,7 @@ export default function UnderDeckPage() {
           </ul>
 
           <h2 style={S.h2}>Add Lighting Below</h2>
-          <p style={S.p}>Under-deck spaces tend to be dark. With an aluminum or wood ceiling, you can add recessed LED lights (a written estimate for a typical area) that transform the space into an inviting evening room. Vinyl panels can accommodate surface-mount fixtures. Even the basic RainEscape system works with string lights hung from joists.</p>
+          <p style={S.p}>Under-deck spaces tend to be dark. With an aluminum or wood ceiling, you can add recessed LED lights (priced in a written estimate after a site visit for a typical area) that transform the space into an inviting evening room. Vinyl panels can accommodate surface-mount fixtures. Even the basic RainEscape system works with string lights hung from joists.</p>
 
           <h2 style={{ ...S.h2, marginTop: '2.5rem' }}>FAQ</h2>
           {faqSchema.mainEntity.map((item) => (

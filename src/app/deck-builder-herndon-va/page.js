@@ -51,7 +51,7 @@ const herndonFAQs = [
   },
   {
     q: "What is the cost of a composite deck in Herndon?",
-    a: "A professional composite deck in Herndon typically is priced in a written estimate after a site visit. The price depends on size, materials, multi-level design, and add-ons like screened porches."
+    a: "A professional composite deck in Herndon typically is priced in a written estimate after a site visit, depending on size, materials, multi-level design, and add-ons like screened porches."
   },
   {
     q: "Do you handle the Herndon permitting process?",
@@ -90,7 +90,7 @@ const expansionSections = [
   {
     title: "Composite Decking Specialists for Herndon Homes",
     paragraphs: [
-      "The humid Virginia summers make composite decking the ideal choice for Herndon homeowners. We plan Trex, TimberTech, and AZEK decking options for Herndon homes, with low-maintenance boards selected for Virginia humidity and freeze-thaw exposure. Projects typically are priced in a written estimate after a site visit and scale based on your specific design requirements.",
+      "The humid Virginia summers make composite decking the ideal choice for Herndon homeowners. We plan Trex, TimberTech, and AZEK decking options for Herndon homes, with low-maintenance boards selected for Virginia humidity and freeze-thaw exposure. Projects typically start priced in a written estimate after a site visit and scale based on your specific design requirements.",
       "We specialize in designing decks that maximize the usable outdoor space of your property. Integrated lighting, custom railings, and built-in seating are standard requests that we execute flawlessly.",
       "Every composite deck proposal in Herndon includes manufacturer warranty information for the selected product line and installation practices aligned with published manufacturer guidance."
     ],
@@ -115,7 +115,7 @@ export default function DeckBuilderHerndonPage() {
   return (
     <main>
       <LocalBusinessSchema city="Herndon" url="https://ldndecks.com/deck-builder-herndon-va" />
-      <WebPageSchema dateModified="2026-12-03" url="https://ldndecks.com/deck-builder-herndon-va" name="Deck Builder in Herndon, VA | Composite Decks | Loudoun Decks" description="Trusted deck builder in Herndon, VA. Trex product-line planning &amp; TimberTech and AZEK product planning. Custom composite decks, screened porches &amp; pergolas. Free estimate  -  call (571) 655-7207." speakable />
+      <WebPageSchema dateModified="2026-11-01" url="https://ldndecks.com/deck-builder-herndon-va" name="Deck Builder in Herndon, VA | Composite Decks | Loudoun Decks" description="Trusted deck builder in Herndon, VA. Trex product-line planning &amp; TimberTech and AZEK product planning. Custom composite decks, screened porches &amp; pergolas. Free estimate  -  call (571) 655-7207." speakable />
       <ServicesHeader
         subtext="Herndon, VA's Trusted Deck Company"
         title="Custom Deck Builder in Herndon, VA"

@@ -22,33 +22,33 @@ export const metadata = buildMetadata({
 const PATH = '/deck-lighting-railings-stairs-addon-cost';
 
 const railings = [
-  { name: 'Composite (Trex Select / TimberTech RadianceRail)', range: 'a written estimate /linear ft', notes: 'Most popular; HOA-friendly; matches deck color' },
-  { name: 'Aluminum (Trex Signature / TimberTech Impression)', range: 'a written estimate /linear ft', notes: 'Modern look; thin profile; durable; common in McLean / Great Falls' },
-  { name: 'Cable Rail', range: 'a written estimate /linear ft', notes: 'View-preserving; some HOAs restrict; high-end aesthetic' },
-  { name: 'Glass Panel', range: 'a written estimate /linear ft', notes: 'Premium; unobstructed view; HOA-restricted in some Loudoun communities' },
-  { name: 'Pressure-Treated Wood', range: 'a written estimate /linear ft', notes: 'Cheapest; requires annual stain/seal; ages poorly in NoVA climate' },
+  { name: 'Composite (Trex Select / TimberTech RadianceRail)', range: 'priced in a written estimate after a site visit /linear ft', notes: 'Most popular; HOA-friendly; matches deck color' },
+  { name: 'Aluminum (Trex Signature / TimberTech Impression)', range: 'priced in a written estimate after a site visit /linear ft', notes: 'Modern look; thin profile; durable; common in McLean / Great Falls' },
+  { name: 'Cable Rail', range: 'priced in a written estimate after a site visit /linear ft', notes: 'View-preserving; some HOAs restrict; high-end aesthetic' },
+  { name: 'Glass Panel', range: 'priced in a written estimate after a site visit /linear ft', notes: 'Premium; unobstructed view; HOA-restricted in some Loudoun communities' },
+  { name: 'Pressure-Treated Wood', range: 'priced in a written estimate after a site visit /linear ft', notes: 'Cheapest; requires annual stain/seal; ages poorly in NoVA climate' },
 ];
 
 const stairs = [
-  { type: 'Single straight flight (3–4 risers)', range: 'Written estimate after a site visit', notes: 'Most common — backyard ground transition' },
-  { type: 'Single straight flight (5–7 risers)', range: 'Written estimate after a site visit', notes: 'Elevated deck with longer drop to grade' },
-  { type: 'L-shape stairs with landing', range: 'Written estimate after a site visit', notes: 'Multi-direction descent; common for side-yard exits' },
-  { type: 'Wide entertainment stairs (6+ ft)', range: 'Written estimate after a site visit', notes: 'Architectural focal point; doubles as casual seating' },
-  { type: 'Wraparound or cascading stairs', range: 'Written estimate after a site visit', notes: 'Premium feature; common in McLean / Great Falls / Belmont' },
+  { type: 'Single straight flight (3–4 risers)', range: 'priced in a written estimate after a site visit', notes: 'Most common — backyard ground transition' },
+  { type: 'Single straight flight (5–7 risers)', range: 'priced in a written estimate after a site visit', notes: 'Elevated deck with longer drop to grade' },
+  { type: 'L-shape stairs with landing', range: 'priced in a written estimate after a site visit', notes: 'Multi-direction descent; common for side-yard exits' },
+  { type: 'Wide entertainment stairs (6+ ft)', range: 'priced in a written estimate after a site visit', notes: 'Architectural focal point; doubles as casual seating' },
+  { type: 'Wraparound or cascading stairs', range: 'priced in a written estimate after a site visit', notes: 'Premium feature; common in McLean / Great Falls / Belmont' },
 ];
 
 const lighting = [
-  { name: 'Post-cap LED lights (4 corners)', range: 'Written estimate after a site visit', notes: 'Basic safety/aesthetic lighting' },
-  { name: 'Riser lights (full stair set)', range: 'Written estimate after a site visit', notes: 'Safety lighting for stairs; significant nighttime improvement' },
-  { name: 'Under-rail LED strip', range: 'Written estimate after a site visit', notes: 'Continuous accent lighting around perimeter' },
-  { name: 'Recessed deck lights (8–16 fixtures)', range: 'Written estimate after a site visit', notes: 'Premium ambient lighting in the deck surface' },
-  { name: 'Smart-controlled system w/ app', range: 'Written estimate after a site visit', notes: 'Multi-zone control; color-changing; integrates with home automation' },
+  { name: 'Post-cap LED lights (4 corners)', range: 'priced in a written estimate after a site visit', notes: 'Basic safety/aesthetic lighting' },
+  { name: 'Riser lights (full stair set)', range: 'priced in a written estimate after a site visit', notes: 'Safety lighting for stairs; significant nighttime improvement' },
+  { name: 'Under-rail LED strip', range: 'priced in a written estimate after a site visit', notes: 'Continuous accent lighting around perimeter' },
+  { name: 'Recessed deck lights (8–16 fixtures)', range: 'priced in a written estimate after a site visit', notes: 'Premium ambient lighting in the deck surface' },
+  { name: 'Smart-controlled system w/ app', range: 'priced in a written estimate after a site visit', notes: 'Multi-zone control; color-changing; integrates with home automation' },
 ];
 
 const faqs = [
   {
     q: 'How much do composite railings cost per linear foot in Northern Virginia?',
-    a: 'Composite railings (Trex Select, TimberTech RadianceRail) are priced in a written estimate per linear foot installed in Northern Virginia. A 300 sqft deck typically needs 60–80 linear feet of railing, so the railing portion is usually a written estimate of the total project. Aluminum is priced in a written estimate; cable is priced in a written estimate.',
+    a: 'Composite railings (Trex Select, TimberTech RadianceRail) are priced in a written estimate per linear foot installed in Northern Virginia. A 300 sqft deck typically needs 60–80 linear feet of railing, so the railing portion is usually priced in a written estimate after a site visit of the total project. Aluminum is priced in a written estimate; cable is priced in a written estimate.',
   },
   {
     q: 'How much do deck stairs cost?',
@@ -60,7 +60,7 @@ const faqs = [
   },
   {
     q: 'Which add-on changes the monthly payment the most?',
-    a: 'Lighting packages and premium railing upgrades each add a written estimate to project amount — about a payment the lender calculates in financing at typical rates. Wraparound or cascading stairs can add a written estimate, which moves monthly payment a written estimate. Plan add-ons knowing the financing impact upfront.',
+    a: 'Lighting packages and premium railing upgrades each add priced in a written estimate after a site visit to project amount — about a payment the lender calculates in financing at typical rates. Wraparound or cascading stairs can add priced in a written estimate after a site visit, which moves monthly payment priced in a written estimate after a site visit. Plan add-ons knowing the financing impact upfront.',
   },
   {
     q: 'Should I add lighting at build time or wait?',
@@ -117,9 +117,9 @@ export default function DeckAddOnCostPage() {
         path={PATH}
         image="/showcase/light-img.jpeg"
         datePublished="2026-05-27"
-        dateModified="2026-12-03"
+        dateModified="2026-10-18"
       />
-      <WebPageSchema dateModified="2026-12-03" url={`https://ldndecks.com${PATH}`} name="Deck Lighting, Railings &amp; Stairs: Add-On Cost Guide (2026)" description="Real cost for deck lighting, railings, and stairs in Northern Virginia. Per-linear-foot pricing, full package examples, and impact on monthly payment." speakable />
+      <WebPageSchema dateModified="2026-10-18" url={`https://ldndecks.com${PATH}`} name="Deck Lighting, Railings &amp; Stairs: Add-On Cost Guide (2026)" description="Real cost for deck lighting, railings, and stairs in Northern Virginia. Per-linear-foot pricing, full package examples, and impact on monthly payment." speakable />
 
       <section style={{ background: 'var(--color-dark)', color: '#fff', padding: '4rem 0' }}>
         <div style={S.container}>
@@ -200,9 +200,9 @@ export default function DeckAddOnCostPage() {
 
           <h2 style={S.h2}>How Add-Ons Move the Monthly Payment</h2>
           <p style={S.p}>
-            Each add-on category typically adds an amount in the written estimate to project amount, which translates to roughly
+            Each add-on category typically adds a price in priced in a written estimate after a site visit to project amount, which translates to roughly
             a payment the lender calculates in financing at typical rates over 10 years. A premium package (upgraded railings + full
-            lighting + entertainment stairs) can add a written estimate, which is a payment the lender calculates. Build the budget
+            lighting + entertainment stairs) can add priced in a written estimate after a site visit, which is a payment the lender calculates. Build the budget
             knowing the financing impact, not just the sticker price.
           </p>
 

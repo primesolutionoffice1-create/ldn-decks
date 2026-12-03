@@ -12,7 +12,7 @@ import NamedAuthor from '@/components/NamedAuthor';
 export const metadata = buildMetadata({
   path: '/deck-lighting-ideas-northern-virginia',
   title: 'Deck Lighting Ideas (Northern VA)',
-  description: '8 deck lighting options: post caps, stair risers, under-rail, string lights, recessed, landscape. Priced in a written estimate after a site visit. Transform your deck for evening use.',
+  description: '8 deck lighting options: post caps, stair risers, under-rail, string lights, recessed, landscape. Costs priced in a written estimate after a site visit. Transform your deck for evening use.',
   image: '/social/deck-lighting-ideas-northern-virginia-social.png',
 });
 
@@ -31,7 +31,7 @@ export default function DeckLightingPage() {
   return (
     <>
       <JsonLd data={faqSchema} />
-      <WebPageSchema dateModified="2026-12-03" url="https://ldndecks.com/deck-lighting-ideas-northern-virginia" name="Deck Lighting Ideas (Northern VA)" description="8 deck lighting options: post caps, stair risers, under-rail, string lights, recessed, landscape. Priced in a written estimate after a site visit. Transform your deck for evening use." speakable />
+      <WebPageSchema dateModified="2026-10-18" url="https://ldndecks.com/deck-lighting-ideas-northern-virginia" name="Deck Lighting Ideas (Northern VA)" description="8 deck lighting options: post caps, stair risers, under-rail, string lights, recessed, landscape. Costs priced in a written estimate after a site visit. Transform your deck for evening use." speakable />
       <section style={{ background: 'var(--color-dark)', color: '#fff', padding: '4rem 0' }}>
         <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
           <div style={{ position: 'relative', width: '100%', height: '400px', borderRadius: '12px', overflow: 'hidden', marginBottom: '2rem' }}>
@@ -57,14 +57,14 @@ export default function DeckLightingPage() {
               <thead><tr style={{ background: '#f5f5f5' }}>{['Type', 'Cost', 'Power', 'Best For', 'Difficulty'].map(h => <th key={h} style={S.th}>{h}</th>)}</tr></thead>
               <tbody>
                 {[
-                  ['Post cap lights', 'a written estimate each', 'Low voltage / Solar', 'Ambient glow, railing accents', 'Easy (retrofit OK)'],
-                  ['Stair riser lights', 'a written estimate each', 'Low voltage', 'Safety, code compliance', 'Medium (wiring needed)'],
-                  ['Under-rail LED strips', 'a written estimate total', 'Low voltage', 'Ambient, modern look', 'Medium'],
-                  ['Recessed deck lights (in-board)', 'a written estimate each', 'Low voltage', 'Flush, minimal, pathway', 'Hard (install with deck)'],
-                  ['String lights / bistro lights', 'Written estimate after a site visit', 'Plug-in / Solar', 'Casual, festive, warm vibe', 'Easy (DIY)'],
-                  ['Landscape spotlights (up-light)', 'a written estimate each', 'Low voltage', 'Drama, architectural accent', 'Medium (ground install)'],
-                  ['Under-deck soffit lights', 'Written estimate after a site visit', 'Line voltage', 'Light area below elevated deck', 'Hard (electrical permit)'],
-                  ['Smart LED (color changing)', 'a written estimate each', 'Low voltage / WiFi', 'Party mode, holiday colors', 'Medium'],
+                  ['Post cap lights', 'priced in a written estimate after a site visit each', 'Low voltage / Solar', 'Ambient glow, railing accents', 'Easy (retrofit OK)'],
+                  ['Stair riser lights', 'priced in a written estimate after a site visit each', 'Low voltage', 'Safety, code compliance', 'Medium (wiring needed)'],
+                  ['Under-rail LED strips', 'priced in a written estimate after a site visit total', 'Low voltage', 'Ambient, modern look', 'Medium'],
+                  ['Recessed deck lights (in-board)', 'priced in a written estimate after a site visit each', 'Low voltage', 'Flush, minimal, pathway', 'Hard (install with deck)'],
+                  ['String lights / bistro lights', 'priced in a written estimate after a site visit', 'Plug-in / Solar', 'Casual, festive, warm vibe', 'Easy (DIY)'],
+                  ['Landscape spotlights (up-light)', 'priced in a written estimate after a site visit each', 'Low voltage', 'Drama, architectural accent', 'Medium (ground install)'],
+                  ['Under-deck soffit lights', 'priced in a written estimate after a site visit', 'Line voltage', 'Light area below elevated deck', 'Hard (electrical permit)'],
+                  ['Smart LED (color changing)', 'priced in a written estimate after a site visit each', 'Low voltage / WiFi', 'Party mode, holiday colors', 'Medium'],
                 ].map((row, i) => (
                   <tr key={i} style={{ background: i % 2 ? '#fafafa' : '#fff' }}>
                     {row.map((cell, j) => <td key={j} style={{ ...S.td, fontWeight: j === 0 ? 600 : 400 }}>{cell}</td>)}
@@ -77,9 +77,9 @@ export default function DeckLightingPage() {
           <h2 style={S.h2}>Our Recommended Lighting Packages</h2>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 260px), 1fr))', gap: '1rem', marginBottom: '2rem' }}>
             {[
-              { tier: 'Essential', price: 'Written estimate after a site visit', items: '4 post cap lights + 6 stair riser lights', desc: 'Safety + ambiance. Covers code requirements and looks great. Best for budget-conscious builds.' },
-              { tier: 'Popular', price: 'Written estimate after a site visit', items: 'Post caps + stair risers + under-rail LED strips', desc: 'The full package most clients choose. Warm ambient glow from every angle. Dramatic at night.' },
-              { tier: 'Premium', price: 'Written estimate after a site visit', items: 'All above + recessed deck lights + landscape spots + smart controls', desc: 'Total transformation. Dimmable, color-programmable, controlled from your phone. Showpiece-level deck.' },
+              { tier: 'Essential', price: 'priced in a written estimate after a site visit', items: '4 post cap lights + 6 stair riser lights', desc: 'Safety + ambiance. Covers code requirements and looks great. Best for budget-conscious builds.' },
+              { tier: 'Popular', price: 'priced in a written estimate after a site visit', items: 'Post caps + stair risers + under-rail LED strips', desc: 'The full package most clients choose. Warm ambient glow from every angle. Dramatic at night.' },
+              { tier: 'Premium', price: 'priced in a written estimate after a site visit', items: 'All above + recessed deck lights + landscape spots + smart controls', desc: 'Total transformation. Dimmable, color-programmable, controlled from your phone. Showpiece-level deck.' },
             ].map((pkg) => (
               <div key={pkg.tier} style={{ background: pkg.tier === 'Popular' ? '#fff3e0' : '#f9f9f9', border: pkg.tier === 'Popular' ? '2px solid var(--color-primary)' : '1px solid #eee', borderRadius: 8, padding: '1.25rem' }}>
                 <p style={{ fontSize: '0.8rem', color: pkg.tier === 'Popular' ? 'var(--color-primary)' : '#888', fontWeight: 600 }}>{pkg.tier === 'Popular' ? 'Most Popular' : pkg.tier}</p>

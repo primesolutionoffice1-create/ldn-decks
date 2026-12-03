@@ -28,7 +28,7 @@ const PATH = '/trex-deck-cost-monthly-payment';
 const faqs = [
   {
     q: 'How much does a Trex deck cost in Northern Virginia?',
-    a: 'A Trex deck in Northern Virginia typically is priced in a written estimate per square foot installed, depending on tier. A 350 sqft Trex Enhance project is priced in a written estimate after a site visit; Trex Transcend usually is priced in a written estimate; Trex Signature composite decking usually is priced in a written estimate for the same size.',
+    a: 'A Trex deck in Northern Virginia typically is priced in a written estimate per square foot installed, depending on tier. A 350 sqft Trex Enhance project lands priced in a written estimate after a site visit; Trex Transcend usually is priced in a written estimate; Trex Signature composite decking usually is priced in a written estimate for the same size.',
   },
   {
     q: 'What is the monthly payment on a Trex deck?',
@@ -117,9 +117,9 @@ export default function TrexDeckCostMonthlyPaymentPage() {
         path={PATH}
         image="/showcase/img11.jpeg"
         datePublished="2026-05-27"
-        dateModified="2026-12-03"
+        dateModified="2026-11-01"
       />
-      <WebPageSchema dateModified="2026-12-03" url={`https://ldndecks.com${PATH}`} name="Trex Deck Cost vs Monthly Payment: 2026 Budget Guide" description={`${QUOTE_LABEL}: a new open deck was about $61–$102 per sq ft in recent quotes. This page does not publish an example APR, a warranty term, or a monthly payment.`} speakable />
+      <WebPageSchema dateModified="2026-11-01" url={`https://ldndecks.com${PATH}`} name="Trex Deck Cost vs Monthly Payment: 2026 Budget Guide" description={`${QUOTE_LABEL}: a new open deck was about $61–$102 per sq ft in recent quotes. This page does not publish an example APR, a warranty term, or a monthly payment.`} speakable />
 
       <section style={{ background: 'var(--color-dark)', color: '#fff', padding: '4rem 0' }}>
         <div style={S.container}>
@@ -254,12 +254,12 @@ export default function TrexDeckCostMonthlyPaymentPage() {
           <ul style={{ paddingLeft: '1.25rem', marginBottom: '1.5rem', lineHeight: 1.85 }}>
             <li><strong>Tier:</strong> Enhance vs Transcend vs Signature composite decking — biggest single driver</li>
             <li><strong>Size:</strong> Per-square-foot cost is roughly linear up to ~500 sqft</li>
-            <li><strong>Railings:</strong> Trex Select composite vs Signature aluminum vs cable — a written estimate per linear foot</li>
-            <li><strong>Stairs:</strong> Each stair flight adds an amount in the written estimate depending on width and rise</li>
-            <li><strong>Lighting:</strong> Post-cap + riser + recessed adds an amount in the written estimate</li>
-            <li><strong>Frame condition:</strong> Reusing a sound frame is compared in the written estimate</li>
-            <li><strong>Picture-frame border:</strong> a written estimate per typical deck</li>
-            <li><strong>Permits & HOA:</strong> a written estimate depending on county and HOA process</li>
+            <li><strong>Railings:</strong> Trex Select composite vs Signature aluminum vs cable — priced in a written estimate after a site visit per linear foot</li>
+            <li><strong>Stairs:</strong> Each stair flight adds a price in priced in a written estimate after a site visit depending on width and rise</li>
+            <li><strong>Lighting:</strong> Post-cap + riser + recessed adds a price in priced in a written estimate after a site visit</li>
+            <li><strong>Frame condition:</strong> Reusing a sound frame priced in a written estimate after a site visit</li>
+            <li><strong>Picture-frame border:</strong> priced in a written estimate after a site visit per typical deck</li>
+            <li><strong>Permits & HOA:</strong> priced in a written estimate after a site visit depending on county and HOA process</li>
           </ul>
 
           <h2 style={S.h2}>Trex Deck Financing in Northern Virginia</h2>

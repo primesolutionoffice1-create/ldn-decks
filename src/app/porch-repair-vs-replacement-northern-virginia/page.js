@@ -16,7 +16,7 @@ const REPAIR_RULE = 'Repair when the damage is limited to surface boards, screen
 export const metadata = buildMetadata({
   path: '/porch-repair-vs-replacement-northern-virginia',
   title: 'Porch Repair vs Replacement: Costs & Inspection in NoVA',
-  description: 'Compare porch repair and replacement. Each scope is priced in a written estimate after a site visit. When each makes sense, inspection checklist, and cost comparison for Northern Virginia.',
+  description: 'Repair your porch for a written estimate or replace for a written estimate. When each makes sense, inspection checklist, and cost comparison for Northern Virginia.',
   image: '/social/porch-repair-vs-replacement-social.png',
 });
 
@@ -35,7 +35,7 @@ export default function PorchRepairPage() {
   return (
     <>
       <JsonLd data={faqSchema} />
-      <WebPageSchema dateModified="2026-12-03" url="https://ldndecks.com/porch-repair-vs-replacement-northern-virginia" name="Porch Repair vs Replacement" description="Compare porch repair and replacement. Each scope is priced in a written estimate after a site visit. When each makes sense, inspection checklist, and cost comparison for Northern Virginia." speakable />
+      <WebPageSchema dateModified="2026-11-01" url="https://ldndecks.com/porch-repair-vs-replacement-northern-virginia" name="Porch Repair vs Replacement" description="Repair your porch for a written estimate or replace for a written estimate. When each makes sense, inspection checklist, and cost comparison for Northern Virginia." speakable />
       <section style={{ background: 'var(--color-dark)', color: '#fff', padding: '4rem 0' }}>
         <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
           <h1 style={{ fontSize: '2.5rem', fontWeight: 700, marginBottom: '1rem' }}>Porch Repair vs Replacement: Which Saves You Money?</h1>
@@ -95,16 +95,16 @@ export default function PorchRepairPage() {
               <thead><tr style={{ background: '#f5f5f5' }}>{['Repair', 'Cost Range', 'Timeline'].map(h => <th key={h} style={S.th}>{h}</th>)}</tr></thead>
               <tbody>
                 {[
-                  ['Screen panel replacement (per panel)', 'Written estimate after a site visit', '1 day'],
-                  ['Full screen re-screening', 'Written estimate after a site visit', '1–2 days'],
-                  ['Floor board replacement (partial)', 'Written estimate after a site visit', '1–3 days'],
-                  ['Post repair/reinforcement', 'Written estimate after a site visit', '1–2 days'],
-                  ['Railing repair/replacement', 'Written estimate after a site visit', '1–2 days'],
-                  ['Roof leak repair', 'Written estimate after a site visit', '1 day'],
-                  ['Ceiling repair/paint', 'Written estimate after a site visit', '1–2 days'],
-                  ['Floor staining/refinishing', 'Written estimate after a site visit', '2–3 days'],
-                  ['EZE-Breeze panel replacement', 'priced per panel in the written estimate', '1 day'],
-                  ['Structural joist sister (reinforce)', 'Written estimate after a site visit', '2–3 days'],
+                  ['Screen panel replacement (per panel)', 'priced in a written estimate after a site visit', '1 day'],
+                  ['Full screen re-screening', 'priced in a written estimate after a site visit', '1–2 days'],
+                  ['Floor board replacement (partial)', 'priced in a written estimate after a site visit', '1–3 days'],
+                  ['Post repair/reinforcement', 'priced in a written estimate after a site visit', '1–2 days'],
+                  ['Railing repair/replacement', 'priced in a written estimate after a site visit', '1–2 days'],
+                  ['Roof leak repair', 'priced in a written estimate after a site visit', '1 day'],
+                  ['Ceiling repair/paint', 'priced in a written estimate after a site visit', '1–2 days'],
+                  ['Floor staining/refinishing', 'priced in a written estimate after a site visit', '2–3 days'],
+                  ['EZE-Breeze panel replacement', 'priced in a written estimate after a site visit', '1 day'],
+                  ['Structural joist sister (reinforce)', 'priced in a written estimate after a site visit', '2–3 days'],
                 ].map((row, i) => (
                   <tr key={i} style={{ background: i % 2 ? '#fafafa' : '#fff' }}>
                     {row.map((cell, j) => <td key={j} style={{ ...S.td, fontWeight: j === 0 ? 600 : 400 }}>{cell}</td>)}

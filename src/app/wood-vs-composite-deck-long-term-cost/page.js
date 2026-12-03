@@ -22,24 +22,24 @@ export const metadata = buildMetadata({
 const PATH = '/wood-vs-composite-deck-long-term-cost';
 
 const fifteenYear = [
-  { item: 'Upfront cost (350 sqft)', wood: 'Written estimate after a site visit', composite: 'Written estimate after a site visit', diff: 'Composite priced in the written estimate' },
-  { item: 'Annual stain/seal (15 yrs)', wood: 'Yearly amount in the written estimate', composite: 'Written estimate after a site visit', diff: 'Compared in the written estimate' },
-  { item: 'Sanding (every 5 yrs)', wood: 'Written estimate after a site visit', composite: 'Written estimate after a site visit', diff: 'Composite is compared in the written estimate' },
-  { item: 'Board replacement (years 8–15)', wood: 'Written estimate after a site visit', composite: 'Written estimate after a site visit', diff: 'Composite is compared in the written estimate' },
-  { item: 'Cleaning (15 yrs)', wood: 'Written estimate after a site visit', composite: 'Written estimate after a site visit', diff: 'Roughly equal' },
-  { item: 'TOTAL 15-year cost', wood: 'Written estimate after a site visit', composite: 'Written estimate after a site visit', diff: 'Composite often equal or LESS' },
+  { item: 'Upfront cost (350 sqft)', wood: 'priced in a written estimate after a site visit', composite: 'priced in a written estimate after a site visit', diff: 'Composite priced in the written estimate' },
+  { item: 'Annual stain/seal (15 yrs)', wood: 'priced in a written estimate after a site visit (priced in a written estimate after a site visit)', composite: 'priced in a written estimate after a site visit', diff: 'Composite priced in a written estimate after a site visit' },
+  { item: 'Sanding (every 5 yrs)', wood: 'priced in a written estimate after a site visit', composite: 'priced in a written estimate after a site visit', diff: 'Composite priced in a written estimate after a site visit' },
+  { item: 'Board replacement (years 8–15)', wood: 'priced in a written estimate after a site visit', composite: 'priced in a written estimate after a site visit', diff: 'Composite priced in a written estimate after a site visit' },
+  { item: 'Cleaning (15 yrs)', wood: 'priced in a written estimate after a site visit', composite: 'priced in a written estimate after a site visit', diff: 'Roughly equal' },
+  { item: 'TOTAL 15-year cost', wood: 'priced in a written estimate after a site visit', composite: 'priced in a written estimate after a site visit', diff: 'Composite often equal or LESS' },
   { item: 'Lifespan after 15 yrs', wood: 'Near end of life', composite: '10–35 years remaining', diff: 'Composite wins long-term' },
-  { item: 'Resale recoup', wood: 'Not published', composite: 'Not published', diff: 'Composite adds an amount in the written estimate at resale' },
+  { item: 'Resale recoup', wood: 'Not published', composite: 'Not published', diff: 'Composite adds a price in priced in a written estimate after a site visit at resale' },
 ];
 
 const faqs = [
   {
     q: 'Is composite cheaper than wood over 15 years?',
-    a: 'Often, once maintenance is included. Upfront cost and 15-year stain, seal, sanding, and board replacement for a 350 sqft wood deck, and the same costs for composite, are priced in a written estimate after a site visit. The 15-year total often comes out even, or favors composite.',
+    a: 'Often yes. A 350 sqft pressure-treated wood deck is priced in a written estimate upfront, but adds a price in priced in a written estimate after a site visit in 15-year maintenance (stain, seal, sand, board replacement). A composite deck is priced in a written estimate upfront and adds only a price in priced in a written estimate after a site visit in 15-year maintenance. Total 15-year cost often equal or favoring composite.',
   },
   {
     q: 'How much does wood deck maintenance cost in Northern Virginia?',
-    a: 'Wood deck maintenance in Northern Virginia — yearly stain and seal, sanding about every 5 years, and board replacement between years 8 and 15 — is priced in a written estimate after a site visit. The total depends on size and exposure. Request it at https://ldndecks.com/get-estimate.',
+    a: 'Wood deck maintenance in Northern Virginia is priced in a written estimate per year for stain/seal, plus priced in a written estimate after a site visit every ~5 years for sanding, plus priced in a written estimate after a site visit in board replacement between years 8–15. Total 15-year maintenance: priced in a written estimate after a site visit depending on size and exposure.',
   },
   {
     q: 'How long does a wood deck last in Northern Virginia?',
@@ -90,9 +90,9 @@ export default function WoodVsCompositeLongTermPage() {
         path={PATH}
         image="/images/img16.jpeg"
         datePublished="2026-05-27"
-        dateModified="2026-12-03"
+        dateModified="2026-10-18"
       />
-      <WebPageSchema dateModified="2026-12-03" url={`https://ldndecks.com${PATH}`} name="Wood vs Composite Deck Long-Term Cost: 15-Year Analysis" description="Wood vs composite deck long-term cost in Northern Virginia. 15-year total cost including maintenance, repairs, financing, and resale impact." speakable />
+      <WebPageSchema dateModified="2026-10-18" url={`https://ldndecks.com${PATH}`} name="Wood vs Composite Deck Long-Term Cost: 15-Year Analysis" description="Wood vs composite deck long-term cost in Northern Virginia. 15-year total cost including maintenance, repairs, financing, and resale impact." speakable />
 
       <section style={{ background: 'var(--color-dark)', color: '#fff', padding: '4rem 0' }}>
         <div style={S.container}>
@@ -121,9 +121,10 @@ export default function WoodVsCompositeLongTermPage() {
         <div style={S.container}>
           <p style={{ fontWeight: 600, marginBottom: '0.5rem' }}>Quick Answer:</p>
           <p data-speakable>
-            Upfront cost and 15-year maintenance for a 350 sqft <strong>wood deck</strong> and a <strong>composite deck</strong> are priced in a written estimate after a site visit.
-            The 15-year total often comes out even, or favors composite, and composite typically lasts 10–35 more years after that.
-            <Link href="/get-estimate">Request the estimate</Link>.
+            A 350 sqft <strong>wood deck</strong> is priced in a written estimate upfront but adds <strong>priced in a written estimate after a site visit</strong> in
+            15-year stain, seal, sand, and board replacement. A <strong>composite deck</strong> is priced in a written estimate upfront
+            and adds only a price in priced in a written estimate after a site visit in 15-year maintenance. <strong>Total 15-year cost is often equal or favors
+            composite</strong>, and composite typically lasts 10–35 more years after that.
           </p>
         </div>
       </section>
@@ -188,7 +189,7 @@ export default function WoodVsCompositeLongTermPage() {
             Buyers in Loudoun, Fairfax, and Prince William increasingly expect composite decks. Listings with wood
             decks (especially older wood decks) sit longer on the market and get lower offers on the deck component.
             Resale recovery is not a fixed percentage, and this page does not publish one for composite or for wood. On a deck, that
-            gap is priced in a written estimate after a site visit.
+            gap is priced in a written estimate after a site visit at resale.
           </p>
 
           <h2 style={S.h2}>When Wood Still Makes Sense</h2>
