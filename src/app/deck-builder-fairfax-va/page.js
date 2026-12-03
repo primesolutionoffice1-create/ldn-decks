@@ -136,6 +136,31 @@ export default function FairfaxDeckBuilderPage() {
           </div>
         </div>
       </section>
+      <section aria-labelledby="fairfax-county-cities" style={{ background: '#fff', padding: '2.5rem 1.5rem 0' }}>
+        <div style={{ maxWidth: 900, margin: '0 auto' }}>
+          <h2 id="fairfax-county-cities" style={{ fontSize: '1.6rem', fontWeight: 800, marginBottom: '0.75rem' }}>Fairfax County deck builder pages</h2>
+          <p style={{ lineHeight: 1.7, marginBottom: '1rem' }}>
+            This is the Fairfax County deck builder page. City pages for the rest of the county are listed here, along with the county hub and the screened porch page.
+          </p>
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '1rem' }}>
+            {[
+              ['/deck-builder-centreville-va', 'Centreville'],
+              ['/deck-builder-oakton-va', 'Oakton'],
+              ['/deck-builder-springfield-va', 'Springfield'],
+              ['/deck-builder-burke-va', 'Burke'],
+              ['/deck-builder-falls-church-va', 'Falls Church'],
+              ['/deck-builder-vienna-va', 'Vienna'],
+              ['/deck-builder-herndon-va', 'Herndon'],
+            ].map(([href, label]) => (
+              <Link key={href} href={href} style={{ padding: '0.45rem 0.85rem', border: '1px solid #e5e5e5', borderRadius: 20, fontSize: '0.95rem', textDecoration: 'none', color: 'var(--color-dark)', fontWeight: 600 }}>{label}</Link>
+            ))}
+          </div>
+          <ul style={{ listStyle: 'none', padding: 0, margin: 0 }}>
+            <li style={{ marginBottom: '0.45rem' }}><Link href="/near-you/fairfax-county" style={{ color: 'var(--color-primary)', fontWeight: 700 }}>Fairfax County deck builder hub</Link></li>
+            <li><Link href="/screened-porch-contractor-fairfax-county" style={{ color: 'var(--color-primary)', fontWeight: 700 }}>Screened porch contractor in Fairfax County</Link></li>
+          </ul>
+        </div>
+      </section>
       <CityLeadFormSection
         city="Fairfax"
         county="Fairfax County / City of Fairfax"

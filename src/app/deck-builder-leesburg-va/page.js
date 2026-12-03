@@ -232,6 +232,33 @@ export default function DeckBuilderLeesburgPage() {
         canonicalUrl="https://ldndecks.com/deck-builder-leesburg-va"
       />
       <ServiceAreasGrid />
+      <section aria-labelledby="loudoun-county-cities" style={{ padding: '2rem 1.5rem', maxWidth: 900, margin: '0 auto' }}>
+        <h2 id="loudoun-county-cities" style={{ fontSize: '1.5rem', fontWeight: 700, marginBottom: '0.75rem' }}>Loudoun County deck builder pages</h2>
+        <p style={{ lineHeight: 1.7, marginBottom: '1rem' }}>
+          Leesburg is in Loudoun County. These are the other Loudoun city pages, plus the county hub and the screened porch page.
+        </p>
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '1rem' }}>
+          {[
+            ['/deck-builder-aldie-va', 'Aldie'],
+            ['/deck-builder-ashburn-va', 'Ashburn'],
+            ['/deck-builder-brambleton-va', 'Brambleton'],
+            ['/deck-builder-broadlands-va', 'Broadlands'],
+            ['/deck-builder-cascades-va', 'Cascades'],
+            ['/deck-builder-lansdowne-va', 'Lansdowne'],
+            ['/deck-builder-one-loudoun-va', 'One Loudoun'],
+            ['/deck-builder-purcellville-va', 'Purcellville'],
+            ['/deck-builder-south-riding-va', 'South Riding'],
+            ['/deck-builder-sterling-va', 'Sterling'],
+          ].map(([href, label]) => (
+            <Link key={href} href={href} style={{ padding: '0.4rem 0.8rem', border: '1px solid #e5e5e5', borderRadius: 20, fontSize: '0.9rem', textDecoration: 'none', color: 'var(--color-dark)' }}>{label}</Link>
+          ))}
+        </div>
+        <ul style={{ listStyle: 'none', padding: 0 }}>
+          <li style={{ marginBottom: '0.45rem' }}><Link href="/deck-builders-loudoun" style={{ color: 'var(--color-primary)', fontWeight: 700 }}>Deck builders in Loudoun County</Link></li>
+          <li style={{ marginBottom: '0.45rem' }}><Link href="/near-you/loudoun-county" style={{ color: 'var(--color-primary)', fontWeight: 700 }}>Loudoun County deck builder hub</Link></li>
+          <li><Link href="/screened-porch-contractor-loudoun-county" style={{ color: 'var(--color-primary)', fontWeight: 700 }}>Screened porch contractor in Loudoun County</Link></li>
+        </ul>
+      </section>
       <section style={{ padding: '2rem 1.5rem', maxWidth: 900, margin: '0 auto' }}>
         <h2 style={{ fontSize: '1.5rem', fontWeight: 700, marginBottom: '1rem' }}>Related Guides</h2>
         <ul style={{ listStyle: 'none', padding: 0 }}>

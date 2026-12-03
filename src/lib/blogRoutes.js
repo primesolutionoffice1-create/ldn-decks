@@ -4,6 +4,7 @@
 export const ROOT_CITY_BLOG_SLUGS = new Set([
   'deck-builder-aldie-va',
   'deck-builder-alexandria-va',
+  'deck-builder-annandale-va',
   'deck-builder-ashburn-va',
   'deck-builder-brambleton-va',
   'deck-builder-bristow-va',
@@ -12,6 +13,7 @@ export const ROOT_CITY_BLOG_SLUGS = new Set([
   'deck-builder-cascades-va',
   'deck-builder-centreville-va',
   'deck-builder-chantilly-va',
+  'deck-builder-clifton-va',
   'deck-builder-fairfax-va',
   'deck-builder-falls-church-va',
   'deck-builder-gainesville-va',

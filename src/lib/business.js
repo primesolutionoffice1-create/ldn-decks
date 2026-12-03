@@ -24,8 +24,7 @@ export const BUSINESS = {
     longitude: '-77.43927',
   },
   openingHours: [
-    { days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: '07:00', closes: '19:00' },
-    { days: ['Saturday'], opens: '08:00', closes: '17:00' },
+    { days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], opens: '08:00', closes: '18:00' },
   ],
   areaServed: [
     'Loudoun County, VA',
@@ -51,6 +50,8 @@ export const BUSINESS = {
     { name: 'Vienna', containedIn: 'Fairfax County' },
     { name: 'Great Falls', containedIn: 'Fairfax County' },
     { name: 'Centreville', containedIn: 'Fairfax County' },
+    { name: 'Annandale', containedIn: 'Fairfax County' },
+    { name: 'Clifton', containedIn: 'Fairfax County' },
     { name: 'Manassas', type: 'independent-city' },
     { name: 'Manassas Park', type: 'independent-city' },
     { name: 'City of Fairfax', type: 'independent-city' },

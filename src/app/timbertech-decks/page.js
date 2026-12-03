@@ -17,12 +17,31 @@ import WebPageSchema from '@/components/WebPageSchema';
 import GeoAnswerBlock from '@/components/GeoAnswerBlock';
 import { buildMetadata } from '@/lib/seo';
 
-export const metadata = buildMetadata({
+const PAGE_TITLE = 'AZEK & TimberTech Deck Builder in NoVA | Loudoun Decks';
+const PAGE_DESCRIPTION = 'AZEK and TimberTech composite and PVC decking installed in Loudoun, Fairfax and Prince William. Written estimate: (571) 655-7207.';
+
+const metadataBase = buildMetadata({
   path: '/timbertech-decks',
-  title: 'TimberTech AZEK Deck Builder NoVA | Specialist Contractor',
-  description: 'TimberTech and AZEK deck builder in Northern Virginia. Premium PVC and composite decks for Loudoun, Fairfax and Prince William County. Free estimate.',
+  title: PAGE_TITLE,
+  description: PAGE_DESCRIPTION,
   image: '/social/timbertech-decks-social.png',
 });
+
+export const metadata = {
+  ...metadataBase,
+  title: PAGE_TITLE,
+  description: PAGE_DESCRIPTION,
+  openGraph: {
+    ...metadataBase.openGraph,
+    title: PAGE_TITLE,
+    description: PAGE_DESCRIPTION,
+  },
+  twitter: {
+    ...metadataBase.twitter,
+    title: PAGE_TITLE,
+    description: PAGE_DESCRIPTION,
+  },
+};
 
 const inclusions = [
   {
@@ -126,7 +145,7 @@ const expansionSections = [
 export default function TimberTechDecksPage() {
   return (
     <main>
-      <WebPageSchema dateModified="2026-10-18" url="https://ldndecks.com/timbertech-decks" name="TimberTech AZEK Deck Builder Northern Virginia" description="TimberTech and AZEK deck builder in Northern Virginia. Premium PVC and composite decks for Loudoun, Fairfax and Prince William County." speakable />
+      <WebPageSchema dateModified="2026-12-03" url="https://ldndecks.com/timbertech-decks" name="AZEK & TimberTech Deck Builder in NoVA" description={PAGE_DESCRIPTION} speakable />
       <ServiceSchema
         name="TimberTech AZEK Deck Installation"
         description="TimberTech and AZEK deck installation in Northern Virginia. Premium composite and PVC decking for Loudoun, Fairfax, and Prince William County homes."
@@ -138,8 +157,8 @@ export default function TimberTechDecksPage() {
       />
       <ServicesHeader
         subtext="TimberTech & AZEK Deck Specialist"
-        title="TimberTech AZEK Deck Building in Northern Virginia"
-        description="Premium TimberTech and AZEK deck installation for homeowners who want low-maintenance performance, rich wood-look finishes, and a deck built for Virginia weather."
+        title="AZEK & TimberTech Deck Builder in NoVA"
+        description={PAGE_DESCRIPTION}
       />
 
       <AboveFoldCTA
