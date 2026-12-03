@@ -97,10 +97,10 @@ export default function PoolDeckPage() {
           <p style={S.p}>The most impactful pool deck projects combine the pool surround with outdoor living features:</p>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 220px), 1fr))', gap: '1rem', marginBottom: '2rem' }}>
             {[
-              { title: 'Pool Deck + Outdoor Kitchen', range: 'depends on size, material line, railing, height, stairs, permits, and access', desc: 'Grill island with bar seating overlooking the pool' },
-              { title: 'Pool Deck + Pergola', range: 'depends on size, material line, railing, height, stairs, permits, and access', desc: 'Shade structure for lounging near the pool' },
-              { title: 'Pool Deck + Fire Pit', range: 'depends on size, material line, railing, height, stairs, permits, and access', desc: 'Evening gathering spot next to the pool area' },
-              { title: 'Pool Deck + Composite Deck', range: 'depends on size, material line, railing, height, stairs, permits, and access', desc: 'Elevated composite dining deck connected to ground-level pool surround' },
+              { title: 'Pool Deck + Outdoor Kitchen', range: 'Varies with size and railing', desc: 'Grill island with bar seating overlooking the pool' },
+              { title: 'Pool Deck + Pergola', range: 'Varies with size and railing', desc: 'Shade structure for lounging near the pool' },
+              { title: 'Pool Deck + Fire Pit', range: 'Varies with size and railing', desc: 'Evening gathering spot next to the pool area' },
+              { title: 'Pool Deck + Composite Deck', range: 'Varies with size and railing', desc: 'Elevated composite dining deck connected to ground-level pool surround' },
             ].map((combo) => (
               <div key={combo.title} style={{ background: '#f9f9f9', borderRadius: 8, padding: '1.25rem' }}>
                 <h3 style={{ fontWeight: 600, marginBottom: '0.25rem', fontSize: '1rem' }}>{combo.title}</h3>
@@ -112,7 +112,7 @@ export default function PoolDeckPage() {
 
           <h2 style={{ ...S.h2, marginTop: '2.5rem' }}>FAQ</h2>
           {[
-            { q: "How much does a pool deck cost?", a: "Pavers: depends on size, material, and access. Composite: depends on size, material, and access. Stamped concrete: depends on size, material, and access. Typical 500 sqft pool deck: depends on size, material line, railing, height, stairs, permits, and access. Your price comes from a written estimate after a site visit." },
+            { q: "How much does a pool deck cost?", a: "Pavers, composite, and stamped concrete are different pool-deck surfaces. A 500 square foot pool surround follows the material, the coping, and how the crew gets to the water. Your price comes from a written estimate after a site visit." },
             { q: "Best material for a pool deck?", a: "Pavers for most cool, slip-resistant, replaceable. AZEK for elevated pool decks. Stamped concrete for budget." },
             { q: "Do I need a fence around my pool?", a: "Yes Virginia requires 48\" barrier with self-closing/self-latching gate. We integrate barriers into the deck design." },
           ].map((faq, i) => (

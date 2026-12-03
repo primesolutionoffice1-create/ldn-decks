@@ -123,7 +123,7 @@ export default function DeckBuilderWoodbridgePage() {
       <ServiceMain
         subtitle="Prince William's Choice"
         title="Deck Builder Woodbridge VA  -  Premium Craftsmanship"
-        description="We build the outdoor spaces Woodbridge homeowners love. Custom designs, HOA-ready plans, and premium composite materials depends on size, material line, railing, height, stairs, permits, and access."
+        description="We build the outdoor spaces Woodbridge homeowners love. Custom designs, HOA-ready plans, and premium composite materials. The price follows the deck size, the railing, and the lot."
         listItems={[
           "Trex, TimberTech and AZEK material planning",
           "Full Prince William HOA & Permit management",

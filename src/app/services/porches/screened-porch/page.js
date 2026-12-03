@@ -74,10 +74,10 @@ const faqs = [
 ];
 
 const screenedPorchCostRows = [
-  ['Basic screened porch (200 sqft)', 'Shed roof, fiberglass screen, composite floor, standard lighting', 'depends on size, material line, railing, height, stairs, permits, and access'],
-  ['Standard screened porch (250–300 sqft)', 'Gable roof, premium screen, ceiling fan, recessed LEDs, knee wall', 'depends on size, material line, railing, height, stairs, permits, and access'],
-  ['Premium screened porch (300–400 sqft)', 'Vaulted ceiling with T&G cladding, motorized retractable screens, fireplace', 'depends on size, material line, railing, height, stairs, permits, and access'],
-  ['EZE-Breeze four-season porch (300 sqft)', 'Panelized acrylic walls, screen mode + closed mode, infrared heaters', 'depends on size, material line, railing, height, stairs, permits, and access'],
+  ['Basic screened porch (200 sqft)', 'Shed roof, fiberglass screen, composite floor, standard lighting', 'Varies with size and railing'],
+  ['Standard screened porch (250–300 sqft)', 'Gable roof, premium screen, ceiling fan, recessed LEDs, knee wall', 'Varies with size and railing'],
+  ['Premium screened porch (300–400 sqft)', 'Vaulted ceiling with T&G cladding, motorized retractable screens, fireplace', 'Varies with size and railing'],
+  ['EZE-Breeze four-season porch (300 sqft)', 'Panelized acrylic walls, screen mode + closed mode, infrared heaters', 'Varies with size and railing'],
 ];
 
 export default function ScreenedPorchPage() {

@@ -49,7 +49,7 @@ export const metadata = {
                                                         },
                                                           {
                                                               q: "How much does a custom deck cost in Northern Virginia in 2026?",
-                                                                  a: "A custom composite deck in Northern Virginia depends on the material line, the size, the railing, the stairs, permits, and site access in 2026 depending on size and configuration. 400 sqft single-level: depends on size, material line, railing, height, stairs, permits, and access. 600 sqft multi-level (the most common configuration): depends on size, material line, railing, height, stairs, permits, and access. 800 sqft estate-tier with outdoor kitchen: depends on size, material line, railing, height, stairs, permits, and access. See our size-specific cost pages for brand-by-brand totals (Trex Enhance through TimberTech AZEK Vintage Mahogany). Your price comes from a written estimate after a site visit."
+                                                                  a: "A custom composite deck follows the size and whether it is one level or several. A 400 square foot deck, a 600 square foot multi-level deck, and an 800 square foot deck with a kitchen are different projects. Your price comes from a written estimate after a site visit."
                                                                     },
                                                                       {
                                                                           q: "What deck materials are most popular in Northern Virginia?",

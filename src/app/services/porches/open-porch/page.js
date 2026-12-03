@@ -115,7 +115,7 @@ export default function OpenPorchPage() {
       {/* Pricing Anchor */}
       <section style={{ backgroundColor: '#f9f9f9', padding: '20px', borderBottom: '1px solid #eee', textAlign: 'center' }}>
         <p style={{ fontSize: '15px', color: '#555', margin: '0 auto', maxWidth: '800px' }}>
-          <strong style={{ color: '#222' }}>Open porch projects depends on size, material line, railing, height, stairs, permits, and access</strong>
+          <strong style={{ color: '#222' }}>An open porch follows the size, the roof, and the railing</strong>
           {' '}— roofing complexity, size, materials, and electrical integration affect final pricing.{' '}
           <strong>Free in-home estimate included.</strong>
         </p>

@@ -162,7 +162,7 @@ export default function TrexDecksPage() {
       <section style={{ backgroundColor: '#fff5f2', padding: '24px 20px', borderBottom: '1px solid #ffdbd1' }}>
         <div style={{ maxWidth: '900px', margin: '0 auto', textAlign: 'center' }}>
           <p style={{ fontSize: '16px', color: '#d14817', margin: 0, fontWeight: '500' }}>
-            <strong style={{ color: '#111', fontSize: '18px' }}>New Trex deck projects depends on size, material line, railing, height, stairs, permits, and access</strong>
+            <strong style={{ color: '#111', fontSize: '18px' }}>A new Trex deck follows the board line, the size, and the railing</strong>
             <br />
             On this page we focus on <strong style={{ color: '#111' }}>full contractor-installed Trex deck projects</strong>, not board-only retail purchases. Use the <Link href="/deck-payment-estimator" style={{ color: '#d14817', textDecoration: 'underline', fontWeight: 600 }}>payment estimator tool</Link> to model monthly payments, or see our <Link href="/services/deck-repair" style={{ color: '#d14817', textDecoration: 'underline', fontWeight: 600 }}>deck repair service</Link> for repair work, board replacement, railing, or structural fixes.
           </p>
@@ -192,20 +192,20 @@ export default function TrexDecksPage() {
               <tbody>
                 <tr>
                   <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee', fontWeight: 700 }}>Trex Enhance</td>
-                  <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>depends on size, material line, railing, height, stairs, permits, and access</td>
-                  <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>depends on size, material line, railing, height, stairs, permits, and access</td>
+                  <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>Varies with size and railing</td>
+                  <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>Varies with size and railing</td>
                   <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>25-yr residential + 25-yr fade &amp; stain</td>
                 </tr>
                 <tr style={{ background: '#fafafa' }}>
                   <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee', fontWeight: 700 }}>Trex Transcend</td>
-                  <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>depends on size, material line, railing, height, stairs, permits, and access</td>
-                  <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>depends on size, material line, railing, height, stairs, permits, and access</td>
+                  <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>Varies with size and railing</td>
+                  <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>Varies with size and railing</td>
                   <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>25-yr residential + 25-yr fade &amp; stain</td>
                 </tr>
                 <tr>
                   <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee', fontWeight: 700 }}>Trex Signature</td>
-                  <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>depends on size, material line, railing, height, stairs, permits, and access</td>
-                  <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>depends on size, material line, railing, height, stairs, permits, and access</td>
+                  <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>Varies with size and railing</td>
+                  <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>Varies with size and railing</td>
                   <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>50-yr residential + 50-yr fade &amp; stain</td>
                 </tr>
               </tbody>

@@ -42,7 +42,7 @@ export default function CableRailingPage() {
       <section style={{ background: '#fff3e0', borderLeft: '4px solid var(--color-primary)', padding: '1.5rem 0' }}>
         <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
           <p style={{ fontWeight: 600, marginBottom: '0.5rem' }}>Quick Answer:</p>
-          <p>Cable railing costs <strong>The price depends on size, material line, railing, height, stairs, permits, and access installed</strong> (depends on size, material line, railing, height, stairs, permits, and access for a typical deck). Meets Virginia code at ≤3&quot; spacing. Best for: elevated decks with scenic views. Check HOA first some restrict cable rail. We install Feeney CableRail, Atlantis Rail, and custom stainless systems. Your price comes from a written estimate after a site visit.</p>
+          <p>Cable railing follows the post material and the length of the run. It meets Virginia code when the cables stay within the spacing limit. It fits elevated decks where you want to keep the view. Check the HOA first, because some associations restrict cable. We install Feeney CableRail, Atlantis Rail, and custom stainless systems. Your price comes from a written estimate after a site visit.</p>
         </div>
       </section>
       <article style={{ padding: '4rem 0' }}>

@@ -12,7 +12,7 @@ import NamedAuthor from '@/components/NamedAuthor';
 export const metadata = buildMetadata({
   path: '/stamped-concrete-patio-northern-virginia',
   title: 'Stamped Concrete Patio Contractor Northern Virginia | 2026',
-  description: 'Stamped concrete patio contractor in Northern Virginia. 2026 cost: depends on size, material, and access across Loudoun, Fairfax & Prince William. Slate, flagstone, brick, wood plank patterns. Freeze-thaw realities explained.',
+  description: 'Stamped concrete patios in Northern Virginia. The price follows the pattern, the patio size, and site access. Patterns include slate, flagstone, brick, and wood plank. Freeze-thaw care is explained on this page.',
   image: '/social/stamped-concrete-patio-northern-virginia-social.png',
 });
 

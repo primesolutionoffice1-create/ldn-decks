@@ -148,13 +148,13 @@ export default function FirePitsPage() {
             </thead>
             <tbody>
               {[
-                ['Portable fire bowl/table', 'depends on size, material line, railing, height, stairs, permits, and access', 'Propane/gas', 'Flexibility, rentals, small spaces'],
-                ['Built-in gas fire pit', 'depends on size, material line, railing, height, stairs, permits, and access', 'Natural gas line', 'Clean, instant, deck-adjacent'],
-                ['Stone surround (wood-burning)', 'depends on size, material line, railing, height, stairs, permits, and access', 'Wood logs', 'Large lots, campfire experience'],
-                ['Fire pit + seating wall', 'depends on size, material line, railing, height, stairs, permits, and access', 'Gas or wood', 'Gathering spot, entertaining'],
-                ['Fire pit + paver patio combo', 'depends on size, material line, railing, height, stairs, permits, and access', 'Gas or wood', 'Complete outdoor room at grade'],
-                ['Fire table (rectangular)', 'depends on size, material line, railing, height, stairs, permits, and access', 'Propane/natural gas', 'Dining integration, modern look'],
-                ['Deck-integrated gas feature', 'depends on size, material line, railing, height, stairs, permits, and access', 'Natural gas', 'Built into deck with non-combustible pad'],
+                ['Portable fire bowl/table', 'Varies with size and railing', 'Propane/gas', 'Flexibility, rentals, small spaces'],
+                ['Built-in gas fire pit', 'Varies with size and railing', 'Natural gas line', 'Clean, instant, deck-adjacent'],
+                ['Stone surround (wood-burning)', 'Varies with size and railing', 'Wood logs', 'Large lots, campfire experience'],
+                ['Fire pit + seating wall', 'Varies with size and railing', 'Gas or wood', 'Gathering spot, entertaining'],
+                ['Fire pit + paver patio combo', 'Varies with size and railing', 'Gas or wood', 'Complete outdoor room at grade'],
+                ['Fire table (rectangular)', 'Varies with size and railing', 'Propane/natural gas', 'Dining integration, modern look'],
+                ['Deck-integrated gas feature', 'Varies with size and railing', 'Natural gas', 'Built into deck with non-combustible pad'],
               ].map((row, i) => (
                 <tr key={i} style={{ background: i % 2 ? '#fafafa' : '#fff' }}>
                   {row.map((cell, j) => (

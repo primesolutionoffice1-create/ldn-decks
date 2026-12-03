@@ -19,7 +19,7 @@ export const metadata = buildMetadata({
 const faqSchema = {
   "@context": "https://schema.org", "@type": "FAQPage",
   mainEntity: [
-    { "@type": "Question", name: "How much does it cost to enclose a deck?", acceptedAnswer: { "@type": "Answer", text: "Basic screen enclosure: depends on size, material line, railing, height, stairs, permits, and access. EZE-Breeze 3-season room: depends on size, material line, railing, height, stairs, permits, and access. Full sunroom conversion: depends on size, material line, railing, height, stairs, permits, and access. Cost depends on existing deck condition, size, and enclosure type. Your price comes from a written estimate after a site visit." } },
+    { "@type": "Question", name: "How much does it cost to enclose a deck?", acceptedAnswer: { "@type": "Answer", text: "A screen enclosure, an EZE-Breeze three-season room, and a full sunroom are three different scopes. The price follows the deck you already have, the size of the enclosure, and which of those three you want. Your price comes from a written estimate after a site visit." } },
     { "@type": "Question", name: "Can I enclose my existing deck?", acceptedAnswer: { "@type": "Answer", text: "Usually yes if the deck framing and footings can support the added weight of posts, roof structure, and wall panels. We inspect the existing structure first. Some decks need footing upgrades or joist reinforcement before enclosing." } },
     { "@type": "Question", name: "What is the difference between a screened porch and a 3-season room?", acceptedAnswer: { "@type": "Answer", text: "A screened porch uses mesh screens keeps bugs out but doesn't block wind or cold. A 3-season room uses EZE-Breeze vinyl panels that slide open like screens in summer and close for wind/rain protection in spring and fall, extending usable season from 6 months to 9-10 months." } },
   ],
@@ -110,7 +110,7 @@ export default function DeckEnclosurePage() {
 
           <h2 style={{ ...S.h2, marginTop: '2.5rem' }}>FAQ</h2>
           {[
-            { q: "How much to enclose a deck?", a: "Screen: depends on size, material line, railing, height, stairs, permits, and access. EZE-Breeze 3-season: depends on size, material line, railing, height, stairs, permits, and access. Full sunroom: depends on size, material line, railing, height, stairs, permits, and access. Your price comes from a written estimate after a site visit." },
+            { q: "How much to enclose a deck?", a: "Screens, an EZE-Breeze three-season room, and a full sunroom are different projects. The price follows the deck you already have and which enclosure you choose. Your price comes from a written estimate after a site visit." },
             { q: "Can I enclose my existing deck?", a: "Usually yes if framing supports the weight. We inspect first. Some need footing or joist upgrades." },
             { q: "Screen porch vs 3-season room?", a: "Screens keep bugs out but not wind/cold. EZE-Breeze panels close for wind/rain protection, extending use to 9-10 months. Most popular choice in NoVA." },
           ].map((faq, i) => (

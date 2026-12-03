@@ -123,7 +123,7 @@ export default function DeckBuilderChantillyPage() {
       <ServiceMain
         subtitle="Sully District Craftsmanship"
         title="Deck Builder Chantilly VA  -  Premium Quality"
-        description="We build the outdoor spaces Chantilly homeowners love. Custom designs, HOA-ready plans, and premium composite materials depends on size, material line, railing, height, stairs, permits, and access."
+        description="We build the outdoor spaces Chantilly homeowners love. Custom designs, HOA-ready plans, and premium composite materials. The price follows the deck size, the railing, and the lot."
         listItems={[
           "Trex, TimberTech and AZEK material planning",
           "Full Chantilly & Fairfax County Permit management",

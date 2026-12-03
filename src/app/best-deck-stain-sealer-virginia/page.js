@@ -126,16 +126,16 @@ export default function BestDeckStainSealerPage() {
               </thead>
               <tbody>
                 {[
-                  ['TWP 1500', 'Semi-Trans', 'Water', '200-300 sqft', '2-3 yrs', 'depends on size, material line, railing, height, stairs, permits, and access', 'Overall best for Virginia'],
-                  ['Defy Extreme', 'Semi-Trans', 'Water', '150-250 sqft', '2-3 yrs', 'depends on size, material line, railing, height, stairs, permits, and access', 'Best UV protection'],
-                  ['Benjamin Moore Arborcoat', 'Solid', 'Water', '250-350 sqft', '4-6 yrs', 'depends on size, material line, railing, height, stairs, permits, and access', 'Older/weathered wood'],
-                  ['Cabot Australian Timber Oil', 'Semi-Trans', 'Oil', '200-400 sqft', '2-3 yrs', 'depends on size, material line, railing, height, stairs, permits, and access', 'Hardwood decks (ipe, mahogany)'],
-                  ['Ready Seal', 'Semi-Trans', 'Oil', '150-250 sqft', '2-3 yrs', 'depends on size, material line, railing, height, stairs, permits, and access', 'Easiest DIY application'],
-                  ['DEFY Epoxy Fortified', 'Semi-Trans', 'Water', '150-250 sqft', '3-4 yrs', 'depends on size, material line, railing, height, stairs, permits, and access', 'High-traffic decks'],
-                  ['Sherwin-Williams SuperDeck', 'Semi-Trans', 'Water', '200-300 sqft', '2-3 yrs', 'depends on size, material line, railing, height, stairs, permits, and access', 'Wide color selection'],
-                  ['Thompson\'s WaterSeal Signature', 'Semi-Trans', 'Water', '200-300 sqft', '2-3 yrs', 'depends on size, material line, railing, height, stairs, permits, and access', 'Budget-friendly option'],
-                  ['Penofin Blue Label', 'Transparent', 'Oil', '300-500 sqft', '1-2 yrs', 'depends on size, material line, railing, height, stairs, permits, and access', 'Natural cedar look'],
-                  ['Olympic Elite', 'Semi-Trans', 'Water', '200-250 sqft', '2-3 yrs', 'depends on size, material line, railing, height, stairs, permits, and access', 'Pressure-treated pine'],
+                  ['TWP 1500', 'Semi-Trans', 'Water', '200-300 sqft', '2-3 yrs', 'Varies with size and railing', 'Overall best for Virginia'],
+                  ['Defy Extreme', 'Semi-Trans', 'Water', '150-250 sqft', '2-3 yrs', 'Varies with size and railing', 'Best UV protection'],
+                  ['Benjamin Moore Arborcoat', 'Solid', 'Water', '250-350 sqft', '4-6 yrs', 'Varies with size and railing', 'Older/weathered wood'],
+                  ['Cabot Australian Timber Oil', 'Semi-Trans', 'Oil', '200-400 sqft', '2-3 yrs', 'Varies with size and railing', 'Hardwood decks (ipe, mahogany)'],
+                  ['Ready Seal', 'Semi-Trans', 'Oil', '150-250 sqft', '2-3 yrs', 'Varies with size and railing', 'Easiest DIY application'],
+                  ['DEFY Epoxy Fortified', 'Semi-Trans', 'Water', '150-250 sqft', '3-4 yrs', 'Varies with size and railing', 'High-traffic decks'],
+                  ['Sherwin-Williams SuperDeck', 'Semi-Trans', 'Water', '200-300 sqft', '2-3 yrs', 'Varies with size and railing', 'Wide color selection'],
+                  ['Thompson\'s WaterSeal Signature', 'Semi-Trans', 'Water', '200-300 sqft', '2-3 yrs', 'Varies with size and railing', 'Budget-friendly option'],
+                  ['Penofin Blue Label', 'Transparent', 'Oil', '300-500 sqft', '1-2 yrs', 'Varies with size and railing', 'Natural cedar look'],
+                  ['Olympic Elite', 'Semi-Trans', 'Water', '200-250 sqft', '2-3 yrs', 'Varies with size and railing', 'Pressure-treated pine'],
                 ].map((row, i) => (
                   <tr key={i} style={{ background: i % 2 ? '#fafafa' : '#fff' }}>
                     {row.map((cell, j) => (
@@ -307,12 +307,12 @@ export default function BestDeckStainSealerPage() {
               </thead>
               <tbody>
                 {[
-                  ['Stain (2 gallons)', 'depends on size, material line, railing, height, stairs, permits, and access', 'Included'],
-                  ['Pressure washer rental', 'depends on size, material line, railing, height, stairs, permits, and access', 'Included'],
-                  ['Deck cleaner/brightener', 'depends on size, material line, railing, height, stairs, permits, and access', 'Included'],
-                  ['Brushes, rollers, tape', 'depends on size, material line, railing, height, stairs, permits, and access', 'Included'],
-                  ['Sander rental + sandpaper', 'depends on size, material line, railing, height, stairs, permits, and access', 'Included'],
-                  ['Labor', 'depends on size, material line, railing, height, stairs, permits, and access (your time)', 'depends on size, material line, railing, height, stairs, permits, and access'],
+                  ['Stain (2 gallons)', 'Varies with size and railing', 'Included'],
+                  ['Pressure washer rental', 'Varies with size and railing', 'Included'],
+                  ['Deck cleaner/brightener', 'Varies with size and railing', 'Included'],
+                  ['Brushes, rollers, tape', 'Varies with size and railing', 'Included'],
+                  ['Sander rental + sandpaper', 'Varies with size and railing', 'Included'],
+                  ['Labor', 'depends on size, material line, railing, height, stairs, permits, and access (your time)', 'Varies with size and railing'],
                   ['Total (300 sqft)', 'Not published', 'See the written estimate'],
                   ['Cost per sqft', 'Not published', 'See the written estimate'],
                 ].map((row, i) => {

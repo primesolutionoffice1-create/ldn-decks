@@ -174,10 +174,10 @@ export default function GazeboPergolaPage() {
             </thead>
             <tbody>
               {[
-                ['Basic attached', '8x10 to 12x14', 'Pressure-treated wood', 'depends on size, material line, railing, height, stairs, permits, and access', 'Budget shade over deck'],
-                ['Standard attached', '10x12 to 14x16', 'Vinyl/composite/cedar', 'depends on size, material line, railing, height, stairs, permits, and access', 'Most popular low maintenance'],
-                ['Freestanding', '10x10 to 16x20', 'Vinyl/composite/wood', 'depends on size, material line, railing, height, stairs, permits, and access', 'Garden focal point, patio shade'],
-                ['Louvered roof (motorized)', '10x12 to 16x20', 'Aluminum + composite', 'depends on size, material line, railing, height, stairs, permits, and access', 'Adjustable shade + rain protection'],
+                ['Basic attached', '8x10 to 12x14', 'Pressure-treated wood', 'Varies with size and railing', 'Budget shade over deck'],
+                ['Standard attached', '10x12 to 14x16', 'Vinyl/composite/cedar', 'Varies with size and railing', 'Most popular low maintenance'],
+                ['Freestanding', '10x10 to 16x20', 'Vinyl/composite/wood', 'Varies with size and railing', 'Garden focal point, patio shade'],
+                ['Louvered roof (motorized)', '10x12 to 16x20', 'Aluminum + composite', 'Varies with size and railing', 'Adjustable shade + rain protection'],
                 ['Pergola + deck combo', 'Varies', 'Matches deck material', 'depends on the combined scope', 'Complete outdoor room'],
               ].map((row, i) => (
                 <tr key={i} style={{ background: i % 2 ? '#fafafa' : '#fff' }}>

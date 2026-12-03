@@ -15,7 +15,7 @@ import { buildMetadata } from '@/lib/seo';
 export const metadata = buildMetadata({
   path: '/mclean-great-falls-premium-deck-budget',
   title: 'McLean & Great Falls Premium Deck Budget Guide (2026)',
-  description: 'Premium deck cost in McLean and Great Falls VA — projects depends on size, material line, railing, height, stairs, permits, and access with AZEK Vintage, cable railings, integrated lighting, and covered structures.',
+  description: 'Premium decks in McLean and Great Falls, including AZEK Vintage, cable railings, lighting, and covered structures. The price follows the size, the board, and the height.',
   image: '/social/mclean-great-falls-premium-deck-budget-social.png',
 });
 
@@ -24,19 +24,19 @@ const PATH = '/mclean-great-falls-premium-deck-budget';
 const tiers = [
   {
     name: 'Premium Open Deck',
-    range: 'depends on size, material line, railing, height, stairs, permits, and access',
+    range: 'Varies with size and railing',
     desc: '500–700 sqft AZEK Vintage or Trex Signature with aluminum or cable railings and full lighting package',
     monthly: 'a payment the lender calculates (10y)',
   },
   {
     name: 'Premium with Pergola',
-    range: 'depends on size, material line, railing, height, stairs, permits, and access',
+    range: 'Varies with size and railing',
     desc: 'Premium deck with louvered or cedar pergola, integrated lighting, picture-frame border, and high-end railings',
     monthly: 'a payment the lender calculates (10y)',
   },
   {
     name: 'Covered Premium Deck',
-    range: 'depends on size, material line, railing, height, stairs, permits, and access',
+    range: 'Varies with size and railing',
     desc: 'Full hip or gable roof matching the house, AZEK Vintage or wide-plank PVC, integrated audio/lighting/heating',
     monthly: 'a payment the lender calculates (10y)',
   },
@@ -94,7 +94,7 @@ export default function MclenGreatFallsPremiumPage() {
       <JsonLd data={faqSchema} />
       <ArticleSchema
         title="McLean & Great Falls Premium Deck Budget Guide (2026)"
-        description="Premium deck cost in McLean and Great Falls VA — projects depends on size, material line, railing, height, stairs, permits, and access with AZEK Vintage, cable railings, integrated lighting, and covered structures."
+        description="Premium decks in McLean and Great Falls, including AZEK Vintage, cable railings, lighting, and covered structures. The price follows the size, the board, and the height."
         path={PATH}
         image="/showcase/img20.jpg"
         datePublished="2026-05-27"

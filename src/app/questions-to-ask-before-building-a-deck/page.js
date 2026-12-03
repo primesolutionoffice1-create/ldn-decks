@@ -44,7 +44,7 @@ const faqSchema = {
 const questions = [
   {
     category: 'Budget & Planning', items: [
-      { q: 'What is my realistic budget?', a: 'Composite decks in NoVA: depends on size, material line, railing, height, stairs, permits, and access for 300-500 sqft. Include railings, stairs, lighting, permits in your number not just the deck surface.. Your price comes from a written estimate after a site visit.', link: '/composite-deck-cost-northern-virginia' },
+      { q: 'What is my realistic budget?', a: 'A composite deck of 300 to 500 square feet still has to include the railing, the stairs, the lighting, and the permit. The boards alone are not the project. Your price comes from a written estimate after a site visit.', link: '/composite-deck-cost-northern-virginia' },
       { q: 'Should I finance or pay cash?', a: 'Financing options may be available for eligible deck projects, subject to approval and provider terms. Compare your project scope, cash flow, and long-term priorities before choosing.', link: '/deck-financing' },
       { q: 'What size deck do I need?', a: 'Couples: 150-200 sqft. Families: 300-400 sqft. Entertainers: 500+. Don\'t exceed 20-25% of your backyard.', link: '/what-size-deck-should-i-build' },
       { q: 'When is the best time to build?', a: 'Feb-Apr for best pricing. May-Aug is peak with 4-6 week waits. Start 2-3 months before desired completion.', link: '/best-time-to-build-a-deck-northern-virginia' },
@@ -52,10 +52,10 @@ const questions = [
   },
   {
     category: 'Materials', items: [
-      { q: 'Composite or wood?', a: 'Composite costs more upfront but less over 15 years. Zero maintenance, 25-50 year lifespan, better resale ROI. Wood only makes sense for tight budgets depends on size, material line, railing, height, stairs, permits, and access.. Your price comes from a written estimate after a site visit.', link: '/composite-deck-vs-wood-deck-virginia' },
+      { q: 'Composite or wood?', a: 'Composite usually costs more at the start and less over 15 years, because it does not need a stain cycle. Wood still fits a tight first-year budget. Your price comes from a written estimate after a site visit.', link: '/composite-deck-vs-wood-deck-virginia' },
       { q: 'Which composite brand?', a: 'Trex Transcend = best overall. TimberTech AZEK = premium. Trex Enhance = budget. All are excellent for Virginia climate.', link: '/trex-vs-timbertech-vs-azek' },
-      { q: 'What railing should I choose?', a: 'Composite (depends on size, material line, railing, height, stairs, permits, and access) = most popular. Aluminum (depends on size, material line, railing, height, stairs, permits, and access) = modern clean. Cable (depends on size, material line, railing, height, stairs, permits, and access) = best view. Check HOA before choosing.. Your price comes from a written estimate after a site visit.', link: '/deck-railing-options-northern-virginia' },
-      { q: 'Do I need lighting?', a: 'Strongly recommended. Post caps + stair risers (depends on size, material line, railing, height, stairs, permits, and access) are essential for safety and ambiance. Include in initial build different from adding it later.. Your price comes from a written estimate after a site visit.', link: '/deck-lighting-ideas-northern-virginia' },
+      { q: 'What railing should I choose?', a: 'Composite railing is the most common match for the deck boards. Aluminum reads cleaner and more modern. Cable keeps the view open, if the HOA allows it. Check the association before you order. Your price comes from a written estimate after a site visit.', link: '/deck-railing-options-northern-virginia' },
+      { q: 'Do I need lighting?', a: 'Yes for most decks. Post caps and stair risers cover the steps and the edges. Put the wiring in during the build, because opening the deck later is a different job. Your price comes from a written estimate after a site visit.', link: '/deck-lighting-ideas-northern-virginia' },
     ]
   },
   {
@@ -79,7 +79,7 @@ const questions = [
       { q: 'Should I add a screened porch?', a: 'If bugs or weather limit your outdoor time: yes. Extends season from 5 months to 9-10. Resale recovery is not a fixed percentage, and this page does not publish one. Many combine open deck + screened section.', link: '/screened-porch-cost-northern-virginia' },
       { q: 'Will my deck add home value?', a: 'Resale recovery is not a fixed percentage, and this page does not publish one for composite or for a screened porch. In NoVA\'s competitive market, outdoor living space sells homes faster.', link: '/does-a-deck-add-value-to-your-home' },
       { q: 'Do I need stairs?', a: 'If deck is above grade: yes (code requirement for egress). Wider stairs (4 ft) feel more generous. Include lighting on every staircase.' },
-      { q: 'What about the space under an elevated deck?', a: 'Add an under-deck ceiling/drainage system (depends on size, material line, railing, height, stairs, permits, and access) to create a dry patio, storage, or hot tub area below. Doubles your outdoor space.. Your price comes from a written estimate after a site visit.', link: '/under-deck-ceiling-ideas' },
+      { q: 'What about the space under an elevated deck?', a: 'An under-deck ceiling and drainage system can turn the area below into a dry patio, storage, or a spot for a hot tub. Your price comes from a written estimate after a site visit.', link: '/under-deck-ceiling-ideas' },
     ]
   },
 ];

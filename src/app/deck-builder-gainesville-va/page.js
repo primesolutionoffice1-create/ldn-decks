@@ -122,7 +122,7 @@ export default function DeckBuilderGainesvillePage() {
       <ServiceMain
         subtitle="Prince William County Craftsmanship"
         title="Deck Builder Gainesville VA  -  Premium Quality"
-        description="We build the outdoor spaces Gainesville homeowners love. Custom designs, HOA-ready plans, and premium composite materials depends on size, material line, railing, height, stairs, permits, and access."
+        description="We build the outdoor spaces Gainesville homeowners love. Custom designs, HOA-ready plans, and premium composite materials. The price follows the deck size, the railing, and the lot."
         listItems={[
           "Trex, TimberTech and AZEK material planning",
           "Full Gainesville & Prince William County Permit management",

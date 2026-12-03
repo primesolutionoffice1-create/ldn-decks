@@ -19,7 +19,7 @@ export const metadata = buildMetadata({
 const faqs = [
   {
     q: "Is a paver or flagstone patio cheaper?",
-    a: "Concrete pavers are often a different installed scope than natural flagstone. Pavers: depends on size, material, and access. Flagstone: depends on size, material, and access. A patio in either material depends on the material line, the size, the railing, the stairs, permits, and site access. Your price comes from a written estimate after a site visit.",
+    a: "Pavers and flagstone are different installed scopes for the same patio size. The price follows the material, the base, and how the crew gets into the yard. Your price comes from a written estimate after a site visit.",
   },
   {
     q: "Which lasts longer pavers or flagstone?",
@@ -132,11 +132,11 @@ export default function PaverVsFlagstonePage() {
               <thead><tr style={{ background: '#f5f5f5' }}>{['Stone', 'Cost/sqft', 'Color', 'Best For'].map(h => <th key={h} style={S.th}>{h}</th>)}</tr></thead>
               <tbody>
                 {[
-                  ['PA Bluestone', 'depends on size, material line, railing, height, stairs, permits, and access', 'Blue-gray, natural', 'Most popular in NoVA classic, versatile'],
-                  ['Travertine', 'depends on size, material line, railing, height, stairs, permits, and access', 'Cream, tan, ivory', 'Pool surrounds, elegant patios'],
-                  ['Tennessee Fieldstone', 'depends on size, material line, railing, height, stairs, permits, and access', 'Tan, brown, warm', 'Rustic patios, garden paths'],
-                  ['Quartzite', 'depends on size, material line, railing, height, stairs, permits, and access', 'Gray, silver, gold', 'Modern natural look, very durable'],
-                  ['Concrete Pavers (Belgard/Unilock)', 'depends on size, material line, railing, height, stairs, permits, and access', 'Dozens of options', 'Best value, widest selection'],
+                  ['PA Bluestone', 'Varies with size and railing', 'Blue-gray, natural', 'Most popular in NoVA classic, versatile'],
+                  ['Travertine', 'Varies with size and railing', 'Cream, tan, ivory', 'Pool surrounds, elegant patios'],
+                  ['Tennessee Fieldstone', 'Varies with size and railing', 'Tan, brown, warm', 'Rustic patios, garden paths'],
+                  ['Quartzite', 'Varies with size and railing', 'Gray, silver, gold', 'Modern natural look, very durable'],
+                  ['Concrete Pavers (Belgard/Unilock)', 'Varies with size and railing', 'Dozens of options', 'Best value, widest selection'],
                 ].map((row, i) => (
                   <tr key={i} style={{ background: i % 2 ? '#fafafa' : '#fff' }}>
                     {row.map((cell, j) => <td key={j} style={{ ...S.td, fontWeight: j === 0 ? 600 : 400 }}>{cell}</td>)}

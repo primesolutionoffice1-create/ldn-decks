@@ -22,12 +22,12 @@ export const metadata = buildMetadata({
 const PATH = '/wood-vs-composite-deck-long-term-cost';
 
 const fifteenYear = [
-  { item: 'Upfront cost (350 sqft)', wood: 'depends on size, material line, railing, height, stairs, permits, and access', composite: 'depends on size, material line, railing, height, stairs, permits, and access', diff: 'Composite depends on size and material' },
-  { item: 'Annual stain/seal (15 yrs)', wood: 'depends on size, material line, railing, height, stairs, permits, and access (depends on size, material line, railing, height, stairs, permits, and access)', composite: 'depends on size, material line, railing, height, stairs, permits, and access', diff: 'Composite depends on size, material line, railing, height, stairs, permits, and access' },
-  { item: 'Sanding (every 5 yrs)', wood: 'depends on size, material line, railing, height, stairs, permits, and access', composite: 'depends on size, material line, railing, height, stairs, permits, and access', diff: 'Composite depends on size, material line, railing, height, stairs, permits, and access' },
-  { item: 'Board replacement (years 8–15)', wood: 'depends on size, material line, railing, height, stairs, permits, and access', composite: 'depends on size, material line, railing, height, stairs, permits, and access', diff: 'Composite depends on size, material line, railing, height, stairs, permits, and access' },
-  { item: 'Cleaning (15 yrs)', wood: 'depends on size, material line, railing, height, stairs, permits, and access', composite: 'depends on size, material line, railing, height, stairs, permits, and access', diff: 'Roughly equal' },
-  { item: 'TOTAL 15-year cost', wood: 'depends on size, material line, railing, height, stairs, permits, and access', composite: 'depends on size, material line, railing, height, stairs, permits, and access', diff: 'Composite often equal or LESS' },
+  { item: 'Upfront cost (350 sqft)', wood: 'Varies with size and railing', composite: 'Varies with size and railing', diff: 'Composite depends on size and material' },
+  { item: 'Annual stain/seal (15 yrs)', wood: 'depends on size, material line, railing, height, stairs, permits, and access (depends on size, material line, railing, height, stairs, permits, and access)', composite: 'Varies with size and railing', diff: 'Composite depends on size, material line, railing, height, stairs, permits, and access' },
+  { item: 'Sanding (every 5 yrs)', wood: 'Varies with size and railing', composite: 'Varies with size and railing', diff: 'Composite depends on size, material line, railing, height, stairs, permits, and access' },
+  { item: 'Board replacement (years 8–15)', wood: 'Varies with size and railing', composite: 'Varies with size and railing', diff: 'Composite depends on size, material line, railing, height, stairs, permits, and access' },
+  { item: 'Cleaning (15 yrs)', wood: 'Varies with size and railing', composite: 'Varies with size and railing', diff: 'Roughly equal' },
+  { item: 'TOTAL 15-year cost', wood: 'Varies with size and railing', composite: 'Varies with size and railing', diff: 'Composite often equal or LESS' },
   { item: 'Lifespan after 15 yrs', wood: 'Near end of life', composite: '10–35 years remaining', diff: 'Composite wins long-term' },
   { item: 'Resale recoup', wood: 'Not published', composite: 'Not published', diff: 'Composite can change the resale price. This page does not publish a recovery percentage' },
 ];

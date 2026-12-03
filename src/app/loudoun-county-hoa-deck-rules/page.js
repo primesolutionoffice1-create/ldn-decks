@@ -234,7 +234,7 @@ export default function LoudounCountyHOADeckRulesPage() {
                   ['Required by', 'Your HOA covenants (private)', 'Loudoun County (government)'],
                   ['What they review', 'Colors, materials, size, location', 'Engineering, footings, framing, connections'],
                   ['Timeline', '2–6 weeks', '2–4 weeks'],
-                  ['Cost', 'Free (usually)', 'depends on size, material line, railing, height, stairs, permits, and access'],
+                  ['Cost', 'Free (usually)', 'Varies with size and railing'],
                   ['Order', 'Submit first', 'Submit after HOA approves (or simultaneously)'],
                   ['Inspections', 'None (some do final review)', 'Foundation, framing, final'],
                 ].map((row, i) => (

@@ -20,7 +20,7 @@ export const metadata = buildMetadata({
 const faqSchema = {
   "@context": "https://schema.org", "@type": "FAQPage",
   mainEntity: [
-    { "@type": "Question", name: "Is a composite deck cheaper than wood in the long run?", acceptedAnswer: { "@type": "Answer", text: "Yes. Over 15 years, composite depends on the material line, the size, and site access in total maintenance vs depends on size, material line, railing, height, stairs, permits, and access for wood. The upfront premium is not given a published payback period. Your price comes from a written estimate after a site visit." } },
+    { "@type": "Question", name: "Is a composite deck cheaper than wood in the long run?", acceptedAnswer: { "@type": "Answer", text: "Often yes. Wood needs stain, sealer, sanding, and board replacement that composite does not. Over 15 years those visits can close the gap from the higher composite starting price. Your price comes from a written estimate after a site visit." } },
     { "@type": "Question", name: "How long does a composite deck last vs wood?", acceptedAnswer: { "@type": "Answer", text: "Composite: 25-50 years. Pressure-treated wood: 10-15 years with annual maintenance. Cedar: 15-20 years with maintenance." } },
     { "@type": "Question", name: "Which is better for Virginia's climate?", acceptedAnswer: { "@type": "Answer", text: "Composite. Virginia's freeze-thaw cycles and humid summers accelerate wood deterioration. Capped composites are impervious to moisture penetration." } },
     { "@type": "Question", name: "Does composite or wood have better resale value?", acceptedAnswer: { "@type": "Answer", text: "Resale recovery is not a fixed percentage, and this page does not publish one for composite or for wood. Buyers prefer composite because it signals low maintenance." } },
@@ -78,7 +78,7 @@ export default function CompositeVsWoodPage() {
               <tbody>
                 {[
                   ['Upfront cost', 'depends on size, material, and access', 'depends on size, material, and access'],
-                  ['Annual maintenance', 'depends on size, material line, railing, height, stairs, permits, and access', 'depends on size, material line, railing, height, stairs, permits, and access'],
+                  ['Annual maintenance', 'Varies with size and railing', 'Varies with size and railing'],
                   ['15-year total (300 sqft)', 'Not published', 'See the written estimate'],
                   ['Lifespan', '10–15 years', '25–50 years'],
                   ['Maintenance', 'Stain/seal every 1–2 yrs, sand, replace rotted boards', 'Occasional soap & water wash'],
@@ -145,7 +145,7 @@ export default function CompositeVsWoodPage() {
 
           <h2 style={{ ...S.h2, marginTop: '2.5rem' }}>Frequently Asked Questions</h2>
           {[
-            { q: "Is composite cheaper than wood long-term?", a: "Yes. Over 15 years, composite depends on the material line, the size, and site access in maintenance vs depends on size, material line, railing, height, stairs, permits, and access for wood. The upfront premium is not given a published payback period. Your price comes from a written estimate after a site visit." },
+            { q: "Is composite cheaper than wood long-term?", a: "Often yes. Wood needs stain, sealer, sanding, and board replacement that composite does not. Over 15 years those visits can close the gap from the higher composite starting price. Your price comes from a written estimate after a site visit." },
             { q: "How long does composite last vs wood?", a: "Composite: 25-50 years. PT wood: 10-15 years with annual maintenance, 5-8 years without. Cedar: 15-20 years." },
             { q: "Which has better resale value?", a: "Resale recovery is not a fixed percentage, and this page does not publish one for composite or for wood. Buyers prefer composite because it signals low maintenance." },
             { q: "Which is better for Virginia?", a: "Composite. Freeze-thaw cycles and humidity accelerate wood deterioration. Capped composites are impervious to moisture." },

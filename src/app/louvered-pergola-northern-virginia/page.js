@@ -74,10 +74,10 @@ export default function LouveredPergolaPage() {
           <h2 style={S.h2}>Louvered Pergola Options</h2>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 250px), 1fr))', gap: '1rem', marginBottom: '2rem' }}>
             {[
-              { title: 'Manual Louvered Pergola', desc: 'Louvers rotate with a hand crank or pull rod. Fewer moving parts, lower cost. Best when you do not need automatic control.', range: 'depends on size, material line, railing, height, stairs, permits, and access', size: 'approx. 12x14 ft' },
-              { title: 'Motorized Louvered Pergola', desc: 'A weather-sealed motor rotates the louvers from a switch, remote, or smartphone app. The breakout trend of 2026.', range: 'depends on size, material line, railing, height, stairs, permits, and access', size: 'approx. 12x14 ft' },
+              { title: 'Manual Louvered Pergola', desc: 'Louvers rotate with a hand crank or pull rod. Fewer moving parts, lower cost. Best when you do not need automatic control.', range: 'Varies with size and railing', size: 'approx. 12x14 ft' },
+              { title: 'Motorized Louvered Pergola', desc: 'A weather-sealed motor rotates the louvers from a switch, remote, or smartphone app. The breakout trend of 2026.', range: 'Varies with size and railing', size: 'approx. 12x14 ft' },
               { title: 'Deck-Mounted (Attached)', desc: 'Posts tie directly into reinforced deck framing and dedicated footings. Integrates the pergola with a new or existing deck.', range: 'Quoted with deck', size: 'Any deck size' },
-              { title: 'Freestanding (Over Patio)', desc: 'A standalone louvered structure over a paver or stone patio on its own concrete footings. No deck required.', range: 'depends on size, material line, railing, height, stairs, permits, and access', size: 'Any patio' },
+              { title: 'Freestanding (Over Patio)', desc: 'A standalone louvered structure over a paver or stone patio on its own concrete footings. No deck required.', range: 'Varies with size and railing', size: 'Any patio' },
             ].map((config) => (
               <div key={config.title} style={{ background: '#f9f9f9', borderRadius: 8, padding: '1.25rem' }}>
                 <h3 style={{ fontWeight: 600, marginBottom: '0.25rem' }}>{config.title}</h3>
@@ -96,7 +96,7 @@ export default function LouveredPergolaPage() {
                   ['10x12 ft', 'Not published', 'See the written estimate', '1 week'],
                   ['12x14 ft', 'Not published', 'See the written estimate', '1–2 weeks'],
                   ['14x20 ft', 'Not published', 'See the written estimate', '2 weeks'],
-                  ['Large / sensor-equipped', '—', 'depends on size, material line, railing, height, stairs, permits, and access', '2–3 weeks'],
+                  ['Large / sensor-equipped', '—', 'Varies with size and railing', '2–3 weeks'],
                 ].map((row, i) => (
                   <tr key={i} style={{ background: i % 2 ? '#fafafa' : '#fff' }}>
                     {row.map((cell, j) => <td key={j} style={{ ...S.td, fontWeight: j === 0 ? 600 : 400 }}>{cell}</td>)}
@@ -119,9 +119,9 @@ export default function LouveredPergolaPage() {
 
           <h2 style={S.h2}>Real Louvered Pergola Projects</h2>
           {[
-            { price: 'depends on size, material line, railing, height, stairs, permits, and access', desc: 'Motorized 12x14 Pergola, Ashburn', detail: 'App-controlled aluminum louvered pergola over an existing Trex deck, tied into four new concrete footings. Rain sensor and integrated LED downlighting. Loudoun County permit. 1.5-week install.' },
-            { price: 'depends on size, material line, railing, height, stairs, permits, and access', desc: 'Manual 12x16 Pergola, Manassas', detail: 'Hand-crank louvered pergola over a paver patio dining area, freestanding on four footings. Powder-coated bronze finish. Prince William County permit. 1-week install.' },
-            { price: 'depends on size, material line, railing, height, stairs, permits, and access', desc: 'Motorized 14x22 Pergola + Screens, Vienna', detail: 'Large motorized louvered pergola over a new composite deck, with retractable side screens, integrated heaters, and lighting. Built with the deck as one structure. 2.5-week install.' },
+            { price: 'Varies with size and railing', desc: 'Motorized 12x14 Pergola, Ashburn', detail: 'App-controlled aluminum louvered pergola over an existing Trex deck, tied into four new concrete footings. Rain sensor and integrated LED downlighting. Loudoun County permit. 1.5-week install.' },
+            { price: 'Varies with size and railing', desc: 'Manual 12x16 Pergola, Manassas', detail: 'Hand-crank louvered pergola over a paver patio dining area, freestanding on four footings. Powder-coated bronze finish. Prince William County permit. 1-week install.' },
+            { price: 'Varies with size and railing', desc: 'Motorized 14x22 Pergola + Screens, Vienna', detail: 'Large motorized louvered pergola over a new composite deck, with retractable side screens, integrated heaters, and lighting. Built with the deck as one structure. 2.5-week install.' },
           ].map((p, i) => (
             <div key={i} style={{ background: '#f9f9f9', borderRadius: 8, padding: '1.5rem', marginBottom: '1rem' }}>
               <h3 style={{ fontSize: '1.1rem', fontWeight: 600, marginBottom: '0.5rem' }}>{p.price} {p.desc}</h3>
@@ -131,7 +131,7 @@ export default function LouveredPergolaPage() {
 
           <h2 style={{ ...S.h2, marginTop: '2.5rem' }}>FAQ</h2>
           {[
-            { q: "How much does a louvered pergola cost?", a: "Manual: depends on size, material line, railing, height, stairs, permits, and access for a typical 12x14. Motorized: depends on size, material line, railing, height, stairs, permits, and access. Large or sensor-equipped systems: depends on size, material line, railing, height, stairs, permits, and access. Ranges include footings and reinforcement. Your price comes from a written estimate after a site visit." },
+            { q: "How much does a louvered pergola cost?", a: "A manual louvered pergola, a motorized one, and a large system with sensors and lights are three different builds. A 12 by 14 foot pergola is a common size, and the price includes the footings and any deck reinforcement. Your price comes from a written estimate after a site visit." },
             { q: "Do they need a permit in Virginia?", a: "Usually yes. A roof that closes fully is treated as a roofed structure subject to wind and snow load engineering, and the footings and tie-in require a permit. HOA approval is normally needed too." },
             { q: "Can I add one to my existing deck?", a: "Sometimes, but it is more involved. A louvered pergola needs its own footings and a structural tie-in, which often means removing deck boards. It is best designed with the deck." },
             { q: "Manual or motorized?", a: "Motorized louvers with rain and wind sensors adjust automatically and are worth it if you entertain often or have a west-facing deck. Manual costs less and has fewer moving parts." },

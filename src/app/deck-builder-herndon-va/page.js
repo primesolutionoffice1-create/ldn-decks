@@ -124,7 +124,7 @@ export default function DeckBuilderHerndonPage() {
       <ServiceMain
         subtitle="Dulles Corridor Craftsmanship"
         title="Deck Builder Herndon VA  -  Premium Quality"
-        description="We build the outdoor spaces Herndon homeowners love. Custom designs, HOA-ready plans, and premium composite materials depends on size, material line, railing, height, stairs, permits, and access."
+        description="We build the outdoor spaces Herndon homeowners love. Custom designs, HOA-ready plans, and premium composite materials. The price follows the deck size, the railing, and the lot."
         listItems={[
           "Trex, TimberTech and AZEK material planning",
           "Herndon and Fairfax County permit planning support",

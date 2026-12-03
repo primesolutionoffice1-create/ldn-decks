@@ -95,16 +95,16 @@ export default function PorchRepairPage() {
               <thead><tr style={{ background: '#f5f5f5' }}>{['Repair', 'Cost Range', 'Timeline'].map(h => <th key={h} style={S.th}>{h}</th>)}</tr></thead>
               <tbody>
                 {[
-                  ['Screen panel replacement (per panel)', 'depends on size, material line, railing, height, stairs, permits, and access', '1 day'],
-                  ['Full screen re-screening', 'depends on size, material line, railing, height, stairs, permits, and access', '1–2 days'],
-                  ['Floor board replacement (partial)', 'depends on size, material line, railing, height, stairs, permits, and access', '1–3 days'],
-                  ['Post repair/reinforcement', 'depends on size, material line, railing, height, stairs, permits, and access', '1–2 days'],
-                  ['Railing repair/replacement', 'depends on size, material line, railing, height, stairs, permits, and access', '1–2 days'],
-                  ['Roof leak repair', 'depends on size, material line, railing, height, stairs, permits, and access', '1 day'],
-                  ['Ceiling repair/paint', 'depends on size, material line, railing, height, stairs, permits, and access', '1–2 days'],
-                  ['Floor staining/refinishing', 'depends on size, material line, railing, height, stairs, permits, and access', '2–3 days'],
-                  ['EZE-Breeze panel replacement', 'depends on size, material line, railing, height, stairs, permits, and access', '1 day'],
-                  ['Structural joist sister (reinforce)', 'depends on size, material line, railing, height, stairs, permits, and access', '2–3 days'],
+                  ['Screen panel replacement (per panel)', 'Varies with size and railing', '1 day'],
+                  ['Full screen re-screening', 'Varies with size and railing', '1–2 days'],
+                  ['Floor board replacement (partial)', 'Varies with size and railing', '1–3 days'],
+                  ['Post repair/reinforcement', 'Varies with size and railing', '1–2 days'],
+                  ['Railing repair/replacement', 'Varies with size and railing', '1–2 days'],
+                  ['Roof leak repair', 'Varies with size and railing', '1 day'],
+                  ['Ceiling repair/paint', 'Varies with size and railing', '1–2 days'],
+                  ['Floor staining/refinishing', 'Varies with size and railing', '2–3 days'],
+                  ['EZE-Breeze panel replacement', 'Varies with size and railing', '1 day'],
+                  ['Structural joist sister (reinforce)', 'Varies with size and railing', '2–3 days'],
                 ].map((row, i) => (
                   <tr key={i} style={{ background: i % 2 ? '#fafafa' : '#fff' }}>
                     {row.map((cell, j) => <td key={j} style={{ ...S.td, fontWeight: j === 0 ? 600 : 400 }}>{cell}</td>)}

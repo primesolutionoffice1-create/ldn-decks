@@ -64,10 +64,10 @@ export default function MultiLevelDeckPage() {
           <h2 style={S.h2}>Multi-Level Deck Configurations</h2>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 250px), 1fr))', gap: '1rem', marginBottom: '2rem' }}>
             {[
-              { title: 'Two-Level Step-Down', desc: 'Upper level off the house (dining/grill), lower level 2-4 steps down (lounge/seating). Most common and cost-effective.', range: 'depends on size, material line, railing, height, stairs, permits, and access', size: '350–500 sqft' },
-              { title: 'Cascading Three-Level', desc: 'Follows the slope of a hillside with 3 distinct platforms. Ideal for steep grades. Each level can have its own purpose.', range: 'depends on size, material line, railing, height, stairs, permits, and access', size: '500–800 sqft' },
-              { title: 'Walkout Basement Deck', desc: 'Second-story deck off main floor with stairs down to a ground-level patio or lower deck near the walkout basement.', range: 'depends on size, material line, railing, height, stairs, permits, and access', size: '400–600 sqft' },
-              { title: 'Wrap-Around Multi-Level', desc: 'Deck wraps around 2+ sides of the house with level changes to follow the home\'s footprint and grade changes.', range: 'depends on size, material line, railing, height, stairs, permits, and access', size: '600–1,000 sqft' },
+              { title: 'Two-Level Step-Down', desc: 'Upper level off the house (dining/grill), lower level 2-4 steps down (lounge/seating). Most common and cost-effective.', range: 'Varies with size and railing', size: '350–500 sqft' },
+              { title: 'Cascading Three-Level', desc: 'Follows the slope of a hillside with 3 distinct platforms. Ideal for steep grades. Each level can have its own purpose.', range: 'Varies with size and railing', size: '500–800 sqft' },
+              { title: 'Walkout Basement Deck', desc: 'Second-story deck off main floor with stairs down to a ground-level patio or lower deck near the walkout basement.', range: 'Varies with size and railing', size: '400–600 sqft' },
+              { title: 'Wrap-Around Multi-Level', desc: 'Deck wraps around 2+ sides of the house with level changes to follow the home\'s footprint and grade changes.', range: 'Varies with size and railing', size: '600–1,000 sqft' },
             ].map((config) => (
               <div key={config.title} style={{ background: '#f9f9f9', borderRadius: 8, padding: '1.25rem' }}>
                 <h3 style={{ fontWeight: 600, marginBottom: '0.25rem' }}>{config.title}</h3>
@@ -109,9 +109,9 @@ export default function MultiLevelDeckPage() {
 
           <h2 style={S.h2}>Real Multi-Level Projects</h2>
           {[
-            { price: 'depends on size, material line, railing, height, stairs, permits, and access', desc: '450 sqft Two-Level, Ashburn (Broadlands)', detail: 'Upper dining level (250 sqft) off kitchen slider + lower lounge (200 sqft) with built-in bench. Trex Transcend Island Mist, Trex Signature railings, 8 stair lights. Loudoun County permit. 3.5-week build.' },
-            { price: 'depends on size, material line, railing, height, stairs, permits, and access', desc: '550 sqft Three-Level Cascade, Leesburg', detail: 'Three-level deck following a steep hillside grade. Top level dining (200 sqft), mid-level conversation (200 sqft), ground-level fire pit pad (150 sqft). TimberTech PRO in Dark Roast. Cable railings on upper levels. 4.5-week build.' },
-            { price: 'depends on size, material line, railing, height, stairs, permits, and access', desc: '700 sqft Wrap-Around + Screened Porch, McLean', detail: 'L-shaped multi-level wrapping two sides of the house. Upper screened porch (250 sqft) + open deck dining (250 sqft) + lower walkout level (200 sqft). AZEK Vintage in Dark Hickory. 6-week build.' },
+            { price: 'Varies with size and railing', desc: '450 sqft Two-Level, Ashburn (Broadlands)', detail: 'Upper dining level (250 sqft) off kitchen slider + lower lounge (200 sqft) with built-in bench. Trex Transcend Island Mist, Trex Signature railings, 8 stair lights. Loudoun County permit. 3.5-week build.' },
+            { price: 'Varies with size and railing', desc: '550 sqft Three-Level Cascade, Leesburg', detail: 'Three-level deck following a steep hillside grade. Top level dining (200 sqft), mid-level conversation (200 sqft), ground-level fire pit pad (150 sqft). TimberTech PRO in Dark Roast. Cable railings on upper levels. 4.5-week build.' },
+            { price: 'Varies with size and railing', desc: '700 sqft Wrap-Around + Screened Porch, McLean', detail: 'L-shaped multi-level wrapping two sides of the house. Upper screened porch (250 sqft) + open deck dining (250 sqft) + lower walkout level (200 sqft). AZEK Vintage in Dark Hickory. 6-week build.' },
           ].map((p, i) => (
             <div key={i} style={{ background: '#f9f9f9', borderRadius: 8, padding: '1.5rem', marginBottom: '1rem' }}>
               <h3 style={{ fontSize: '1.1rem', fontWeight: 600, marginBottom: '0.5rem' }}>{p.price} {p.desc}</h3>

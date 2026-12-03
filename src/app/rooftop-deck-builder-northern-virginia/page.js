@@ -122,10 +122,10 @@ export default function RooftopDeckBuilderPage() {
 
           <h2 style={S.h2}>Pricing — 2026 NoVA rooftop projects</h2>
           <ul style={S.list}>
-            <li style={S.listItem}><strong>Compact balcony rebuild</strong> (100–200 sqft): depends on size, material line, railing, height, stairs, permits, and access. Your price comes from a written estimate after a site visit.</li>
-            <li style={S.listItem}><strong>Townhome rooftop terrace</strong> (200–400 sqft): depends on size, material line, railing, height, stairs, permits, and access. Your price comes from a written estimate after a site visit.</li>
-            <li style={S.listItem}><strong>Premium rooftop with cable/glass railing + integrated lighting + planters</strong> (300–450 sqft): depends on size, material line, railing, height, stairs, permits, and access. Your price comes from a written estimate after a site visit.</li>
-            <li style={S.listItem}><strong>Common-area condo rooftop deck</strong> (board-budget governed, 800–2,000 sqft): depends on size, material line, railing, height, stairs, permits, and access. Your price comes from a written estimate after a site visit.</li>
+            <li style={S.listItem}><strong>Compact balcony rebuild</strong> (100–200 sqft). The price follows the size, the board line, and the railing.</li>
+            <li style={S.listItem}><strong>Townhome rooftop terrace</strong> (200–400 sqft). The price follows the size, the board line, and the railing.</li>
+            <li style={S.listItem}><strong>Premium rooftop with cable/glass railing + integrated lighting + planters</strong> (300–450 sqft). The price follows the size, the board line, and the railing.</li>
+            <li style={S.listItem}><strong>Common-area condo rooftop deck</strong> (board-budget governed, 800–2,000 sqft). The price follows the size, the board line, and the railing.</li>
           </ul>
           <p style={S.p}>Pricing includes pedestal system, deck surface, railings (per spec), basic lighting, engineering coordination, four-stakeholder approvals, and written warranty terms.</p>
 

@@ -132,7 +132,7 @@ export default function DeckBuilderAlexandriaPage() {
       <ServiceMain
         subtitle="Historic & Modern Craftsmanship"
         title="Deck Builder Alexandria VA  -  Premium Quality"
-        description="We build the outdoor spaces Alexandria homeowners love. Custom designs, HOA-ready plans, and premium composite materials depends on size, material line, railing, height, stairs, permits, and access."
+        description="We build the outdoor spaces Alexandria homeowners love. Custom designs, HOA-ready plans, and premium composite materials. The price follows the deck size, the railing, and the lot."
         listItems={[
           "Trex, TimberTech and AZEK material planning",
           "Full Alexandria & Fairfax County Permit management",
