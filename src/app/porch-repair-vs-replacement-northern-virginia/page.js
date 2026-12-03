@@ -64,7 +64,7 @@ export default function PorchRepairPage() {
           <h2 style={S.h2}>The &apos;Pick-Test&apos; How to Check Your Porch&apos;s Structural Integrity</h2>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 280px), 1fr))', gap: '1rem', marginBottom: '2rem' }}>
             <div style={{ background: '#e8f5e9', borderRadius: 8, padding: '1.5rem' }}>
-              <h3 style={{ fontWeight: 700, color: '#2e7d32', marginBottom: '0.75rem' }}>REPAIR ✓ (depends on size, material line, railing, height, stairs, permits, and access)</h3>
+              <h3 style={{ fontWeight: 700, color: '#2e7d32', marginBottom: '0.75rem' }}>REPAIR</h3>
               <ul style={{ paddingLeft: '1.25rem', fontSize: '0.95rem' }}>
                 <li style={{ marginBottom: '0.5rem' }}>Torn or damaged screens (replace panels)</li>
                 <li style={{ marginBottom: '0.5rem' }}>Worn/faded floor boards but frame is solid</li>
@@ -76,7 +76,7 @@ export default function PorchRepairPage() {
               </ul>
             </div>
             <div style={{ background: '#ffebee', borderRadius: 8, padding: '1.5rem' }}>
-              <h3 style={{ fontWeight: 700, color: '#c62828', marginBottom: '0.75rem' }}>REPLACE ✗ (depends on size, material line, railing, height, stairs, permits, and access)</h3>
+              <h3 style={{ fontWeight: 700, color: '#c62828', marginBottom: '0.75rem' }}>REPLACE</h3>
               <ul style={{ paddingLeft: '1.25rem', fontSize: '0.95rem' }}>
                 <li style={{ marginBottom: '0.5rem' }}>Posts rotting at base (structural failure risk)</li>
                 <li style={{ marginBottom: '0.5rem' }}>Roof sagging or rafters cracked</li>

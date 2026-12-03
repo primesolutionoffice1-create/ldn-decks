@@ -41,7 +41,7 @@ export default function PressureWashingDeckPage() {
       <section style={{ background: '#fff3e0', borderLeft: '4px solid var(--color-primary)', padding: '1.5rem 0' }}>
         <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
           <p style={{ fontWeight: 600, marginBottom: '0.5rem' }}>Quick Answer:</p>
-          <p>Deck pressure washing: <strong>The price depends on size, material line, railing, height, stairs, permits, and access</strong> for most decks. Removes mold, mildew, pollen, gray oxidation. Wood decks: 1,200-1,500 PSI max with fan tip. Composite: soft wash (low pressure + cleaner) recommended. Annual washing in Virginia&apos;s humid climate. Your price comes from a written estimate after a site visit.</p>
+          <p>Deck pressure washing covers most decks. It removes mold, mildew, pollen, and gray oxidation. Wood decks stay at 1,200-1,500 PSI with a fan tip. Composite gets a soft wash. In Virginia's humid climate, plan on a wash each year. Your price comes from a written estimate after a site visit.</p>
         </div>
       </section>
 

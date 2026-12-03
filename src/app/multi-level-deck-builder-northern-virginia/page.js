@@ -13,7 +13,7 @@ import CallLink from '@/components/CallLink';
 export const metadata = buildMetadata({
   path: '/multi-level-deck-builder-northern-virginia',
   title: 'Multi-Level Deck Builder Northern Virginia | LDN Decks',
-  description: 'Custom multi-level decks in Northern Virginia depends on size, material line, railing, height, stairs, permits, and access. Perfect for sloped lots and walkout basements. Trex & TimberTech. Free design consultation.',
+  description: 'Custom multi-level decks in Northern Virginia. Perfect for sloped lots and walkout basements. Trex & TimberTech. Free design consultation.',
   image: '/social/multi-level-deck-builder-northern-virginia-social.png',
 });
 

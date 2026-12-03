@@ -92,7 +92,7 @@ export default function UnderDeckPage() {
           </ul>
 
           <h2 style={S.h2}>Add Lighting Below</h2>
-          <p style={S.p}>Under-deck spaces tend to be dark. With an aluminum or wood ceiling, you can add recessed LED lights (depends on size, material line, railing, height, stairs, permits, and access for a typical area) that transform the space into an inviting evening room. Vinyl panels can accommodate surface-mount fixtures. Even the basic RainEscape system works with string lights hung from joists. Your price comes from a written estimate after a site visit.</p>
+          <p style={S.p}>Under-deck spaces tend to be dark. With an aluminum or wood ceiling, you can add recessed LED lights that transform the space into an inviting evening room. Vinyl panels can accommodate surface-mount fixtures. Even the basic RainEscape system works with string lights hung from joists. Your price comes from a written estimate after a site visit.</p>
 
           <h2 style={{ ...S.h2, marginTop: '2.5rem' }}>FAQ</h2>
           {faqSchema.mainEntity.map((item) => (

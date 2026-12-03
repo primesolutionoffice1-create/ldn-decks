@@ -47,7 +47,7 @@ const inclusions = [
 const mcleanFAQs = [
   {
     q: "How much does a custom deck cost in McLean, VA?",
-    a: "Many serious McLean composite deck replacements and outdoor living projects plan around depends on size, material line, railing, height, stairs, permits, and access, depending on size, framing condition, material tier, railing, lighting, stairs, drainage, and whether the scope includes a screened porch or covered structure. Smaller repair-only work should be evaluated separately. Your price comes from a written estimate after a site visit."
+    a: "A serious McLean replacement follows the framing you already have, the board, the railing, the lighting, and whether the job includes a screened porch or a roof. A repair-only visit is a separate scope. Your price comes from a written estimate after a site visit."
   },
   {
     q: "Do I need HOA approval for a deck in McLean?",
@@ -121,17 +121,17 @@ const expansionSections = [
 const projectScenarios = [
   {
     title: "Code-reset composite replacement",
-    range: "depends on size, material line, railing, height, stairs, permits, and access planning range",
+    range: 'Varies by size and materials',
     details: "Best for older pressure-treated decks where ledger, footings, stairs, and guardrails need inspection before reuse is considered. Typical upgrades include Trex or TimberTech decking, aluminum railing, code-compliant stairs, lighting, and a cleaner access plan."
   },
   {
     title: "Estate outdoor living deck",
-    range: "depends on size, material line, railing, height, stairs, permits, and access planning range",
+    range: 'Varies by size and materials',
     details: "Best for larger McLean homes that need a 500-800 sqft entertainment deck, AZEK or premium composite boards, glass/cable/aluminum railing, low-voltage lighting, privacy planning, under-deck drainage, and slope-aware layout."
   },
   {
     title: "Deck + screened porch or covered structure",
-    range: "depends on size, material line, railing, height, stairs, permits, and access planning range",
+    range: 'Varies by size and materials',
     details: "Best when the deck is part of a larger outdoor room with roof tie-in, screened porch, heaters, fan, fireplace, or covered dining zone. These projects need early review for structure, drainage, RPA exposure, and Fairfax County permit path."
   }
 ];

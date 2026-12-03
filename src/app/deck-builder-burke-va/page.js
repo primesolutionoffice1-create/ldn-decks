@@ -116,7 +116,7 @@ export default function DeckBuilderBurkePage() {
       <ServiceMain
         subtitle="Established Neighborhoods, Modern Decks"
         title="Deck Builder Burke VA  -  Premium Quality"
-        description="Burke's mature neighborhoods deserve decks built to last. We replace 20-30+ year-old wood decks with Trex and TimberTech composite, engineered for Burke's shaded lots and heavy tree canopy. Projects depends on size, material line, railing, height, stairs, permits, and access."
+        description="Burke's mature neighborhoods deserve decks built to last. We replace 20-30+ year-old wood decks with Trex and TimberTech composite, engineered for Burke's shaded lots and heavy tree canopy. The price follows the lot, the shade, and the railing."
         listItems={[
           "Trex, TimberTech and AZEK material planning",
           "Full deck replacement  -  footings to finish",

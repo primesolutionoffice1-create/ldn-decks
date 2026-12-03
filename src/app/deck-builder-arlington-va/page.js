@@ -147,7 +147,7 @@ export default function ArlingtonDeckBuilderPage() {
             <li style={{ marginBottom: '0.5rem', lineHeight: 1.7 }}><strong>Urban lot expertise:</strong> Tight setbacks, small yards, close neighbors we design privacy and function into every build</li>
             <li style={{ marginBottom: '0.5rem', lineHeight: 1.7 }}><strong>Arlington County permitting:</strong> Arlington has its own building department (CPHD) and Permit Arlington portal, so jurisdiction-specific planning matters.</li>
             <li style={{ marginBottom: '0.5rem', lineHeight: 1.7 }}><strong>Historic-district planning:</strong> Lyon Park, Maywood, Westover, and Lyon Village projects should document material, scale, railing, and visibility details before review.</li>
-            <li style={{ marginBottom: '0.5rem', lineHeight: 1.7 }}><strong>High-value properties:</strong> Median home value depends on size, material line, railing, height, stairs, permits, and access means premium materials (AZEK, Trex Transcend) are the standard. Your price comes from a written estimate after a site visit.</li>
+            <li style={{ marginBottom: '0.5rem', lineHeight: 1.7 }}><strong>High-value properties:</strong> Home values in Arlington are high, so premium materials (AZEK, Trex Transcend) are the standard. Your price comes from a written estimate after a site visit.</li>
           </ul>
 
           <h2 style={{ fontSize: '1.8rem', fontWeight: 700, marginBottom: '1.5rem' }}>The two Arlington deck markets</h2>

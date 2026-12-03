@@ -17,7 +17,7 @@ import ArticleSchema from '@/components/ArticleSchema';
 export const metadata = buildMetadata({
   path: '/deck-resurfacing-vs-replacement',
   title: 'Deck Resurfacing vs Replacement',
-  description: 'Resurface depends on size, material line, railing, height, stairs, permits, and access (keep frame) or replace depends on size, material line, railing, height, stairs, permits, and access. When each makes sense, inspection guide, and Northern Virginia cost examples.',
+  description: 'Resurfacing keeps a sound frame. Replacement rebuilds it. When each makes sense, inspection guide, and Northern Virginia cost examples.',
   image: '/social/deck-resurfacing-vs-replacement-social.png',
 });
 
@@ -179,7 +179,7 @@ export default function ResurfacingVsReplacementPage() {
       <section id="resurface-replace-answer" data-speakable="resurface-replace-answer" style={{ background: '#fff3e0', borderLeft: '4px solid var(--color-primary)', padding: '1.5rem 0' }}>
         <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
           <p style={{ fontWeight: 600, marginBottom: '0.5rem' }}>Quick Answer:</p>
-          <p><strong>Resurface</strong> (depends on size, material line, railing, height, stairs, permits, and access) if your frame is solid and you want a full surface conversion with composite boards, railings, fascia, and stairs. <strong>Replace</strong> (depends on size, material line, railing, height, stairs, permits, and access) if joists are rotting, posts are leaning, footings shifted, or the deck feels bouncy. <strong>Small board, railing, or rot repairs are separate</strong> see our <Link href="/services/deck-repair" style={{ color: 'var(--color-primary)', fontWeight: 700 }}>deck repair service</Link>. Your price comes from a written estimate after a site visit.</p>
+          <p><strong>Resurface</strong> if your frame is solid and you want a full surface conversion with composite boards, railings, fascia, and stairs. <strong>Replace</strong> if joists are rotting, posts are leaning, footings shifted, or the deck feels bouncy. <strong>Small board, railing, or rot repairs are separate</strong> see our <Link href="/services/deck-repair" style={{ color: 'var(--color-primary)', fontWeight: 700 }}>deck repair service</Link>. Your price comes from a written estimate after a site visit.</p>
         </div>
       </section>
       <div id="inspection-first-comparison" data-speakable="inspection-first-comparison">
@@ -298,10 +298,10 @@ export default function ResurfacingVsReplacementPage() {
             The examples below are budgeting scenarios for homeowner planning, not published formal case studies. Before any example is reused as a source-verified example, it must be matched to owner/source evidence: city, month/year, signed scope, photos, permit or HOA status, and final invoice or estimate record.
           </p>
           {[
-            { type: 'Resurfacing scenario', price: 'depends on size, material line, railing, height, stairs, permits, and access planning range', loc: 'South Riding-style scope', detail: '280 sqft deck, sound frame after inspection, old pressure-treated boards removed, Trex Enhance-style boards, aluminum railing, and stair lighting. Verify with source evidence before presenting as a source-verified example.' },
-            { type: 'Resurfacing scenario', price: 'depends on size, material line, railing, height, stairs, permits, and access planning range', loc: 'Brambleton-style scope', detail: '300 sqft deck, frame suitable for reuse, Trex Transcend-style boards, and Trex Select-style railings. Verify HOA status and source records before presenting as a source-verified example.' },
-            { type: 'Replacement scenario', price: 'depends on size, material line, railing, height, stairs, permits, and access planning range', loc: 'Leesburg-style scope', detail: '480 sqft replacement path where joists, footings, or ledger conditions make resurfacing inappropriate. New framing, composite boards, premium railing, and lighting. Verify records before case-study use.' },
-            { type: 'Replacement scenario', price: 'depends on size, material line, railing, height, stairs, permits, and access planning range', loc: 'Sterling-style scope', detail: '320 sqft replacement path where post rot, stair instability, or frame movement makes full rebuild the safer decision. Verify source evidence before formal case-study use.' },
+            { type: 'Resurfacing scenario', price: 'Varies by size and materials', loc: 'South Riding-style scope', detail: '280 sqft deck, sound frame after inspection, old pressure-treated boards removed, Trex Enhance-style boards, aluminum railing, and stair lighting. Verify with source evidence before presenting as a source-verified example.' },
+            { type: 'Resurfacing scenario', price: 'Varies by size and materials', loc: 'Brambleton-style scope', detail: '300 sqft deck, frame suitable for reuse, Trex Transcend-style boards, and Trex Select-style railings. Verify HOA status and source records before presenting as a source-verified example.' },
+            { type: 'Replacement scenario', price: 'Varies by size and materials', loc: 'Leesburg-style scope', detail: '480 sqft replacement path where joists, footings, or ledger conditions make resurfacing inappropriate. New framing, composite boards, premium railing, and lighting. Verify records before case-study use.' },
+            { type: 'Replacement scenario', price: 'Varies by size and materials', loc: 'Sterling-style scope', detail: '320 sqft replacement path where post rot, stair instability, or frame movement makes full rebuild the safer decision. Verify source evidence before formal case-study use.' },
           ].map((p, i) => (
             <div key={i} style={{ background: '#f9f9f9', borderRadius: 8, padding: '1.5rem', marginBottom: '1rem', borderLeft: `4px solid ${p.type === 'Resurfacing' ? '#2e7d32' : '#c62828'}` }}>
               <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '0.5rem', flexWrap: 'wrap' }}>

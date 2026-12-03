@@ -118,9 +118,9 @@ export default function SixHundredSqftDeckCostPage() {
           <h2 style={S.h2}>Outdoor kitchen pairing (the most common 600 sqft add)</h2>
           <p style={S.p}>600 sqft is the sweet spot for integrated outdoor kitchens because there's enough surface area to commit 80–120 sqft to a kitchen island + grilling area while preserving 480+ sqft of dining and lounging. Common kitchen configurations:</p>
           <ul style={S.list}>
-            <li style={S.listItem}><strong>L-shape island</strong> — 10 ft × 4 ft with 6 ft return; grill, side burner, sink, prep counter. depends on size, material line, railing, height, stairs, permits, and access. Your price comes from a written estimate after a site visit.</li>
-            <li style={S.listItem}><strong>Straight bar island</strong> — 12 ft × 3 ft with overhang for stool seating; grill + side burner + small fridge. depends on size, material line, railing, height, stairs, permits, and access. Your price comes from a written estimate after a site visit.</li>
-            <li style={S.listItem}><strong>U-shape outdoor kitchen</strong> — full counter wrap, grill + burner + sink + fridge + storage; depends on size, material line, railing, height, stairs, permits, and access. Your price comes from a written estimate after a site visit.</li>
+            <li style={S.listItem}><strong>L-shape island</strong> — 10 ft × 4 ft with 6 ft return; grill, side burner, sink, prep counter.</li>
+            <li style={S.listItem}><strong>Straight bar island</strong> — 12 ft × 3 ft with overhang for stool seating; grill + side burner + small fridge.</li>
+            <li style={S.listItem}><strong>U-shape outdoor kitchen</strong> — full counter wrap, grill + burner + sink + fridge + storage.</li>
           </ul>
           <p style={S.p}>We coordinate gas, water, and electrical rough-ins into the deck framing during initial construction so the kitchen integrates structurally rather than feeling bolted on later. <Link href="/outdoor-kitchen-builder-northern-virginia" style={{ color: 'var(--color-primary)', fontWeight: 600 }}>See our outdoor kitchen builder page</Link> for full specs.</p>
 
@@ -129,7 +129,7 @@ export default function SixHundredSqftDeckCostPage() {
           <p style={S.p}>Scale down to <Link href="/400-square-foot-deck-cost-northern-virginia" style={{ color: 'var(--color-primary)', fontWeight: 600 }}>400 sqft</Link> if your lot or HOA setbacks cap your footprint, or if your household uses outdoor space for a single purpose. Scale up to <Link href="/800-square-foot-deck-cost-northern-virginia" style={{ color: 'var(--color-primary)', fontWeight: 600 }}>800 sqft</Link> for estate-tier homes (Virginia Run, Belmont Country Club premium estates, Lansdowne Conservancy) where multi-level builds with full outdoor kitchens + pergolas + fire features are the expectation.</p>
 
           <h2 style={S.h2}>Permit + inspections (included)</h2>
-          <p style={S.p}>600 sqft triggers permit-ready + 3-inspection requirements in every NoVA county. Permit fees scale with construction valuation — depends on size, material line, railing, height, stairs, permits, and access at this size. Multi-level designs require additional structural drawings (load-path analysis for the elevated level), which we coordinate during structural planning. Your price comes from a written estimate after a site visit.</p>
+          <p style={S.p}>600 sqft triggers permit-ready + 3-inspection requirements in every NoVA county. Permit fees scale with construction valuation. Multi-level designs require additional structural drawings (load-path analysis for the elevated level), which we coordinate during structural planning. Your price comes from a written estimate after a site visit.</p>
           <ul style={S.list}>
             <li style={S.listItem}><Link href="/deck-permit-loudoun-county-virginia" style={{ color: 'var(--color-primary)', fontWeight: 600 }}>Loudoun County permit guide</Link></li>
             <li style={S.listItem}><Link href="/deck-permit-fairfax-county-virginia" style={{ color: 'var(--color-primary)', fontWeight: 600 }}>Fairfax County permit guide</Link></li>

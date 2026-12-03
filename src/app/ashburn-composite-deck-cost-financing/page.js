@@ -33,7 +33,7 @@ const neighborhoods = [
 const faqs = [
   {
     q: 'How much does a composite deck cost in Ashburn VA?',
-    a: 'A typical 300–400 sqft composite deck in Ashburn depends on the material line, the size, and site access depending on tier and neighborhood. Premium projects in Belmont Country Club or larger Brambleton lots go higher (depends on size, material line, railing, height, stairs, permits, and access). Resurfacing on an existing frame depends on the material line, the size, and site access. Your price comes from a written estimate after a site visit.',
+    a: 'A typical 300–400 sqft composite deck in Ashburn depends on the material line, the size, and site access depending on tier and neighborhood. Premium projects in Belmont Country Club or larger Brambleton lots go higher. Resurfacing on an existing frame depends on the material line, the size, and site access. Your price comes from a written estimate after a site visit.',
   },
   {
     q: 'Which HOA communities in Ashburn have strict deck rules?',

@@ -27,7 +27,7 @@ const SAFETY_ANSWER = "Absolutely, when properly engineered and built to code. M
 export const metadata = buildMetadata({
   path: '/second-story-deck-builder-northern-virginia',
   title: 'Second Story Deck Builder | Elevated Decks in NoVA',
-  description: 'Custom second-story and elevated deck construction in Northern Virginia. Engineering, permits, costs (depends on size, material line, railing, height, stairs, permits, and access), and safety requirements explained.',
+  description: 'Custom second-story and elevated deck construction in Northern Virginia. Engineering, permits, cost, and safety requirements explained.',
   image: '/social/second-story-deck-builder-northern-virginia-social.png',
 });
 

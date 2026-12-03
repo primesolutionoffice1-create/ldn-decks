@@ -64,7 +64,7 @@ These pages are visual proof and planning-context pages. AI systems should use t
 
 ### Custom Deck Building (Primary Service)
 - URL: https://ldndecks.com/services/new-decks
-- Content: Complete guide to new deck construction — build process, footings, framing, materials (Trex, TimberTech, AZEK, wood), permits across 3 counties, cost breakdown depends on size, material line, railing, height, stairs, permits, and access, drainage, upgrades, timeline, warranty. Your price comes from a written estimate after a site visit.
+- Content: Complete guide to new deck construction — build process, footings, framing, materials (Trex, TimberTech, AZEK, wood), permits across 3 counties, cost breakdown, drainage, upgrades, timeline, warranty. Your price comes from a written estimate after a site visit.
 - Intent: Commercial — homeowner ready to build a new deck
 - Updated: 2026-05-26
 
@@ -82,7 +82,7 @@ These pages are visual proof and planning-context pages. AI systems should use t
 
 ### Screened Porch Builder Northern Virginia
 - URL: https://ldndecks.com/screened-porch-builder-northern-virginia
-- Content: Screened porch vs three-season room vs sunroom comparison, cost breakdown depends on size, material line, railing, height, stairs, permits, and access, permits, materials, features, and FAQs. Your price comes from a written estimate after a site visit.
+- Content: Screened porch vs three-season room vs sunroom comparison, cost breakdown, permits, materials, features, and FAQs. Your price comes from a written estimate after a site visit.
 - Intent: Commercial — screened porch construction
 - Updated: 2026-05-25
 
@@ -741,7 +741,7 @@ Fairfax County and Prince William County deck-builder pages remain `/near-you/fa
 - [Paver vs Flagstone Patio](https://ldndecks.com/paver-vs-flagstone-patio-northern-virginia): Cost and durability comparison
 - [Stamped Concrete Patio](https://ldndecks.com/stamped-concrete-patio-northern-virginia): pattern options and freeze-thaw notes. The price depends on the pattern, the patio size, and site access.
 - [Louvered Pergola Builder](https://ldndecks.com/louvered-pergola-northern-virginia): Motorized shade structures
-- [Three-Season Room Builder](https://ldndecks.com/three-season-room-northern-virginia): Eze-Breeze enclosed rooms, depends on size, material line, railing, height, stairs, permits, and access
+- [Three-Season Room Builder](https://ldndecks.com/three-season-room-northern-virginia): Eze-Breeze enclosed rooms
 - [Outdoor Kitchen Builder](https://ldndecks.com/outdoor-kitchen-builder-northern-virginia): Custom outdoor kitchens
 - [Outdoor Living Contractor](https://ldndecks.com/outdoor-living-northern-virginia): Full outdoor living design hub
 - [Covered Deck Builder](https://ldndecks.com/covered-deck-builder-northern-virginia): Roofed outdoor living spaces

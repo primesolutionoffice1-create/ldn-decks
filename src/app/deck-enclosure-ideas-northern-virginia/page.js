@@ -12,7 +12,7 @@ import NamedAuthor from '@/components/NamedAuthor';
 export const metadata = buildMetadata({
   path: '/deck-enclosure-ideas-northern-virginia',
   title: 'Deck Enclosure Ideas (Northern VA)',
-  description: 'Enclose your existing deck: screens (depends on size, material line, railing, height, stairs, permits, and access), EZE-Breeze 3-season (depends on size, material line, railing, height, stairs, permits, and access), full sunroom (depends on size, material line, railing, height, stairs, permits, and access). Extend outdoor season to 9-10 months.',
+  description: 'Enclose your existing deck with screens, an EZE-Breeze three-season room, or a full sunroom. Extend outdoor season to 9-10 months.',
   image: '/social/deck-enclosure-ideas-northern-virginia-social.png',
 });
 
@@ -41,7 +41,7 @@ export default function DeckEnclosurePage() {
       <section style={{ background: '#fff3e0', borderLeft: '4px solid var(--color-primary)', padding: '1.5rem 0' }}>
         <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
           <p style={{ fontWeight: 600, marginBottom: '0.5rem' }}>Quick Answer:</p>
-          <p>Three enclosure levels: <strong>Screen enclosure</strong> (depends on size, material line, railing, height, stairs, permits, and access) bugs out, breeze in. <strong>EZE-Breeze 3-season</strong> (depends on size, material line, railing, height, stairs, permits, and access) our most popular, extends season to 9–10 months. <strong>Full sunroom</strong> (depends on size, material line, railing, height, stairs, permits, and access) year-round, climate-controlled. Your price comes from a written estimate after a site visit.</p>
+          <p>Three enclosure levels: <strong>Screen enclosure</strong> bugs out, breeze in. <strong>EZE-Breeze 3-season</strong> our most popular, extends season to 9–10 months. <strong>Full sunroom</strong> year-round, climate-controlled. Your price comes from a written estimate after a site visit.</p>
         </div>
       </section>
       <article style={{ padding: '4rem 0' }}>
@@ -84,16 +84,16 @@ export default function DeckEnclosurePage() {
             </table>
           </div>
 
-          <h2 style={S.h2}>Screen Enclosure (depends on size, material line, railing, height, stairs, permits, and access)</h2>
+          <h2 style={S.h2}>Screen Enclosure</h2>
           <p style={S.p}>The simplest and most affordable option. We add posts, a roof structure, and fiberglass screen panels to your existing deck. Keeps bugs out entirely while maintaining open-air airflow. Best for homeowners who mainly want mosquito protection for dining and relaxing.</p>
           <p style={S.p}><strong>Includes:</strong> Treated or aluminum posts, roof framing with shingles or metal, fiberglass screen panels, screen door, ceiling fan rough-in.</p>
 
-          <h2 style={S.h2}>EZE-Breeze 3-Season Room (depends on size, material line, railing, height, stairs, permits, and access)</h2>
+          <h2 style={S.h2}>EZE-Breeze 3-Season Room</h2>
           <p style={S.p}><strong>Our most popular enclosure.</strong> EZE-Breeze vinyl-glazed panels replace traditional screens. They slide up like double-hung windows for full airflow in summer, then close tight for wind and rain protection in spring and fall. Extends your outdoor season from 6 months to 9–10 months.</p>
-          <p style={S.p}><strong>Includes:</strong> Everything in screen enclosure + EZE-Breeze 4-track vertical sliding panels, tongue-and-groove ceiling, recessed lighting, multiple electrical outlets. Optional: ceiling heater (depends on size, material line, railing, height, stairs, permits, and access) for chilly evenings. Your price comes from a written estimate after a site visit.</p>
+          <p style={S.p}><strong>Includes:</strong> Everything in screen enclosure + EZE-Breeze 4-track vertical sliding panels, tongue-and-groove ceiling, recessed lighting, multiple electrical outlets. Optional: a ceiling heater for chilly evenings. Your price comes from a written estimate after a site visit.</p>
           <p style={S.p}><strong>Why it&apos;s the sweet spot:</strong> This page does not publish an ROI percentage or a percentage savings versus a sunroom, and most Northern Virginia buyers specifically look for EZE-Breeze porches in listings.</p>
 
-          <h2 style={S.h2}>Full Sunroom Conversion (depends on size, material line, railing, height, stairs, permits, and access)</h2>
+          <h2 style={S.h2}>Full Sunroom Conversion</h2>
           <p style={S.p}>A permanent, climate-controlled room addition. Insulated walls, real windows (double/triple-pane), HVAC connection, and finished interior. Functions as a year-round living space essentially adding a room to your home.</p>
           <p style={S.p}><strong>Includes:</strong> Insulated framing, real windows, HVAC ductwork, electrical panel connection, insulated roof, drywall or finished ceiling, flooring (tile, LVP, or hardwood).</p>
           <p style={S.p}><strong>Consideration:</strong> This page does not publish a sunroom ROI percentage because the cost is high relative to the appraised value increase. They make financial sense when you need the living space not as a pure investment play.</p>

@@ -312,7 +312,7 @@ export default function BestDeckStainSealerPage() {
                   ['Deck cleaner/brightener', 'Varies with size and railing', 'Included'],
                   ['Brushes, rollers, tape', 'Varies with size and railing', 'Included'],
                   ['Sander rental + sandpaper', 'Varies with size and railing', 'Included'],
-                  ['Labor', 'depends on size, material line, railing, height, stairs, permits, and access (your time)', 'Varies with size and railing'],
+                  ['Labor', 'Varies by size and materials', 'Varies by size and materials'],
                   ['Total (300 sqft)', 'Not published', 'See the written estimate'],
                   ['Cost per sqft', 'Not published', 'See the written estimate'],
                 ].map((row, i) => {

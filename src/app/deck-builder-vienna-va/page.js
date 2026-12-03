@@ -112,7 +112,7 @@ const expansionSections = [
     title: "The Financial ROI of a Premium Deck in Vienna",
     paragraphs: [
       "In the competitive Vienna and Tysons Corner real estate markets, curb appeal and outdoor amenities are top priorities for buyers. A professionally installed composite deck by a Premium rated builder is one of the highest ROI investments you can make in your home. It expands your living square footage for a fraction of the cost of an indoor addition.",
-      "Moreover, by choosing low-maintenance materials, you are saving thousands of dollars over the lifespan of the deck. Traditional wood decks in Virginia's humid climate require professional staining every 2 years—a cost that can easily exceed depends on size, material line, railing, height, stairs, permits, and access over a decade. A composite deck by Loudoun Decks eliminates these costs, paying for its premium price point in just a few short years.",
+      "Moreover, by choosing low-maintenance materials, you are saving thousands of dollars over the lifespan of the deck. Traditional wood decks in Virginia's humid climate require professional staining every 2 years—a cost that can add up over the years. A composite deck by Loudoun Decks eliminates these costs, paying for its premium price point in just a few short years.",
       "Loudoun Decks is a trusted deck builder serving Loudoun County, Fairfax County, and Prince William County. We are committed to building high-value, high-performance decks that enhance your lifestyle and your property value in the heart of Northern Virginia."
     ]
   }
@@ -144,7 +144,7 @@ export default function ViennaDeckBuilderPage() {
       <ServiceMain
         subtitle="Vienna's Trusted Choice"
         title="Deck Builder Vienna VA - Premium Craftsmanship"
-        description="We build the outdoor spaces Vienna homeowners are proud to show off. Custom designs, Town of Vienna permit expertise, and premium materials depends on size, material line, railing, height, stairs, permits, and access."
+        description="We build the outdoor spaces Vienna homeowners are proud to show off. Custom designs, Town of Vienna permit expertise, and premium materials."
         listItems={[
           "Trex, TimberTech and AZEK material planning",
           "Town of Vienna building permit experts",

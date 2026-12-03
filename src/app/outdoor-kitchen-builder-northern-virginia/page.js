@@ -14,7 +14,7 @@ import CallLink from '@/components/CallLink';
 export const metadata = buildMetadata({
   path: '/outdoor-kitchen-builder-northern-virginia',
   title: 'Outdoor Kitchen Builder in Northern Virginia | Design & Build',
-  description: 'Custom outdoor kitchens in Northern Virginia depends on size, material line, railing, height, stairs, permits, and access. Grill islands, pizza ovens, bars, full kitchens. Permits handled. Free estimate.',
+  description: 'Custom outdoor kitchens in Northern Virginia. Grill islands, pizza ovens, bars, full kitchens. Permits handled. Free estimate.',
   image: '/social/outdoor-kitchen-builder-northern-virginia-social.png',
 });
 
@@ -122,7 +122,7 @@ export default function OutdoorKitchenPage() {
 
           <h2 style={S.h2}>Combine with a Deck Package Pricing</h2>
           <p style={S.p}>Building your outdoor kitchen as part of a new deck project is 15–25% cheaper than adding one later. We design the deck framing to support the kitchen weight from the start, run utilities during construction (before decking goes on), and eliminate the cost of a second mobilization.</p>
-          <p style={S.p}><strong>Popular combo:</strong> 400 sqft Trex Transcend deck + built-in grill island with granite counter, sink, and bar seating = depends on size, material line, railing, height, stairs, permits, and access (vs depends on size, material line, railing, height, stairs, permits, and access if built separately). Your price comes from a written estimate after a site visit.</p>
+          <p style={S.p}><strong>Popular combo:</strong> 400 sqft Trex Transcend deck + built-in grill island with granite counter, sink, and bar seating is one project. Building the deck and the kitchen on separate trips is a different schedule. Your price comes from a written estimate after a site visit.</p>
 
           <h2 style={S.h2}>Real Projects</h2>
           {[

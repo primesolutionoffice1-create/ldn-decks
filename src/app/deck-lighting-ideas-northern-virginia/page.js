@@ -12,7 +12,7 @@ import NamedAuthor from '@/components/NamedAuthor';
 export const metadata = buildMetadata({
   path: '/deck-lighting-ideas-northern-virginia',
   title: 'Deck Lighting Ideas (Northern VA)',
-  description: '8 deck lighting options: post caps, stair risers, under-rail, string lights, recessed, landscape. Costs depends on size, material line, railing, height, stairs, permits, and access. Transform your deck for evening use.',
+  description: '8 deck lighting options: post caps, stair risers, under-rail, string lights, recessed, landscape. Cost follows the fixture count. Transform your deck for evening use.',
   image: '/social/deck-lighting-ideas-northern-virginia-social.png',
 });
 
@@ -57,14 +57,14 @@ export default function DeckLightingPage() {
               <thead><tr style={{ background: '#f5f5f5' }}>{['Type', 'Cost', 'Power', 'Best For', 'Difficulty'].map(h => <th key={h} style={S.th}>{h}</th>)}</tr></thead>
               <tbody>
                 {[
-                  ['Post cap lights', 'depends on size, material line, railing, height, stairs, permits, and access each', 'Low voltage / Solar', 'Ambient glow, railing accents', 'Easy (retrofit OK)'],
-                  ['Stair riser lights', 'depends on size, material line, railing, height, stairs, permits, and access each', 'Low voltage', 'Safety, code compliance', 'Medium (wiring needed)'],
+                  ['Post cap lights', 'Varies by size and materials', 'Low voltage / Solar', 'Ambient glow, railing accents', 'Easy (retrofit OK)'],
+                  ['Stair riser lights', 'Varies by size and materials', 'Low voltage', 'Safety, code compliance', 'Medium (wiring needed)'],
                   ['Under-rail LED strips', 'depends on the combined scope', 'Low voltage', 'Ambient, modern look', 'Medium'],
-                  ['Recessed deck lights (in-board)', 'depends on size, material line, railing, height, stairs, permits, and access each', 'Low voltage', 'Flush, minimal, pathway', 'Hard (install with deck)'],
+                  ['Recessed deck lights (in-board)', 'Varies by size and materials', 'Low voltage', 'Flush, minimal, pathway', 'Hard (install with deck)'],
                   ['String lights / bistro lights', 'Varies with size and railing', 'Plug-in / Solar', 'Casual, festive, warm vibe', 'Easy (DIY)'],
-                  ['Landscape spotlights (up-light)', 'depends on size, material line, railing, height, stairs, permits, and access each', 'Low voltage', 'Drama, architectural accent', 'Medium (ground install)'],
+                  ['Landscape spotlights (up-light)', 'Varies by size and materials', 'Low voltage', 'Drama, architectural accent', 'Medium (ground install)'],
                   ['Under-deck soffit lights', 'Varies with size and railing', 'Line voltage', 'Light area below elevated deck', 'Hard (electrical permit)'],
-                  ['Smart LED (color changing)', 'depends on size, material line, railing, height, stairs, permits, and access each', 'Low voltage / WiFi', 'Party mode, holiday colors', 'Medium'],
+                  ['Smart LED (color changing)', 'Varies by size and materials', 'Low voltage / WiFi', 'Party mode, holiday colors', 'Medium'],
                 ].map((row, i) => (
                   <tr key={i} style={{ background: i % 2 ? '#fafafa' : '#fff' }}>
                     {row.map((cell, j) => <td key={j} style={{ ...S.td, fontWeight: j === 0 ? 600 : 400 }}>{cell}</td>)}

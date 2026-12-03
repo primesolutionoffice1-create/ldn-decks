@@ -128,7 +128,7 @@ export default function DeckResurfacingNorthernVirginiaPage() {
         <div style={S.container}>
           <p style={{ fontWeight: 600, marginBottom: '0.5rem' }}>Quick Answer:</p>
           <p>
-            <strong>Deck resurfacing</strong> in Northern Virginia typically runs <strong>The price depends on size, material line, railing, height, stairs, permits, and access</strong>{'  Your price comes from a written estimate after a site visit.'}
+            <strong>Deck resurfacing</strong> in Northern Virginia replaces the boards and keeps a sound frame. Your price comes from a written estimate after a site visit.
             for a 300–400 sqft deck. We strip the old boards and railings, inspect the frame, then install new{' '}
             composite or PVC decking with new railings, fascia, and stairs. If the frame fails inspection, we recommend{' '}
             <Link href="/deck-resurfacing-vs-replacement" style={{ color: 'var(--color-primary)', fontWeight: 700 }}>

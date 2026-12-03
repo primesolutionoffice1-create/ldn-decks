@@ -192,7 +192,7 @@ export default function MclenGreatFallsPremiumPage() {
           <h2 style={S.h2}>Permit and Timeline Notes</h2>
           <p style={S.p}>
             Fairfax County permit review for premium and covered decks runs 3–6 weeks. Premium projects almost always
-            require engineering drawings (depends on size, material line, railing, height, stairs, permits, and access), particularly for covered structures, steel framing, or sloped
+            require engineering drawings, particularly for covered structures, steel framing, or sloped
             sites. We coordinate the structural review and coordinate the permit submission. HOA review, where
             applicable, runs in parallel.
           </p>

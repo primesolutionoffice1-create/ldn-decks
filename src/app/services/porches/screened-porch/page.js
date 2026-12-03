@@ -53,7 +53,7 @@ const faqs = [
   },
   {
     q: "What's the difference between a screened porch and a sunroom?",
-    a: "A screened porch uses insect screening on the side walls, has no climate control, and is built for warm-season use. A sunroom uses glass on the side walls, may include heating or cooling, and qualifies as conditioned living space — which means stricter permitting, an HVAC tie-in and higher cost (depends on size, material line, railing, height, stairs, permits, and access). EZE-Breeze panel systems sit between the two: glazed acrylic panels that slide open for screen-porch use in summer and close down for shoulder-season use in spring and fall. Your price comes from a written estimate after a site visit."
+    a: "A screened porch uses insect screening on the side walls, has no climate control, and is built for warm-season use. A sunroom uses glass on the side walls, may include heating or cooling, and qualifies as conditioned living space — which means stricter permitting, an HVAC tie-in and a higher cost. EZE-Breeze panel systems sit between the two: glazed acrylic panels that slide open for screen-porch use in summer and close down for shoulder-season use in spring and fall. Your price comes from a written estimate after a site visit."
   },
   {
     q: "Can you build a screened porch on an existing deck?",

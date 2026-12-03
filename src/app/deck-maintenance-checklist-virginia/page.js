@@ -131,7 +131,7 @@ export default function DeckMaintenancePage() {
               <tbody>
                 {[
                   ['Cleaning', '2x/year + power wash', '1-2x/year soap & water'],
-                  ['Staining/sealing', 'Every 1-2 years (depends on size, material line, railing, height, stairs, permits, and access)', 'Never'],
+                  ['Staining/sealing', 'Every 1-2 years', 'Never'],
                   ['Sanding', 'Every 2-3 years', 'Never'],
                   ['Board replacement', 'As needed (rot, cracks)', 'Extremely rare'],
                   ['Annual cost', 'Not published', 'See the written estimate'],

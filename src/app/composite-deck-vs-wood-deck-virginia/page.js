@@ -126,7 +126,7 @@ export default function CompositeVsWoodPage() {
               </tbody>
             </table>
           </div>
-          <p style={S.p}>At year 15, the wood deck needs full replacement (depends on size, material line, railing, height, stairs, permits, and access). The composite deck has 10–35 years of life remaining. Your price comes from a written estimate after a site visit.</p>
+          <p style={S.p}>At year 15, the wood deck needs full replacement. The composite deck has 10–35 years of life remaining. Your price comes from a written estimate after a site visit.</p>
 
           <h2 style={{ ...S.h2, marginTop: '2.5rem' }}>Virginia Climate: Why It Matters</h2>
           <p style={S.p}><strong>Freeze-thaw (Dec–Mar):</strong> Wood absorbs water. When it freezes, it expands and cracks. After 50–80 cycles per winter, untreated boards split within 3–4 years. Composite&apos;s capped surface prevents moisture entry entirely.</p>
@@ -135,7 +135,7 @@ export default function CompositeVsWoodPage() {
 
           <h2 style={{ ...S.h2, marginTop: '2.5rem' }}>When Wood Still Makes Sense</h2>
           <ul style={{ paddingLeft: '1.5rem', marginBottom: '2rem' }}>
-            <li style={{ marginBottom: '0.5rem', lineHeight: 1.7 }}><strong>Tight budget (depends on size, material line, railing, height, stairs, permits, and access):</strong> If budget is the primary constraint and you need a functional deck now. Your price comes from a written estimate after a site visit.</li>
+            <li style={{ marginBottom: '0.5rem', lineHeight: 1.7 }}><strong>Tight budget:</strong> If budget is the primary constraint and you need a functional deck now. Your price comes from a written estimate after a site visit.</li>
             <li style={{ marginBottom: '0.5rem', lineHeight: 1.7 }}><strong>Temporary (under 5 years):</strong> Selling soon or planning to replace later.</li>
             <li style={{ marginBottom: '0.5rem', lineHeight: 1.7 }}><strong>Natural wood preference:</strong> Some homeowners genuinely prefer real wood and are willing to maintain it. Cedar is better than PT in this case.</li>
           

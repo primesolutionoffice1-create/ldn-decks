@@ -124,7 +124,7 @@ export default function DeckBuilderRestonPage() {
       <ServiceMain
         subtitle="Built for Reston's Wooded Lots"
         title="Deck Builder Reston VA  -  Premium Craftsmanship"
-        description="We design decks that belong under Reston's tree canopy and pass Design Review Board scrutiny. Elevated, multi-level builds and view-preserving railings depends on size, material line, railing, height, stairs, permits, and access."
+        description="We design decks that belong under Reston's tree canopy and pass Design Review Board scrutiny. Elevated, multi-level builds and view-preserving railings."
         listItems={[
           "Trex, TimberTech and AZEK material planning",
           "Reston Association DRB submissions prepared and timed",

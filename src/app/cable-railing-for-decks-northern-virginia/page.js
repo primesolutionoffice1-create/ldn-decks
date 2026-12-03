@@ -12,7 +12,7 @@ import NamedAuthor from '@/components/NamedAuthor';
 export const metadata = buildMetadata({
   path: '/cable-railing-for-decks-northern-virginia',
   title: 'Cable Railing for Decks (NoVA)',
-  description: 'Cable railing depends on size, material line, railing, height, stairs, permits, and access in Northern Virginia. Horizontal vs vertical, VA code requirements & HOA considerations. We install all types.',
+  description: 'Cable railing in Northern Virginia. Horizontal vs vertical, VA code requirements & HOA considerations. We install all types.',
   image: '/social/cable-railing-decks-northern-virginia-social.png',
 });
 
@@ -132,7 +132,7 @@ export default function CableRailingPage() {
             <li style={{ marginBottom: '0.5rem', lineHeight: 1.7 }}>✅ Modern or contemporary home design</li>
             <li style={{ marginBottom: '0.5rem', lineHeight: 1.7 }}>✅ No small children (or choose vertical cables)</li>
             <li style={{ marginBottom: '0.5rem', lineHeight: 1.7 }}>✅ HOA approves cable railing</li>
-            <li style={{ marginBottom: '0.5rem', lineHeight: 1.7 }}>❌ Avoid if: small children, traditional HOA, budget depends on size, material line, railing, height, stairs, permits, and access for railings. Your price comes from a written estimate after a site visit.</li>
+            <li style={{ marginBottom: '0.5rem', lineHeight: 1.7 }}>❌ Avoid if: small children, traditional HOA, a tight railing budget. Your price comes from a written estimate after a site visit.</li>
           </ul>
 
           <h2 style={S.h2}>Brands We Install</h2>

@@ -246,7 +246,7 @@ export default function DeckReplacementPage() {
       />
       <div id="deck-replacement-estimate" style={{ scrollMarginTop: '24px' }}>
         <ServicesHeader
-          subtext="Projects depends on size, material line, railing, height, stairs, permits, and access"
+          subtext="The price follows the old deck and the new framing"
           title="Deck Replacement in Northern Virginia"
           description="Don't let an aging, splintering deck hold you back. We inspect old structures, separate repair from replacement, and build low-maintenance outdoor retreats with permit and HOA planning included in the written scope."
           estimateHref="#deck-replacement-estimate"

@@ -156,7 +156,7 @@ export default function FairfaxStationDeckBuilderPage() {
           <div style={{ borderLeft: '4px solid var(--color-primary)', background: '#fff8f1', padding: '1.25rem 1.5rem', borderRadius: 6, marginBottom: '2rem' }}>
             <strong style={{ display: 'block', marginBottom: '0.5rem', fontSize: '1.05rem' }}>Quick Answer</strong>
             <p style={{ margin: 0, lineHeight: 1.7 }} data-speakable>
-              Fairfax Station deck projects should be planned as premium structural work, not basic deck add-ons. Most serious composite deck replacements vary with size, height, railing, stairs, permits, and site access, with larger wooded-lot, screened porch, railing, lighting, and outdoor living scopes often reaching depends on size, material line, railing, height, stairs, permits, and access. The key steps are confirming Fairfax County permit needs, checking the existing structure, planning drainage and access, and choosing materials that handle shade, moisture, and tree debris.
+              Fairfax Station deck projects should be planned as premium structural work, not basic deck add-ons. Most serious composite deck replacements vary with size, height, railing, stairs, permits, and site access, with larger wooded-lot, screened porch, railing, lighting, and outdoor living scopes often a larger scope. The key steps are confirming Fairfax County permit needs, checking the existing structure, planning drainage and access, and choosing materials that handle shade, moisture, and tree debris.
             </p>
           </div>
 

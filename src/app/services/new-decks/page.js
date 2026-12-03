@@ -18,7 +18,7 @@ import { buildMetadata } from '@/lib/seo';
 export const metadata = buildMetadata({
   path: "/services/new-decks",
   title: "New Deck Design and Construction | Loudoun Decks",
-  description: "Custom deck design and construction in Northern Virginia. Trex, TimberTech, wood, permit planning, HOA support, footings and framing depends on size, material line, railing, height, stairs, permits, and access.",
+  description: "Custom deck design and construction in Northern Virginia. Trex, TimberTech, wood, permit planning, HOA support, footings, and framing.",
   image: "/social/new-decks-social.png",
 });
 
@@ -45,7 +45,7 @@ const expansionSections = [
       "Northern Virginia's climate — 90°F+ summers with 70%+ humidity, 50–80 freeze-thaw cycles per winter, heavy pollen in spring — punishes low-quality decking. Material selection is not a style decision; it is a performance decision. We install three categories of decking and guide homeowners to the right one based on budget, maintenance tolerance and aesthetic goals.",
     ],
     listItems: [
-      { label: "Trex composite", text: "A common premium composite choice. Capped polymer shell resists scratching, staining and fading. Transcend, Enhance and Select tiers depends on size, material line, railing, height, stairs, permits, and access. 25-year residential warranty. See the full [Trex product guide](/trex-decks). Your price comes from a written estimate after a site visit." },
+      { label: "Trex composite", text: "A common premium composite choice. Capped polymer shell resists scratching, staining and fading. Transcend, Enhance and Select are different lines. 25-year residential warranty. See the full [Trex product guide](/trex-decks). Your price comes from a written estimate after a site visit." },
       { label: "TimberTech / AZEK", text: "Premium PVC and composite lines with deeper wood-grain textures and the lowest moisture absorption in the category. AZEK Vintage is the gold standard for shaded or wooded lots. See our [TimberTech page](/timbertech-decks)." },
       { label: "Pressure-treated wood", text: "Still the right choice for budget-conscious projects where the homeowner accepts annual staining. We use #1 grade Southern Yellow Pine with ground-contact-rated posts and hot-dipped galvanized hardware. See our [composite vs wood comparison](/composite-deck-vs-wood-deck-virginia)." },
     ],
@@ -64,9 +64,9 @@ const expansionSections = [
       "Deck pricing depends on size, elevation, materials, railing, stairs, lighting, demolition scope and site access. We publish transparent cost data because homeowners deserve pricing context before the first conversation — not after three appointments. Here is how our recent Northern Virginia projects have landed:",
     ],
     listItems: [
-      { label: "Entry composite (300–400 sq ft)", text: "depends on size, material line, railing, height, stairs, permits, and access. Single-level Trex Enhance or TimberTech Pro, aluminum railing, basic low-voltage lighting. The starting point for most first-time deck buyers. Your price comes from a written estimate after a site visit." },
-      { label: "Mid-range composite (400–600 sq ft)", text: "depends on size, material line, railing, height, stairs, permits, and access. Trex Transcend or TimberTech AZEK, picture-frame border, upgraded railing, full lighting package, multi-level option. Your price comes from a written estimate after a site visit." },
-      { label: "Premium outdoor living", text: "depends on size, material line, railing, height, stairs, permits, and access. Large multi-level deck with [screened porch](/screened-porch-builder-northern-virginia), [pergola](/louvered-pergola-northern-virginia), [outdoor kitchen](/outdoor-kitchen-builder-northern-virginia), built-in seating, or full electrical package. Your price comes from a written estimate after a site visit." },
+      { label: "Entry composite (300–400 sq ft)", text: "Single-level Trex Enhance or TimberTech Pro, aluminum railing, basic low-voltage lighting. The starting point for most first-time deck buyers. Your price comes from a written estimate after a site visit." },
+      { label: "Mid-range composite (400–600 sq ft)", text: "Trex Transcend or TimberTech AZEK, picture-frame border, upgraded railing, full lighting package, multi-level option. Your price comes from a written estimate after a site visit." },
+      { label: "Premium outdoor living", text: "Large multi-level deck with [screened porch](/screened-porch-builder-northern-virginia), [pergola](/louvered-pergola-northern-virginia), [outdoor kitchen](/outdoor-kitchen-builder-northern-virginia), built-in seating, or full electrical package. Your price comes from a written estimate after a site visit." },
     ],
   },
   {
@@ -151,7 +151,7 @@ export default function NewDecksPage() {
       <WebPageSchema dateModified="2026-10-18"
         url="https://ldndecks.com/services/new-decks"
         name="New Deck Design and Construction | Loudoun Decks"
-        description="Custom deck design and construction in Northern Virginia. Trex, TimberTech, wood, permit planning, HOA support, footings and framing depends on size, material line, railing, height, stairs, permits, and access."
+        description="Custom deck design and construction in Northern Virginia. Trex, TimberTech, wood, permit planning, HOA support, footings, and framing."
         speakable
       />
       <ServiceSchema

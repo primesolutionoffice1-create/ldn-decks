@@ -221,7 +221,7 @@ export default function CompositeDeckBuilderLoudounPage() {
           <p style={S.eyebrow}>Trust verification</p>
           <h2 style={S.h2}>Verify Loudoun Decks before planning a composite deck</h2>
           <p style={{ ...S.p, maxWidth: 820 }}>
-            We do not publish unsourced customer stories on this page. Homeowners can verify current review text, profile details, and project photos directly through the public review and portfolio pages before requesting depends on size, material line, railing, height, stairs, permits, and access.
+            We do not publish unsourced customer stories on this page. Homeowners can verify current review text, profile details, and project photos directly through the public review and portfolio pages before requesting a price.
           </p>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 260px), 1fr))', gap: 18, marginTop: 28 }}>
             {[

@@ -138,7 +138,7 @@ export default function DeckMaterialsComparisonPage() {
           </ul>
           <h3 style={S.h3}>Cons</h3>
           <ul style={{ paddingLeft: '1.5rem', marginBottom: '1rem', lineHeight: 1.8 }}>
-            <li>Requires staining/sealing every 1&ndash;2 years (depends on size, material line, railing, height, stairs, permits, and access/year). Your price comes from a written estimate after a site visit.</li>
+            <li>Requires staining/sealing every 1&ndash;2 years . Your price comes from a written estimate after a site visit.</li>
             <li>Splinters, warps, and cracks over time</li>
             <li>Susceptible to rot, especially in Virginia&apos;s humidity</li>
             <li>10&ndash;15 year realistic lifespan</li>

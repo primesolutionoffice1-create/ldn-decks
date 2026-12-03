@@ -61,7 +61,7 @@ const materialComparison = [
     freezeThaw: 'Vulnerable — cracks if base settles',
     look: 'Mimics stone or brick patterns',
     repair: 'Patch and re-stamp; rarely invisible',
-    bestFor: 'Larger footprints, budgets depends on size, material line, railing, height, stairs, permits, and access, walkway connectors',
+    bestFor: 'Larger footprints, walkway connectors',
   },
   {
     name: 'Natural Stone (Bluestone / Flagstone)',

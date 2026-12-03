@@ -179,7 +179,7 @@ export default function DeckBuilderAlexandriaPage() {
       />
       <GeoAnswerBlock
         question="What should Alexandria homeowners check before planning a deck?"
-        answer="Alexandria deck projects should start by confirming whether the property follows City of Alexandria, Fairfax County, HOA, or historic-area requirements. Homeowners should also review lot access, drainage, privacy, railing style, screened porch options, and whether composite resurfacing or full deck replacement is the safer path before approving depends on size, material line, railing, height, stairs, permits, and access."
+        answer="Alexandria deck projects should start by confirming whether the property follows City of Alexandria, Fairfax County, HOA, or historic-area requirements. Homeowners should also review lot access, drainage, privacy, railing style, screened porch options, and whether composite resurfacing or full deck replacement is the safer path before approving a price."
         facts={[
           'Primary buyer intent: Alexandria deck builder, historic or HOA planning, composite replacement, and screened porches.',
           'Conversion path: permit planning, material comparison, and written estimate.'
