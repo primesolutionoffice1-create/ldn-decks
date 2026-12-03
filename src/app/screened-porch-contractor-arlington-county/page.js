@@ -138,7 +138,7 @@ export default function Page() {
         },
         {
           q: 'How much does a screened porch cost in Arlington County?',
-          a: 'Loudoun Decks 2026 quoted prices: a roofed or screened porch with an attached open deck (120–236 sq ft of deck) was about $77,000–$112,500 in recent quotes. Those figures are Northern Virginia quotes, not an Arlington-only rate and not a guarantee. The written estimate is the only project price.',
+          a: 'Loudoun Decks 2026 quoted prices: a roofed or screened porch with an attached open deck was about $77,000–$112,500 in recent quotes. Those figures are Northern Virginia quotes, not an Arlington-only rate and not a guarantee. The written estimate is the only project price.',
         },
       ]}
     />

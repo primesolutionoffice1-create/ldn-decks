@@ -68,7 +68,7 @@ export default function Page() {
         },
         {
           q: 'How much does a screened porch cost in Fairfax County?',
-          a: 'Loudoun Decks 2026 quoted prices: a roofed or screened porch with an attached open deck (120–236 sq ft of deck) was about $77,000–$112,500 in September–October 2026 quotes. Those figures are quoted prices for Northern Virginia, not a guarantee and not a Fairfax-only rate. The written estimate is the only project price.',
+          a: 'Loudoun Decks 2026 quoted prices: a roofed or screened porch with an attached open deck was about $77,000–$112,500 in September–October 2026 quotes. Those figures are quoted prices for Northern Virginia, not a guarantee and not a Fairfax-only rate. The written estimate is the only project price.',
         },
       ]}
     />
