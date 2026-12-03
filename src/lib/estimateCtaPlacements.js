@@ -1,5 +1,5 @@
 // Allowlist for the estimate CTA. Pages not listed here never render it.
-export const ESTIMATE_CTA_TEXT = 'Free on-site estimate, projects from $3,500';
+export const ESTIMATE_CTA_TEXT = 'Free on-site estimate, Minimum project size: $2,400.';
 
 export const ESTIMATE_ARTICLE_PLACEMENTS = {
   'education/ledger-board-flashing-deck-attachment-virginia': {
