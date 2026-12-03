@@ -154,7 +154,7 @@ export default function DeckMaterialsComparisonPage() {
           <h3 style={S.h3}>Cedar</h3>
           <p style={S.p}>Western red cedar is the most popular natural wood upgrade in Northern Virginia. Its tight grain and warm reddish-brown color look beautiful when freshly stained. Cedar is naturally resistant to rot and insects thanks to its oil content, and it&apos;s lighter than PT pine (easier to handle during installation). The downside: cedar is softer than pine and dents/scratches more easily, and it grays rapidly without UV-protective stain. Expect to stain every 1&ndash;2 years to maintain color. Lifespan with maintenance: 15&ndash;20 years.</p>
           <h3 style={S.h3}>Redwood</h3>
-          <p style={S.p}>Redwood is denser and more durable than cedar with superior natural rot resistance. It&apos;s also increasingly expensive and harder to source on the East Coast (most redwood is harvested in California). The aesthetic is undeniably gorgeous, but at depends on size, material, and access, you&apos;re approaching Trex Transcend pricing without any warranty or maintenance advantage. For most Virginia homeowners, composite makes more financial sense at this price point.</p>
+          <p style={S.p}>Redwood is denser and more durable than cedar, with better natural rot resistance. It is also harder to source on the East Coast, because most of it is harvested in California. The look is hard to match, but you pay a premium-wood price without a warranty or a break from maintenance. For most Virginia homeowners, composite is the more practical choice.</p>
 
           {/* ===== SECTION 5: Trex Composite ===== */}
           <h2 style={{ ...S.h2, marginTop: '2.5rem' }}>Trex Composite: Common Premium Material Choice</h2>
@@ -194,7 +194,7 @@ export default function DeckMaterialsComparisonPage() {
           </ul>
           <h3 style={S.h3}>Cons</h3>
           <ul style={{ paddingLeft: '1.5rem', marginBottom: '1rem', lineHeight: 1.8 }}>
-            <li>depends on size, material, and access (highest material cost).</li>
+            <li>Highest material cost of the woods on this page.</li>
             <li>Requires annual oiling to maintain color (will silver otherwise)</li>
             <li>Extremely dense &mdash; requires pre-drilling every screw hole</li>
             <li>Heavier than any other option (structural considerations)</li>
@@ -218,7 +218,7 @@ export default function DeckMaterialsComparisonPage() {
           <ul style={{ paddingLeft: '1.5rem', marginBottom: '1rem', lineHeight: 1.8 }}>
             <li>Gets very hot in direct sun (hotter than composite)</li>
             <li>Industrial appearance &mdash; doesn&apos;t look like wood</li>
-            <li>depends on size, material, and access.</li>
+            <li>Costs more to buy and to install than a standard composite deck.</li>
             <li>Limited color options</li>
             <li>Can be noisy in rain</li>
           </ul>

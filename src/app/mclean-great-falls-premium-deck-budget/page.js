@@ -167,7 +167,7 @@ export default function MclenGreatFallsPremiumPage() {
 
           <h2 style={S.h2}>What Drives Premium Pricing in These Markets</h2>
           <ul style={{ paddingLeft: '1.25rem', marginBottom: '1.5rem', lineHeight: 1.85 }}>
-            <li><strong>Material:</strong> AZEK Vintage or Trex Signature (depends on size, material, and access) rather than entry composite.</li>
+            <li><strong>Material:</strong> AZEK Vintage or Trex Signature rather than an entry composite.</li>
             <li><strong>Railings:</strong> Aluminum or cable rather than composite — adds maintenance that depends on deck size, exposure, and board condition/linear ft.</li>
             <li><strong>Lighting:</strong> Recessed deck lights, smart-controlled stair lights, integrated post lighting</li>
             <li><strong>Structure:</strong> Often a pergola or covered roof rather than open deck</li>

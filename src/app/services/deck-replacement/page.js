@@ -401,7 +401,7 @@ export default function DeckReplacementPage() {
         <div style={{ maxWidth: '900px', margin: '0 auto', textAlign: 'center' }}>
           <p style={{ fontSize: '16px', color: '#555', margin: 0 }}>
             <strong style={{ color: '#222' }}>{QUOTE_LABEL}: {OPEN_DECK_RANGE}</strong>
-            {' '}A full replacement is still depends on size, material, and access after the site visit. Deck size, structural condition, materials, and railing upgrades change that estimate.{' '}
+            {' '}A full replacement is still set after the site visit. Deck size, structural condition, materials, and railing upgrades change that estimate.{' '}
             <strong>Structural evaluation, permit guidance, and HOA coordination are confirmed in the written project scope.</strong>
           </p>
         </div>

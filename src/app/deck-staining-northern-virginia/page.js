@@ -12,7 +12,7 @@ import NamedAuthor from '@/components/NamedAuthor';
 export const metadata = buildMetadata({
   path: '/deck-staining-northern-virginia',
   title: 'Deck Staining in Northern Virginia',
-  description: 'Professional deck staining in Northern Virginia. Depends on size, material, and access. Protects against Virginia freeze-thaw, UV, and humidity. Free estimate. Call (571) 655-7207.',
+  description: 'Professional deck staining in Northern Virginia. Price follows the deck size and how much prep the boards need. Protects against Virginia freeze-thaw, UV, and humidity. Free estimate. Call (571) 655-7207.',
   image: '/social/deck-staining-northern-virginia-social.png',
 });
 
@@ -32,7 +32,7 @@ export default function DeckStainingPage() {
   return (
     <>
       <JsonLd data={faqSchema} />
-      <WebPageSchema dateModified="2026-10-18" url="https://ldndecks.com/deck-staining-northern-virginia" name="Deck Staining in Northern Virginia" description="Professional deck staining in Northern Virginia. The price depends on size, material, and access. Protects against Virginia freeze-thaw, UV, and humidity. Free estimate. Call (571) 655-7207." speakable />
+      <WebPageSchema dateModified="2026-10-18" url="https://ldndecks.com/deck-staining-northern-virginia" name="Deck Staining in Northern Virginia" description="Professional deck staining in Northern Virginia. Price follows the deck size and how much prep the boards need. Protects against Virginia freeze-thaw, UV, and humidity. Free estimate. Call (571) 655-7207." speakable />
 
       <section style={{ background: 'var(--color-dark)', color: '#fff', padding: '4rem 0' }}>
         <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>

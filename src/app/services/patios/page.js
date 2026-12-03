@@ -47,7 +47,7 @@ const patioCostRows = [
 const materialComparison = [
   {
     name: 'Concrete Pavers',
-    cost: 'depends on size, material, and access',
+    cost: 'Varies by size and materials',
     durability: '30+ years',
     freezeThaw: 'Excellent — individually flexible',
     look: 'Uniform, engineered',
@@ -56,7 +56,7 @@ const materialComparison = [
   },
   {
     name: 'Stamped Concrete',
-    cost: 'depends on size, material, and access',
+    cost: 'Varies by size and materials',
     durability: '15–25 years',
     freezeThaw: 'Vulnerable — cracks if base settles',
     look: 'Mimics stone or brick patterns',
@@ -65,7 +65,7 @@ const materialComparison = [
   },
   {
     name: 'Natural Stone (Bluestone / Flagstone)',
-    cost: 'depends on size, material, and access',
+    cost: 'Varies by size and materials',
     durability: '50+ years',
     freezeThaw: 'Excellent — natural stone, replaceable piece by piece',
     look: 'Premium, distinctive, color depth no synthetic can match',
@@ -74,7 +74,7 @@ const materialComparison = [
   },
   {
     name: 'Travertine',
-    cost: 'depends on size, material, and access',
+    cost: 'Varies by size and materials',
     durability: '40+ years',
     freezeThaw: 'Excellent — naturally cool, low absorption when sealed',
     look: 'European, soft cream to walnut tones',

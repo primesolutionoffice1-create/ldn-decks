@@ -33,7 +33,7 @@ export default function LouveredPergolaPage() {
   return (
     <>
       <JsonLd data={faqSchema} />
-      <WebPageSchema dateModified="2026-10-18" url="https://ldndecks.com/louvered-pergola-northern-virginia" name="Louvered Pergola Builder in Northern Virginia" description="Motorized and manual louvered pergolas in Northern Virginia — adjustable-roof shade structures over decks and patios. The price depends on size, material, railing, and access. Free design consultation." speakable />
+      <WebPageSchema dateModified="2026-10-18" url="https://ldndecks.com/louvered-pergola-northern-virginia" name="Louvered Pergola Builder in Northern Virginia" description="Motorized and manual louvered pergolas in Northern Virginia — adjustable-roof shade structures over decks and patios. Price follows the roof type and the footprint. Free design consultation." speakable />
       <ServiceSchema
         name="Louvered Pergola Installation"
         description="Motorized louvered pergola systems in Northern Virginia. Adjustable aluminum roof structures for year-round outdoor living."

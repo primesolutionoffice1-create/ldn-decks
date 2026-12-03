@@ -83,7 +83,7 @@ const screenedPorchCostRows = [
 export default function ScreenedPorchPage() {
     return (
       <main>
-      <WebPageSchema dateModified="2026-10-18" url="https://ldndecks.com/services/porches/screened-porch" name="Screened Porch Builder &amp; Contractor | Northern Virginia" description="Screened-in porch construction in Loudoun, Fairfax, Prince William VA. NoVA-licensed screened porch contractor. EZE-Breeze, motorized screens, four-season conversions. The price depends on size, material, railing, and access." speakable />
+      <WebPageSchema dateModified="2026-10-18" url="https://ldndecks.com/services/porches/screened-porch" name="Screened Porch Builder &amp; Contractor | Northern Virginia" description="Screened-in porch construction in Loudoun, Fairfax, Prince William VA. NoVA-licensed screened porch contractor. EZE-Breeze, motorized screens, four-season conversions. Price follows the porch size and the screen system." speakable />
         <ServiceSchema
         name="Screened Porch Construction"
         description="Custom screened porches in Northern Virginia with EZE-Breeze, four-season options, composite floor planning, permit planning, and written project scope."
