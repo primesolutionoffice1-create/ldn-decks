@@ -18,10 +18,9 @@ const PAGE_TITLE = '2026 Screened Porch Cost NoVA | Pricing Scenarios';
 const DATE_PUBLISHED = '2026-10-31';
 const DATE_MODIFIED = '2026-12-03';
 const DATE_MODIFIED_LABEL = 'December 3, 2026';
-const PORCH_SIZE_QUALIFIER = 'based on Jobber quotes for projects of about 120-236 sq ft';
 const PORCH_PRICE_BLOCK =
-  `A roofed or screened porch with an attached open deck was $77,000–$112,500 in recent written quotes, ${PORCH_SIZE_QUALIFIER}.`;
-const description = `$77,000–$112,500 for a new roofed or screened porch with an attached open deck, ${PORCH_SIZE_QUALIFIER}.`;
+  'A roofed or screened porch with an attached open deck was $77,000–$112,500 in recent written quotes.';
+const description = `${PORCH_PRICE_BLOCK} A written estimate is the only project price.`;
 const porchAnswer = `${PORCH_PRICE_BLOCK} Those are quoted prices, not guarantees. The written estimate after a site visit is the only project price.`;
 
 export const metadata = buildMetadata({
@@ -34,8 +33,8 @@ export const metadata = buildMetadata({
 const faqs = [
   { q: 'How much does a screened porch cost in Northern Virginia?', a: porchAnswer },
   { q: 'Is a screened porch worth it?', a: 'Resale recovery is not a fixed percentage. The 2025 Cost vs Value report does not include a screened porch category, so this page does not publish an ROI figure. Loudoun Decks prices each porch in a written estimate.' },
-  { q: 'Can you add screens to an existing deck?', a: `Often yes, if the framing can carry the added roof. The $77,000–$112,500 range is for a new roofed or screened porch built with an attached open deck, ${PORCH_SIZE_QUALIFIER}. It is not the price for screening an existing deck. Screening an existing deck is priced from a site visit and a written quote, based on size, the roof, and the framing.` },
-  { q: 'What are EZE-Breeze windows?', a: `Vinyl panels that convert a screened porch into a 3-season room. Slide up for airflow, close for wind and rain protection. EZE-Breeze was part of some roofed porch quotes inside the $77,000–$112,500 porch-and-deck set, ${PORCH_SIZE_QUALIFIER}. That is not a separate price and not a guarantee. The written estimate after a site visit is the only project price.` },
+  { q: 'Can you add screens to an existing deck?', a: 'Often yes, if the framing can carry the added roof. The $77,000–$112,500 range is for a new roofed or screened porch built with an attached open deck, from recent written quotes. It is not the price for screening an existing deck. Screening an existing deck is priced from a site visit and a written quote, based on size, the roof, and the framing.' },
+  { q: 'What are EZE-Breeze windows?', a: 'Vinyl panels that convert a screened porch into a 3-season room. Slide up for airflow, close for wind and rain protection. EZE-Breeze was part of some roofed porch quotes inside the $77,000–$112,500 porch-and-deck set from recent written quotes. That is not a separate price and not a guarantee. The written estimate after a site visit is the only project price.' },
   { q: 'What changes a screened porch estimate the most?', a: 'Footprint and roof shape move the written estimate more than any single finish. A shed roof off the existing eave is a smaller roof scope than a gable or hip roof. The screening system, floor finish, ceiling, and electrical rough-in are separate lines in the same estimate. This page does not publish a price for each line.' },
   { q: 'How long does a screened porch take?', a: 'The schedule depends on HOA review, county plan review, material lead times, and the construction scope. The written estimate states the schedule for that property.' },
 ];
