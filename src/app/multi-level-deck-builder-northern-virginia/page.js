@@ -95,7 +95,7 @@ export default function MultiLevelDeckPage() {
               </tbody>
             </table>
           </div>
-          <p style={{ fontSize: '0.85rem', color: '#888', fontStyle: 'italic' }}>Multi-level decks cost 20–40% more than single-level due to additional stairs, framing transitions, and support structure. <Link href="/composite-deck-cost-northern-virginia" style={{ color: 'var(--color-primary)' }}>Full pricing guide →</Link></p>
+          <p style={{ fontSize: '0.85rem', color: '#888', fontStyle: 'italic' }}>A multi-level deck adds stairs, framing transitions, and support structure, so it costs more than a single-level deck of the same footprint. The price is in a written estimate after a site visit. <Link href="/composite-deck-cost-northern-virginia" style={{ color: 'var(--color-primary)' }}>Full pricing guide →</Link></p>
 
           <h2 style={S.h2}>Design Considerations for Multi-Level Decks</h2>
           <ul style={{ paddingLeft: '1.5rem', marginBottom: '2rem' }}>
@@ -121,7 +121,7 @@ export default function MultiLevelDeckPage() {
 
           <h2 style={{ ...S.h2, marginTop: '2.5rem' }}>FAQ</h2>
           {[
-            { q: "How much does a multi-level deck cost?", a: "Two-level composite: priced in a written estimate after a site visit. Three-level: priced in a written estimate after a site visit. 20-40% more than single-level due to stairs and framing transitions." },
+            { q: "How much does a multi-level deck cost?", a: "A two-level deck and a three-level deck are each priced in a written estimate after a site visit. Extra stairs and framing transitions make a multi-level deck cost more than a single-level deck of the same footprint." },
             { q: "Good for sloped yards?", a: "Ideal. Multi-level follows the natural grade instead of fighting it. Turns unusable hillside into functional space." },
             { q: "How long to build?", a: "Two-level: 3-5 weeks. Three-level or larger: 4-6 weeks. Total with permits: 8-14 weeks." },
           ].map((faq, i) => (

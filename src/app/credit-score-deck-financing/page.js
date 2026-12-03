@@ -21,20 +21,19 @@ export const metadata = buildMetadata({
 
 const PATH = '/credit-score-deck-financing';
 
-// Total interest computed from (monthly × 120) − priced in a written estimate after a site visit principal at lowest
-// APR in each band; provides a citable cost-of-credit fact per band.
+// Score bands only. This page does not publish an APR, a payment, or an interest total.
 const scoreBands = [
-  { band: '760+', tier: 'Excellent', apr: '6.99–8.99%', approval: 'Most flexible — promotional 0% offers, longer terms, higher loan amounts', monthly30k: 'a payment the lender calculates (10y)', interest30k: 'priced in a written estimate after a site visit' },
-  { band: '700–759', tier: 'Good', apr: '8.99–11.99%', approval: 'Strong approval odds across most lenders; mid-range APR', monthly30k: 'a payment the lender calculates (10y)', interest30k: 'priced in a written estimate after a site visit' },
-  { band: '660–699', tier: 'Fair', apr: '11.99–15.99%', approval: 'Approval likely but at higher APR; some lenders may cap loan size', monthly30k: 'a payment the lender calculates (10y)', interest30k: 'priced in a written estimate after a site visit' },
-  { band: '620–659', tier: 'Below Average', apr: '15.99–22.99%', approval: 'Limited lender options; longer terms may help monthly payment', monthly30k: 'a payment the lender calculates (10y)', interest30k: 'priced in a written estimate after a site visit' },
-  { band: 'Below 620', tier: 'Subprime', apr: '22.99%+', approval: 'Conventional home-improvement lenders typically decline; HELOC, co-signer, or cash plan recommended', monthly30k: 'a payment the lender calculates (10y)', interest30k: 'priced in a written estimate after a site visit' },
+  { band: '760 and above', tier: 'Excellent', approval: 'Most flexible terms, longer terms, and higher loan amounts when a lender approves' },
+  { band: '700 to 759', tier: 'Good', approval: 'Strong approval odds across most lenders. The lender sets the rate.' },
+  { band: '660 to 699', tier: 'Fair', approval: 'Approval is possible. Some lenders may cap the loan size.' },
+  { band: '620 to 659', tier: 'Below average', approval: 'Fewer lender options. A longer term can keep the payment lower.' },
+  { band: 'Below 620', tier: 'Subprime', approval: 'Unsecured home-improvement lenders often decline. A home-equity line, a co-signer, or cash is the usual path.' },
 ];
 
 const faqs = [
   {
     q: 'What credit score do I need to finance a deck in Northern Virginia?',
-    a: 'Most home-improvement lenders require a minimum credit score of 620–660 for unsecured deck financing. Best APRs are reserved for 720+ scores. Pre-qualification through a soft credit pull returns offers from multiple lenders in roughly 60 seconds without affecting your credit score.',
+    a: 'Most home-improvement lenders set a minimum credit score for unsecured deck financing and reserve their best rates for higher scores. A soft credit pull returns offers from multiple lenders without affecting your credit score. This page does not publish a rate.',
   },
   {
     q: 'Will checking deck financing options hurt my credit?',
@@ -42,11 +41,11 @@ const faqs = [
   },
   {
     q: 'What APR can I expect for deck financing with a 720 credit score?',
-    a: 'A 720 credit score in Northern Virginia typically qualifies for 8.99–11.99% APR on home-improvement financing. Some lenders offer 0% promotional rates for shorter terms (12–24 months). A HELOC against home equity typically runs 2–4 points below unsecured rates for the same credit profile.',
+    a: 'The rate depends on the lender and the full application. This page does not publish a rate. A soft-pull pre-qualification is how you see offers. A home-equity line is often a lower rate than an unsecured loan because the home is collateral.',
   },
   {
     q: 'Can I finance a deck with a 650 credit score?',
-    a: 'Yes, often. Many home-improvement lenders work with credit scores in the 620–680 range, though APR will be higher (12–18%). The monthly payment difference can be material — a deck at 16% APR is roughly a payment the lender calculates more than the same loan at 9%.',
+    a: 'Often, yes. Many lenders still review applications below their best tier, and the rate is usually higher. The payment difference is set by the lender. This page does not publish those rates.',
   },
   {
     q: 'Does my income matter as much as my credit score?',
@@ -120,10 +119,9 @@ export default function CreditScoreDeckFinancingPage() {
         <div style={S.container}>
           <p style={{ fontWeight: 600, marginBottom: '0.5rem' }}>Quick Answer:</p>
           <p data-speakable>
-            Most home-improvement lenders require a credit score of <strong>620–660 minimum</strong> for unsecured deck
-            financing. Best APRs (<strong>6.99–8.99%</strong>) are reserved for <strong>760+</strong>.{' '}
-            <strong>700–759</strong> typically gets <strong>8.99–11.99% APR</strong>. Soft-pull pre-qualification
-            returns multiple lender offers in roughly 60 seconds without affecting your credit score.
+            Most home-improvement lenders set a minimum credit score for unsecured deck financing and reserve their
+            best rates for higher scores. A soft-pull pre-qualification returns lender offers without affecting your
+            credit score. This page does not publish a rate.
           </p>
         </div>
       </section>
@@ -134,13 +132,10 @@ export default function CreditScoreDeckFinancingPage() {
             What We See on Northern Virginia Financed Projects
           </p>
           <p data-speakable style={{ marginBottom: 0, lineHeight: 1.7 }}>
-            Most of our financed-deck clients in Loudoun, Fairfax, and Prince William counties fall in the{' '}
-            <strong>700–740 FICO range</strong> and qualify at <strong>9–11% APR over 10-year terms</strong>. Clients with
-            scores in the 620–680 range still qualify through Enhancify&apos;s partner-lender network, usually at higher
-            APRs (typically 13–18%) and often on longer 15-year terms to keep the monthly payment comfortable. For credit
-            below 620, the most common paths we see are HELOC against home equity (lower APR because the home is
-            collateral) and waiting 4–8 months while paying down credit card balances to raise the score above 660 before
-            re-qualifying.
+            Most of our financed-deck clients in Loudoun, Fairfax, and Prince William counties have stronger credit
+            scores. The lender sets the rate. Clients with lower scores sometimes still qualify through a lender
+            network, often on a longer term. For lower scores, common paths are a home-equity line secured by the home
+            and paying down balances before applying again. This page does not publish a rate.
           </p>
         </div>
       </section>
@@ -161,19 +156,16 @@ export default function CreditScoreDeckFinancingPage() {
 
           <h2 style={{ ...S.h2, marginTop: 0 }}>APR and Approval by Credit Score Band</h2>
           <p style={S.p}>
-            The table below shows typical 2026 home-improvement APR ranges by FICO credit score band, plus the
-            corresponding monthly payment on a deck at the lower end of each band&apos;s APR range, financed
-            over 10 years. These are typical Northern Virginia lender ranges via aggregators like Enhancify.
+            The table names credit-score bands and what approval tends to look like. It does not publish a rate,
+            a payment, or an interest total. The lender sets those after a soft-pull pre-qualification.
           </p>
           <div style={{ overflowX: 'auto', marginBottom: '1.5rem' }}>
             <table style={{ width: '100%', borderCollapse: 'collapse' }}>
               <thead>
                 <tr>
-                  <th style={S.th}>Credit Score</th>
+                  <th style={S.th}>Credit score</th>
                   <th style={S.th}>Tier</th>
-                  <th style={S.th}>Typical APR</th>
-                  <th style={S.th}>priced in a written estimate after a site visit Monthly (10y)</th>
-                  <th style={S.th}>priced in a written estimate after a site visit Total Interest (10y)</th>
+                  <th style={S.th}>What approval tends to look like</th>
                 </tr>
               </thead>
               <tbody>
@@ -181,9 +173,7 @@ export default function CreditScoreDeckFinancingPage() {
                   <tr key={row.band} style={{ background: i % 2 ? '#fafafa' : '#fff' }}>
                     <td style={{ ...S.td, fontWeight: 700 }}>{row.band}</td>
                     <td style={S.td}>{row.tier}</td>
-                    <td style={S.td}>{row.apr}</td>
-                    <td style={{ ...S.td, color: 'var(--color-primary)', fontWeight: 600 }}>{row.monthly30k}</td>
-                    <td style={{ ...S.td, color: '#555' }}>{row.interest30k}</td>
+                    <td style={S.td}>{row.approval}</td>
                   </tr>
                 ))}
               </tbody>
@@ -191,9 +181,8 @@ export default function CreditScoreDeckFinancingPage() {
           </div>
           <div style={{ background: '#fff8f1', border: '1px solid #f4d2bd', borderRadius: 8, padding: '1rem 1.25rem', marginBottom: '1.25rem' }}>
             <p data-speakable style={{ margin: 0, fontWeight: 600 }}>
-              A deck financed at 9% APR over 10 years costs priced in a written estimate after a site visit total — priced in a written estimate after a site visit in interest.
-              At 16% APR the same loan costs about priced in a written estimate after a site visit total — priced in a written estimate after a site visit in interest, a difference over the
-              life of the loan for the same project amount.
+              The lender sets the rate and the payment after reviewing the project. This page does not publish a rate,
+              a monthly payment, or an interest total.
             </p>
           </div>
 
@@ -207,7 +196,7 @@ export default function CreditScoreDeckFinancingPage() {
             <li>Pre-qualified APR for your credit profile</li>
             <li>Maximum loan amount</li>
             <li>Available term lengths (typically 5, 10, 15 years)</li>
-            <li>Whether promotional 0% offers apply to your profile</li>
+            <li>Whether a promotional zero-interest offer applies to your profile</li>
             <li>Estimated monthly payment at each term</li>
           </ul>
 
@@ -238,9 +227,8 @@ export default function CreditScoreDeckFinancingPage() {
             <Link href="/deck-payment-estimator" style={{ color: 'var(--color-primary)', fontWeight: 600 }}>
               deck payment estimator
             </Link>{' '}
-            lets you input an APR you expect to qualify for. Use the table above to pick a starting APR by your credit
-            band. After pre-qualification returns your real number, re-run the estimator with the actual APR for an
-            accurate monthly payment.
+            lets you enter a rate you expect. After pre-qualification returns the lender's number, use that rate
+            in the estimator. This page does not publish a rate.
           </p>
 
           <h2 style={S.h2}>Related Financing Pages</h2>

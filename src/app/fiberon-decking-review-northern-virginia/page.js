@@ -23,7 +23,7 @@ const faqs = [
   },
   {
     q: 'How does Fiberon compare to Trex in price?',
-    a: 'Fiberon Symmetry (their mid-range line) runs priced in a written estimate after a site visit per linear foot for decking boards — similar to Trex Enhance. Fiberon Concordia (their premium) is priced near Trex Transcend at priced in a written estimate after a site visit per linear foot. Installed costs in Northern Virginia are comparable for similarly sized projects.',
+    a: 'Fiberon Symmetry and Fiberon Concordia are priced in a written estimate after a site visit. Installed cost for a similar project is comparable to the Trex lines we install.',
   },
   {
     q: 'Is Fiberon decking good for the Northern Virginia climate?',
@@ -72,12 +72,12 @@ export default function FiberonReviewPage() {
 
         <h3>Fiberon Symmetry (Mid-Range)</h3>
         <p>
-          Symmetry is their most popular line — four-sided PET (polyethylene terephthalate) cap, 16 colors including realistic wood-grain patterns, hidden fastener compatible. Warranty: 25 years fade/stain, 30 years structural. This is Fiberon's direct competitor to <Link href="/trex-decks">Trex Enhance</Link> and <Link href="/services/new-decks">TimberTech Terrain</Link>. Price point: priced in a written estimate after a site visit per linear foot (materials only, 5/4x6 boards).
+          Symmetry is their most popular line — four-sided PET (polyethylene terephthalate) cap, 16 colors including realistic wood-grain patterns, hidden fastener compatible. Warranty: 25 years fade/stain, 30 years structural. This is Fiberon's direct competitor to <Link href="/trex-decks">Trex Enhance</Link> and <Link href="/services/new-decks">TimberTech Terrain</Link>. The board price is in a written estimate after a site visit.
         </p>
 
         <h3>Fiberon Concordia (Premium)</h3>
         <p>
-          Concordia is Fiberon's answer to <Link href="/trex-transcend-review-northern-virginia">Trex Transcend</Link> and TimberTech Vintage Collection. Deep embossed wood grain, multi-tonal coloring, 30-year warranty. Price: priced in a written estimate after a site visit per linear foot. Available in 8 colors. Concordia is the Fiberon line most comparable to what we install most frequently on Loudoun County and Fairfax County homes.
+          Concordia is Fiberon's answer to <Link href="/trex-transcend-review-northern-virginia">Trex Transcend</Link> and TimberTech Vintage Collection. Deep embossed wood grain, multi-tonal coloring, 30-year warranty. The price is in a written estimate after a site visit. Available in 8 colors. Concordia is the Fiberon line most comparable to what we install most frequently on Loudoun County and Fairfax County homes.
         </p>
 
         <h2>How Fiberon Performs in Northern Virginia's Climate</h2>

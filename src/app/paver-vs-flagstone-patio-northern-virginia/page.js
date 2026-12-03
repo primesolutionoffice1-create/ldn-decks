@@ -19,7 +19,7 @@ export const metadata = buildMetadata({
 const faqs = [
   {
     q: "Is a paver or flagstone patio cheaper?",
-    a: "Concrete pavers are often a different installed scope than natural flagstone. Pavers: priced in a written estimate. Flagstone: priced in a written estimate. For a 300 sqft patio, that's priced in a written estimate after a site visit for pavers vs priced in a written estimate after a site visit for flagstone. Pavers are 30-50% cheaper for the same area.",
+    a: "Concrete pavers are often a different installed scope than natural flagstone. Pavers: priced in a written estimate. Flagstone: priced in a written estimate. A patio in either material is priced in a written estimate after a site visit.",
   },
   {
     q: "Which lasts longer pavers or flagstone?",
@@ -110,7 +110,7 @@ export default function PaverVsFlagstonePage() {
 
           <h2 style={S.h2}>When to Choose Pavers</h2>
           <ul style={{ paddingLeft: '1.5rem', marginBottom: '2rem' }}>
-            <li style={{ marginBottom: '0.5rem', lineHeight: 1.7 }}><strong>Budget priority:</strong> 30–50% less than flagstone for the same area</li>
+            <li style={{ marginBottom: '0.5rem', lineHeight: 1.7 }}><strong>Budget priority:</strong> a different installed scope than flagstone for the same area. The price is in a written estimate after a site visit.</li>
             <li style={{ marginBottom: '0.5rem', lineHeight: 1.7 }}><strong>Pool surrounds:</strong> Uniform surface, excellent slip resistance, cool underfoot in lighter colors</li>
             <li style={{ marginBottom: '0.5rem', lineHeight: 1.7 }}><strong>Driveway extensions:</strong> Designed for vehicle weight, easy to repair</li>
             <li style={{ marginBottom: '0.5rem', lineHeight: 1.7 }}><strong>Modern/contemporary home:</strong> Geometric patterns complement clean architectural lines</li>
