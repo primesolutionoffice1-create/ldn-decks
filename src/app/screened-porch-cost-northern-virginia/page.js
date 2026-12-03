@@ -21,7 +21,11 @@ const DATE_MODIFIED_LABEL = 'December 3, 2026';
 const PORCH_PRICE_BLOCK =
   'A roofed or screened porch with an attached open deck was $77,000–$112,500 in recent written quotes.';
 const description = `${PORCH_PRICE_BLOCK} A written estimate is the only project price.`;
-const porchAnswer = `${PORCH_PRICE_BLOCK} Those are quoted prices, not guarantees. The written estimate after a site visit is the only project price.`;
+const directAnswer = `${PORCH_PRICE_BLOCK} Screening an existing deck or porch is priced in a written estimate after a site visit.`;
+const costByType = [
+  ['A new roofed or screened porch with an attached open deck', '$77,000–$112,500 (recent written quotes)'],
+  ['Screening an existing deck or porch', 'Priced in a written estimate after a site visit'],
+];
 
 export const metadata = buildMetadata({
   path: PAGE_PATH,
@@ -31,9 +35,9 @@ export const metadata = buildMetadata({
 });
 
 const faqs = [
-  { q: 'How much does a screened porch cost in Northern Virginia?', a: porchAnswer },
+  { q: 'How much does a screened porch cost in Northern Virginia?', a: directAnswer },
   { q: 'Is a screened porch worth it?', a: 'Resale recovery is not a fixed percentage. The 2025 Cost vs Value report does not include a screened porch category, so this page does not publish an ROI figure. Loudoun Decks prices each porch in a written estimate.' },
-  { q: 'Can you add screens to an existing deck?', a: 'Often yes, if the framing can carry the added roof. The $77,000–$112,500 range is for a new roofed or screened porch built with an attached open deck, from recent written quotes. It is not the price for screening an existing deck. Screening an existing deck is priced from a site visit and a written quote, based on size, the roof, and the framing.' },
+  { q: 'Can you add screens to an existing deck?', a: 'Often yes, if the framing can carry the added roof. The $77,000–$112,500 range is for a new roofed or screened porch built with an attached open deck, from recent written quotes. It is not the price for screening an existing deck or porch. Screening an existing deck or porch is priced in a written estimate after a site visit.' },
   { q: 'What are EZE-Breeze windows?', a: 'Vinyl panels that convert a screened porch into a 3-season room. Slide up for airflow, close for wind and rain protection. EZE-Breeze was part of some roofed porch quotes inside the $77,000–$112,500 porch-and-deck set from recent written quotes. That is not a separate price and not a guarantee. The written estimate after a site visit is the only project price.' },
   { q: 'What changes a screened porch estimate the most?', a: 'Footprint and roof shape move the written estimate more than any single finish. A shed roof off the existing eave is a smaller roof scope than a gable or hip roof. The screening system, floor finish, ceiling, and electrical rough-in are separate lines in the same estimate. This page does not publish a price for each line.' },
   { q: 'How long does a screened porch take?', a: 'The schedule depends on HOA review, county plan review, material lead times, and the construction scope. The written estimate states the schedule for that property.' },
@@ -107,7 +111,25 @@ export default function ScreenedPorchCostPage() {
       <section style={{ background: '#fff3e0', borderLeft: '4px solid var(--color-primary)', padding: '1.5rem 0' }} data-speakable="true">
         <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
           <p style={{ fontWeight: 600, marginBottom: '0.5rem' }}>Quick Answer:</p>
-          <p data-speakable>{porchAnswer}</p>
+          <p data-speakable>{directAnswer}</p>
+          <h2 style={{ fontSize: '1.15rem', fontWeight: 700, margin: '1rem 0 0.75rem' }}>Cost by project type</h2>
+          <div style={{ overflowX: 'auto' }}>
+            <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.95rem', background: '#fff' }}>
+              <thead>
+                <tr>
+                  {['Project type', 'Cost'].map((heading) => <th key={heading} style={S.th}>{heading}</th>)}
+                </tr>
+              </thead>
+              <tbody>
+                {costByType.map(([type, cost]) => (
+                  <tr key={type}>
+                    <th style={{ ...S.td, fontWeight: 600 }}>{type}</th>
+                    <td style={S.td}>{cost}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
         </div>
       </section>
 
