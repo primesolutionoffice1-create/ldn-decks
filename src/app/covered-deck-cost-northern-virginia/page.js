@@ -12,12 +12,13 @@ import NamedAuthor from '@/components/NamedAuthor';
 import AboveFoldCTA from '@/components/AboveFoldCTA';
 import { buildMetadata } from '@/lib/seo';
 import QuotedPricesBlock from '@/components/QuotedPricesBlock';
-import { OPEN_DECK_QUOTED, PORCH_QUOTED, QUOTE_SOURCE, REVIEWED_ISO } from '@/lib/quotedPrices';
+import { OPEN_DECK_QUOTED, PORCH_QUOTED, QUOTE_SOURCE, ROOF_ONLY_PUBLIC_CTA } from '@/lib/quotedPrices';
+import { ESTIMATE_URL, linkEstimateUrl } from '@/components/linkEstimateUrl';
 
 const PATH = '/covered-deck-cost-northern-virginia';
 const PAGE_TITLE = 'Covered Deck Cost in Northern Virginia';
-const UPDATED = REVIEWED_ISO;
-const DESCRIPTION = 'Loudoun Decks 2026 quoted prices: a roofed or screened porch with an attached open deck about $77,000–$112,500, and a roof-only 10×12 shed roof at $17,013. External benchmarks are labeled below.';
+const UPDATED = '2026-12-03';
+const DESCRIPTION = `Loudoun Decks 2026 quoted prices: a roofed or screened porch with an attached open deck about $77,000–$112,500. ${ROOF_ONLY_PUBLIC_CTA} External benchmarks are labeled below.`;
 
 const deckBenchmark = 'For a simple, low-height composite deck with standard railing and without complex stairs or elevation, external 2026 benchmarks put installed cost at $35–$80 per square foot (RemodelCalculators, reviewed October 11, 2026, https://remodelcalculators.com/deck-cost ; Angi lists $30–$60 per square foot for deck construction, updated September 24, 2026, https://www.angi.com/articles/how-much-does-it-cost-build-deck.htm). For 300 sq ft that is about $10,500–$24,000 for the deck only. These are national planning estimates, not Loudoun Decks prices or quotes. The range excludes a roof, a pergola, screens, permits, demolition, and elevation.';
 
@@ -40,7 +41,7 @@ const roofTypes = [
   {
     name: 'Solid or louvered roof',
     desc: 'A fixed shingle roof sheds rain. Adjustable louvers can open for light and close for cover.',
-    notes: 'This is a different structure from the open pergola in the Angi benchmark. This quote set does not include a louvered roof price. A roof-only 10×12 shed roof was $17,013.',
+    notes: `This is a different structure from the open pergola in the Angi benchmark. This quote set does not include a louvered roof price. ${ROOF_ONLY_PUBLIC_CTA}`,
   },
   {
     name: 'Hip or gable roof',
@@ -161,9 +162,15 @@ function LinkedText({ text }) {
     if (match.index > last) nodes.push(text.slice(last, match.index));
     const url = match[0];
     nodes.push(
-      <a key={`${i}-${url}`} href={url} target="_blank" rel="noopener noreferrer" style={S.link}>
-        {url}
-      </a>
+      url === ESTIMATE_URL ? (
+        <Link key={`${i}-${url}`} href="/get-estimate" style={S.link}>
+          {url}
+        </Link>
+      ) : (
+        <a key={`${i}-${url}`} href={url} target="_blank" rel="noopener noreferrer" style={S.link}>
+          {url}
+        </a>
+      )
     );
     last = match.index + url.length;
     i += 1;
@@ -250,7 +257,7 @@ export default function CoveredDeckCostPage() {
             <div key={r.name} style={{ background: '#f9f9f9', border: '1px solid #e5e5e5', borderRadius: 12, padding: '1.5rem', marginBottom: '1rem' }}>
               <h3 style={{ ...S.h3, margin: '0 0 0.5rem' }}>{r.name}</h3>
               <p style={{ ...S.p, color: '#444', fontSize: '0.95rem', marginBottom: '0.25rem' }}>{r.desc}</p>
-              <p style={{ ...S.p, fontSize: '0.9rem', color: '#555', marginBottom: 0 }}>{r.notes}</p>
+              <p style={{ ...S.p, fontSize: '0.9rem', color: '#555', marginBottom: 0 }}>{linkEstimateUrl(r.notes, r.name)}</p>
             </div>
           ))}
 

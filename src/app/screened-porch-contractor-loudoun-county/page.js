@@ -49,7 +49,7 @@ export default function Page() {
         { href: '/deck-resurfacing-loudoun-county', label: 'Deck resurfacing in Loudoun County' },
         { href: '/patio-contractor-loudoun-county', label: 'Patio contractor in Loudoun County' },
       ]}
-      dateModified="2026-11-17"
+      dateModified="2026-12-03"
       faqs={[
         {
           q: 'Who builds screened porches in Loudoun County?',

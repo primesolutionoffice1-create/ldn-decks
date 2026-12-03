@@ -52,7 +52,7 @@ export default function Page() {
         { href: '/deck-resurfacing-fairfax-county', label: 'Deck resurfacing in Fairfax County' },
         { href: '/patio-contractor-fairfax-county', label: 'Patio contractor in Fairfax County' },
       ]}
-      dateModified="2026-11-17"
+      dateModified="2026-12-03"
       faqs={[
         {
           q: 'Who builds screened porches in Fairfax County?',

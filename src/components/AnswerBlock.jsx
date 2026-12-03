@@ -1,4 +1,5 @@
 import { PARTNER_SENTENCE } from '@/lib/partnerBrands';
+import { linkEstimateUrl } from '@/components/linkEstimateUrl';
 
 export const QUOTE_PRICE_LABEL =
   'Loudoun Decks 2026 quoted prices (Sep–Oct 2026 quotes); your written estimate is the only price.';
@@ -19,7 +20,7 @@ export default function AnswerBlock({ where, price, timeline = null }) {
     >
       {lines.map((line) => (
         <p key={line.slice(0, 24)} style={{ margin: '0 0 0.35rem', fontSize: '0.98rem', lineHeight: 1.55 }}>
-          {line}
+          {linkEstimateUrl(line, line.slice(0, 16))}
         </p>
       ))}
       <p style={{ margin: '0.55rem 0 0.35rem', fontSize: '0.98rem', lineHeight: 1.55 }}>{PARTNER_SENTENCE}</p>
