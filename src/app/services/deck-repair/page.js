@@ -17,11 +17,10 @@ import NamedAuthor from '@/components/NamedAuthor';
 import GeoAnswerBlock from '@/components/GeoAnswerBlock';
 import DecisionSupportSection from '@/components/DecisionSupportSection';
 import { BUSINESS, FOUNDER_ID, ORG_ID, WEBSITE_ID } from '@/lib/business';
-import { OPEN_DECK_RANGE, QUOTE_LABEL, QUOTE_SOURCE } from '@/lib/quotedPrices';
 
 const PAGE_TITLE = 'Deck Repair Near Me in Northern Virginia | Loudoun Decks';
 const PAGE_DESCRIPTION = 'Deck repair in Loudoun, Fairfax, and Prince William. Inspection of rot, railings, and ledgers. Written estimate. Call (571) 655-7207.';
-const PAGE_UPDATED = '2026-12-03';
+const PAGE_UPDATED = '2026-11-25';
 const PAGE_URL = 'https://ldndecks.com/services/deck-repair';
 
 // buildMetadata trims descriptions to 155 characters. The published title and
@@ -74,12 +73,12 @@ const repairInclusions = [
 
 const repairFAQs = [
   {
-    q: 'Can a handyman rebuild a deck?',
-    a: 'A rebuild is structural work, not a small handyman repair. Loudoun Decks inspects posts, ledgers, joists, stairs, and railings first. Some deck repairs may not need permits when they are minor and non-structural, but structural repairs can trigger permit or inspection requirements. Ledger work, footings, stairs, guardrails, framing changes, and major load-bearing corrections should be reviewed under the county rules for that property before work begins. Widespread decay, movement, failing footings, or inadequate connections may require replacement or substantial rebuilding. The written estimate after that inspection is the project scope.',
+    q: 'When does a deck repair become a rebuild?',
+    a: 'A deck repair may be enough when an assessment confirms isolated damage and an otherwise suitable structure. A repair becomes a rebuild when structural problems are widespread, repeated, or tied to the deck main load path. Serious ledger issues, failing footings, extensive rot, unstable stairs, leaning rail posts, or major framing movement usually point toward replacement or substantial rebuilding rather than a cosmetic repair. Replacing surface boards does not resolve a structural problem. The written estimate after that inspection is the project scope.',
   },
   {
-    q: 'Do I need a permit to build a deck in Virginia?',
-    a: 'This site does not publish one Virginia-wide deck permit rule. The county that reviews the property sets the requirement. Loudoun County states that all decks require both a building permit and a zoning permit, and incorporated towns can differ. Fairfax County requires a building permit for a deck attached to the house, over 200 square feet, more than 18 inches above grade, or within a setback or easement. Prince William County requires a permit when a deck is attached to the house, over 200 square feet, more than 30 inches above grade, or within a setback or easement. Arlington County requires a permit for any deck attached to the house, or any freestanding deck 30 inches or more above grade. Read the Loudoun County deck permit guide, the Fairfax County deck permit guide, the Prince William County deck permit guide, and the Arlington County deck permit guide, and confirm the current county instructions before work starts.',
+    q: 'Does a deck repair need a permit in Virginia?',
+    a: 'This site does not publish one Virginia-wide rule for a deck repair. Some deck repairs may not need permits when they are minor and non-structural, but structural repairs can trigger permit or inspection requirements. Ledger work, footings, stairs, guardrails, framing changes, and major load-bearing corrections should be reviewed under the county rules for that property before work begins. Loudoun County states that all decks require both a building permit and a zoning permit, and incorporated towns can differ. Fairfax County requires a building permit for a deck attached to the house, over 200 square feet, more than 18 inches above grade, or within a setback or easement. Prince William County requires a permit when a deck is attached to the house, over 200 square feet, more than 30 inches above grade, or within a setback or easement. Arlington County requires a permit for any deck attached to the house, or any freestanding deck 30 inches or more above grade. Read the Loudoun County deck permit guide, the Fairfax County deck permit guide, the Prince William County deck permit guide, and the Arlington County deck permit guide, and confirm the current county instructions before the repair starts.',
     links: [
       { phrase: 'Loudoun County deck permit guide', href: '/deck-permit-loudoun-county-virginia' },
       { phrase: 'Fairfax County deck permit guide', href: '/deck-permit-fairfax-county-virginia' },
@@ -88,8 +87,8 @@ const repairFAQs = [
     ],
   },
   {
-    q: 'What does it cost to build a deck in Virginia?',
-    a: `${QUOTE_LABEL}: ${OPEN_DECK_RANGE.replace('most around', 'most jobs around')} ${QUOTE_SOURCE}`,
+    q: 'What does a typical deck repair job include?',
+    a: 'A deck repair starts with an inspection of the posts, ledger, joists, stairs, and railings. The written scope can include replacement of a rotted support post, correction of a sinking or uneven deck, railing and stair repairs, ledger and joist reinforcement, and sealing of exposed framing when that work is part of the approved scope. The inspection decides which of those items belong in the job. The written estimate after the site visit is the project price.',
   },
   {
     q: "Can a rotted deck post be replaced without tearing down the whole deck?",
