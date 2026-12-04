@@ -31,7 +31,7 @@ export default function StampedConcretePage() {
   return (
     <>
       <JsonLd data={faqSchema} />
-      <WebPageSchema dateModified="2026-10-18" url="https://ldndecks.com/stamped-concrete-patio-northern-virginia" name="Stamped Concrete Patio Contractor Northern Virginia | 2026" description="Stamped concrete patio contractor in Northern Virginia. 2026 cost: depend on size, material, and access across Loudoun, Fairfax &amp; Prince William. Slate, flagstone, brick, wood plank patterns. Freeze-thaw realities explained." speakable />
+      <WebPageSchema dateModified="2026-10-18" url="https://ldndecks.com/stamped-concrete-patio-northern-virginia" name="Stamped Concrete Patio Contractor Northern Virginia | 2026" description="Stamped concrete patio contractor in Northern Virginia, serving Loudoun, Fairfax, and Prince William. Slate, flagstone, brick, and wood-plank patterns. Freeze-thaw realities explained." speakable />
       {/* Full-width Hero Image Section */}
       <section style={{ position: 'relative', width: '100%', height: '70vh', minHeight: '500px', overflow: 'hidden' }}>
         <Image

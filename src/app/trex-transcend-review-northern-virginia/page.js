@@ -231,9 +231,9 @@ export default function TrexTranscendReviewPage() {
           {/* ===== Real Projects ===== */}
           <h2 style={{ ...S.h2, marginTop: '2.5rem' }}>Trex Transcend on Real Northern Virginia Projects</h2>
           {[
-            { price: 'Varies with size and railing', color: 'Havana Gold', location: 'Ashburn', size: '350 sqft', detail: 'Single-level deck with picture-frame border and Trex Signature railings. Brambleton HOA approved. After 2 years: zero fade, zero staining, zero maintenance beyond seasonal washing.' },
+            { price: 'Varies by size and materials', color: 'Havana Gold', location: 'Ashburn', size: '350 sqft', detail: 'Single-level deck with picture-frame border and Trex Signature railings. Brambleton HOA approved. After 2 years: zero fade, zero staining, zero maintenance beyond seasonal washing.' },
             { price: 'Varies by size and materials', color: 'Spiced Rum', location: 'Leesburg', size: '480 sqft (two-level)', detail: 'Multi-level deck with cascading stairs and integrated LED lighting. The warm Spiced Rum tone complements the home\'s stone facade perfectly. Homeowner reports using the deck daily from April through October.' },
-            { price: 'Varies with size and railing', color: 'Island Mist', location: 'Reston', size: '400 sqft', detail: 'Modern deck with cable railings. Client chose Island Mist specifically for heat management their deck gets full afternoon sun. After 18 months: significantly cooler than their neighbor\'s dark composite and still looks brand new.' },
+            { price: 'Varies by size and materials', color: 'Island Mist', location: 'Reston', size: '400 sqft', detail: 'Modern deck with cable railings. Client chose Island Mist specifically for heat management their deck gets full afternoon sun. After 18 months: significantly cooler than their neighbor\'s dark composite and still looks brand new.' },
           ].map((p, i) => (
             <div key={i} style={{ background: '#f9f9f9', borderRadius: 8, padding: '1.5rem', marginBottom: '1rem' }}>
               <h3 style={{ fontSize: '1.1rem', fontWeight: 600, marginBottom: '0.5rem' }}>{p.price} {p.color}, {p.location} ({p.size})</h3>

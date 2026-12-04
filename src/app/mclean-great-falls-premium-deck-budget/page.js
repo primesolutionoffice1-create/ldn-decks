@@ -100,7 +100,7 @@ export default function MclenGreatFallsPremiumPage() {
         datePublished="2026-05-27"
         dateModified="2026-10-18"
       />
-      <WebPageSchema dateModified="2026-10-18" url={`https://ldndecks.com${PATH}`} name="McLean &amp; Great Falls Premium Deck Budget Guide (2026)" description="Premium deck cost in McLean and Great Falls VA — projects depend on size, material, railing, and access with AZEK Vintage, cable railings, integrated lighting, and covered structures." speakable />
+      <WebPageSchema dateModified="2026-10-18" url={`https://ldndecks.com${PATH}`} name="McLean &amp; Great Falls Premium Deck Budget Guide (2026)" description="Premium deck planning in McLean and Great Falls VA, including AZEK Vintage, cable railings, integrated lighting, and covered structures." speakable />
 
       <section style={{ background: 'var(--color-dark)', color: '#fff', padding: '4rem 0' }}>
         <div style={S.container}>

@@ -31,7 +31,7 @@ export default function DeckEnclosurePage() {
   return (
     <>
       <JsonLd data={faqSchema} />
-      <WebPageSchema dateModified="2026-10-18" url="https://ldndecks.com/deck-enclosure-ideas-northern-virginia" name="Deck Enclosure Ideas (Northern VA)" description="Enclose your existing deck: screens (depend on size, material, railing, and access), EZE-Breeze 3-season (depend on size, material, railing, and access), full sunroom (depend on size, material, railing, and access). Extend outdoor season to 9-10 months." speakable />
+      <WebPageSchema dateModified="2026-10-18" url="https://ldndecks.com/deck-enclosure-ideas-northern-virginia" name="Deck Enclosure Ideas (Northern VA)" description="Enclose your existing deck with screens, an EZE-Breeze three-season room, or a full sunroom. Extend the outdoor season to 9-10 months." speakable />
       <section style={{ background: 'var(--color-dark)', color: '#fff', padding: '4rem 0' }}>
         <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
           <h1 style={{ fontSize: '2.5rem', fontWeight: 700, marginBottom: '1rem' }}>Deck Enclosure Ideas for Northern Virginia</h1>

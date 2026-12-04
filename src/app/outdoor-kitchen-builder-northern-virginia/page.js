@@ -35,7 +35,7 @@ export default function OutdoorKitchenPage() {
   return (
     <>
       <JsonLd data={faqSchema} />
-      <WebPageSchema dateModified="2026-10-18" url="https://ldndecks.com/outdoor-kitchen-builder-northern-virginia" name="Outdoor Kitchen Builder in Northern Virginia | Design &amp; Build" description="Custom outdoor kitchens in Northern Virginia depend on size, material, railing, and access. Grill islands, pizza ovens, bars, full kitchens. Permits handled. Free estimate." speakable />
+      <WebPageSchema dateModified="2026-10-18" url="https://ldndecks.com/outdoor-kitchen-builder-northern-virginia" name="Outdoor Kitchen Builder in Northern Virginia | Design &amp; Build" description="Custom outdoor kitchens in Northern Virginia: grill islands, pizza ovens, bars, and full kitchens. Permits handled. Free estimate." speakable />
       <ServiceSchema
         name="Outdoor Kitchen Construction"
         description="Custom outdoor kitchen design and build in Northern Virginia. Built-in grills, bars, pizza ovens, countertops, and island configurations."

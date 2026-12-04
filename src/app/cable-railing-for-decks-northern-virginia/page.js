@@ -32,7 +32,7 @@ export default function CableRailingPage() {
   return (
     <>
       <JsonLd data={faqSchema} />
-      <WebPageSchema dateModified="2026-10-18" url="https://ldndecks.com/cable-railing-for-decks-northern-virginia" name="Cable Railing for Decks (NoVA)" description="Cable railing depend on size, material, railing, and access in Northern Virginia. Horizontal vs vertical, VA code requirements &amp; HOA considerations. We install all types." speakable />
+      <WebPageSchema dateModified="2026-10-18" url="https://ldndecks.com/cable-railing-for-decks-northern-virginia" name="Cable Railing for Decks (NoVA)" description="Cable railing for decks in Northern Virginia. Horizontal versus vertical runs, Virginia code requirements, and HOA considerations. We install all types." speakable />
       <section style={{ background: 'var(--color-dark)', color: '#fff', padding: '4rem 0' }}>
         <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
           <h1 style={{ fontSize: '2.5rem', fontWeight: 700, marginBottom: '1rem' }}>Cable Railing for Decks in Northern Virginia</h1>

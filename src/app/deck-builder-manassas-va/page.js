@@ -82,12 +82,12 @@ const manassasFaqSchema = {
 };
 
 const manassasServices = [
-  { title: 'New Composite Decks', range: 'Depends on size, material, and access after a site visit', link: '/services/new-decks' },
-  { title: 'Deck Resurfacing', range: 'Depends on size, material, and access after a site visit', link: '/services/deck-resurfacing' },
-  { title: 'Screened Porches', range: 'Depends on size, material, and access after a site visit', link: '/services/porches' },
-  { title: 'Pergolas & Gazebos', range: 'Depends on size, material, and access after a site visit', link: '/services/gazebo-pergola' },
-  { title: 'Paver Patios', range: 'Depends on size, material, and access after a site visit', link: '/services/patios' },
-  { title: 'Privacy Fencing', range: 'Depends on size, material, and access after a site visit', link: '/services/fence' },
+  { title: 'New Composite Decks', range: 'Varies by size and materials', link: '/services/new-decks' },
+  { title: 'Deck Resurfacing', range: 'Varies by size and materials', link: '/services/deck-resurfacing' },
+  { title: 'Screened Porches', range: 'Varies by size and materials', link: '/services/porches' },
+  { title: 'Pergolas & Gazebos', range: 'Varies by size and materials', link: '/services/gazebo-pergola' },
+  { title: 'Paver Patios', range: 'Varies by size and materials', link: '/services/patios' },
+  { title: 'Privacy Fencing', range: 'Varies by size and materials', link: '/services/fence' },
 ];
 
 const manassasNeighborhoods = [

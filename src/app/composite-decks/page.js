@@ -126,7 +126,7 @@ const expansionSections = [
 export default function CompositeDecksPage() {
   return (
     <main>
-      <WebPageSchema dateModified="2026-10-18" url="https://ldndecks.com/composite-decks" name="Premier Composite Deck Builder NoVA | Premium Custom Decks" description="Premier composite deck builder in Northern Virginia. Trex product-line planning &amp; TimberTech and AZEK product planning. Custom low-maintenance decks depend on size, material, railing, and access in Ashburn, Fairfax &amp; Leesburg." speakable />
+      <WebPageSchema dateModified="2026-10-18" url="https://ldndecks.com/composite-decks" name="Premier Composite Deck Builder NoVA | Premium Custom Decks" description="Premier composite deck builder in Northern Virginia. Trex product-line planning &amp; TimberTech and AZEK product planning. Custom low-maintenance decks in Ashburn, Fairfax, and Leesburg." speakable />
       <ServiceSchema
         name="Composite Deck Installation"
         description="Expert composite deck installation in Northern Virginia. Trex, TimberTech and AZEK material planning. manufacturer material warranties."

@@ -117,7 +117,7 @@ export default function PurcellvilleDeckBuilderPage() {
       <ServiceMain
         subtitle="Built for Western Loudoun's Larger Lots"
         title="Deck Builder Purcellville VA  -  Premium Craftsmanship"
-        description="We design decks that match western Loudoun's rural character and mountain views. Composite, cedar and IPE on lots from half an acre to multi-acre properties. Depends on size, material, and access after a site visit."
+        description="We design decks that match western Loudoun's rural character and mountain views. Composite, cedar, and IPE on lots from half an acre to multi-acre properties."
         listItems={[
           "Trex, TimberTech and AZEK material planning  -  plus cedar and IPE builds",
           "Cable & glass railing for Blue Ridge mountain views",

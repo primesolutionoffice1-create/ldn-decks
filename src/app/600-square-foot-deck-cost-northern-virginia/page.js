@@ -97,12 +97,12 @@ export default function SixHundredSqftDeckCostPage() {
                 </tr>
               </thead>
               <tbody>
-                <tr><td style={S.td}>Pressure-treated wood</td><td style={S.td}>Budget</td><td style={S.td}>Varies by size and materials</td><td style={S.td}>depends on size and material</td></tr>
-                <tr><td style={S.td}>Trex Enhance</td><td style={S.td}>Value composite</td><td style={S.td}>Varies by size and materials</td><td style={S.td}>depends on size and material</td></tr>
-                <tr><td style={S.td}>Trex Select</td><td style={S.td}>Mid composite</td><td style={S.td}>Varies by size and materials</td><td style={S.td}>depends on size and material</td></tr>
-                <tr><td style={S.td}>Trex Transcend</td><td style={S.td}>Mid-premium</td><td style={S.td}>Varies by size and materials</td><td style={S.td}>depends on size and material</td></tr>
-                <tr><td style={S.td}>TimberTech PRO</td><td style={S.td}>Mid-premium composite</td><td style={S.td}>Varies by size and materials</td><td style={S.td}>depends on size and material</td></tr>
-                <tr><td style={S.td}>TimberTech AZEK Vintage</td><td style={S.td}>Premium PVC</td><td style={S.td}>Varies by size and materials</td><td style={S.td}>depends on size and material</td></tr>
+                <tr><td style={S.td}>Pressure-treated wood</td><td style={S.td}>Budget</td><td style={S.td}>Varies by size and materials</td><td style={S.td}>Varies by size and materials</td></tr>
+                <tr><td style={S.td}>Trex Enhance</td><td style={S.td}>Value composite</td><td style={S.td}>Varies by size and materials</td><td style={S.td}>Varies by size and materials</td></tr>
+                <tr><td style={S.td}>Trex Select</td><td style={S.td}>Mid composite</td><td style={S.td}>Varies by size and materials</td><td style={S.td}>Varies by size and materials</td></tr>
+                <tr><td style={S.td}>Trex Transcend</td><td style={S.td}>Mid-premium</td><td style={S.td}>Varies by size and materials</td><td style={S.td}>Varies by size and materials</td></tr>
+                <tr><td style={S.td}>TimberTech PRO</td><td style={S.td}>Mid-premium composite</td><td style={S.td}>Varies by size and materials</td><td style={S.td}>Varies by size and materials</td></tr>
+                <tr><td style={S.td}>TimberTech AZEK Vintage</td><td style={S.td}>Premium PVC</td><td style={S.td}>Varies by size and materials</td><td style={S.td}>Varies by size and materials</td></tr>
               </tbody>
             </table>
           </div>

@@ -52,7 +52,7 @@ const brambletonFAQs = [
   },
   {
     q: "What does a composite deck cost in Brambleton?",
-    a: "Brambleton composite decks generally depend on the material line, the size, and site access. Most projects involve replacing builder-grade PT wood with Trex or TimberTech composite on 300-500 sqft suburban lots. Costs depend on size, material tier, railing choice and whether the existing frame can be reused. Your price comes from a written estimate after a site visit."
+    a: "Most Brambleton projects replace builder-grade pressure-treated wood with Trex or TimberTech composite on 300-500 sqft suburban lots. Costs depend on size, material tier, railing choice and whether the existing frame can be reused. Your price comes from a written estimate after a site visit."
   },
   {
     q: "How long does a Brambleton deck project take?",

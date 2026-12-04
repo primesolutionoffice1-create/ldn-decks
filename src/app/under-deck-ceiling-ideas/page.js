@@ -14,14 +14,14 @@ import { PVC_QUOTED, QUOTE_SOURCE, REVIEWED_ISO, REVIEWED_LABEL } from '@/lib/qu
 export const metadata = buildMetadata({
   path: '/under-deck-ceiling-ideas',
   title: 'Under-Deck Ceiling Ideas (5 Options)',
-  description: 'Turn the space under your elevated deck into usable living area. Under-deck drainage systems, ceiling panels, lighting. Depends on size, material, and access after a site visit in Northern Virginia.',
+  description: 'Turn the space under your elevated deck into usable living area. Under-deck drainage systems, ceiling panels, and lighting in Northern Virginia.',
   image: '/social/under-deck-ceiling-ideas-social.png',
 });
 
 const faqSchema = {
   "@context": "https://schema.org", "@type": "FAQPage",
   mainEntity: [
-    { "@type": "Question", name: "How much does an under-deck ceiling system cost?", acceptedAnswer: { "@type": "Answer", text: `${QUOTE_SOURCE} ${PVC_QUOTED} Other under-deck systems on this page depend on size and material after a site visit. Your price comes from a written estimate after a site visit.` } },
+    { "@type": "Question", name: "How much does an under-deck ceiling system cost?", acceptedAnswer: { "@type": "Answer", text: `${QUOTE_SOURCE} ${PVC_QUOTED} Other under-deck systems on this page are quoted the same way. Your price comes from a written estimate after a site visit.` } },
     { "@type": "Question", name: "What is the best under-deck drainage system?", acceptedAnswer: { "@type": "Answer", text: "Trex RainEscape and Zip-UP UnderDeck are the two leading systems. Trex RainEscape is a trough-and-tape system installed above the joists invisible from below. Zip-UP is a panel system that serves as both ceiling and drainage. Both keep the area below 100% dry." } },
     { "@type": "Question", name: "Can I finish the space under my deck?", acceptedAnswer: { "@type": "Answer", text: "Yes an under-deck drainage/ceiling system creates a dry, usable space below. Common uses: patio seating, outdoor kitchen, storage, dog run, hot tub placement. It effectively doubles your outdoor living area on a two-story deck." } },
   ],

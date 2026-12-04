@@ -382,9 +382,9 @@ export default function CompositeDeckBuilderLoudounPage() {
               </thead>
               <tbody>
                 {[
-                  ['Straightforward composite deck', 'Varies with size and railing', 'Ground-level or modest raised deck with standard railing.'],
-                  ['Deck replacement with stairs/railings', 'Varies with size and railing', 'Older wood deck removed and rebuilt with composite surfaces.'],
-                  ['Premium outdoor living deck', 'Varies with size and railing', 'Larger layout, upgraded railing, lighting, privacy, pergola, or porch tie-in.'],
+                  ['Straightforward composite deck', 'Varies by size and materials', 'Ground-level or modest raised deck with standard railing.'],
+                  ['Deck replacement with stairs/railings', 'Varies by size and materials', 'Older wood deck removed and rebuilt with composite surfaces.'],
+                  ['Premium outdoor living deck', 'Varies by size and materials', 'Larger layout, upgraded railing, lighting, privacy, pergola, or porch tie-in.'],
                 ].map((row) => (
                   <tr key={row[0]} style={{ borderTop: '1px solid #eee' }}>
                     {row.map((cell) => <td key={cell} style={{ padding: 18, color: '#333', lineHeight: 1.55 }}>{cell}</td>)}

@@ -22,7 +22,7 @@ export const metadata = buildMetadata({
 const PATH = '/wood-vs-composite-deck-long-term-cost';
 
 const fifteenYear = [
-  { item: 'Upfront cost (350 sqft)', wood: 'Varies by size and materials', composite: 'Varies by size and materials', diff: 'Composite depends on size and material' },
+  { item: 'Upfront cost (350 sqft)', wood: 'Varies by size and materials', composite: 'Varies by size and materials', diff: 'Varies by size and materials' },
   { item: 'Annual stain/seal (15 yrs)', wood: 'Varies by size and materials', composite: 'Varies by size and materials', diff: 'Varies by size and materials' },
   { item: 'Sanding (every 5 yrs)', wood: 'Varies by size and materials', composite: 'Varies by size and materials', diff: 'Varies by size and materials' },
   { item: 'Board replacement (years 8–15)', wood: 'Varies by size and materials', composite: 'Varies by size and materials', diff: 'Varies by size and materials' },
@@ -55,7 +55,7 @@ const faqs = [
   },
   {
     q: 'Does the math change for short-term homeowners?',
-    a: 'Yes. If you\'re planning to sell within 5 years, the resale recoup difference (composite depends on size and material) often justifies the higher upfront cost. Wood is hardest to justify in the 5–10 year horizon — high upfront annual maintenance starts to compound right when you might sell.',
+    a: 'Yes. If you\'re planning to sell within 5 years, the resale difference often justifies the higher upfront cost. Wood is hardest to justify in the 5–10 year horizon — high upfront annual maintenance starts to compound right when you might sell.',
   },
 ];
 

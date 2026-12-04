@@ -31,7 +31,7 @@ export default function DeckLightingPage() {
   return (
     <>
       <JsonLd data={faqSchema} />
-      <WebPageSchema dateModified="2026-10-18" url="https://ldndecks.com/deck-lighting-ideas-northern-virginia" name="Deck Lighting Ideas (Northern VA)" description="8 deck lighting options: post caps, stair risers, under-rail, string lights, recessed, landscape. Costs depend on size, material, railing, and access. Transform your deck for evening use." speakable />
+      <WebPageSchema dateModified="2026-10-18" url="https://ldndecks.com/deck-lighting-ideas-northern-virginia" name="Deck Lighting Ideas (Northern VA)" description="8 deck lighting options: post caps, stair risers, under-rail, string lights, recessed, and landscape. Choose the mix for how you use the deck after dark." speakable />
       <section style={{ background: 'var(--color-dark)', color: '#fff', padding: '4rem 0' }}>
         <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
           <div style={{ position: 'relative', width: '100%', height: '400px', borderRadius: '12px', overflow: 'hidden', marginBottom: '2rem' }}>

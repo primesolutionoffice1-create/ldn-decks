@@ -12,7 +12,7 @@ import NamedAuthor from '@/components/NamedAuthor';
 export const metadata = buildMetadata({
   path: '/pressure-washing-deck-northern-virginia',
   title: 'Deck Pressure Washing in Northern Virginia | LDN Decks',
-  description: 'Pro deck pressure washing in Northern Virginia. Depends on size, material, and access after a site visit for most decks. Removes mold, mildew, oxidation. Safe PSI for wood & composite.',
+  description: 'Pro deck pressure washing in Northern Virginia. Removes mold, mildew, and oxidation. Safe PSI for wood and composite.',
   image: '/social/pressure-washing-deck-northern-virginia-social.png',
 });
 

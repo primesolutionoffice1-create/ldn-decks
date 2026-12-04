@@ -22,11 +22,11 @@ export const metadata = buildMetadata({
 const PATH = '/ashburn-composite-deck-cost-financing';
 
 const neighborhoods = [
-  { name: 'Ashburn Village', deck: 'Varies with size and railing', notes: 'Active architectural review committee; composite + aluminum railings common' },
+  { name: 'Ashburn Village', deck: 'Varies by size and materials', notes: 'Active architectural review committee; composite + aluminum railings common' },
   { name: 'Brambleton', deck: 'Varies by size and materials', notes: 'Larger lot averages; covered decks and pergolas frequent' },
   { name: 'Broadlands', deck: 'Varies by size and materials', notes: 'Mature trees affect joist span and lighting planning' },
   { name: 'Belmont Country Club', deck: 'Varies by size and materials', notes: 'Premium tier preferred; AZEK Vintage common' },
-  { name: 'One Loudoun', deck: 'Varies with size and railing', notes: 'Modern aesthetic — cable railings and dark composite popular' },
+  { name: 'One Loudoun', deck: 'Varies by size and materials', notes: 'Modern aesthetic — cable railings and dark composite popular' },
   { name: 'Stone Ridge', deck: 'Varies by size and materials', notes: 'Newer construction; HOA submission via Inspirica portal' },
 ];
 
@@ -205,10 +205,10 @@ export default function AshburnCompositeDeckCostPage() {
 
           <h2 style={S.h2}>Typical Ashburn Project Examples</h2>
           {[
-            { price: 'Varies with size and railing', loc: 'Ashburn Village', detail: '320 sqft Trex Transcend Tiki Torch with composite railings and stair lights. ARC approved in 3 weeks. 1.5-week build.' },
-            { price: 'Varies with size and railing', loc: 'Brambleton', detail: '420 sqft Trex Signature Whidbey with cable railings on the view side. Pergola add-on. HOA approved. 2.5-week build.' },
-            { price: 'Varies with size and railing', loc: 'Belmont Country Club', detail: '480 sqft TimberTech AZEK Vintage English Walnut, full aluminum railings, recessed stair lighting. ARC approved. 3-week build.' },
-            { price: 'Varies with size and railing', loc: 'Stone Ridge', detail: '300 sqft Trex Enhance Naturals with composite railings — budget tier with strong long-term warranty. 1-week build.' },
+            { price: 'Varies by size and materials', loc: 'Ashburn Village', detail: '320 sqft Trex Transcend Tiki Torch with composite railings and stair lights. ARC approved in 3 weeks. 1.5-week build.' },
+            { price: 'Varies by size and materials', loc: 'Brambleton', detail: '420 sqft Trex Signature Whidbey with cable railings on the view side. Pergola add-on. HOA approved. 2.5-week build.' },
+            { price: 'Varies by size and materials', loc: 'Belmont Country Club', detail: '480 sqft TimberTech AZEK Vintage English Walnut, full aluminum railings, recessed stair lighting. ARC approved. 3-week build.' },
+            { price: 'Varies by size and materials', loc: 'Stone Ridge', detail: '300 sqft Trex Enhance Naturals with composite railings — budget tier with strong long-term warranty. 1-week build.' },
           ].map((p, i) => (
             <div key={i} style={{ background: '#f9f9f9', borderRadius: 8, padding: '1.5rem', marginBottom: '1rem', borderLeft: '4px solid var(--color-primary)' }}>
               <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '0.5rem', flexWrap: 'wrap', gap: '0.5rem' }}>

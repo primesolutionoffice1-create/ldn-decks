@@ -19,7 +19,7 @@ import WebPageSchema from '@/components/WebPageSchema';
 const _meta = buildMetadata({
     path: "/services/porches/screened-porch",
     title: "Screened Porch Builder & Contractor | Northern Virginia",
-    description: "Screened-in porch construction in Loudoun, Fairfax, Prince William VA. NoVA-licensed screened porch contractor. EZE-Breeze, motorized screens, four-season conversions. Depends on size, material, and access after a site visit.",
+    description: "Screened-in porch construction in Loudoun, Fairfax, Prince William VA. NoVA-licensed screened porch contractor. EZE-Breeze, motorized screens, four-season conversions.",
   image: "/social/screened-porch-builder-northern-virginia-social.png",
 });
 export const metadata = {

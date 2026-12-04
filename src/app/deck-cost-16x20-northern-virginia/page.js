@@ -117,8 +117,8 @@ export default function DeckCost16x20Page() {
             and invoice-backed pricing.
           </p>
           {[
-            { price: 'Varies with size and railing', desc: '16x20 Trex Select, Ashburn-style scope', detail: 'Ground-level 16x20 planning scenario in Trex Select Pebble Gray with composite balusters, a single short stair set, and standard fascia. Verify Loudoun permit path and source evidence before use as a source-verified example.' },
-            { price: 'Varies with size and railing', desc: '16x20 Trex Transcend, Reston-style scope', detail: 'Second-story 16x20 planning scenario in Trex Transcend Island Mist with a Charcoal picture-frame border, black aluminum balusters, and stair LED allowance. Verify Fairfax permit, timeline, and photos before publishing as a formal case study.' },
+            { price: 'Varies by size and materials', desc: '16x20 Trex Select, Ashburn-style scope', detail: 'Ground-level 16x20 planning scenario in Trex Select Pebble Gray with composite balusters, a single short stair set, and standard fascia. Verify Loudoun permit path and source evidence before use as a source-verified example.' },
+            { price: 'Varies by size and materials', desc: '16x20 Trex Transcend, Reston-style scope', detail: 'Second-story 16x20 planning scenario in Trex Transcend Island Mist with a Charcoal picture-frame border, black aluminum balusters, and stair LED allowance. Verify Fairfax permit, timeline, and photos before publishing as a formal case study.' },
             { price: 'Varies by size and materials', desc: '16x20 TimberTech AZEK Vintage, McLean-style scope', detail: 'Second-story 16x20 planning scenario using TimberTech AZEK Vintage-style PVC over an above-joist drainage system. Confirm engineering, drainage scope, permit status, and final owner evidence before treating as a source-verified work example.' },
           ].map((p, i) => (
             <div key={i} style={{ background: '#f9f9f9', borderRadius: 8, padding: '1.5rem', marginBottom: '1rem' }}>

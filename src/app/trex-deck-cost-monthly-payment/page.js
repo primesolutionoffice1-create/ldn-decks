@@ -81,7 +81,7 @@ const tiers = [
   {
     name: 'Trex Enhance',
     sub: 'Naturals & Basics — budget tier',
-    range: 'Depends on size, material, and access',
+    range: 'Varies by size and materials',
     warranty: 'See the manufacturer warranty. This page does not state a term.',
     project350: 'Depends on the material line and the railing',
     project500: 'Depends on the material line and the railing',
@@ -90,7 +90,7 @@ const tiers = [
   {
     name: 'Trex Transcend',
     sub: 'Premium composite tier — deeper grain and stronger warranty coverage',
-    range: 'Depends on size, material, and access',
+    range: 'Varies by size and materials',
     warranty: 'See the manufacturer warranty. This page does not state a term.',
     project350: 'Depends on the material line and the railing',
     project500: 'Depends on the material line and the railing',
@@ -99,7 +99,7 @@ const tiers = [
   {
     name: 'Trex Signature',
     sub: 'Luxury composite tier — newest high-end board profile',
-    range: 'Depends on size, material, and access',
+    range: 'Varies by size and materials',
     warranty: 'See the manufacturer warranty. This page does not state a term.',
     project350: 'Depends on the material line and the railing',
     project500: 'Depends on the material line and the railing',

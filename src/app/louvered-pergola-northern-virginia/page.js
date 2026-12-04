@@ -14,7 +14,7 @@ import CallLink from '@/components/CallLink';
 export const metadata = buildMetadata({
   path: '/louvered-pergola-northern-virginia',
   title: 'Louvered Pergola Builder in Northern Virginia',
-  description: 'Motorized and manual louvered pergolas in Northern Virginia — adjustable-roof shade structures over decks and patios. Depends on size, material, and access after a site visit. Free design consultation.',
+  description: 'Motorized and manual louvered pergolas in Northern Virginia — adjustable-roof shade structures over decks and patios. Free design consultation.',
   image: '/social/louvered-pergola-northern-virginia-social.png',
 });
 
