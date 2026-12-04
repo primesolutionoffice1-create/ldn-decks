@@ -8,6 +8,7 @@ import RelatedGuides from '@/components/RelatedGuides';
 import SimpleCTA from '@/components/SimpleCTA';
 import NamedAuthor from '@/components/NamedAuthor';
 import { buildMetadata } from '@/lib/seo';
+import { PARTNER_SENTENCE } from '@/lib/partnerBrands';
 
 export const metadata = buildMetadata({
   path: '/fiberon-decking-review-northern-virginia',
@@ -19,7 +20,7 @@ export const metadata = buildMetadata({
 const faqs = [
   {
     q: 'Does Loudoun Decks install Fiberon composite decking?',
-    a: 'We are a certified Trex and TimberTech/AZEK installer. We do not currently install Fiberon. If you prefer Fiberon, we can discuss the project, but our preferred composite lines — Trex Transcend and TimberTech Vintage Collection — offer comparable or superior warranties with local supplier availability in Northern Virginia.',
+    a: `${PARTNER_SENTENCE} We install AZEK. We do not currently install Fiberon. If you prefer Fiberon, we can discuss the project, but our preferred composite lines — Trex Transcend and TimberTech Vintage Collection — offer comparable or superior warranties with local supplier availability in Northern Virginia.`,
   },
   {
     q: 'How does Fiberon compare to Trex in price?',
@@ -43,7 +44,7 @@ export default function FiberonReviewPage() {
   return (
     <main>
       <WebPageSchema
-        dateModified="2026-10-18"
+        dateModified="2026-11-30"
         url="https://ldndecks.com/fiberon-decking-review-northern-virginia"
         name="Fiberon Decking Review 2026 | How It Compares in Northern Virginia"
         description="Honest Fiberon composite decking review for Northern Virginia homeowners. How Fiberon Symmetry and Good Life compare to Trex and TimberTech in cost, heat, and durability."
@@ -184,7 +185,7 @@ export default function FiberonReviewPage() {
 
       </article>
 
-      <NamedAuthor context="composite decking materials and installation in Northern Virginia" lastUpdated="2026-10-18" />
+      <NamedAuthor context="composite decking materials and installation in Northern Virginia" lastUpdated="2026-11-30" />
 
       <ServicesFAQ
         canonicalUrl="https://ldndecks.com/fiberon-decking-review-northern-virginia"
