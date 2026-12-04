@@ -136,6 +136,23 @@ for (const directive of ['script-src', 'connect-src']) {
     `${directive} must allow cdn.callrail.com and *.callrail.com`
   );
 }
+const scriptSrcLine = nextConfig.split('\n').find((line) => line.includes('"script-src '));
+assert.match(
+  scriptSrcLine,
+  /https:\/\/scripts\.iconnode\.com/,
+  'script-src must allow the WhatConverts script host'
+);
+const connectSrcLine = nextConfig.split('\n').find((line) => line.includes('"connect-src '));
+assert.match(
+  connectSrcLine,
+  /https:\/\/scripts\.iconnode\.com https:\/\/process\.iconnode\.com https:\/\/p\.ksrndkehqnwntyxlhgto\.com/,
+  'connect-src must allow WhatConverts collection hosts'
+);
+assert.match(
+  nextConfig,
+  /Content-Security-Policy-Report-Only/,
+  'CSP must stay report-only'
+);
 
 function runCallRailLoader(consent) {
   const match = layout.match(/function ldnLoadCallRail\(\)\{[\s\S]*?addEventListener\("ldn:consent-accepted",ldnLoadCallRail\);/);
@@ -172,6 +189,72 @@ assert.equal(declinedCallRail.scripts[0].type, 'text/javascript');
 
 const acceptedCallRail = runCallRailLoader(true);
 assert.equal(acceptedCallRail.scripts.length, 1, 'stored consent must insert CallRail swap.js on load');
+
+assert.match(
+  layout,
+  /rel="dns-prefetch" href="https:\/\/scripts\.iconnode\.com"/,
+  'WhatConverts host must be dns-prefetched with the other tracking hosts'
+);
+assert.match(
+  layout,
+  /https:\/\/scripts\.iconnode\.com\/180908\.js/,
+  'WhatConverts profile 180908 must load over https'
+);
+assert.match(
+  layout,
+  /function ldnLoadWhatConverts\(\)\{if\(window\.__ldnWhatConvertsLoaded\|\|!window\.ldnConsentGranted\)return;/,
+  'WhatConverts must not insert its script before optional tracking consent'
+);
+assert.match(
+  layout,
+  /addEventListener\("ldn:consent-accepted",ldnLoadWhatConverts\)/,
+  'WhatConverts must load when the visitor accepts optional tracking'
+);
+const whatConvertsIndex = layout.indexOf('id="whatconverts-tracking"');
+assert.ok(
+  whatConvertsIndex > layout.indexOf('<body>') && whatConvertsIndex < layout.lastIndexOf('</body>'),
+  'WhatConverts loader must sit in the root body, before </body>'
+);
+assert.match(
+  layout.slice(whatConvertsIndex, whatConvertsIndex + 180),
+  /strategy="afterInteractive"/,
+  'WhatConverts loader must use next/script afterInteractive'
+);
+
+function runWhatConvertsLoader(consent) {
+  const match = layout.match(/function ldnLoadWhatConverts\(\)\{[\s\S]*?addEventListener\("ldn:consent-accepted",ldnLoadWhatConverts\);/);
+  assert.ok(match, 'WhatConverts loader source must be executable');
+  const scripts = [];
+  const listeners = {};
+  const context = {
+    window: {
+      ldnConsentGranted: consent,
+      addEventListener(name, fn) { listeners[name] = fn; },
+    },
+    document: {
+      createElement() { return {}; },
+      body: { appendChild(node) { scripts.push(node); } },
+    },
+  };
+  vm.runInNewContext(match[0], context, { filename: 'whatconverts-tracking.js' });
+  return { scripts, listeners, window: context.window };
+}
+
+const declinedWhatConverts = runWhatConvertsLoader(false);
+assert.equal(declinedWhatConverts.scripts.length, 0, 'declined consent must not insert the WhatConverts script');
+declinedWhatConverts.window.ldnConsentGranted = true;
+declinedWhatConverts.listeners['ldn:consent-accepted']();
+assert.equal(declinedWhatConverts.scripts.length, 1, 'accepting consent must insert the WhatConverts script once');
+declinedWhatConverts.listeners['ldn:consent-accepted']();
+assert.equal(declinedWhatConverts.scripts.length, 1, 'a second consent event must not insert WhatConverts twice');
+assert.equal(
+  declinedWhatConverts.scripts[0].src,
+  'https://scripts.iconnode.com/180908.js'
+);
+assert.equal(declinedWhatConverts.scripts[0].type, 'text/javascript');
+
+const acceptedWhatConverts = runWhatConvertsLoader(true);
+assert.equal(acceptedWhatConverts.scripts.length, 1, 'stored consent must insert the WhatConverts script on load');
 
 for (const consentValue of ['accepted', 'declined']) {
   leadPrivacyContext.window = {
