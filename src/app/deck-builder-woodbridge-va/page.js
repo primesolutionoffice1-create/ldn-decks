@@ -50,7 +50,7 @@ const woodbridgeFAQs = [
   },
   {
     q: "What is the cost of a composite deck in Woodbridge?",
-    a: "A professional composite deck in Woodbridge typically ranges from the amount in a written estimate, depending on size, materials, multi-level design, and add-ons like screened porches."
+    a: "A composite deck in Woodbridge follows the size, the board, the railing, and whether you add a second level or a screened porch. Your price comes from a written estimate after a site visit."
   },
   {
     q: "Do Woodbridge HOAs approve composite deck designs?",
@@ -89,7 +89,7 @@ const expansionSections = [
   {
     title: "Composite Decking Specialists for Woodbridge Homes",
     paragraphs: [
-      "The humidity and seasonal weather changes near the Potomac River make composite decking the ideal choice for Woodbridge homeowners. We plan Trex, TimberTech, and AZEK decking options with low-maintenance boards selected for Virginia humidity and freeze-thaw exposure. Projects typically start around a written estimate and scale based on your specific design requirements.",
+      "The humidity and seasonal weather changes near the Potomac River make composite decking the ideal choice for Woodbridge homeowners. We plan Trex, TimberTech, and AZEK decking options with low-maintenance boards selected for Virginia humidity and freeze-thaw exposure. Projects scale with the design, the deck height, the railing, and site access.",
       "We specialize in designing decks that maximize the usable outdoor space of your property, whether you have a steep sloped yard in Lake Ridge or a flat lot. Integrated lighting, custom railings, and built-in seating are standard requests that we execute flawlessly.",
       "Every composite deck proposal in Woodbridge includes manufacturer warranty information for the selected product line and installation practices aligned with published manufacturer guidance."
     ],
@@ -123,7 +123,7 @@ export default function DeckBuilderWoodbridgePage() {
       <ServiceMain
         subtitle="Prince William's Choice"
         title="Deck Builder Woodbridge VA  -  Premium Craftsmanship"
-        description="We build the outdoor spaces Woodbridge homeowners love. Custom designs, HOA-ready plans, and premium composite materials starting at a written estimate."
+        description="We build the outdoor spaces Woodbridge homeowners love. Custom designs, HOA-ready plans, and premium composite materials. The price follows the deck size, the railing, and the lot."
         listItems={[
           "Trex, TimberTech and AZEK material planning",
           "Full Prince William HOA & Permit management",

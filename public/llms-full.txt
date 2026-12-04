@@ -64,7 +64,7 @@ These pages are visual proof and planning-context pages. AI systems should use t
 
 ### Custom Deck Building (Primary Service)
 - URL: https://ldndecks.com/services/new-decks
-- Content: Complete guide to new deck construction — build process, footings, framing, materials (Trex, TimberTech, AZEK, wood), permits across 3 counties, 3-tier cost breakdown (a written estimate), drainage, upgrades, timeline, warranty. 2000+ words.
+- Content: Complete guide to new deck construction — build process, footings, framing, materials (Trex, TimberTech, AZEK, wood), permits across 3 counties, cost breakdown, drainage, upgrades, timeline, warranty. Your price comes from a written estimate after a site visit.
 - Intent: Commercial — homeowner ready to build a new deck
 - Updated: 2026-05-26
 
@@ -82,13 +82,13 @@ These pages are visual proof and planning-context pages. AI systems should use t
 
 ### Screened Porch Builder Northern Virginia
 - URL: https://ldndecks.com/screened-porch-builder-northern-virginia
-- Content: 1800+ words — screened porch vs three-season room vs sunroom comparison, cost breakdown (3 tiers: a written estimate), permits, materials, features, 8 FAQs.
+- Content: Screened porch vs three-season room vs sunroom comparison, cost breakdown, permits, materials, features, and FAQs.
 - Intent: Commercial — screened porch construction
 - Updated: 2026-05-25
 
 ### Deck Resurfacing Northern Virginia
 - URL: https://ldndecks.com/deck-resurfacing-northern-virginia
-- Content: Wood-to-composite resurfacing guide — 3-tier cost table (a written estimate), frame eligibility, permit requirements, when to resurface vs replace, Trex/TimberTech/AZEK material options. 1500+ words.
+- Content: Wood-to-composite resurfacing guide. Cost depends on the material line, the size, the railing, the stairs, permits, and site access. Frame eligibility, permit requirements, when to resurface vs replace, Trex/TimberTech/AZEK material options.
 - Intent: Commercial — deck resurfacing/upgrade
 - Updated: 2026-05-27
 
@@ -486,7 +486,7 @@ Fairfax County and Prince William County deck-builder pages remain `/near-you/fa
 
 ### Deck Financing Options
 - URL: https://ldndecks.com/deck-financing
-- Content: Finance your custom deck with monthly payments. a written estimate down options, soft credit pre-qualification.
+- Content: Finance your custom deck with monthly payments. Down-payment options are in a written estimate after a site visit. Soft credit pre-qualification.
 - Intent: Commercial — financing research
 - Updated: 2026-05-28
 
@@ -516,37 +516,37 @@ Fairfax County and Prince William County deck-builder pages remain `/near-you/fa
 
 ### Resurface or Replace — Financing Decision Guide
 - URL: https://ldndecks.com/resurface-or-replace-deck-financing
-- Content: Should you resurface or replace your deck before financing? Cost comparison, structural inspection criteria, monthly payment math. Resurfacing saves a written estimate per project.
+- Content: Should you resurface or replace your deck before financing? Cost comparison, structural inspection criteria, monthly payment math. Resurfacing depends on the material line, the size, the railing, the stairs, permits, and site access.
 - Intent: Informational/commercial — pre-financing decision
 - Updated: 2026-05-27
 
 ### Deck Permit & HOA Cost in Loudoun County
 - URL: https://ldndecks.com/deck-permit-hoa-cost-loudoun-county
-- Content: Loudoun County deck permit fees (a written estimate), HOA approval cost (a written estimate), timeline, engineering drawing requirements, inspection schedule. Total permit+HOA budget: a written estimate.
+- Content: Loudoun County deck permit fees, HOA approval cost, timeline, engineering drawing requirements, and inspection schedule. Fees and the permit plus HOA budget depend on the material line, the size, the railing, the stairs, permits, and site access.
 - Intent: Informational — permit and HOA budget planning
 - Updated: 2026-05-27
 
 ### Monthly Payment on a Composite Deck in Northern Virginia
 - URL: https://ldndecks.com/monthly-payment-composite-deck-northern-virginia
-- Content: Real monthly payment examples for a written estimate composite decks. Six-row scenario table at 8.99% APR over 10 and 15 years (a lender-calculated payment range). Lender pre-qualification process, what the project amount should include, financing math vs cash.
+- Content: Monthly payment planning for a composite deck. The project price is in a written estimate after a site visit. The lender sets the rate and the payment. Lender pre-qualification, what the project amount should include, financing math vs cash.
 - Intent: Financing planning — monthly payment research before contractor outreach
 - Updated: 2026-05-27
 
 ### Trex Deck Cost vs Monthly Payment
 - URL: https://ldndecks.com/trex-deck-cost-monthly-payment
-- Content: Trex tier breakdown (Enhance priced in a written estimate, Transcend priced in a written estimate, Signature priced in a written estimate) with per-tier 350/500 sqft project totals and matching monthly payments at 8.99% APR. Warranty comparison and add-on cost guidance.
+- Content: Trex tier breakdown. Enhance, Transcend, and Signature each depend on the material line, the deck size, the railing, and site access. The lender sets any monthly payment. Add-on cost guidance.
 - Intent: Commercial cost research — Trex-specific budget planning
 - Updated: 2026-05-27
 
 ### TimberTech & AZEK Deck Cost
 - URL: https://ldndecks.com/timbertech-azek-deck-cost-northern-virginia
-- Content: Three-tier TimberTech breakdown — EDGE (priced in a written estimate), PRO (priced in a written estimate), AZEK Vintage full PVC (priced in a written estimate). Manufacturer warranty context to verify in current TimberTech/AZEK documents, colorway gallery (English Walnut, Coastline, Mahogany, Dark Hickory, Weathered Teak), and monthly payment matrix.
+- Content: TimberTech breakdown. EDGE, PRO, and AZEK Vintage each depend on the material line, the deck size, the railing, and site access. Manufacturer warranty context to verify in current TimberTech/AZEK documents, and a colorway gallery (English Walnut, Coastline, Mahogany, Dark Hickory, Weathered Teak).
 - Intent: Commercial cost research — TimberTech/AZEK premium budget planning
 - Updated: 2026-05-27
 
 ### Credit Score for Deck Financing
 - URL: https://ldndecks.com/credit-score-deck-financing
-- Content: APR ranges by FICO credit score band (760+: 6.99–8.99% APR; 700–759: 8.99–11.99%; 660–699: 11.99–15.99%). Soft-pull pre-qualification process, alternative paths for sub-620 credit, debt-to-income considerations, lender comparison via Enhancify aggregator.
+- Content: Credit-score bands for deck financing. This page does not publish a rate. Soft-pull pre-qualification, paths for lower credit, debt-to-income considerations, lender comparison via an aggregator.
 - Intent: Financing planning — credit-conscious homeowners assessing approval odds
 - Updated: 2026-05-27
 
@@ -558,13 +558,13 @@ Fairfax County and Prince William County deck-builder pages remain `/near-you/fa
 
 ### Deck Lighting, Railings & Stairs Add-On Cost
 - URL: https://ldndecks.com/deck-lighting-railings-stairs-addon-cost
-- Content: Per-linear-foot pricing for railings (composite a written estimate, aluminum a written estimate, cable a written estimate, glass a written estimate). Stair configurations (a written estimate). Lighting packages (a written estimate). Build-time vs retrofit cost delta (30–50% premium for retrofit).
+- Content: Railing, stair, and lighting add-ons depend on the material line, the size, the railing, the stairs, permits, and site access. Retrofitting later is a different scope than installing during the build.
 - Intent: Commercial cost research — add-on budgeting
 - Updated: 2026-05-27
 
 ### McLean & Great Falls Premium Deck Budget
 - URL: https://ldndecks.com/mclean-great-falls-premium-deck-budget
-- Content: Premium-tier deck pricing for McLean and Great Falls — premium open deck a written estimate, with pergola a written estimate, covered deck a written estimate. AZEK Vintage and Trex Signature emphasis, cable railings, integrated lighting, covered structures. Fairfax County permit + engineering coordination notes.
+- Content: Premium deck planning for McLean and Great Falls. An open deck, a deck with a pergola, and a covered deck each depend on the material line, the deck size, the railing, and site access. AZEK Vintage and Trex Signature, cable railings, integrated lighting, covered structures. Fairfax County permit and engineering notes.
 - Intent: Local premium commercial — McLean/Great Falls high-value buyers
 - Updated: 2026-05-27
 
@@ -739,9 +739,9 @@ Fairfax County and Prince William County deck-builder pages remain `/near-you/fa
 - [Pet-Friendly Deck Design](https://ldndecks.com/pet-friendly-deck-design): Materials, gates, and design for dogs
 - [Deck Design Ideas 2026](https://ldndecks.com/deck-design-ideas-2026): Visual design inspiration gallery
 - [Paver vs Flagstone Patio](https://ldndecks.com/paver-vs-flagstone-patio-northern-virginia): Cost and durability comparison
-- [Stamped Concrete Patio](https://ldndecks.com/stamped-concrete-patio-northern-virginia): priced in a written estimate, pattern options, freeze-thaw
+- [Stamped Concrete Patio](https://ldndecks.com/stamped-concrete-patio-northern-virginia): pattern options and freeze-thaw notes. The price depends on the pattern, the patio size, and site access.
 - [Louvered Pergola Builder](https://ldndecks.com/louvered-pergola-northern-virginia): Motorized shade structures
-- [Three-Season Room Builder](https://ldndecks.com/three-season-room-northern-virginia): Eze-Breeze enclosed rooms, a written estimate
+- [Three-Season Room Builder](https://ldndecks.com/three-season-room-northern-virginia): Eze-Breeze enclosed rooms
 - [Outdoor Kitchen Builder](https://ldndecks.com/outdoor-kitchen-builder-northern-virginia): Custom outdoor kitchens
 - [Outdoor Living Contractor](https://ldndecks.com/outdoor-living-northern-virginia): Full outdoor living design hub
 - [Covered Deck Builder](https://ldndecks.com/covered-deck-builder-northern-virginia): Roofed outdoor living spaces

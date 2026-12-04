@@ -63,8 +63,8 @@ const maintenanceExpansionSections = [
     title: "Composite vs wood maintenance",
     paragraphs: [
       "Composite and wood decks share the same climate but require very different care routines. Understanding the distinction helps you budget accurately and avoid unnecessary work.",
-      "Composite decking like Trex, TimberTech, and Fiberon needs periodic cleaning with a composite-safe cleaner to remove organic staining, but it never requires sanding, staining, or sealing. Over five years, composite maintenance typically is priced in a written estimate total.",
-      "Pressure-treated or hardwood decks need annual cleaning plus staining and sealing every one to two years. Over the same five-year period, professional wood maintenance averages the amount in a written estimate — but it preserves the natural beauty and structural life of the lumber.",
+      "Composite decking like Trex, TimberTech, and Fiberon needs periodic cleaning with a composite-safe cleaner to remove organic staining, but it never requires sanding, staining, or sealing. Over five years, composite maintenance depends on the material line, the size, and site access total.",
+      "Pressure-treated or hardwood decks need annual cleaning plus staining and sealing every one to two years. Over the same five-year period, professional wood maintenance depends on the system, the infill, and the length of the run — but it preserves the natural beauty and structural life of the lumber.",
     ]
   },
   {
@@ -91,7 +91,7 @@ const maintenanceExpansionSections = [
 const faqs = [
   {
     q: "How much does professional deck maintenance cost in Northern Virginia?",
-    a: "Deck maintenance in Loudoun County, Fairfax County, and Prince William County typically ranges from the amount in a written estimate depending on deck size, condition, and the services needed. A full clean, sand, and stain on a 400 sq ft wood deck averages around a written estimate."
+    a: "Deck maintenance in Loudoun, Fairfax, and Prince William follows the deck size, how weathered it is, and whether the visit is a wash or a full clean, sand, and stain. A 400 square foot wood deck that needs all three is a full day. Your price comes from a written estimate after a site visit."
   },
   {
     q: "How often should I have my deck professionally maintained?",

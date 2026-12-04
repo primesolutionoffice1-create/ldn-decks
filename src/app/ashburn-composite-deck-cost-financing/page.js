@@ -22,18 +22,18 @@ export const metadata = buildMetadata({
 const PATH = '/ashburn-composite-deck-cost-financing';
 
 const neighborhoods = [
-  { name: 'Ashburn Village', deck: 'a written estimate', notes: 'Active architectural review committee; composite + aluminum railings common' },
-  { name: 'Brambleton', deck: 'a written estimate', notes: 'Larger lot averages; covered decks and pergolas frequent' },
-  { name: 'Broadlands', deck: 'a written estimate', notes: 'Mature trees affect joist span and lighting planning' },
-  { name: 'Belmont Country Club', deck: 'a written estimate', notes: 'Premium tier preferred; AZEK Vintage common' },
-  { name: 'One Loudoun', deck: 'a written estimate', notes: 'Modern aesthetic — cable railings and dark composite popular' },
-  { name: 'Stone Ridge', deck: 'a written estimate', notes: 'Newer construction; HOA submission via Inspirica portal' },
+  { name: 'Ashburn Village', deck: 'Varies by size and materials', notes: 'Active architectural review committee; composite + aluminum railings common' },
+  { name: 'Brambleton', deck: 'Varies by size and materials', notes: 'Larger lot averages; covered decks and pergolas frequent' },
+  { name: 'Broadlands', deck: 'Varies by size and materials', notes: 'Mature trees affect joist span and lighting planning' },
+  { name: 'Belmont Country Club', deck: 'Varies by size and materials', notes: 'Premium tier preferred; AZEK Vintage common' },
+  { name: 'One Loudoun', deck: 'Varies by size and materials', notes: 'Modern aesthetic — cable railings and dark composite popular' },
+  { name: 'Stone Ridge', deck: 'Varies by size and materials', notes: 'Newer construction; HOA submission via Inspirica portal' },
 ];
 
 const faqs = [
   {
     q: 'How much does a composite deck cost in Ashburn VA?',
-    a: 'A typical 300–400 sqft composite deck in Ashburn is priced in a written estimate depending on tier and neighborhood. Premium projects in Belmont Country Club or larger Brambleton lots go higher (a written estimate). Resurfacing on an existing frame is priced in a written estimate.',
+    a: 'A typical Ashburn composite deck is 300 to 400 square feet. Belmont Country Club and the larger Brambleton lots usually take a higher board line. Resurfacing an existing frame is a smaller job than building new. Your price comes from a written estimate after a site visit.',
   },
   {
     q: 'Which HOA communities in Ashburn have strict deck rules?',
@@ -49,11 +49,11 @@ const faqs = [
   },
   {
     q: 'Do I need a permit for a deck in Ashburn?',
-    a: 'Yes. Ashburn is in Loudoun County — any deck attached to the house or higher than 30 inches above grade requires a county permit. Most Ashburn HOAs also require architectural review before permit submission. Permit + HOA typically adds a written estimate to project amount.',
+    a: 'Yes. Ashburn is in Loudoun County — any deck attached to the house or higher than 30 inches above grade requires a county permit. Most Ashburn HOAs also require architectural review before permit submission. Permit and HOA review change the project with the county process and the association.',
   },
   {
     q: 'Can you build a covered deck in Ashburn?',
-    a: 'Yes. Covered decks are popular in Ashburn — particularly in Brambleton, Belmont, and One Loudoun where lot sizes accommodate the structure. HOA approval typically takes a bit longer for covered decks. Pricing is priced in a written estimate depending on roof type and finish.',
+    a: 'Yes. Covered decks are common in Brambleton, Belmont, and One Loudoun, where the lots can hold the roof. HOA review usually takes longer once a roof is part of the drawings. The roof shape and the finish change the price.',
   },
 ];
 
@@ -119,7 +119,7 @@ export default function AshburnCompositeDeckCostPage() {
         <div style={S.container}>
           <p style={{ fontWeight: 600, marginBottom: '0.5rem' }}>Quick Answer:</p>
           <p data-speakable>
-            A composite deck in Ashburn is priced in a written estimate. This page does not publish an example APR, a monthly payment, or an HOA fee. Belmont Country Club and larger Brambleton lots are priced in that written estimate.
+            A composite deck in Ashburn depends on the material line, the size, and site access. This page does not publish an example APR, a monthly payment, or an HOA fee. Belmont Country Club and larger Brambleton lots are priced in that written estimate.
           </p>
         </div>
       </section>
@@ -205,10 +205,10 @@ export default function AshburnCompositeDeckCostPage() {
 
           <h2 style={S.h2}>Typical Ashburn Project Examples</h2>
           {[
-            { price: 'a written estimate', loc: 'Ashburn Village', detail: '320 sqft Trex Transcend Tiki Torch with composite railings and stair lights. ARC approved in 3 weeks. 1.5-week build.' },
-            { price: 'a written estimate', loc: 'Brambleton', detail: '420 sqft Trex Signature Whidbey with cable railings on the view side. Pergola add-on. HOA approved. 2.5-week build.' },
-            { price: 'a written estimate', loc: 'Belmont Country Club', detail: '480 sqft TimberTech AZEK Vintage English Walnut, full aluminum railings, recessed stair lighting. ARC approved. 3-week build.' },
-            { price: 'a written estimate', loc: 'Stone Ridge', detail: '300 sqft Trex Enhance Naturals with composite railings — budget tier with strong long-term warranty. 1-week build.' },
+            { price: 'Varies by size and materials', loc: 'Ashburn Village', detail: '320 sqft Trex Transcend Tiki Torch with composite railings and stair lights. ARC approved in 3 weeks. 1.5-week build.' },
+            { price: 'Varies by size and materials', loc: 'Brambleton', detail: '420 sqft Trex Signature Whidbey with cable railings on the view side. Pergola add-on. HOA approved. 2.5-week build.' },
+            { price: 'Varies by size and materials', loc: 'Belmont Country Club', detail: '480 sqft TimberTech AZEK Vintage English Walnut, full aluminum railings, recessed stair lighting. ARC approved. 3-week build.' },
+            { price: 'Varies by size and materials', loc: 'Stone Ridge', detail: '300 sqft Trex Enhance Naturals with composite railings — budget tier with strong long-term warranty. 1-week build.' },
           ].map((p, i) => (
             <div key={i} style={{ background: '#f9f9f9', borderRadius: 8, padding: '1.5rem', marginBottom: '1rem', borderLeft: '4px solid var(--color-primary)' }}>
               <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '0.5rem', flexWrap: 'wrap', gap: '0.5rem' }}>

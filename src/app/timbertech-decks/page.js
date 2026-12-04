@@ -77,7 +77,7 @@ const timberTechFAQs = [
   },
   {
     q: 'How much does a TimberTech deck cost in Northern Virginia?',
-    a: 'Most TimberTech and AZEK projects we discuss start around a written estimate and can reach a written estimate for elevated, multi-level, or feature-rich decks with premium railing, lighting, stairs, and dry-space systems.',
+    a: 'TimberTech and AZEK projects depend on the material line, the size, the railing, the stairs, permits, and site access. Elevation, extra levels, railings, lighting, stairs, and a dry space under the deck change that price. Your price comes from a written estimate after a site visit.',
   },
   {
     q: 'Does TimberTech handle Virginia humidity well?',
@@ -186,7 +186,7 @@ export default function TimberTechDecksPage() {
       <section style={{ backgroundColor: '#fff5f2', padding: '24px 20px', borderBottom: '1px solid #ffdbd1' }}>
         <div style={{ maxWidth: '900px', margin: '0 auto', textAlign: 'center' }}>
           <p style={{ fontSize: '16px', color: '#d14817', margin: 0, fontWeight: 500 }}>
-            <strong style={{ color: '#111', fontSize: '18px' }}>TimberTech and AZEK projects typically start around a written estimate</strong>
+            <strong style={{ color: '#111', fontSize: '18px' }}>TimberTech and AZEK projects depend on the material line, the size, the railing, the stairs, permits, and site access</strong>
             <br />
             This page is for <strong style={{ color: '#111' }}>full TimberTech, AZEK, replacement, and resurfacing projects</strong>, not board-only retail purchases. You can <Link href="/deck-payment-estimator" style={{ color: '#d14817', textDecoration: 'underline', fontWeight: 600 }}>estimate your monthly deck payment</Link> before choosing a board line. For board repair or small fixes, see our <Link href="/services/deck-repair" style={{ color: '#d14817', textDecoration: 'underline', fontWeight: 600 }}>deck repair service</Link>.
           </p>
@@ -200,10 +200,8 @@ export default function TimberTechDecksPage() {
             TimberTech &amp; AZEK Deck Cost in Northern Virginia (2026)
           </h2>
           <p data-speakable style={{ marginBottom: '1.5rem', lineHeight: 1.7, color: '#2d3748' }}>
-            TimberTech and AZEK decks in Northern Virginia run <strong>a written estimate per square foot installed</strong>,
-            depending on tier. EDGE Prime+ is priced in a written estimate, PRO Reserve is priced in a written estimate, and the premium AZEK
-            Vintage full-PVC line is priced in a written estimate. A 350 sqft AZEK Vintage project typically lands
-            <strong> a written estimate</strong> with the industry-longest 50-year residential warranty.
+            TimberTech and AZEK decks in Northern Virginia depend on the material line, the size, the railing, the stairs, permits, and site access.
+            The tier changes the price. EDGE Prime+, PRO Reserve, and the AZEK Vintage line are each priced in that estimate.
           </p>
           <div style={{ overflowX: 'auto', marginBottom: '1.25rem' }}>
             <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.95rem' }}>
@@ -218,20 +216,20 @@ export default function TimberTechDecksPage() {
               <tbody>
                 <tr>
                   <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee', fontWeight: 700 }}>TimberTech EDGE Prime+</td>
-                  <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>a written estimate</td>
-                  <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>a written estimate</td>
+                  <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>Depends on the board line</td>
+                  <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>Depends on the board line</td>
                   <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>25-yr residential + 25-yr fade &amp; stain</td>
                 </tr>
                 <tr style={{ background: '#fafafa' }}>
                   <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee', fontWeight: 700 }}>TimberTech PRO Reserve</td>
-                  <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>a written estimate</td>
-                  <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>a written estimate</td>
+                  <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>Depends on the board line</td>
+                  <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>Depends on the board line</td>
                   <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>30-yr residential + 30-yr fade &amp; stain</td>
                 </tr>
                 <tr>
                   <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee', fontWeight: 700 }}>TimberTech AZEK Vintage</td>
-                  <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>a written estimate</td>
-                  <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>a written estimate</td>
+                  <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>Depends on the board line</td>
+                  <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>Depends on the board line</td>
                   <td style={{ padding: '0.85rem', borderBottom: '1px solid #eee' }}>50-yr residential + 50-yr fade &amp; stain</td>
                 </tr>
               </tbody>

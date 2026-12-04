@@ -22,24 +22,24 @@ export const metadata = buildMetadata({
 const PATH = '/wood-vs-composite-deck-long-term-cost';
 
 const fifteenYear = [
-  { item: 'Upfront cost (350 sqft)', wood: 'a written estimate', composite: 'a written estimate', diff: 'Composite priced in the written estimate' },
-  { item: 'Annual stain/seal (15 yrs)', wood: 'a written estimate (a written estimate/yr)', composite: 'a written estimate', diff: 'Composite saves a written estimate' },
-  { item: 'Sanding (every 5 yrs)', wood: 'a written estimate', composite: 'a written estimate', diff: 'Composite saves a written estimate' },
-  { item: 'Board replacement (years 8–15)', wood: 'a written estimate', composite: 'a written estimate', diff: 'Composite saves a written estimate' },
-  { item: 'Cleaning (15 yrs)', wood: 'a written estimate', composite: 'a written estimate', diff: 'Roughly equal' },
-  { item: 'TOTAL 15-year cost', wood: 'a written estimate', composite: 'a written estimate', diff: 'Composite often equal or LESS' },
+  { item: 'Upfront cost (350 sqft)', wood: 'Varies by size and materials', composite: 'Varies by size and materials', diff: 'Varies by size and materials' },
+  { item: 'Annual stain/seal (15 yrs)', wood: 'Varies by size and materials', composite: 'Varies by size and materials', diff: 'Varies by size and materials' },
+  { item: 'Sanding (every 5 yrs)', wood: 'Varies by size and materials', composite: 'Varies by size and materials', diff: 'Varies by size and materials' },
+  { item: 'Board replacement (years 8–15)', wood: 'Varies by size and materials', composite: 'Varies by size and materials', diff: 'Varies by size and materials' },
+  { item: 'Cleaning (15 yrs)', wood: 'Varies by size and materials', composite: 'Varies by size and materials', diff: 'Roughly equal' },
+  { item: 'TOTAL 15-year cost', wood: 'Varies by size and materials', composite: 'Varies by size and materials', diff: 'Composite often equal or LESS' },
   { item: 'Lifespan after 15 yrs', wood: 'Near end of life', composite: '10–35 years remaining', diff: 'Composite wins long-term' },
-  { item: 'Resale recoup', wood: 'Not published', composite: 'Not published', diff: 'Composite adds a written estimate at resale' },
+  { item: 'Resale recoup', wood: 'Not published', composite: 'Not published', diff: 'Composite can change the resale price. This page does not publish a recovery percentage' },
 ];
 
 const faqs = [
   {
     q: 'Is composite cheaper than wood over 15 years?',
-    a: 'Often yes. A 350 sqft pressure-treated wood deck is priced in a written estimate upfront, but adds a written estimate in 15-year maintenance (stain, seal, sand, board replacement). A composite deck is priced in a written estimate upfront and adds only a written estimate in 15-year maintenance. Total 15-year cost often equal or favoring composite.',
+    a: 'Often yes. A 350 square foot wood deck and a composite deck of the same size start at different prices because of the material line. Wood then needs stain, sealer, sanding, and board replacement over 15 years. Composite needs much less of that upkeep. The 15-year total often ends up close, and sometimes favors composite. Your price comes from a written estimate after a site visit.',
   },
   {
     q: 'How much does wood deck maintenance cost in Northern Virginia?',
-    a: 'Wood deck maintenance in Northern Virginia is priced in a written estimate per year for stain/seal, plus a written estimate every ~5 years for sanding, plus a written estimate in board replacement between years 8–15. Total 15-year maintenance: a written estimate depending on size and exposure.',
+    a: 'Wood deck maintenance depends on the deck size, sun exposure, and how much prep the boards need. Stain and sealer are a recurring visit. Sanding comes around every five years. Boards between years 8 and 15 often need replacement.',
   },
   {
     q: 'How long does a wood deck last in Northern Virginia?',
@@ -55,7 +55,7 @@ const faqs = [
   },
   {
     q: 'Does the math change for short-term homeowners?',
-    a: 'Yes. If you\'re planning to sell within 5 years, the resale recoup difference (composite priced in the written estimate) often justifies the higher upfront cost. Wood is hardest to justify in the 5–10 year horizon — high upfront annual maintenance starts to compound right when you might sell.',
+    a: 'Yes. If you\'re planning to sell within 5 years, the resale difference often justifies the higher upfront cost. Wood is hardest to justify in the 5–10 year horizon — high upfront annual maintenance starts to compound right when you might sell.',
   },
 ];
 
@@ -121,10 +121,7 @@ export default function WoodVsCompositeLongTermPage() {
         <div style={S.container}>
           <p style={{ fontWeight: 600, marginBottom: '0.5rem' }}>Quick Answer:</p>
           <p data-speakable>
-            A 350 sqft <strong>wood deck</strong> is priced in a written estimate upfront but adds <strong>a written estimate</strong> in
-            15-year stain, seal, sand, and board replacement. A <strong>composite deck</strong> is priced in a written estimate upfront
-            and adds only a written estimate in 15-year maintenance. <strong>Total 15-year cost is often equal or favors
-            composite</strong>, and composite typically lasts 10–35 more years after that.
+            A 350 square foot wood deck and a composite deck of the same size start at different prices because of the material. Wood then needs stain, sealer, sanding, and board replacement over 15 years. Composite needs much less of that upkeep. The 15-year total is often close, and sometimes favors composite.
           </p>
         </div>
       </section>
@@ -189,7 +186,7 @@ export default function WoodVsCompositeLongTermPage() {
             Buyers in Loudoun, Fairfax, and Prince William increasingly expect composite decks. Listings with wood
             decks (especially older wood decks) sit longer on the market and get lower offers on the deck component.
             Resale recovery is not a fixed percentage, and this page does not publish one for composite or for wood. On a deck, that
-            gap is a written estimate at resale.
+            gap depends on the material line, the size, the railing, the stairs, permits, and site access at resale.
           </p>
 
           <h2 style={S.h2}>When Wood Still Makes Sense</h2>

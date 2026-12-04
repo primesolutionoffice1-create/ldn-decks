@@ -52,7 +52,7 @@ const brambletonFAQs = [
   },
   {
     q: "What does a composite deck cost in Brambleton?",
-    a: "Brambleton composite decks generally are priced in a written estimate. Most projects involve replacing builder-grade PT wood with Trex or TimberTech composite on 300-500 sqft suburban lots. Costs depend on size, material tier, railing choice and whether the existing frame can be reused."
+    a: "Most Brambleton projects replace builder-grade pressure-treated wood with Trex or TimberTech composite on 300-500 sqft suburban lots. Costs depend on size, material tier, railing choice and whether the existing frame can be reused. Your price comes from a written estimate after a site visit."
   },
   {
     q: "How long does a Brambleton deck project take?",
@@ -121,7 +121,7 @@ export default function BrambletonDeckBuilderPage() {
       <ServiceMain
         subtitle="Built for Brambleton's DRB Standards"
         title="Deck Builder Brambleton VA  -  Premium Craftsmanship"
-        description="We replace aging builder-grade PT decks with composite and handle the BCA Design Review Board process from drawings to approval. Most projects a written estimate."
+        description="We replace aging builder-grade PT decks with composite and handle the BCA Design Review Board process from drawings to approval. Each project depends on the material line, the size, the railing, the stairs, permits, and site access."
         listItems={[
           "Trex, TimberTech and AZEK material planning",
           "BCA Design Review Board submissions prepared and timed",

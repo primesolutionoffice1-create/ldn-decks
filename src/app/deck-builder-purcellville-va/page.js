@@ -49,7 +49,7 @@ const purcellvilleFAQs = [
   },
   {
     q: "What does a deck cost in Purcellville?",
-    a: "Purcellville deck projects generally are priced in a written estimate. Western Loudoun's larger lots allow for bigger decks (400-800+ sqft), multi-level designs, pergolas and outdoor kitchens that push costs toward the higher end. Cedar and IPE builds also run higher than standard composite."
+    a: "Purcellville deck projects generally depend on the material line, the size, and site access. Western Loudoun's larger lots allow for bigger decks (400-800+ sqft), multi-level designs, pergolas and outdoor kitchens that push costs toward the higher end. Cedar and IPE builds also run higher than standard composite. Your price comes from a written estimate after a site visit."
   },
   {
     q: "Do I need a permit for a deck in Purcellville?",
@@ -117,7 +117,7 @@ export default function PurcellvilleDeckBuilderPage() {
       <ServiceMain
         subtitle="Built for Western Loudoun's Larger Lots"
         title="Deck Builder Purcellville VA  -  Premium Craftsmanship"
-        description="We design decks that match western Loudoun's rural character and mountain views. Composite, cedar and IPE on lots from half an acre to multi-acre properties. From a written estimate."
+        description="We design decks that match western Loudoun's rural character and mountain views. Composite, cedar, and IPE on lots from half an acre to multi-acre properties."
         listItems={[
           "Trex, TimberTech and AZEK material planning  -  plus cedar and IPE builds",
           "Cable & glass railing for Blue Ridge mountain views",

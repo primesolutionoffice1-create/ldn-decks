@@ -174,11 +174,11 @@ export default function GazeboPergolaPage() {
             </thead>
             <tbody>
               {[
-                ['Basic attached', '8x10 to 12x14', 'Pressure-treated wood', 'a written estimate', 'Budget shade over deck'],
-                ['Standard attached', '10x12 to 14x16', 'Vinyl/composite/cedar', 'a written estimate', 'Most popular low maintenance'],
-                ['Freestanding', '10x10 to 16x20', 'Vinyl/composite/wood', 'a written estimate', 'Garden focal point, patio shade'],
-                ['Louvered roof (motorized)', '10x12 to 16x20', 'Aluminum + composite', 'a written estimate', 'Adjustable shade + rain protection'],
-                ['Pergola + deck combo', 'Varies', 'Matches deck material', 'a written estimate total', 'Complete outdoor room'],
+                ['Basic attached', '8x10 to 12x14', 'Pressure-treated wood', 'Varies by size and materials', 'Budget shade over deck'],
+                ['Standard attached', '10x12 to 14x16', 'Vinyl/composite/cedar', 'Varies by size and materials', 'Most popular low maintenance'],
+                ['Freestanding', '10x10 to 16x20', 'Vinyl/composite/wood', 'Varies by size and materials', 'Garden focal point, patio shade'],
+                ['Louvered roof (motorized)', '10x12 to 16x20', 'Aluminum + composite', 'Varies by size and materials', 'Adjustable shade + rain protection'],
+                ['Pergola + deck combo', 'Varies', 'Matches deck material', 'depends on the combined scope', 'Complete outdoor room'],
               ].map((row, i) => (
                 <tr key={i} style={{ background: i % 2 ? '#fafafa' : '#fff' }}>
                   {row.map((cell, j) => (

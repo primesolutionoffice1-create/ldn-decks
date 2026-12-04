@@ -51,7 +51,7 @@ const herndonFAQs = [
   },
   {
     q: "What is the cost of a composite deck in Herndon?",
-    a: "A professional composite deck in Herndon typically ranges from the amount in a written estimate, depending on size, materials, multi-level design, and add-ons like screened porches."
+    a: "A composite deck in Herndon follows the size, the board, the railing, and whether you add a second level or a screened porch. Your price comes from a written estimate after a site visit."
   },
   {
     q: "Do you handle the Herndon permitting process?",
@@ -90,7 +90,7 @@ const expansionSections = [
   {
     title: "Composite Decking Specialists for Herndon Homes",
     paragraphs: [
-      "The humid Virginia summers make composite decking the ideal choice for Herndon homeowners. We plan Trex, TimberTech, and AZEK decking options for Herndon homes, with low-maintenance boards selected for Virginia humidity and freeze-thaw exposure. Projects typically start around a written estimate and scale based on your specific design requirements.",
+      "The humid Virginia summers make composite decking the ideal choice for Herndon homeowners. We plan Trex, TimberTech, and AZEK decking options for Herndon homes, with low-maintenance boards selected for Virginia humidity and freeze-thaw exposure. Projects scale with the design, the deck height, the railing, and site access.",
       "We specialize in designing decks that maximize the usable outdoor space of your property. Integrated lighting, custom railings, and built-in seating are standard requests that we execute flawlessly.",
       "Every composite deck proposal in Herndon includes manufacturer warranty information for the selected product line and installation practices aligned with published manufacturer guidance."
     ],
@@ -124,7 +124,7 @@ export default function DeckBuilderHerndonPage() {
       <ServiceMain
         subtitle="Dulles Corridor Craftsmanship"
         title="Deck Builder Herndon VA  -  Premium Quality"
-        description="We build the outdoor spaces Herndon homeowners love. Custom designs, HOA-ready plans, and premium composite materials starting at a written estimate."
+        description="We build the outdoor spaces Herndon homeowners love. Custom designs, HOA-ready plans, and premium composite materials. The price follows the deck size, the railing, and the lot."
         listItems={[
           "Trex, TimberTech and AZEK material planning",
           "Herndon and Fairfax County permit planning support",

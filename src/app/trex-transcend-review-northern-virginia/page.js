@@ -25,8 +25,8 @@ const faqSchema = {
     { "@type": "Question", name: "Does Trex Transcend fade?", acceptedAnswer: { "@type": "Answer", text: "All composite decking experiences minor initial color settling in the first 60-90 days as the UV stabilizers activate. After that, Transcend holds its color exceptionally well. After 5+ years on our earliest Northern Virginia installs, fade is minimal and even not patchy." } },
     { "@type": "Question", name: "How hot does Trex Transcend get in the sun?", acceptedAnswer: { "@type": "Answer", text: "Darker Transcend colors (Lava Rock, Spiced Rum) can reach 130-150°F in direct Virginia summer sun. Lighter colors (Island Mist, Rope Swing) stay 15-20 degrees cooler. For pool decks and barefoot areas, we recommend lighter colors or TimberTech AZEK which runs slightly cooler." } },
     { "@type": "Question", name: "How long does Trex Transcend last?", acceptedAnswer: { "@type": "Answer", text: "Trex warranties Transcend for 25 years against structural damage, fade, and stain. Real-world lifespan is 30-40+ years with basic maintenance (occasional soap and water wash). Our earliest Transcend installs in Loudoun County (2019) still look excellent." } },
-    { "@type": "Question", name: "What is the difference between Trex Transcend and Lineage?", acceptedAnswer: { "@type": "Answer", text: "Lineage is Trex's newest premium line with a more realistic wood grain pattern and a 50-year warranty (vs 25 for Transcend). Lineage the written estimate shows the collection difference. Both use the same shell technology. Lineage is worth it if you want the absolute most realistic wood look in composite." } },
-    { "@type": "Question", name: "How much does a Trex Transcend deck cost in Northern Virginia?", acceptedAnswer: { "@type": "Answer", text: "Trex Transcend is priced in a written estimate per square foot installed in Northern Virginia. A typical 300 sqft deck is priced in a written estimate including railings and stairs. A 500 sqft deck is priced in a written estimate." } },
+    { "@type": "Question", name: "What is the difference between Trex Transcend and Lineage?", acceptedAnswer: { "@type": "Answer", text: "Lineage is the newer Trex line above Transcend, with a more realistic wood grain. Both use the same shell technology. Choose Lineage when the grain matters more than staying on the Transcend color set." } },
+    { "@type": "Question", name: "How much does a Trex Transcend deck cost in Northern Virginia?", acceptedAnswer: { "@type": "Answer", text: "A Trex Transcend deck depends on the color, the deck size, the railing, the stairs, and site access. A 300 square foot deck and a 500 square foot deck are different scopes. Open decks in recent quotes were about $61–$102 per square foot. Your price comes from a written estimate after a site visit." } },
   ],
 };
 
@@ -106,7 +106,7 @@ export default function TrexTranscendReviewPage() {
                   ['Scratch Resistance', '4/5', 'Light scratches from dragged furniture are possible. They blend into the grain over time.'],
                   ['Heat Performance', '3.5/5', 'Dark colors get hot in direct Virginia sun. Lighter colors are noticeably cooler.'],
                   ['Value for Money', '5/5', 'Strong premium-composite value compared with many ultra-premium PVC configurations.'],
-                  ['Warranty', '4.5/5', '25-year fade & stain. Lifetime structural. Good but Lineage/AZEK offer 50-year.'],
+                  ['Warranty', '4.5/5', '25-year fade and stain, plus a lifetime limited structural warranty. Lineage is the newer grain above Transcend.'],
                   ['Overall', '4.8/5', 'A strong fit for many Northern Virginia homeowners comparing premium composite options.'],
                 ].map((row, i) => {
                   const isOverall = i === 8;
@@ -151,7 +151,7 @@ export default function TrexTranscendReviewPage() {
           <p style={S.p}>From a contractor&apos;s perspective, Transcend boards are dimensionally stable, cut cleanly with standard carbide-tipped blades, and the hidden fastener system (Trex Hideaway) seats reliably. Board-to-board color consistency is excellent within a lot. We rarely encounter warped or defective boards Trex&apos;s quality control is among the best in the industry.</p>
 
           <h3 style={S.h3}>5. The Price-to-Performance Ratio Is Unmatched</h3>
-          <p style={S.p}>At <Link href="/composite-deck-cost-northern-virginia" style={{ color: 'var(--color-primary)', fontWeight: 600 }}>a written estimate per square foot installed</Link> in Northern Virginia, Transcend delivers 90% of the aesthetics and 100% of the durability of products costing 15–25% more (TimberTech AZEK, Trex Lineage). For homeowners who want premium without ultra-premium pricing, it&apos;s the mathematical sweet spot.</p>
+          <p style={S.p}>In Northern Virginia, Transcend is the premium composite line homeowners compare with TimberTech AZEK and Trex Lineage. The installed price depends on the deck size, the color, the railing, the stairs, and site access. See the <Link href="/composite-deck-cost-northern-virginia" style={{ color: 'var(--color-primary)', fontWeight: 600 }}>composite deck cost guide</Link>.</p>
 
           {/* ===== What We Don't Like ===== */}
           <h2 style={{ ...S.h2, marginTop: '2.5rem' }}>What We Don&apos;t Like About Trex Transcend</h2>
@@ -164,7 +164,7 @@ export default function TrexTranscendReviewPage() {
           <p style={S.p}>Dragging heavy metal furniture across Transcend can leave light scuff marks on the shell surface. These are cosmetic only they don&apos;t penetrate the protective cap and they tend to blend into the grain pattern over a few months of UV exposure. But it&apos;s worth knowing upfront. Use furniture pads on chair and table legs.</p>
 
           <h3 style={S.h3}>3. The 25-Year Warranty Is Good, Not Great</h3>
-          <p style={S.p}>Trex Transcend carries a 25-year fade and stain warranty plus a lifetime limited structural warranty. This is solid but Trex Lineage and TimberTech AZEK now offer 50-year warranties. If you plan to stay in your home for 25+ years or want maximum future-proofing, the 50-year warranty products are worth the 10–15% premium.</p>
+          <p style={S.p}>Trex Transcend carries a 25-year fade and stain warranty plus a lifetime limited structural warranty. Lineage is the newer line above it, with a more realistic grain. Compare the two boards in person before you pick a color.</p>
 
           <h3 style={S.h3}>4. It&apos;s Not Immune to Mold ON the Surface</h3>
           <p style={S.p}>Trex&apos;s shell prevents mold from growing <em>inside</em> the board, but organic matter (pollen, leaf debris, dirt) that sits on the surface can develop surface mold in Virginia&apos;s humid climate. This is easily solved with a biannual soap-and-water scrub. It&apos;s not a product defect it happens on every composite brand but homeowners who expect literally zero maintenance may be disappointed.</p>
@@ -221,9 +221,9 @@ export default function TrexTranscendReviewPage() {
               <ul style={{ paddingLeft: '1.2rem', lineHeight: 1.8 }}>
                 <li>Your deck borders a pool (consider AZEK for chlorine resistance)</li>
                 <li>You want maximum barefoot comfort in full sun (choose lighter colors or AZEK)</li>
-                <li>Budget is under a written estimate (Trex Enhance is better value at smaller sizes)</li>
+                <li>Budget depends on the material line, the size, the railing, the stairs, permits, and site access (Trex Enhance is better value at smaller sizes).</li>
                 <li>You want the absolute most realistic wood look (Lineage)</li>
-                <li>50-year warranty is important to you (Lineage or AZEK)</li>
+                <li>You want the newer Lineage grain instead of the Transcend color set</li>
               </ul>
             </div>
           </div>
@@ -231,9 +231,9 @@ export default function TrexTranscendReviewPage() {
           {/* ===== Real Projects ===== */}
           <h2 style={{ ...S.h2, marginTop: '2.5rem' }}>Trex Transcend on Real Northern Virginia Projects</h2>
           {[
-            { price: 'a written estimate', color: 'Havana Gold', location: 'Ashburn', size: '350 sqft', detail: 'Single-level deck with picture-frame border and Trex Signature railings. Brambleton HOA approved. After 2 years: zero fade, zero staining, zero maintenance beyond seasonal washing.' },
-            { price: 'a written estimate', color: 'Spiced Rum', location: 'Leesburg', size: '480 sqft (two-level)', detail: 'Multi-level deck with cascading stairs and integrated LED lighting. The warm Spiced Rum tone complements the home\'s stone facade perfectly. Homeowner reports using the deck daily from April through October.' },
-            { price: 'a written estimate', color: 'Island Mist', location: 'Reston', size: '400 sqft', detail: 'Modern deck with cable railings. Client chose Island Mist specifically for heat management their deck gets full afternoon sun. After 18 months: significantly cooler than their neighbor\'s dark composite and still looks brand new.' },
+            { price: 'Varies by size and materials', color: 'Havana Gold', location: 'Ashburn', size: '350 sqft', detail: 'Single-level deck with picture-frame border and Trex Signature railings. Brambleton HOA approved. After 2 years: zero fade, zero staining, zero maintenance beyond seasonal washing.' },
+            { price: 'Varies by size and materials', color: 'Spiced Rum', location: 'Leesburg', size: '480 sqft (two-level)', detail: 'Multi-level deck with cascading stairs and integrated LED lighting. The warm Spiced Rum tone complements the home\'s stone facade perfectly. Homeowner reports using the deck daily from April through October.' },
+            { price: 'Varies by size and materials', color: 'Island Mist', location: 'Reston', size: '400 sqft', detail: 'Modern deck with cable railings. Client chose Island Mist specifically for heat management their deck gets full afternoon sun. After 18 months: significantly cooler than their neighbor\'s dark composite and still looks brand new.' },
           ].map((p, i) => (
             <div key={i} style={{ background: '#f9f9f9', borderRadius: 8, padding: '1.5rem', marginBottom: '1rem' }}>
               <h3 style={{ fontSize: '1.1rem', fontWeight: 600, marginBottom: '0.5rem' }}>{p.price} {p.color}, {p.location} ({p.size})</h3>
@@ -275,8 +275,8 @@ export default function TrexTranscendReviewPage() {
             { q: "Does Trex Transcend fade?", a: "Minor initial color settling in the first 60-90 days. After that, it holds its color beautifully. Our earliest installs (2019) show minimal, even fade." },
             { q: "How hot does Trex Transcend get in the sun?", a: "Dark colors reach 130-150°F in direct Virginia summer sun. Lighter colors (Island Mist, Rope Swing) stay 15-20 degrees cooler. For pool decks, consider AZEK." },
             { q: "How long does Trex Transcend last?", a: "25-year warranty. Real-world lifespan is 30-40+ years. Our earliest Northern Virginia installs (2019) still look excellent." },
-            { q: "What's the difference between Transcend and Lineage?", a: "Lineage has a more realistic wood grain and a 50-year warranty. The written estimate shows the difference. Both use the same shell technology." },
-            { q: "How much does a Trex Transcend deck cost?", a: "a written estimate per square foot installed. 300 sqft deck: a written estimate. 500 sqft: a written estimate." },
+            { q: "What's the difference between Transcend and Lineage?", a: "Lineage has a more realistic wood grain and sits above Transcend in the lineup. Both use the same shell technology." },
+            { q: "How much does a Trex Transcend deck cost?", a: "The price depends on the color, the deck size, the railing, the stairs, and site access. A 300 square foot deck and a 500 square foot deck are different scopes." },
           ].map((faq, i) => (
             <details key={i} style={{ border: '1px solid #e5e5e5', borderRadius: 8, padding: '1.25rem', marginBottom: '0.75rem' }}>
               <summary style={{ fontWeight: 600, cursor: 'pointer', fontSize: '1.05rem' }}>{faq.q}</summary>
