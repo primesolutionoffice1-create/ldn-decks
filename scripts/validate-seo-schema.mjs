@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { blogPosts } from '../src/lib/blogData.js';
 import { educationArticles } from '../src/lib/educationData.js';
+import { buildOrganizationSchema, buildWebSiteSchema, ORG_ID } from '../src/lib/business.js';
 
 const appDir = path.resolve('src/app');
 const componentDir = path.resolve('src/components');
@@ -101,15 +102,101 @@ if (entityPolicyFiles.length) {
   fail(`Founder/entity policy regression. Use FOUNDER_ID / https://ldndecks.com/#founder and BUSINESS.founder.name instead of legacy #nick or simple Nick author schema:\n${entityPolicyFiles.join('\n')}`);
 }
 
-const reviewSchemaFiles = schemaTypeFiles.filter(file => {
-  const source = fs.readFileSync(file, 'utf8');
-  return /['"]@type['"]\s*:\s*['"]AggregateRating['"]/.test(source)
+// Google's review-snippet guidelines treat a business marking up its own
+// reviews as self-serving. There is no exempt module: AggregateRating and
+// Review JSON-LD for Loudoun Decks must not be emitted. The public Google
+// rating may appear only as visible text.
+function sourceHasSelfServingReviewMarkup(source) {
+  const declaresReviewNode = /['"]@type['"]\s*:\s*['"]AggregateRating['"]/.test(source)
     || /['"]@type['"]\s*:\s*['"]Review['"]/.test(source)
-    || /(?:^|[,{]\s*)['"]review['"]\s*:/.test(source);
-});
+    || /['"]aggregateRating['"]\s*:/.test(source)
+    || /['"]reviewRating['"]\s*:/.test(source);
+  // A bare "review" key is markup only inside a schema file. Route labels such
+  // as breadcrumbLabels.js use the same spelling and are not JSON-LD.
+  const reviewPropertyInSchema = /(?:^|[,{]\s*)['"]review['"]\s*:/.test(source)
+    && /schema\.org|@type|JsonLd|application\/ld\+json/.test(source);
+  return declaresReviewNode || reviewPropertyInSchema;
+}
+
+function collectSelfServingReviewMarkup(value, trail, hits) {
+  if (!value || typeof value !== 'object') return;
+  if (Array.isArray(value)) {
+    value.forEach((item, index) => collectSelfServingReviewMarkup(item, `${trail}[${index}]`, hits));
+    return;
+  }
+  const typeValue = value['@type'];
+  const types = (Array.isArray(typeValue) ? typeValue : typeValue ? [typeValue] : [])
+    .filter((type) => type === 'AggregateRating' || type === 'Review');
+  if (types.length) hits.push(`${trail} @type ${types.join(', ')}`);
+  for (const [key, child] of Object.entries(value)) {
+    if (key === 'aggregateRating' || key === 'review' || key === 'reviewRating') {
+      hits.push(`${trail}.${key}`);
+    }
+    if (child && typeof child === 'object') {
+      collectSelfServingReviewMarkup(child, `${trail}.${key}`, hits);
+    }
+  }
+}
+
+const reviewSchemaFiles = walkSourceFiles(path.resolve('src')).filter((file) => (
+  sourceHasSelfServingReviewMarkup(fs.readFileSync(file, 'utf8'))
+));
 
 if (reviewSchemaFiles.length) {
-  fail(`Review/AggregateRating JSON-LD policy regression. Keep visible review proof, but do not emit self-serving Review or AggregateRating schema unless policy-eligible and source-backed:\n${reviewSchemaFiles.join('\n')}`);
+  fail(`Self-serving review schema is not allowed. Remove AggregateRating, Review, aggregateRating, review, and reviewRating JSON-LD. The Google rating may be visible text only:\n${reviewSchemaFiles.join('\n')}`);
+}
+
+const detectorProbe = [];
+collectSelfServingReviewMarkup({
+  '@type': 'GeneralContractor',
+  aggregateRating: { '@type': 'AggregateRating', ratingValue: 5, reviewCount: 53 },
+  review: [{ '@type': 'Review', reviewRating: { '@type': 'Rating' } }],
+}, 'probe', detectorProbe);
+if (
+  !detectorProbe.some((hit) => hit.includes('AggregateRating'))
+  || !detectorProbe.some((hit) => hit.includes('@type Review'))
+  || !detectorProbe.some((hit) => hit.includes('.aggregateRating'))
+  || !detectorProbe.some((hit) => hit.includes('.review'))
+) {
+  fail('Self-serving review schema detector failed its sample. It must flag AggregateRating and Review markup.');
+}
+
+const emittedReviewHits = [];
+collectSelfServingReviewMarkup(buildOrganizationSchema(), 'buildOrganizationSchema()', emittedReviewHits);
+collectSelfServingReviewMarkup(buildWebSiteSchema(), 'buildWebSiteSchema()', emittedReviewHits);
+if (emittedReviewHits.length) {
+  fail(`Emitted business JSON-LD includes self-serving review markup:\n${emittedReviewHits.join('\n')}`);
+}
+
+const organizationSchema = buildOrganizationSchema();
+const organizationTypes = [].concat(organizationSchema['@type'] || []);
+if (
+  !organizationTypes.includes('GeneralContractor')
+  || organizationSchema['@id'] !== ORG_ID
+  || organizationSchema.name !== 'Loudoun Decks'
+  || !organizationSchema.telephone
+  || !organizationSchema.address?.streetAddress
+  || !organizationSchema.url
+) {
+  fail('GeneralContractor organization schema lost a required field.');
+}
+
+const serviceSchemaFiles = [
+  'src/components/ServiceSchema.jsx',
+  'src/components/LocalBusinessSchema.jsx',
+  'src/components/LocalServicePage.jsx',
+];
+for (const file of serviceSchemaFiles) {
+  const source = fs.readFileSync(path.resolve(file), 'utf8');
+  if (!source.includes("'@type': 'Service'")) {
+    fail(`${file} must keep a Service JSON-LD node.`);
+  }
+  if (!source.includes("provider: { '@id': ORG_ID }")) {
+    fail(`${file} must keep the Service provider pointed at the organization @id.`);
+  }
+  if (sourceHasSelfServingReviewMarkup(source)) {
+    fail(`${file} must not attach AggregateRating or Review markup to a Service node.`);
+  }
 }
 
 function assertSourceContains(file, snippets, label) {
