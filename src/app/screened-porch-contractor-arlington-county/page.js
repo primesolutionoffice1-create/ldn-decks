@@ -4,7 +4,7 @@ import { PORCH_QUOTED } from '@/lib/quotedPrices';
 import { buildMetadata } from '@/lib/seo';
 
 const path = '/screened-porch-contractor-arlington-county';
-const title = 'Screened Porch & 3-Season Room Builder in Arlington, VA | Loudoun Decks';
+const title = 'Screened Porch Contractor in Arlington VA | Loudoun Decks';
 const description = 'Screened porch and 3-season room builder in Arlington, VA. Class A contractor, DPOR #2705191673. Call (571) 655-7207 or request a written estimate.';
 const h1 = 'Screened Porch & 3-Season Room Builder in Arlington, VA';
 
