@@ -49,7 +49,7 @@ export default function Page() {
         { href: '/deck-resurfacing-prince-william-county', label: 'Deck resurfacing in Prince William County' },
         { href: '/patio-contractor-prince-william-county', label: 'Patio contractor in Prince William County' },
       ]}
-      dateModified="2026-11-17"
+      dateModified="2026-12-03"
       faqs={[
         {
           q: 'Who builds screened porches in Prince William County?',
@@ -65,7 +65,7 @@ export default function Page() {
         },
         {
           q: 'How much does a screened porch cost in Prince William County?',
-          a: 'Loudoun Decks 2026 quoted prices: a roofed or screened porch with an attached open deck (120–236 sq ft of deck) was about $77,000–$112,500 in September–October 2026 quotes. Those figures are Northern Virginia quoted prices, not a Prince William guarantee. The written estimate is the only project price.',
+          a: 'Loudoun Decks 2026 quoted prices: a roofed or screened porch with an attached open deck was about $77,000–$112,500 in September–October 2026 quotes. Those figures are Northern Virginia quoted prices, not a Prince William guarantee. The written estimate is the only project price.',
         },
       ]}
     />
