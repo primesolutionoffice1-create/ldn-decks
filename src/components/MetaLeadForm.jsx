@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { useLeadSubmit } from "@/hooks/useLeadSubmit";
+import { onEstimateFormFocus } from "@/lib/tracking";
 import styles from "./MetaLeadForm.module.css";
 
 // Defaults preserve the original paid-social behavior exactly; other landing
@@ -64,8 +65,10 @@ export default function MetaLeadForm({
   return (
     <form
       ref={formRef}
+      id={formLocation}
       className={styles.form}
       onSubmit={handleSubmit}
+      onFocusCapture={onEstimateFormFocus}
       data-form-location={formLocation}
       aria-label="Northern Virginia deck project request"
     >

@@ -2,6 +2,7 @@
 import React, { useRef, useState } from 'react';
 import styles from './ContactHome.module.css';
 import { useLeadSubmit } from '@/hooks/useLeadSubmit';
+import { onEstimateFormFocus } from '@/lib/tracking';
 import { createSubmissionGate } from '@/lib/submissionGate';
 import CallLink from '@/components/CallLink';
 
@@ -97,7 +98,7 @@ export default function ContactHome({ formType, formLocation, service, pageConte
         </div>
 
         <div className={styles.rightCol}>
-            <form onSubmit={handleSubmit} className={styles.contactForm} data-form-location={resolvedFormLocation}>
+            <form id={resolvedFormLocation} onSubmit={handleSubmit} onFocusCapture={onEstimateFormFocus} className={styles.contactForm} data-form-location={resolvedFormLocation}>
               {/* Honeypot — bots auto-fill every input, real users never see this.
                   Server-side check in sendEmail.js silently accepts then drops. */}
               <input

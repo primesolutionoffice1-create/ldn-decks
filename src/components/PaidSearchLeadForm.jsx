@@ -2,6 +2,7 @@
 
 import { useRef, useState } from 'react';
 import { useLeadSubmit } from '@/hooks/useLeadSubmit';
+import { onEstimateFormFocus } from '@/lib/tracking';
 import { createSubmissionGate } from '@/lib/submissionGate';
 import CallLink, { BUSINESS_PHONE_DISPLAY } from '@/components/CallLink';
 import styles from './PaidSearchLeadForm.module.css';
@@ -42,9 +43,10 @@ export default function PaidSearchLeadForm({
 
   return (
     <form
-      id={formId}
+      id={formId || formLocation}
       className={styles.form}
       onSubmit={handleSubmit}
+      onFocusCapture={onEstimateFormFocus}
       data-form-location={formLocation}
       aria-label="Quick paid search estimate form"
     >

@@ -110,6 +110,7 @@ function loadLeadSubmit({ formLocation, googleAdsCalls = [], sessionStorage = ma
       deliveryCalls.push(data);
       return deliveryResult || { success: true, confirmationToken: 'proof-token' };
     },
+    trackFormStart() {},
     trackFormSubmit({ eventId, formType }) {
       return {
         eventId,

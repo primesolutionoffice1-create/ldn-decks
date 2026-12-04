@@ -230,6 +230,8 @@ export function trackMetaPageView() {
  * useLeadSubmit, using the same event_id and attribution payload.
  * Click IDs (gclid/gbraid/wbraid/fbclid/msclkid) are pushed to dataLayer so GTM
  * can forward them to Google Ads conversion tags and store for offline import.
+ * page_path, form_id, and geo are extra GA4 parameters on this same event.
+ * They do not add a Google Ads conversion and they do not emit qualified_lead.
  *
  * firstName/lastName/zip carry user-provided data for Google Ads Enhanced
  * Conversions for Web. GTM's Google Ads conversion tag template hashes
@@ -252,6 +254,7 @@ export function trackFormSubmit({
   homeownerStatus,
   hoa,
   formLocation,
+  formId,
   formType = 'quote',
   clickIds = {},
   utmParams = {},
@@ -300,6 +303,9 @@ export function trackFormSubmit({
     transaction_id: leadEventId,
     ...attributionPayload,
     page: window.location.pathname,
+    page_path: window.location.pathname,
+    form_id: formId || formLocation || formType,
+    geo: estimateGeoFromFields({ zip, city }),
   });
 
   return { eventId: leadEventId, attributionPayload };
@@ -361,6 +367,72 @@ function pageContextPayload(pageContext = {}) {
   };
 }
 
+function clipGeo(value) {
+  return String(value).replace(/\s+/g, ' ').trim().slice(0, 80);
+}
+
+function readNamedField(form, name) {
+  if (form?.elements && typeof form.elements.namedItem === 'function') {
+    const field = form.elements.namedItem(name);
+    if (!field || !('value' in field) || typeof field.value !== 'string') return '';
+    return field.value.trim();
+  }
+  if (typeof document === 'undefined') return '';
+  const field = document.querySelector(`[name="${name}"]`);
+  if (!field || typeof field.value !== 'string') return '';
+  return field.value.trim();
+}
+
+/**
+ * ZIP wins when a zip field is filled. Otherwise the city field.
+ * Empty or absent fields stay 'unknown' so CTA clicks before a form
+ * is filled do not invent a location.
+ */
+export function readEstimateGeo(form) {
+  const zip = readNamedField(form, 'zip')
+    || readNamedField(form, 'postalCode')
+    || readNamedField(form, 'postal');
+  if (zip) return clipGeo(zip);
+  const city = readNamedField(form, 'city');
+  if (city) return clipGeo(city);
+  return 'unknown';
+}
+
+export function estimateGeoFromFields({ zip, city } = {}) {
+  const zipValue = typeof zip === 'string' ? zip.trim() : '';
+  if (zipValue) return clipGeo(zipValue);
+  const cityValue = typeof city === 'string' ? city.trim() : '';
+  if (cityValue) return clipGeo(cityValue);
+  return 'unknown';
+}
+
+function estimateFormId(form, fallback) {
+  return form?.id || form?.dataset?.formId || form?.dataset?.formLocation || fallback || 'estimate_form';
+}
+
+/**
+ * First real interaction with an estimate form. Fires once per form element.
+ * Honeypot focus does not count. This stays separate from form_submit and
+ * from any later qualified-lead signal.
+ */
+export function trackFormStart(form, eventTarget) {
+  if (typeof window === 'undefined' || !form) return;
+  if (form.dataset?.estimateFormStart === '1') return;
+  const fieldName = eventTarget?.name || eventTarget?.getAttribute?.('name');
+  if (fieldName === 'ldn_extra_field') return;
+  if (form.dataset) form.dataset.estimateFormStart = '1';
+  push({
+    event: 'form_start',
+    page_path: window.location.pathname,
+    form_id: estimateFormId(form),
+    geo: readEstimateGeo(form),
+  });
+}
+
+export function onEstimateFormFocus(event) {
+  trackFormStart(event.currentTarget, event.target);
+}
+
 export function trackPhoneClickWithContext({ ctaLocation, pageContext } = {}) {
   if (typeof window === 'undefined') return;
   push({
@@ -391,13 +463,16 @@ export function trackEmailClick({ ctaLocation, email, pageContext } = {}) {
   });
 }
 
-export function trackCtaClick({ ctaLocation, ctaLabel, href, pageContext } = {}) {
+export function trackCtaClick({ ctaLocation, ctaLabel, ctaText, href, pageContext, geo } = {}) {
   if (typeof window === 'undefined') return;
+  const text = ctaText || ctaLabel || null;
   push({
     event: 'cta_click',
     cta_location: ctaLocation || null,
-    cta_label: ctaLabel || null,
+    cta_label: ctaLabel || text,
+    cta_text: text,
     cta_href: href || null,
+    geo: geo || readEstimateGeo(),
     ...pageContextPayload(pageContext),
     page_location: window.location.href,
     page_path: window.location.pathname,

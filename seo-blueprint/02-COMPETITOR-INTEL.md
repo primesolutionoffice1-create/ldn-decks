@@ -100,7 +100,7 @@ Live SERP scan + per-competitor fetch on 2026-05-11. Top 5 organic results captu
 - Surprisingly thin services page (~650 words)
 - Trex / Deckorators / TimberTech brand-partner logos
 
-**Counter-strategy:** Their corpus is the moat. You won't out-publish 232 posts overnight. **You don't need to** — your 26 posts can be deeper, more local, and more linked. Focus on (a) 4 pillar posts at 3,500+ words that out-rank their thin pillars, (b) AI-Overview citation via NamedAuthor + NoVAPermitTimeline (which they don't have).
+**Counter-strategy:** Their corpus is the moat. You won't out-publish 232 posts overnight. **You don't need to** — your 26 posts can be deeper, more local, and more linked. Focus on (a) 4 pillar posts at 3500+ words that out-rank their thin pillars, (b) AI-Overview citation via NamedAuthor + NoVAPermitTimeline (which they don't have).
 
 ---
 
