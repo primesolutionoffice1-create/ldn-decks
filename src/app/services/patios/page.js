@@ -194,7 +194,7 @@ export default function PatiosPage() {
           <div style={S.callout}>
             <strong style={{ display: 'block', marginBottom: '0.5rem', fontSize: '1.05rem' }}>Quick Answer</strong>
             <p style={{ margin: 0, lineHeight: 1.7 }} data-speakable>
-              A custom patio in Northern Virginia follows the material, the footprint, and the drainage. Material, footprint, and drainage change the scope. Loudoun Decks is a Virginia Class A contractor. The estimate is itemized after an on-site visit. Service area: Loudoun, Fairfax, Prince William, and Arlington counties. Your price comes from a written estimate after a site visit.
+              A custom patio in Northern Virginia follows the material, the footprint, and the drainage. Loudoun Decks is a Virginia Class A contractor. The estimate is itemized after an on-site visit. Service area: Loudoun, Fairfax, Prince William, and Arlington counties. Your price comes from a written estimate after a site visit.
             </p>
           </div>
 

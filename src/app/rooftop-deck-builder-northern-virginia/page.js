@@ -68,7 +68,7 @@ export default function RooftopDeckBuilderPage() {
       <section data-speakable="true" style={{ background: '#fff3e0', borderLeft: '4px solid var(--color-primary)', padding: '1.5rem 0' }}>
         <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
           <p style={{ fontWeight: 600, marginBottom: '0.5rem' }}>Quick answer:</p>
-          <p>Rooftop decks in Northern Virginia require <strong>pedestal-system framing</strong> (preserves roof warranty), <strong>engineered structural drawings</strong>, and <strong>four parallel approvals</strong> (condo/HOA ARC + building management + county permit + roofing contractor). Pricing: follows the size and how hard the roof is to reach. AZEK PVC is the standard material.</p>
+          <p>Rooftop decks in Northern Virginia require <strong>pedestal-system framing</strong> (preserves roof warranty), <strong>engineered structural drawings</strong>, and <strong>four parallel approvals</strong> (condo/HOA ARC + building management + county permit + roofing contractor). The price follows the size and how hard the roof is to reach. AZEK PVC is the standard material.</p>
         </div>
       </section>
 
@@ -79,7 +79,7 @@ export default function RooftopDeckBuilderPage() {
           <p style={S.p}>Rooftop deck demand in Northern Virginia concentrates in two distinct contexts that require different design vocabularies and approval paths.</p>
 
           <h3 style={S.h3}>Townhome rooftop terraces (the Metro-corridor market)</h3>
-          <p style={S.p}>New-construction townhomes in The Boro (Tysons), Lerner-built Tysons communities, One Loudoun, and the broader Metro corridor are increasingly designed with rooftop terrace potential — sometimes with the framing pre-installed and the surface left to the homeowner, sometimes with an unfinished roof slab requiring full conversion. These projects are private-unit work coordinated with the community ARC + building management. Typical size 200–400 sqft, the price follows the size and the approvals.</p>
+          <p style={S.p}>New-construction townhomes in The Boro (Tysons), Lerner-built Tysons communities, One Loudoun, and the broader Metro corridor are increasingly designed with rooftop terrace potential — sometimes with the framing pre-installed and the surface left to the homeowner, sometimes with an unfinished roof slab requiring full conversion. These projects are private-unit work coordinated with the community ARC + building management. A typical size is 200 to 400 square feet. The price follows the size and the approvals.</p>
 
           <h3 style={S.h3}>Condo balcony rebuilds + common-area rooftop decks (the urban core market)</h3>
           <p style={S.p}>Arlington's Ballston, Clarendon, Rosslyn, Pentagon City, and Crystal City — plus Tysons' One Park Crest (335 units), Ovation at Park Crest, and similar mid-to-high-rise residential buildings — generate a steady volume of balcony rebuild and rooftop deck work. Individual balcony rebuilds (100 to 200 square feet) work with the unit owner + HOA ARC. Common-area rooftop decks (the building's amenity rooftop) are board-budget projects coordinated with the condo board, building management, and the building's structural engineer.</p>
