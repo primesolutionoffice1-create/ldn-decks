@@ -111,7 +111,7 @@ export default function MclenGreatFallsPremiumPage() {
             McLean and Great Falls Premium Deck Budget Guide
           </h1>
           <p style={{ color: '#ccc', fontSize: '1.1rem', lineHeight: 1.6 }}>
-            Premium-tier decks in McLean and Great Falls depend on the material line, the size, and site access with AZEK Vintage, cable
+            Premium-tier decks in McLean and Great Falls use AZEK Vintage, cable
             railings, integrated lighting, and full roof structures. Here&apos;s how to plan one.
           </p>
         </div>
@@ -129,7 +129,7 @@ export default function MclenGreatFallsPremiumPage() {
         <div style={S.container}>
           <p style={{ fontWeight: 600, marginBottom: '0.5rem' }}>Quick Answer:</p>
           <p data-speakable>
-            A premium deck in McLean or Great Falls depends on the material line, the size, and site access. This page does not publish an example APR or a monthly payment for an open deck, a pergola, or a covered deck.
+            A premium deck in McLean or Great Falls follows the board, the size, and the height. This page does not publish an example APR or a monthly payment for an open deck, a pergola, or a covered deck.
           </p>
         </div>
       </section>
@@ -168,7 +168,7 @@ export default function MclenGreatFallsPremiumPage() {
           <h2 style={S.h2}>What Drives Premium Pricing in These Markets</h2>
           <ul style={{ paddingLeft: '1.25rem', marginBottom: '1.5rem', lineHeight: 1.85 }}>
             <li><strong>Material:</strong> AZEK Vintage or Trex Signature rather than an entry composite.</li>
-            <li><strong>Railings:</strong> Aluminum or cable rather than composite — adds maintenance that depends on deck size, exposure, and board condition/linear ft.</li>
+            <li><strong>Railings:</strong> Aluminum or cable rather than composite. The price follows the railing type and the length of the run.</li>
             <li><strong>Lighting:</strong> Recessed deck lights, smart-controlled stair lights, integrated post lighting</li>
             <li><strong>Structure:</strong> Often a pergola or covered roof rather than open deck</li>
             <li><strong>Finish details:</strong> Picture-frame borders, multi-color inlays, built-in seating, planter benches</li>

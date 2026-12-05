@@ -28,7 +28,7 @@ export const metadata = buildMetadata({
 const faqs = [
   {
     q: 'How much does a composite deck cost in Fairfax Station?',
-    a: 'Most Fairfax Station composite deck projects vary with size, height, railing, stairs, permits, and site access for a serious replacement and depend on the material line, the size, and site access when the scope includes a larger footprint, stairs, lighting, premium railings, screened porch work, or complex wooded-lot access. The best estimate comes after checking the existing framing, ledger, footings, site slope, and permit requirements. Your price comes from a written estimate after a site visit.',
+    a: 'Most Fairfax Station composite decks follow the size, the height, the railing, and the stairs. A larger footprint, lighting, a premium railing, a screened porch, or a wooded lot changes the scope. The estimate comes after we check the existing framing, ledger, footings, slope, and permit requirements. Your price comes from a written estimate after a site visit.',
   },
   {
     q: 'Do Fairfax Station deck projects need Fairfax County permits?',

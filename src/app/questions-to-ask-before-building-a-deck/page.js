@@ -19,7 +19,7 @@ export const metadata = buildMetadata({
 const faqs = [
   {
     q: "What is the first thing to consider before building a deck?",
-    a: "Budget. Know your realistic range before talking to contractors. In Northern Virginia, composite decks depend on the material line, the size, and site access for 300-500 sqft. This sets the scope for everything else: size, materials, and features. Your price comes from a written estimate after a site visit.",
+    a: "Budget. Know your realistic range before talking to contractors. In Northern Virginia, the deck price follows the size, the board, and the site. That choice sets the scope for materials and features. Your price comes from a written estimate after a site visit.",
   },
   {
     q: "Do I need a permit to build a deck?",

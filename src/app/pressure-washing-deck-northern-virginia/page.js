@@ -19,7 +19,7 @@ export const metadata = buildMetadata({
 const faqSchema = {
   "@context": "https://schema.org", "@type": "FAQPage",
   mainEntity: [
-    { "@type": "Question", name: "How much does deck pressure washing cost in Northern Virginia?", acceptedAnswer: { "@type": "Answer", text: "Professional deck pressure washing depends on the deck size, the surface, and how much mold or oxidation has to come off. A small deck, a 200 to 400 square foot deck, and a larger deck are different visits. The work includes prep, washing, and a rinse. Your price comes from a written estimate after a site visit." } },
+    { "@type": "Question", name: "How much does deck pressure washing cost in Northern Virginia?", acceptedAnswer: { "@type": "Answer", text: "The price follows the deck size, the surface, and how much mold or oxidation has to come off. A 200 to 400 square foot deck is a typical visit. The work includes prep, washing, and a rinse. Your price comes from a written estimate after a site visit." } },
     { "@type": "Question", name: "Can you pressure wash a composite deck?", acceptedAnswer: { "@type": "Answer", text: "Yes, but with caution. Composite decks should only be washed at 1,500 PSI max with a fan tip (40-degree). Higher pressure or direct nozzle can damage the cap surface. We recommend soft washing (low pressure + cleaning solution) for composite safer and equally effective." } },
     { "@type": "Question", name: "How often should I pressure wash my deck in Virginia?", acceptedAnswer: { "@type": "Answer", text: "Wood decks: wash annually (spring recommended) before staining. Composite decks: wash once or twice yearly to remove pollen, mold from organic debris. Virginia's humidity makes annual washing important for both materials." } },
   ],
@@ -122,7 +122,7 @@ export default function PressureWashingDeckPage() {
 
           <h2 style={{ ...S.h2, marginTop: '2.5rem' }}>FAQ</h2>
           {[
-            { q: "Cost to pressure wash a deck?", a: "The price depends on the deck size and how much prep the surface needs. A 200 to 400 square foot deck is a typical visit." },
+            { q: "Cost to pressure wash a deck?", a: "The price follows the deck size, the surface, and how much mold or oxidation has to come off. A 200 to 400 square foot deck is a typical visit. The work includes prep, washing, and a rinse. Your price comes from a written estimate after a site visit." },
             { q: "Can you pressure wash composite?", a: "Yes soft wash preferred (low pressure + cleaner). Max 1,500 PSI with fan tip. Never zero-degree nozzle." },
             { q: "How often in Virginia?", a: "Wood: annually (spring before stain). Composite: 1-2x yearly. Virginia humidity makes annual washing important." },
           ].map((faq, i) => (

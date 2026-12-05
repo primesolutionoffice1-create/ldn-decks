@@ -40,7 +40,7 @@ const inclusions = [
 const fenceFAQs = [
   {
     q: "How much does a privacy fence cost in Loudoun County?",
-    a: "Standard 6-foot wood privacy fences in Loudoun County depend on the height, the material, and the length of the run, while vinyl and aluminum options depend on the material line, the size, and site access. Your price comes from a written estimate after a site visit."
+    a: "A standard 6-foot wood privacy fence in Loudoun County follows the height, the board, and the length of the run. Vinyl and aluminum follow the material and the length. Your price comes from a written estimate after a site visit."
   },
   {
     q: "Do I need a building permit for a fence in Fairfax County?",

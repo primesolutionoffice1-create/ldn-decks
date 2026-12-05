@@ -96,7 +96,7 @@ const patioProcess = [
 const patioFAQs = [
   {
     question: 'How much does a patio cost in Northern Virginia in 2026?',
-    answer: 'A custom patio in Loudoun, Fairfax, or Prince William County depends on the material line, the size, and site access. The only patio total in the September–October 2026 quote set is one under-deck concrete patio, 7×12, quoted at $5,215. That is a quoted price, not a fixed contract price, and not a paver, flagstone, or stamped-concrete range. Material and footprint change the scope. The written estimate after an on-site visit is the only project price.'
+    answer: 'A custom patio in Loudoun, Fairfax, or Prince William County follows the material, the footprint, and the drainage. The only patio total in the September–October 2026 quote set is one under-deck concrete patio, 7×12, quoted at $5,215. That is a quoted price, not a fixed contract price, and not a paver, flagstone, or stamped-concrete range. The written estimate after an on-site visit is the only project price.'
   },
   {
     question: 'Pavers vs stamped concrete vs natural stone — which is best for NoVA?',
@@ -194,7 +194,7 @@ export default function PatiosPage() {
           <div style={S.callout}>
             <strong style={{ display: 'block', marginBottom: '0.5rem', fontSize: '1.05rem' }}>Quick Answer</strong>
             <p style={{ margin: 0, lineHeight: 1.7 }} data-speakable>
-              A custom patio in Northern Virginia depends on the material line, the size, and site access. Material, footprint, and drainage change the scope. Loudoun Decks is a Virginia Class A contractor. The estimate is itemized after an on-site visit. Service area: Loudoun, Fairfax, Prince William, and Arlington counties. Your price comes from a written estimate after a site visit.
+              A custom patio in Northern Virginia follows the material, the footprint, and the drainage. Material, footprint, and drainage change the scope. Loudoun Decks is a Virginia Class A contractor. The estimate is itemized after an on-site visit. Service area: Loudoun, Fairfax, Prince William, and Arlington counties. Your price comes from a written estimate after a site visit.
             </p>
           </div>
 

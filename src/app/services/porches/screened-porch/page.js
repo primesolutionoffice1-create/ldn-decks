@@ -45,7 +45,7 @@ const inclusions = [
 const faqs = [
   {
     q: "How much does a screened-in porch cost in Northern Virginia?",
-    a: "Most screened porch builds in Loudoun, Fairfax and Prince William counties depend on the material line, the size, and site access for a 200–350 sqft footprint with a shed or gable roof, composite deck floor, fiberglass screen and standard lighting. Four-season EZE-Breeze conversions, vaulted ceilings with tongue-and-groove cladding, or attached fireplaces push complete projects into a range. We send a written, itemized cost letter with every estimate. Your price comes from a written estimate after a site visit."
+    a: "Most screened porch builds in Loudoun, Fairfax, and Prince William include a shed or gable roof, a composite floor, fiberglass screen, and standard lighting. A common footprint is 200 to 350 square feet. An EZE-Breeze conversion, a vaulted ceiling, or a fireplace is a larger scope. We send a written, itemized cost letter with every estimate. Your price comes from a written estimate after a site visit."
   },
   {
     q: "Do you need a permit for a screened porch in Fairfax County?",
@@ -103,7 +103,7 @@ export default function ScreenedPorchPage() {
           <div style={{ borderLeft: '4px solid var(--color-primary)', background: '#fff8f1', padding: '1.25rem 1.5rem', borderRadius: 6, marginBottom: '2rem' }}>
             <strong style={{ display: 'block', marginBottom: '0.5rem', fontSize: '1.05rem' }}>Quick Answer</strong>
             <p style={{ margin: 0, lineHeight: 1.65 }} data-speakable>
-              A custom screened-in porch in Northern Virginia depends on the material line, the size, and site access for a 200–350 sqft build with a composite floor, gable or shed roof, fiberglass screen and standard lighting. EZE-Breeze four-season conversions and premium fireplace builds depend on the material line, the size, and site access. Fairfax County permits often run 3–5 weeks; Loudoun County commonly runs 2–4 weeks. We&apos;re a Virginia Class A licensed screened porch contractor.
+              A custom screened-in porch in Northern Virginia usually includes a composite floor, a gable or shed roof, fiberglass screen, and standard lighting. A common footprint is 200 to 350 square feet. An EZE-Breeze four-season conversion or a fireplace is a larger scope. Fairfax County permits often run 3–5 weeks; Loudoun County commonly runs 2–4 weeks. We&apos;re a Virginia Class A licensed screened porch contractor.
             </p>
           </div>
 

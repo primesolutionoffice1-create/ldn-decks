@@ -112,7 +112,7 @@ export default function PorchesPage() {
       <ServicesHeader
         subtext="Permit-Aware Porch Builder"
         title="Custom Porch Design & Construction"
-        description="Loudoun Decks builds premium screened-in porches, open pavilions, and custom front porches across Loudoun County, Fairfax County, and Prince William County. Most custom porch projects depend on the material line, the size, the railing, the stairs, permits, and site access."
+        description="Loudoun Decks builds premium screened-in porches, open pavilions, and custom front porches across Loudoun County, Fairfax County, and Prince William County. Most custom porch projects follow the porch size, the roof, and the screen or railing."
       >
         <AnswerBlock
           where="Loudoun, Fairfax, and Prince William counties"
@@ -127,7 +127,7 @@ export default function PorchesPage() {
       <section style={{ backgroundColor: '#f9f9f9', padding: '24px 20px', borderBottom: '1px solid #eee' }}>
         <div style={{ maxWidth: '900px', margin: '0 auto', textAlign: 'center' }}>
           <p style={{ fontSize: '16px', color: '#555', margin: 0 }}>
-            <strong style={{ color: '#222' }}>Most custom porch projects depend on the material line, the size, the railing, the stairs, permits, and site access</strong>
+            <strong style={{ color: '#222' }}>Most custom porch projects follow the porch size, the roof, and the screen or railing</strong>
             {' '}— roofing complexity, screening systems, and electrical integration affect final pricing.{' '}
             <strong>Free estimate included.</strong>
           </p>

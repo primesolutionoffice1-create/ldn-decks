@@ -55,7 +55,7 @@ const restonFAQs = [
   },
   {
     q: "What does a composite deck cost in Reston?",
-    a: "Reston composite decks generally depend on the material line, the size, and site access. Wooded, sloped lots that need elevated or multi-level framing  -  plus tree-protection during construction  -  sit toward the higher end of that range. Your price comes from a written estimate after a site visit."
+    a: "Reston composite decks follow the board, the size, and the lot. Wooded, sloped lots that need elevated or multi-level framing, plus tree protection during construction, take more work. Your price comes from a written estimate after a site visit."
   },
   {
     q: "Why is composite the usual choice in Reston?",

@@ -52,7 +52,7 @@ const southRidingFAQs = [
   },
   {
     q: "What does a composite deck cost in South Riding?",
-    a: "South Riding composite decks generally depend on the material line, the size, and site access. Most projects involve replacing a 10-25 year old builder-grade PT deck with Trex or TimberTech composite. Typical builds are 300-500 sqft on standard suburban lots. Your price comes from a written estimate after a site visit."
+    a: "South Riding composite decks follow the board, the size, and the lot. Most projects involve replacing a 10-25 year old builder-grade PT deck with Trex or TimberTech composite. Typical builds are 300-500 sqft on standard suburban lots. Your price comes from a written estimate after a site visit."
   },
   {
     q: "How long does a South Riding deck project take?",
@@ -121,7 +121,7 @@ export default function SouthRidingDeckBuilderPage() {
       <ServiceMain
         subtitle="Built for South Riding's DRC Standards"
         title="Deck Builder South Riding VA  -  Premium Craftsmanship"
-        description="We replace aging builder-grade PT decks with composite and handle the SRP Design Review Committee process from drawings to approval. Each project depends on the material line, the size, the railing, the stairs, permits, and site access."
+        description="We replace aging builder-grade PT decks with composite and handle the SRP Design Review Committee process from drawings to approval. The price follows the deck size, the board, and the railing."
         listItems={[
           "Trex, TimberTech and AZEK material planning",
           "SRP Design Review Committee submissions prepared and timed",

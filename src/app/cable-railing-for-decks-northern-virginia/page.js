@@ -19,7 +19,7 @@ export const metadata = buildMetadata({
 const faqSchema = {
   "@context": "https://schema.org", "@type": "FAQPage",
   mainEntity: [
-    { "@type": "Question", name: "How much does cable railing cost for a deck?", acceptedAnswer: { "@type": "Answer", text: "Cable railing cost depends on the post material, the cable layout, and the length of the run. A 60-foot perimeter is a common deck. Aluminum posts with stainless cable are the usual build, and an all-stainless system changes the price. Your price comes from a written estimate after a site visit." } },
+    { "@type": "Question", name: "How much does cable railing cost for a deck?", acceptedAnswer: { "@type": "Answer", text: "Cable railing cost follows the post material, the cable layout, and the length of the run. A 60-foot perimeter is a common deck. Aluminum posts with stainless cable are the usual build, and an all-stainless system changes the price. Your price comes from a written estimate after a site visit." } },
     { "@type": "Question", name: "Is cable railing allowed by Virginia building code?", acceptedAnswer: { "@type": "Answer", text: "Yes cable railing meets Virginia building code if cables are spaced no more than 3 inches apart (center-to-center) and the system passes a 200-lb concentrated load test at the top rail. Posts must be spaced per manufacturer specifications, typically 4-6 feet." } },
     { "@type": "Question", name: "Do HOAs allow cable railing in Northern Virginia?", acceptedAnswer: { "@type": "Answer", text: "Some do, some don't. Cable railing is a modern aesthetic that some traditional communities restrict. We check your specific HOA guidelines before recommending cable rail. If restricted, aluminum railings offer a similar clean look at lower cost." } },
     { "@type": "Question", name: "Horizontal vs vertical cable railing which is better?", acceptedAnswer: { "@type": "Answer", text: "Horizontal cables are more popular and less expensive, providing clean sightlines. Vertical cables have a more traditional look but cost 10-20% more due to additional cables needed. Both meet Virginia building code. Horizontal is not recommended for homes with small children who might use cables as a ladder." } },
@@ -151,7 +151,7 @@ export default function CableRailingPage() {
 
           <h2 style={{ ...S.h2, marginTop: '2.5rem' }}>FAQ</h2>
           {[
-            { q: "How much does cable railing cost?", a: "Cable railing depends on the post material, the cable layout, and the length of the run. A 60-foot perimeter is a common deck." },
+            { q: "How much does cable railing cost?", a: "Cable railing cost follows the post material, the cable layout, and the length of the run. A 60-foot perimeter is a common deck. Aluminum posts with stainless cable are the usual build, and an all-stainless system changes the price. Your price comes from a written estimate after a site visit." },
             { q: "Is it code-compliant in Virginia?", a: "Yes at ≤3\" cable spacing and 200-lb load rating. We ensure code compliance on every install." },
             { q: "HOA-approved?", a: "Varies. Some restrict cable rail. We check your HOA first. Aluminum is a good alternative if restricted." },
             { q: "Horizontal or vertical?", a: "Horizontal is more popular and 10-20% cheaper. Vertical is safer for homes with small children." },

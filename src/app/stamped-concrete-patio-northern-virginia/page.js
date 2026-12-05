@@ -19,7 +19,7 @@ export const metadata = buildMetadata({
 const faqSchema = {
   "@context": "https://schema.org", "@type": "FAQPage",
   mainEntity: [
-    { "@type": "Question", name: "How much does a stamped concrete patio cost in Northern Virginia?", acceptedAnswer: { "@type": "Answer", text: "A stamped concrete patio depends on the pattern, the patio size, the sealer, and site access. It is a poured slab rather than individual pavers. Your price comes from a written estimate after a site visit." } },
+    { "@type": "Question", name: "How much does a stamped concrete patio cost in Northern Virginia?", acceptedAnswer: { "@type": "Answer", text: "The price follows the pattern, the patio size, the sealer, and the site. It is a poured slab rather than individual pavers. A 300 square foot patio is a typical project. Your price comes from a written estimate after a site visit." } },
     { "@type": "Question", name: "How long does stamped concrete last in Virginia?", acceptedAnswer: { "@type": "Answer", text: "Stamped concrete lasts 20-30 years with proper installation and maintenance. Reseal every 2-3 years to protect against Virginia's freeze-thaw cycles. Without resealing, the surface can crack and the color can fade within 5-8 years." } },
     { "@type": "Question", name: "Stamped concrete vs pavers which is better?", acceptedAnswer: { "@type": "Answer", text: "Stamped concrete is a poured slab but has higher maintenance (resealing) and is harder to repair (can't replace one section). Pavers cost more but are more durable in freeze-thaw, individual pavers are replaceable, and they don't need resealing. For budget: stamped concrete. For longevity: pavers." } },
   ],
@@ -130,7 +130,7 @@ export default function StampedConcretePage() {
 
           <h2 style={{ ...S.h2, marginTop: '2.5rem' }}>FAQ</h2>
           {[
-            { q: "Cost of stamped concrete in NoVA?", a: "The price depends on the pattern, the patio size, the sealer, and site access. A 300 square foot patio is a typical project." },
+            { q: "Cost of stamped concrete in NoVA?", a: "The price follows the pattern, the patio size, the sealer, and the site. It is a poured slab rather than individual pavers. A 300 square foot patio is a typical project. Your price comes from a written estimate after a site visit." },
             { q: "How long does it last?", a: "20-30 years with resealing every 2-3 years. Without maintenance: 10-15 years in Virginia." },
             { q: "Stamped concrete vs pavers?", a: "Stamped: a poured slab but needs resealing, harder to repair. Pavers: more durable in freeze-thaw, replaceable, no resealing." },
           ].map((faq, i) => (

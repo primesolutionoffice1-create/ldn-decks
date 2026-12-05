@@ -59,7 +59,7 @@ export default function DeckLightingPage() {
                 {[
                   ['Post cap lights', 'Varies by size and materials', 'Low voltage / Solar', 'Ambient glow, railing accents', 'Easy (retrofit OK)'],
                   ['Stair riser lights', 'Varies by size and materials', 'Low voltage', 'Safety, code compliance', 'Medium (wiring needed)'],
-                  ['Under-rail LED strips', 'depends on the combined scope', 'Low voltage', 'Ambient, modern look', 'Medium'],
+                  ['Under-rail LED strips', 'Varies by size and materials', 'Low voltage', 'Ambient, modern look', 'Medium'],
                   ['Recessed deck lights (in-board)', 'Varies by size and materials', 'Low voltage', 'Flush, minimal, pathway', 'Hard (install with deck)'],
                   ['String lights / bistro lights', 'Varies by size and materials', 'Plug-in / Solar', 'Casual, festive, warm vibe', 'Easy (DIY)'],
                   ['Landscape spotlights (up-light)', 'Varies by size and materials', 'Low voltage', 'Drama, architectural accent', 'Medium (ground install)'],

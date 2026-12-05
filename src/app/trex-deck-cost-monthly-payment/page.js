@@ -83,8 +83,8 @@ const tiers = [
     sub: 'Naturals & Basics — budget tier',
     range: 'Varies by size and materials',
     warranty: 'See the manufacturer warranty. This page does not state a term.',
-    project350: 'Depends on the material line and the railing',
-    project500: 'Depends on the material line and the railing',
+    project350: 'See the written estimate',
+    project500: 'See the written estimate',
     monthly: 'Set by the lender',
   },
   {
@@ -92,8 +92,8 @@ const tiers = [
     sub: 'Premium composite tier — deeper grain and stronger warranty coverage',
     range: 'Varies by size and materials',
     warranty: 'See the manufacturer warranty. This page does not state a term.',
-    project350: 'Depends on the material line and the railing',
-    project500: 'Depends on the material line and the railing',
+    project350: 'See the written estimate',
+    project500: 'See the written estimate',
     monthly: 'Set by the lender',
   },
   {
@@ -101,8 +101,8 @@ const tiers = [
     sub: 'Luxury composite tier — newest high-end board profile',
     range: 'Varies by size and materials',
     warranty: 'See the manufacturer warranty. This page does not state a term.',
-    project350: 'Depends on the material line and the railing',
-    project500: 'Depends on the material line and the railing',
+    project350: 'See the written estimate',
+    project500: 'See the written estimate',
     monthly: 'Set by the lender',
   },
 ];
@@ -113,7 +113,7 @@ export default function TrexDeckCostMonthlyPaymentPage() {
       <JsonLd data={faqSchema} />
       <ArticleSchema
         title="Trex Deck Cost vs Monthly Payment: 2026 Budget Guide"
-        description="Trex decks in Northern Virginia depend on the material line, the size, and site access. This page does not publish an example APR, a warranty term, or a monthly payment."
+        description="Trex decks in Northern Virginia follow the line, the deck size, and the railing. This page does not publish an example APR, a warranty term, or a monthly payment."
         path={PATH}
         image="/showcase/img11.jpeg"
         datePublished="2026-05-27"

@@ -186,7 +186,7 @@ export default function WoodVsCompositeLongTermPage() {
             Buyers in Loudoun, Fairfax, and Prince William increasingly expect composite decks. Listings with wood
             decks (especially older wood decks) sit longer on the market and get lower offers on the deck component.
             Resale recovery is not a fixed percentage, and this page does not publish one for composite or for wood. On a deck, that
-            gap depends on the material line, the size, the railing, the stairs, permits, and site access at resale.
+            gap follows the board, the size, and the condition of the deck at resale.
           </p>
 
           <h2 style={S.h2}>When Wood Still Makes Sense</h2>

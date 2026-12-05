@@ -24,7 +24,7 @@ const faqSchema = {
   "@context": "https://schema.org", "@type": "FAQPage",
   mainEntity: [
     { "@type": "Question", name: "Should I repair or replace my porch?", acceptedAnswer: { "@type": "Answer", text: REPAIR_RULE } },
-    { "@type": "Question", name: "How much does porch repair cost in Northern Virginia?", acceptedAnswer: { "@type": "Answer", text: "Porch repair depends on the material line, the size, and site access after an inspection. Screen, board, post, and railing scope each change the quote. Compare that repair quote with a replacement quote for the same porch. Your price comes from a written estimate after a site visit." } },
+    { "@type": "Question", name: "How much does porch repair cost in Northern Virginia?", acceptedAnswer: { "@type": "Answer", text: "Porch repair follows what failed: screens, boards, posts, or railing. Compare that repair quote with a replacement quote for the same porch. Your price comes from a written estimate after a site visit." } },
     { "@type": "Question", name: "How much does a new porch cost in Northern Virginia?", acceptedAnswer: { "@type": "Answer", text: `${QUOTE_LABEL}: ${PORCH_RANGE} Those are quoted prices, not a guarantee and not a repair total. Open porches and demolition of an old structure are separate scope. The written estimate after a site visit is the only project price.` } },
   ],
 };
@@ -131,7 +131,7 @@ export default function PorchRepairPage() {
           <h2 style={{ ...S.h2, marginTop: '2.5rem' }}>FAQ</h2>
           {[
             { q: "Should I repair or replace my porch?", a: REPAIR_RULE },
-            { q: "How much does porch repair cost?", a: "Porch repair depends on the material line, the size, and site access after an inspection. Screen, board, post, and railing scope each change the quote. Compare that repair quote with a replacement quote for the same porch." },
+            { q: "How much does porch repair cost?", a: "Porch repair follows what failed: screens, boards, posts, or railing. Compare that repair quote with a replacement quote for the same porch. Your price comes from a written estimate after a site visit." },
             { q: "How much for a new porch?", a: `${QUOTE_LABEL}: ${PORCH_RANGE} Those are quoted prices, not a repair total and not a guarantee. Open porches and demolition of an old structure are separate scope. The written estimate after a site visit is the only project price.` },
           ].map((faq, i) => (
             <details key={i} style={{ border: '1px solid #e5e5e5', borderRadius: 8, padding: '1.25rem', marginBottom: '0.75rem' }}>

@@ -26,7 +26,7 @@ const faqSchema = {
     { "@type": "Question", name: "How hot does Trex Transcend get in the sun?", acceptedAnswer: { "@type": "Answer", text: "Darker Transcend colors (Lava Rock, Spiced Rum) can reach 130-150°F in direct Virginia summer sun. Lighter colors (Island Mist, Rope Swing) stay 15-20 degrees cooler. For pool decks and barefoot areas, we recommend lighter colors or TimberTech AZEK which runs slightly cooler." } },
     { "@type": "Question", name: "How long does Trex Transcend last?", acceptedAnswer: { "@type": "Answer", text: "Trex warranties Transcend for 25 years against structural damage, fade, and stain. Real-world lifespan is 30-40+ years with basic maintenance (occasional soap and water wash). Our earliest Transcend installs in Loudoun County (2019) still look excellent." } },
     { "@type": "Question", name: "What is the difference between Trex Transcend and Lineage?", acceptedAnswer: { "@type": "Answer", text: "Lineage is the newer Trex line above Transcend, with a more realistic wood grain. Both use the same shell technology. Choose Lineage when the grain matters more than staying on the Transcend color set." } },
-    { "@type": "Question", name: "How much does a Trex Transcend deck cost in Northern Virginia?", acceptedAnswer: { "@type": "Answer", text: "A Trex Transcend deck depends on the color, the deck size, the railing, the stairs, and site access. A 300 square foot deck and a 500 square foot deck are different scopes. Open decks in recent quotes were about $61–$102 per square foot. Your price comes from a written estimate after a site visit." } },
+    { "@type": "Question", name: "How much does a Trex Transcend deck cost in Northern Virginia?", acceptedAnswer: { "@type": "Answer", text: "The price follows the color, the deck size, the railing, and the stairs. A 300 square foot deck and a 500 square foot deck are different scopes. Open decks in recent quotes were about $61–$102 per square foot. Your price comes from a written estimate after a site visit." } },
   ],
 };
 
@@ -221,7 +221,7 @@ export default function TrexTranscendReviewPage() {
               <ul style={{ paddingLeft: '1.2rem', lineHeight: 1.8 }}>
                 <li>Your deck borders a pool (consider AZEK for chlorine resistance)</li>
                 <li>You want maximum barefoot comfort in full sun (choose lighter colors or AZEK)</li>
-                <li>Budget depends on the material line, the size, the railing, the stairs, permits, and site access (Trex Enhance is better value at smaller sizes).</li>
+                <li>The budget follows the deck size, the color, and the railing. Trex Enhance is the lower line on a smaller deck.</li>
                 <li>You want the absolute most realistic wood look (Lineage)</li>
                 <li>You want the newer Lineage grain instead of the Transcend color set</li>
               </ul>
@@ -276,7 +276,7 @@ export default function TrexTranscendReviewPage() {
             { q: "How hot does Trex Transcend get in the sun?", a: "Dark colors reach 130-150°F in direct Virginia summer sun. Lighter colors (Island Mist, Rope Swing) stay 15-20 degrees cooler. For pool decks, consider AZEK." },
             { q: "How long does Trex Transcend last?", a: "25-year warranty. Real-world lifespan is 30-40+ years. Our earliest Northern Virginia installs (2019) still look excellent." },
             { q: "What's the difference between Transcend and Lineage?", a: "Lineage has a more realistic wood grain and sits above Transcend in the lineup. Both use the same shell technology." },
-            { q: "How much does a Trex Transcend deck cost?", a: "The price depends on the color, the deck size, the railing, the stairs, and site access. A 300 square foot deck and a 500 square foot deck are different scopes." },
+            { q: "How much does a Trex Transcend deck cost?", a: "The price follows the color, the deck size, the railing, and the stairs. A 300 square foot deck and a 500 square foot deck are different scopes. Open decks in recent quotes were about $61–$102 per square foot. Your price comes from a written estimate after a site visit." },
           ].map((faq, i) => (
             <details key={i} style={{ border: '1px solid #e5e5e5', borderRadius: 8, padding: '1.25rem', marginBottom: '0.75rem' }}>
               <summary style={{ fontWeight: 600, cursor: 'pointer', fontSize: '1.05rem' }}>{faq.q}</summary>

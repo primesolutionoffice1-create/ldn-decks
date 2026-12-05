@@ -63,8 +63,8 @@ const maintenanceExpansionSections = [
     title: "Composite vs wood maintenance",
     paragraphs: [
       "Composite and wood decks share the same climate but require very different care routines. Understanding the distinction helps you budget accurately and avoid unnecessary work.",
-      "Composite decking like Trex, TimberTech, and Fiberon needs periodic cleaning with a composite-safe cleaner to remove organic staining, but it never requires sanding, staining, or sealing. Over five years, composite maintenance depends on the material line, the size, and site access total.",
-      "Pressure-treated or hardwood decks need annual cleaning plus staining and sealing every one to two years. Over the same five-year period, professional wood maintenance depends on the system, the infill, and the length of the run — but it preserves the natural beauty and structural life of the lumber.",
+      "Composite decking like Trex, TimberTech, and Fiberon needs periodic cleaning with a composite-safe cleaner to remove organic staining, but it never requires sanding, staining, or sealing. The ongoing work is cleaning, not a new set of boards.",
+      "Pressure-treated or hardwood decks need annual cleaning plus staining and sealing every one to two years. That upkeep is what keeps the wood sound.",
     ]
   },
   {

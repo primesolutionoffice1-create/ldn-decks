@@ -49,7 +49,7 @@ const purcellvilleFAQs = [
   },
   {
     q: "What does a deck cost in Purcellville?",
-    a: "Purcellville deck projects generally depend on the material line, the size, and site access. Western Loudoun's larger lots allow for bigger decks (400-800+ sqft), multi-level designs, pergolas and outdoor kitchens that push costs toward the higher end. Cedar and IPE builds also run higher than standard composite. Your price comes from a written estimate after a site visit."
+    a: "Purcellville decks follow the board, the size, and the lot. Western Loudoun's larger lots allow for bigger decks (400-800+ sqft), multi-level designs, pergolas and outdoor kitchens. Cedar and IPE builds also run higher than standard composite. Your price comes from a written estimate after a site visit."
   },
   {
     q: "Do I need a permit for a deck in Purcellville?",

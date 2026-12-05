@@ -119,7 +119,7 @@ export default function AshburnCompositeDeckCostPage() {
         <div style={S.container}>
           <p style={{ fontWeight: 600, marginBottom: '0.5rem' }}>Quick Answer:</p>
           <p data-speakable>
-            A composite deck in Ashburn depends on the material line, the size, and site access. This page does not publish an example APR, a monthly payment, or an HOA fee. Belmont Country Club and larger Brambleton lots are priced in that written estimate.
+            A composite deck in Ashburn follows the board, the size, and the lot. This page does not publish an example APR, a monthly payment, or an HOA fee. Belmont Country Club and larger Brambleton lots are priced in that written estimate.
           </p>
         </div>
       </section>

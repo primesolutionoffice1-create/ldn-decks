@@ -121,7 +121,7 @@ export default function BrambletonDeckBuilderPage() {
       <ServiceMain
         subtitle="Built for Brambleton's DRB Standards"
         title="Deck Builder Brambleton VA  -  Premium Craftsmanship"
-        description="We replace aging builder-grade PT decks with composite and handle the BCA Design Review Board process from drawings to approval. Each project depends on the material line, the size, the railing, the stairs, permits, and site access."
+        description="We replace aging builder-grade PT decks with composite and handle the BCA Design Review Board process from drawings to approval. The price follows the deck size, the board, and the railing."
         listItems={[
           "Trex, TimberTech and AZEK material planning",
           "BCA Design Review Board submissions prepared and timed",
