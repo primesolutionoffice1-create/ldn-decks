@@ -239,8 +239,8 @@ export default function TrexDeckCostMonthlyPaymentPage() {
           <h2 style={S.h2}>How Trex Compares to Other Composite Brands</h2>
           <p style={S.p}>
             Trex is one of three premium composite brands we install regularly in Northern Virginia. TimberTech (AZEK
-            Vintage) and Fiberon are the others. Trex Transcend and TimberTech PRO are usually close to each other. The gap depends on the line and the size of
-            each other. For a side-by-side brand comparison, see{' '}
+            Vintage) and Fiberon are the others. Trex Transcend and TimberTech PRO are usually close to each other.
+            For a side-by-side brand comparison, see{' '}
             <Link href="/trex-vs-timbertech-vs-azek" style={{ color: 'var(--color-primary)', fontWeight: 600 }}>
               Trex vs TimberTech vs AZEK
             </Link>{' '}

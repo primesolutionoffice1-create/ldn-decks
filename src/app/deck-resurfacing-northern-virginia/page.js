@@ -29,7 +29,7 @@ const faqSchema = {
       name: 'How much does deck resurfacing cost in Northern Virginia?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Premium deck resurfacing in Northern Virginia depends on the material line, the size, and site access for a 300–400 sqft deck. Pricing depends on board tier (Trex Enhance, Transcend, Signature or TimberTech AZEK), railing system, stair count, and lighting. Resurfacing keeps the existing frame, so the scope is smaller than a full rebuild. Your price comes from a written estimate after a site visit.',
+        text: 'A typical 300 to 400 square foot resurfacing follows the board, the railing, and the stair count. A larger deck or a premium board goes higher.',
       },
     },
     {
@@ -129,7 +129,7 @@ export default function DeckResurfacingNorthernVirginiaPage() {
           <p style={{ fontWeight: 600, marginBottom: '0.5rem' }}>Quick Answer:</p>
           <p>
             <strong>Deck resurfacing</strong> in Northern Virginia replaces the boards and keeps a sound frame.
-            for a 300–400 sqft deck. We strip the old boards and railings, inspect the frame, then install new{' '}
+            We strip the old boards and railings, inspect the frame, then install new{' '}
             composite or PVC decking with new railings, fascia, and stairs. If the frame fails inspection, we recommend{' '}
             <Link href="/deck-resurfacing-vs-replacement" style={{ color: 'var(--color-primary)', fontWeight: 700 }}>
               full replacement
