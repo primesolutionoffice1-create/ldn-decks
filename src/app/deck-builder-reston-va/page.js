@@ -55,7 +55,7 @@ const restonFAQs = [
   },
   {
     q: "What does a composite deck cost in Reston?",
-    a: "Reston composite decks generally are priced in a written estimate. Wooded, sloped lots that need elevated or multi-level framing  -  plus tree-protection during construction  -  sit toward the higher end of that range."
+    a: "Reston composite decks follow the board, the size, and the lot. Wooded, sloped lots that need elevated or multi-level framing, plus tree protection during construction, take more work. Your price comes from a written estimate after a site visit."
   },
   {
     q: "Why is composite the usual choice in Reston?",
@@ -91,7 +91,7 @@ const expansionSections = [
     title: "Why Composite Wins on a Shaded Reston Lot",
     paragraphs: [
       "Reston's tree canopy is beautiful and unforgiving. Constant shade, falling leaves and sap keep a wood deck damp and feed mildew, which forces a scrub-and-refinish cycle nobody enjoys. Composite sidesteps all of it  -  our Trex, TimberTech, and AZEK product experience cover the board lines engineered for precisely this shaded, debris-heavy setting.",
-      "Material color matters here too: darker, earth-toned composite blends into the wooded backdrop the Reston covenants are written to protect. On sloped lots  -  common across Reston  -  an elevated or multi-level deck turns the grade into usable rooms, and glass or cable railing keeps lake and woodland views open. Reston projects typically start around a written estimate and scale with elevation, levels and railing choice.",
+      "Material color matters here too: darker, earth-toned composite blends into the wooded backdrop the Reston covenants are written to protect. On sloped lots  -  common across Reston  -  an elevated or multi-level deck turns the grade into usable rooms, and glass or cable railing keeps lake and woodland views open. Reston projects scale with elevation, the number of levels, and the railing.",
       "A Reston composite deck trades that seasonal upkeep for a decades-long manufacturer material warranty  -  one that stays enforceable because the certified installation behind it meets the manufacturer's spec."
     ],
     listItems: [
@@ -124,7 +124,7 @@ export default function DeckBuilderRestonPage() {
       <ServiceMain
         subtitle="Built for Reston's Wooded Lots"
         title="Deck Builder Reston VA  -  Premium Craftsmanship"
-        description="We design decks that belong under Reston's tree canopy and pass Design Review Board scrutiny. Elevated, multi-level builds and view-preserving railings from a written estimate."
+        description="We design decks that belong under Reston's tree canopy and pass Design Review Board scrutiny. Elevated, multi-level builds and view-preserving railings."
         listItems={[
           "Trex, TimberTech and AZEK material planning",
           "Reston Association DRB submissions prepared and timed",

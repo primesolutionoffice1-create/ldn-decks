@@ -73,7 +73,7 @@ const ashburnFAQs = [
   },
   {
     q: "What about Loudoun Valley Estates, Belmont Country Club, and One Loudoun?",
-    a: "Loudoun Valley Estates supports our most ambitious Ashburn builds — multi-level decks with outdoor kitchens, priced in a written estimate. Belmont Country Club is premium estate territory with projects subject to ARC review. One Loudoun is mixed-use Metro-corridor housing (townhomes + estates); compact rear decks 200-300 sqft are common in the townhome blocks, full builds 400-600 sqft on the detached estates. We carry current submission templates for all three HOAs."
+    a: "Loudoun Valley Estates supports our most ambitious Ashburn builds, including multi-level decks with outdoor kitchens. Belmont Country Club is premium estate territory with projects subject to ARC review. One Loudoun is mixed-use Metro-corridor housing (townhomes and estates); compact rear decks of 200 to 300 square feet are common in the townhome blocks, and full builds of 400 to 600 square feet are common on the detached estates. We carry current submission templates for all three HOAs. Your price comes from a written estimate after a site visit."
   },
   {
     q: "Why is Ashburn the deck-build epicenter of Loudoun County?",
@@ -105,7 +105,7 @@ const expansionSections = [
     title: "Composite Decking for Ashburn's West-Facing Yards",
     paragraphs: [
       "Ashburn homeowners overwhelmingly choose composite, and not only for the low maintenance. Many of these yards take direct western sun, and a quality composite board with good heat performance  -  paired with smart shade design  -  makes the difference between a deck you use and one you avoid in July. As a Trex product planning and TimberTech and AZEK product planning contractor, we install the top-tier lines built for that exposure.",
-      "Multi-level decks are especially popular on Ashburn lots that back to common areas or wooded buffers, where a stepped design captures more usable square footage than a single wide platform. Built-in seating, pergola covers and low-voltage lighting are standard requests, and Ashburn projects are priced in a written estimate based on size and features.",
+      "Multi-level decks are especially popular on Ashburn lots that back to common areas or wooded buffers, where a stepped design captures more usable square footage than a single wide platform. Built-in seating, pergola covers and low-voltage lighting are standard requests, and the price follows the board, the size, and whether the deck steps down the lot.",
       "Every composite deck we build carries the manufacturer's material warranty backed by our installation certification  -  a meaningful pairing on a deck you expect to own for decades."
     ],
     listItems: [
@@ -129,8 +129,8 @@ const expansionSections = [
       "Ashburn isn't one market — it's a network of master-planned communities with distinct character, distinct ARC processes, and distinct price points. Knowing which Ashburn you live in is the first step to estimating honestly.",
       "Brambleton is the Carriage / Estate / Townhome blend on the western edge of Ashburn. The community association ARC reviews material samples plus rendering — typical approval in 14 days when our packet is complete. Common Brambleton builds: 400–550 sqft Trex Transcend rear decks with composite balustrade railings, screened porches added to Carriage homes, multi-level designs on the larger Estate lots that back to common-area wooded buffers. Brambleton clients often pair the deck with a paver patio extension or a low-voltage lighting design.",
       "Broadlands is the established Ashburn community with a strong ARC presence. Architectural standards favor warm-tone composites (Trex Transcend Spiced Rum, Havana Gold; Vintage Lantern). Multi-level builds are popular on the lots backing to Hidden Lane and the western edges where the topography supports stepped designs.",
-      "Belmont Country Club is the premier estate-tier neighborhood — homes in the higher-priced range, larger lots, the most detailed ARC review in Ashburn (material samples, color specs, structural drawings, in-person committee review). Belmont projects are priced in a written estimate for full outdoor-living packages with built-in outdoor kitchens, fire features, and multi-level designs that match the home's architecture.",
-      "One Loudoun is mixed-use Metro-corridor development. Townhome rear decks here are compact (200-280 sqft, priced in a written estimate); detached homes support full 400-600 sqft builds. The community emphasizes modern design vocabulary — cable or aluminum railings, dark composite tones, integrated lighting.",
+      "Belmont Country Club is the premier estate-tier neighborhood — homes in the higher-priced range, larger lots, the most detailed ARC review in Ashburn (material samples, color specs, structural drawings, in-person committee review). Belmont projects are often full outdoor-living packages, with built-in outdoor kitchens, fire features, and multi-level designs that match the home's architecture.",
+      "One Loudoun is mixed-use Metro-corridor development. Townhome rear decks here are compact, about 200 to 280 square feet. Detached homes support full builds of 400 to 600 square feet. The community emphasizes a modern look: cable or aluminum railings, dark composite tones, and integrated lighting.",
       "Beyond these four anchor communities we also build regularly in Ashburn Village, Ashburn Farm, Moorefield Station, Loudoun Valley Estates, Goose Creek Village, and the smaller pocket neighborhoods. Each ARC has its own quirks; we keep current submission templates for every one."
     ]
   },
@@ -138,8 +138,8 @@ const expansionSections = [
     title: "Re-Deck or Resurface? The Builder-Grade Decision Tree for Ashburn Homes",
     paragraphs: [
       "Roughly 60% of Ashburn deck calls today are NOT new builds — they're replacement, resurface, or full structural rebuild of the original 2000s-era builder pressure-treated deck. The appropriate scope depends on the condition of the existing structure.",
-      "If your framing (joists, beams, ledger, posts) is structurally sound on inspection, resurfacing is the right call: tear off the surface boards and railings, replace with composite (Trex Transcend or TimberTech AZEK), upgrade the railings to cable or aluminum, optionally add lighting. Typical Ashburn resurface: a written estimate for 300-500 sqft, completed in 1-2 weeks. The original framing keeps the structural depreciation curve you've already paid for.",
-      "If framing shows rot at the ledger (the most common 15-year failure point on Ashburn builder decks), or if posts are settling, or if joists show structural sag, the right path is full replacement: tear-down, new footings, new framing, new surface, new railings. Typical Ashburn full replacement: a written estimate for 400-600 sqft.",
+      "If the framing, ledger, posts, and joists are sound, resurfacing is the right job. We remove the old boards and railings, install composite, and can change the railing and add lighting. A typical Ashburn resurface is 300 to 500 square feet and takes one to two weeks. You keep the framing you already paid for.",
+      "If the ledger is rotten, the posts are settling, or the joists sag, the safe path is a full replacement: new footings, new framing, new boards, and new railings. A typical Ashburn replacement is 400 to 600 square feet.",
       "The diagnostic visit is free. We climb under the deck, inspect the ledger flashing, probe the joist ends, check post bases, and give you the honest call. Whether an Ashburn builder deck is resurfaced or fully replaced depends on what that inspection finds, not on a fixed percentage. For reference, in Loudoun Decks' recent written quotes in Northern Virginia (September–October 2026), a Trex deck resurfacing was $9,020–$12,678. These are quoted prices, not guarantees; the written estimate after the site visit is the only project price. See [resurfacing vs replacement](/deck-resurfacing-vs-replacement)."
     ]
   },
@@ -167,7 +167,7 @@ export default function DeckBuilderAshburnPage() {
       <ServiceMain
         subtitle="Ashburn's Trusted Choice"
         title="Deck Builder Ashburn VA  -  Premium Craftsmanship"
-        description="We upgrade builder-grade Ashburn decks into outdoor spaces homeowners are proud to show off. Discuss HOA planning, material options and a written estimate with our team."
+        description="We upgrade builder-grade Ashburn decks into outdoor spaces homeowners are proud to show off. Discuss HOA planning and material options with our team."
         listItems={[
           "Trex, TimberTech and AZEK material planning",
           "Brambleton, Broadlands & Ashburn Village ARC submissions handled",
@@ -225,7 +225,7 @@ export default function DeckBuilderAshburnPage() {
         </div>
         <h2 style={{ fontSize: '2.2rem', fontWeight: 700, marginBottom: '1rem', color: 'var(--color-primary)' }}>Deck Cost in Ashburn, VA (2026 Pricing)</h2>
         <p style={{ color: '#555', lineHeight: 1.7, marginBottom: '1.5rem' }}>
-          Ashburn deck pricing reflects the community standards in Brambleton, Broadlands and <Link href="/deck-builder-one-loudoun-va" style={{ color: 'var(--color-primary)', fontWeight: 600 }}>One Loudoun</Link> — most homeowners choose mid-to-premium composite materials. The examples below illustrate different project scopes; request a written estimate for your property.
+          Ashburn deck pricing reflects the community standards in Brambleton, Broadlands and <Link href="/deck-builder-one-loudoun-va" style={{ color: 'var(--color-primary)', fontWeight: 600 }}>One Loudoun</Link> — most homeowners choose mid-to-premium composite materials. The examples below illustrate different project scopes; ask us to price your property.
         </p>
         <div style={{ overflowX: 'auto', marginBottom: '2rem' }}>
           <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.95rem' }}>
@@ -239,17 +239,17 @@ export default function DeckBuilderAshburnPage() {
             <tbody>
               <tr style={{ borderBottom: '1px solid #eee' }}>
                 <td style={{ padding: '0.75rem 1rem', fontWeight: 600 }}>Trex Enhance Deck (300–400 sq ft)</td>
-                <td style={{ padding: '0.75rem 1rem' }}>a written estimate</td>
+                <td style={{ padding: '0.75rem 1rem' }}>Varies by size and materials</td>
                 <td style={{ padding: '0.75rem 1rem', color: '#555' }}>Standard single-level, aluminum railing, basic lighting</td>
               </tr>
               <tr style={{ borderBottom: '1px solid #eee' }}>
                 <td style={{ padding: '0.75rem 1rem', fontWeight: 600 }}>Trex Transcend Deck (400–600 sq ft)</td>
-                <td style={{ padding: '0.75rem 1rem' }}>a written estimate</td>
+                <td style={{ padding: '0.75rem 1rem' }}>Varies by size and materials</td>
                 <td style={{ padding: '0.75rem 1rem', color: '#555' }}>Multi-level option, picture-frame border, full lighting</td>
               </tr>
               <tr style={{ borderBottom: '1px solid #eee' }}>
                 <td style={{ padding: '0.75rem 1rem', fontWeight: 600 }}>Outdoor Living Package</td>
-                <td style={{ padding: '0.75rem 1rem' }}>a written estimate</td>
+                <td style={{ padding: '0.75rem 1rem' }}>Varies by size and materials</td>
                 <td style={{ padding: '0.75rem 1rem', color: '#555' }}>Deck + screened porch, pergola, outdoor kitchen, full electrical</td>
               </tr>
             </tbody>

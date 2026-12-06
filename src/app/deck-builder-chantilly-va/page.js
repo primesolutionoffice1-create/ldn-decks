@@ -50,7 +50,7 @@ const chantillyFAQs = [
   },
   {
     q: "What is the cost of a composite deck in Chantilly?",
-    a: "A professional composite deck in Chantilly typically ranges from the amount in a written estimate, depending on size, materials, multi-level design, and add-ons like screened porches."
+    a: "A composite deck in Chantilly follows the size, the board, the railing, and whether you add a second level or a screened porch. Your price comes from a written estimate after a site visit."
   },
   {
     q: "Do you handle the Fairfax County permitting process for Chantilly homes?",
@@ -89,7 +89,7 @@ const expansionSections = [
   {
     title: "Composite Decking Specialists for Chantilly Homes",
     paragraphs: [
-      "The humid Virginia summers make composite decking the ideal choice for Chantilly homeowners. We plan Trex, TimberTech, and AZEK decking options with low-maintenance boards selected for Virginia humidity and freeze-thaw exposure. Projects typically start around a written estimate and scale based on your specific design requirements.",
+      "The humid Virginia summers make composite decking the ideal choice for Chantilly homeowners. We plan Trex, TimberTech, and AZEK decking options with low-maintenance boards selected for Virginia humidity and freeze-thaw exposure. Projects scale with the design, the deck height, the railing, and site access.",
       "We specialize in designing decks that maximize the usable outdoor space of your property. Integrated lighting, custom railings, and built-in seating are standard requests that we execute flawlessly.",
       "Every composite deck proposal in Chantilly includes manufacturer warranty information for the selected product line and installation practices aligned with published manufacturer guidance."
     ],
@@ -123,7 +123,7 @@ export default function DeckBuilderChantillyPage() {
       <ServiceMain
         subtitle="Sully District Craftsmanship"
         title="Deck Builder Chantilly VA  -  Premium Quality"
-        description="We build the outdoor spaces Chantilly homeowners love. Custom designs, HOA-ready plans, and premium composite materials starting at a written estimate."
+        description="We build the outdoor spaces Chantilly homeowners love. Custom designs, HOA-ready plans, and premium composite materials. The price follows the deck size, the railing, and the lot."
         listItems={[
           "Trex, TimberTech and AZEK material planning",
           "Full Chantilly & Fairfax County Permit management",
