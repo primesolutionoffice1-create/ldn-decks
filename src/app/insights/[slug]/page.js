@@ -36,6 +36,7 @@ const SECOND_STORY_SLUG = 'second-story-deck-builder-northern-virginia';
 const SECOND_STORY_MODIFIED = '2026-11-27';
 const SECOND_STORY_UPDATED_LABEL = 'Updated November 27, 2026';
 const ASHBURN_HOA_INSIGHT_SLUG = 'ashburn-hoa-deck-approval-steps-before-you-build';
+const STRUCTURAL_INSPECTION_SLUG = 'structural-deck-inspection-guide-for-homeowners';
 
 function insightModified(slug) {
   if (slug === COMPARISON_SLUG) return COMPARISON_MODIFIED;
@@ -177,6 +178,7 @@ export default async function InsightArticlePage({ params }) {
   const isCostDrivers = article.slug === COST_DRIVERS_SLUG;
   const isSecondStory = article.slug === SECOND_STORY_SLUG;
   const isAshburnHoaInsight = article.slug === ASHBURN_HOA_INSIGHT_SLUG;
+  const isStructuralInspection = article.slug === STRUCTURAL_INSPECTION_SLUG;
   const modified = insightModified(article.slug);
   const updatedLabel = insightUpdatedLabel(article.slug);
   const showLead = !isComparison && Boolean(leadText) && !bodyText.startsWith(leadText);
@@ -259,6 +261,12 @@ export default async function InsightArticlePage({ params }) {
             {isAshburnHoaInsight && (
               <p className={styles.servicePointer}>
                 If the Ashburn project is an elevated or walkout deck, start with the <Link href="/insights/second-story-deck-builder-northern-virginia">second story deck builder in Northern Virginia</Link> guide. For a three-season room, use the <Link href="/screened-porches/ashburn">screened porch builder in Ashburn</Link> page.
+              </p>
+            )}
+
+            {isStructuralInspection && (
+              <p className={styles.servicePointer}>
+                This guide plans a professional evaluation before resurfacing, replacement, or a heavier use. The self-check is separate. Walk the visible items on the <Link href="/deck-safety-inspection-checklist">deck safety inspection checklist</Link> before the visit.
               </p>
             )}
 
