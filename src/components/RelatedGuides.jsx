@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { selectRelatedGuides } from '@/lib/agentSearch.mjs';
 
 /**
  * RelatedGuides — Internal cross-linking component for SEO authority distribution.
@@ -10,6 +11,7 @@ import Link from 'next/link';
  */
 
 const CORNERSTONE_GUIDES = [
+  { path: '/services/deck-replacement', title: 'Deck Replacement in Northern Virginia', desc: 'Deck replacement planning and the full-rebuild service.' },
   { path: '/deck-builder-northern-virginia', title: 'Deck Builder in Northern Virginia', desc: 'Custom decks, permits, HOA support and local service areas.' },
   { path: '/northern-virginia-deck-building-guide', title: 'Complete Deck Building Guide for NoVA', desc: 'Everything in one place costs, materials, permits, HOA, timeline.' },
   { path: '/deck-financing', title: 'Deck Financing Options', desc: 'Financing options may be available for eligible deck, resurfacing, repair and composite upgrade projects.' },
@@ -231,10 +233,10 @@ export default function RelatedGuides({ currentPath, category = null }) {
   const trustGuides = TRUST_GUIDE_PATHS
     .map(path => available.find(g => g.path === path))
     .filter(Boolean);
-  const selected = [
+  const selected = selectRelatedGuides(available, currentPath, [
     ...trustGuides,
     ...rotated.filter(g => !TRUST_GUIDE_PATHS.includes(g.path)),
-  ].slice(0, 6);
+  ]);
 
   return (
     <section style={{ background: '#f8f9fa', padding: '3rem 0', borderTop: '1px solid #e5e5e5' }}>
