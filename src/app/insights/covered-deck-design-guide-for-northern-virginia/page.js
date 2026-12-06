@@ -3,7 +3,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { buildMetadata } from '@/lib/seo';
 import { BUSINESS, ORG_ID, WEBSITE_ID } from '@/lib/business';
-import { PORCH_QUOTED, QUOTE_SOURCE } from '@/lib/quotedPrices';
+import { QUOTE_SOURCE } from '@/lib/quotedPrices';
 import JsonLd from '@/components/JsonLd';
 import ArticleSchema from '@/components/ArticleSchema';
 import RelatedGuides from '@/components/RelatedGuides';
@@ -20,7 +20,7 @@ const PAGE_TITLE = 'Covered Deck Design Guide for Northern Virginia';
 const PAGE_DESCRIPTION =
   'Compare a covered deck, pergola, screened porch, and roof extension in Northern Virginia, including roof tie-in, footings, permits, and cost drivers.';
 const PUBLISHED = '2026-11-29';
-const ROOF_ONLY_QUOTE = 'A roof-only 10×12 shed roof was $17,013 (about $17,000).';
+const MODIFIED = '2026-12-03';
 
 const QUICK_ANSWER =
   'A covered deck is a deck with a solid roof and open sides. A pergola is an open-beam shade frame, and rain still reaches the floor. A screened porch is a roofed space enclosed with insect screens. A roof extension continues the house roof over the outdoor area. A new roof changes structural load, footing review, and the county permit.';
@@ -86,7 +86,7 @@ export const metadata = {
     ...baseMetadata.openGraph,
     type: 'article',
     publishedTime: PUBLISHED,
-    modifiedTime: PUBLISHED,
+    modifiedTime: MODIFIED,
   },
 };
 
@@ -99,8 +99,6 @@ function ExternalLink({ href, children }) {
 }
 
 export default function CoveredDeckDesignGuidePage() {
-  const showRoofOnlyQuote = PORCH_QUOTED.includes(ROOF_ONLY_QUOTE);
-
   return (
     <article className={blogStyles.articlePage}>
       <ArticleSchema
@@ -111,7 +109,7 @@ export default function CoveredDeckDesignGuidePage() {
         imageWidth={1200}
         imageHeight={630}
         datePublished={PUBLISHED}
-        dateModified={PUBLISHED}
+        dateModified={MODIFIED}
         speakable={['[data-speakable]', 'h1', 'h2']}
       />
       <JsonLd data={faqSchema} />
@@ -348,11 +346,11 @@ export default function CoveredDeckDesignGuidePage() {
             <p>
               The price moves with the structure, not with a single square-foot rate for &quot;a covered deck.&quot; A pergola is a different scope from a shingled roof. A ledger at the wall is a different scope from a roof extension that opens the house roof. New footings cost more than a frame that was already designed for a roof. Gable and hip framing cost more than a single-slope shed. Ceiling, gutters, fans, heaters, screens, composite boards, railings, height, and stairs each add a line. {QUOTE_SOURCE}
             </p>
-            {showRoofOnlyQuote && (
-              <p>
-                One line from that set, so the scale is visible: {ROOF_ONLY_QUOTE} The rest of the roofed-porch quotes, including gable and flat examples with an attached deck, are on the <Link href="/covered-deck-cost-northern-virginia">covered deck cost</Link> page. They are quoted prices for those scopes. They are not a price for a different lot.
-              </p>
-            )}
+            <p>
+              The price for a roof-only cover comes from a written estimate after a site visit.{' '}
+              <Link href="/get-estimate">Get a written estimate</Link>.
+              {' '}The rest of the roofed-porch quotes, including gable and flat examples with an attached deck, are on the <Link href="/covered-deck-cost-northern-virginia">covered deck cost</Link> page. They are quoted prices for those scopes. They are not a price for a different lot.
+            </p>
 
             <h3>Timeline</h3>
             <p>
