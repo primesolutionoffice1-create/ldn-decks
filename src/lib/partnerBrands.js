@@ -1,4 +1,4 @@
-// Trex Platinum Partner and TimberTech Certified were confirmed by the owner
-// on 2026-10-31.
+// Do not name a manufacturer program tier here. No certificate, dealer ID,
+// or locator proof is on file.
 export const PARTNER_SENTENCE =
-  'Loudoun Decks is a Trex Platinum Partner and TimberTech Certified.';
+  'Loudoun Decks installs Trex and TimberTech composite decking.';
