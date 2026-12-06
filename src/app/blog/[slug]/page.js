@@ -11,6 +11,8 @@ import CallLink from '@/components/CallLink';
 import NamedAuthor from '@/components/NamedAuthor';
 import GuideCommercialLinks from '@/components/GuideCommercialLinks';
 import MidArticleCta from '@/components/MidArticleCta';
+import EstimateArticleCta from '@/components/EstimateArticleCta';
+import { estimateMidIndex, estimatePlacementFor } from '@/lib/estimateCtaPlacements';
 import JsonLd from '@/components/JsonLd';
 import { BUSINESS, FOUNDER_ID, ORG_ID, WEBSITE_ID } from '@/lib/business';
 import styles from './BlogContent.module.css';
@@ -201,14 +203,17 @@ export default async function SingleBlogPage({ params }) {
   // Mid-article CTA slot: the H2 boundary nearest the article midpoint, so
   // the aside lands between sections instead of splitting one. Short posts
   // (under 16 blocks) skip it — the conclusionBox is close enough there.
+  const estimatePlacement = estimatePlacementFor(`blog/${post.slug}`);
   const h2Indexes = paragraphs
     .map((para, i) => (para.startsWith('## ') ? i : -1))
     .filter((i) => i > 0);
-  const midCtaIdx = paragraphs.length >= 16 && h2Indexes.length
-    ? h2Indexes.reduce((best, i) =>
-        Math.abs(i - paragraphs.length / 2) < Math.abs(best - paragraphs.length / 2) ? i : best,
-      h2Indexes[0])
-    : -1;
+  const midCtaIdx = estimatePlacement
+    ? estimateMidIndex(paragraphs)
+    : paragraphs.length >= 16 && h2Indexes.length
+      ? h2Indexes.reduce((best, i) =>
+          Math.abs(i - paragraphs.length / 2) < Math.abs(best - paragraphs.length / 2) ? i : best,
+        h2Indexes[0])
+      : -1;
 
   const postDate = new Date(post.date);
   const postModifiedDate = new Date(post.dateModified || post.date);
@@ -273,7 +278,11 @@ export default async function SingleBlogPage({ params }) {
                  if (para.startsWith('## ')) {
                    return (
                      <React.Fragment key={idx}>
-                       {idx === midCtaIdx && <MidArticleCta />}
+                       {idx === midCtaIdx && (
+                         estimatePlacement
+                           ? <EstimateArticleCta location="mid_article" />
+                           : <MidArticleCta />
+                       )}
                        <h2 style={{ marginTop: '40px', marginBottom: '20px', color: '#111' }}>{para.replace('## ', '')}</h2>
                      </React.Fragment>
                    );
@@ -386,6 +395,14 @@ export default async function SingleBlogPage({ params }) {
                  </p>
                  <Link href="/get-estimate" className={styles.ctaBtn}>Get a Free Estimate</Link>
                </div>
+
+               {estimatePlacement && (
+                 <EstimateArticleCta
+                   location="end_article"
+                   serviceHref={estimatePlacement.href}
+                   serviceLabel={estimatePlacement.label}
+                 />
+               )}
              </div>
           </div>
        </div>

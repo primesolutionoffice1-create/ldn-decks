@@ -5,6 +5,7 @@ import { sendConfirmedMetaLeadEvent, sendContactEmail } from '@/server/sendEmail
 import {
   markLeadConfirmationPending,
   trackFormSubmit,
+  trackFormStart,
   trackLeadConfirmed,
 } from '@/lib/tracking';
 import { getClickIds, getFbp, getUtmParams, CLICK_ID_KEYS, UTM_KEYS, getLeadAttributionContext } from '@/lib/clickIds';
@@ -24,6 +25,7 @@ export function useLeadSubmit({ formType = 'quote', pageContext } = {}) {
   const inFlight = useRef(false);
 
   return async function submit(formElement) {
+    trackFormStart(formElement);
     if (inFlight.current) return { success: false, pending: true };
     if (hasTracked.current) return { success: true, skipped: true };
     inFlight.current = true;
@@ -96,6 +98,7 @@ export function useLeadSubmit({ formType = 'quote', pageContext } = {}) {
       const homeownerStatus = formData.get('homeownerStatus') || '';
       const hoa = formData.get('hoa') || '';
       const formLocation = formElement?.dataset?.formLocation || formType;
+      const formId = formElement?.id || formElement?.dataset?.formId || formLocation;
 
       // ContactHome collects a single `name` field. Normalize it into
       // firstName/lastName before the server action so Meta CAPI gets the
@@ -134,6 +137,7 @@ export function useLeadSubmit({ formType = 'quote', pageContext } = {}) {
             homeownerStatus,
             hoa,
             formLocation,
+            formId,
             formType,
             clickIds,
             utmParams,

@@ -64,6 +64,7 @@ async function captureLeadSubmission(consentValue, receiptStored = true) {
     getOptionalTrackingConsent() { return consentValue === 'accepted' ? 'accepted' : 'declined'; },
     sanitizeLeadUrl,
     markLeadConfirmationPending() { confirmationOrder.push('pending'); },
+    trackFormStart() {},
     trackFormSubmit() {},
     storeLeadConfirmationReceipt() {
       confirmationOrder.push('receipt');
