@@ -12,6 +12,8 @@ import ServiceAreasGrid from '@/components/ServiceAreasGrid';
 import CallLink from '@/components/CallLink';
 import GuideCommercialLinks from '@/components/GuideCommercialLinks';
 import MidArticleCta from '@/components/MidArticleCta';
+import InlineEstimateCta from '@/components/InlineEstimateCta';
+import { articleCtaIndexes } from '@/lib/articleCtaSlots';
 import styles from '@/app/blog/[slug]/BlogContent.module.css';
 
 // Pre-render all education articles at build time for proper indexing
@@ -185,17 +187,7 @@ export default async function SingleEducationPage({ params }) {
   }
 
   const paragraphs = article.content.split('\n\n');
-
-  // Mid-article CTA slot: nearest H2 boundary to the midpoint (see blog
-  // template for rationale). Short guides skip it.
-  const h2Indexes = paragraphs
-    .map((para, i) => (para.startsWith('## ') ? i : -1))
-    .filter((i) => i > 0);
-  const midCtaIdx = paragraphs.length >= 16 && h2Indexes.length
-    ? h2Indexes.reduce((best, i) =>
-        Math.abs(i - paragraphs.length / 2) < Math.abs(best - paragraphs.length / 2) ? i : best,
-      h2Indexes[0])
-    : -1;
+  const { inlineIndex, midIndex: midCtaIdx } = articleCtaIndexes(article.content, article.slug);
 
   const articleDate = new Date(article.date);
   const articleModifiedDate = new Date(article.dateModified || article.date);
@@ -354,6 +346,7 @@ export default async function SingleEducationPage({ params }) {
 
                {paragraphs.map((para, idx) => (
                  <React.Fragment key={`block-${idx}`}>
+                   {idx === inlineIndex && <InlineEstimateCta pageSlug={article.slug} />}
                    {idx === midCtaIdx && <MidArticleCta />}
                    {renderContentBlock(para, idx)}
                  </React.Fragment>
