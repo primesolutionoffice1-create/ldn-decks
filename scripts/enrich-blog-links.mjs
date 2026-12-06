@@ -35,7 +35,7 @@ const ENRICHMENTS = {
     check: '/services/deck-repair',
     links: '\\n\\n---\\n\\n**Related:** [Deck Repair & Structural Maintenance Services](/services/deck-repair) · [Deck Safety Inspection Checklist](/deck-safety-inspection-checklist)',
   },
-  'screened-porch-vs-three-season-room-virginia': {
+  'screened-porch-vs-three-season-room-northern-virginia': {
     check: '/screened-porch-builder-northern-virginia',
     links: '\\n\\n---\\n\\n**Related:** [Screened Porch Builder Northern Virginia](/screened-porch-builder-northern-virginia) · [Three-Season Room Builder](/three-season-room-northern-virginia) · [Screened Porch Cost Guide](/screened-porch-cost-northern-virginia)',
   },
