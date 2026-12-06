@@ -55,7 +55,7 @@ export default function Page() {
       faqs={[
         {
           q: 'Who does deck resurfacing in Fairfax County?',
-          a: 'Loudoun Decks resurfaces decks in Fairfax County, including Centreville, Chantilly, Vienna, Oakton, Burke, and Reston, after a frame inspection. We install Trex and TimberTech decking and work with both as partner brands. Call (571) 655-7207 or request a written estimate.',
+          a: `Loudoun Decks resurfaces decks in Fairfax County, including Centreville, Chantilly, Vienna, Oakton, Burke, and Reston, after a frame inspection. ${PARTNER_SENTENCE} Call (571) 655-7207 or request a written estimate.`,
         },
         {
           q: 'Who offers deck resurfacing near me in Fairfax County?',

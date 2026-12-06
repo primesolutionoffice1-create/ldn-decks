@@ -13,6 +13,7 @@ import ServiceAreasGrid from '@/components/ServiceAreasGrid';
 import GoogleMapEmbed from '@/components/GoogleMapEmbed';
 import ServiceSchema from '@/components/ServiceSchema';
 import { buildMetadata } from '@/lib/seo';
+import { PARTNER_SENTENCE } from '@/lib/partnerBrands';
 import WebPageSchema from '@/components/WebPageSchema';
 import NamedAuthor from '@/components/NamedAuthor';
 import CallLink from '@/components/CallLink';
@@ -124,7 +125,7 @@ const expansionSections = [
     title: "Deck Resurfacing in Loudoun County: The Cost-Effective Upgrade",
     paragraphs: [
       "For Loudoun County homeowners whose deck's substructure - posts, beams, and joists - is structurally sound but whose surface boards and railings are worn, deck resurfacing is an excellent alternative to full replacement. By removing the old decking surface and replacing it with new material, you can achieve a brand-new appearance and significantly improved safety at a fraction of the cost of demolishing and rebuilding the entire deck.",
-      "The most popular resurfacing upgrade in Loudoun County is replacing old pressure-treated pine boards with low-maintenance composite decking from Trex or TimberTech. Loudoun Decks installs Trex and TimberTech decking and works with both as partner brands. Composite decking requires no sealing or staining, is highly resistant to moisture and insect damage, and comes with manufacturer warranties of 25-50 years - making it an ideal long-term solution for Loudoun County's climate.",
+      `The most popular resurfacing upgrade in Loudoun County is replacing old pressure-treated pine boards with low-maintenance composite decking from Trex or TimberTech. ${PARTNER_SENTENCE} Composite decking requires no sealing or staining, is highly resistant to moisture and insect damage, and comes with manufacturer warranties of 25-50 years - making it an ideal long-term solution for Loudoun County's climate.`,
       "During any resurfacing project, we also take the opportunity to audit and reinforce the existing framing. We add joist hangers where they may be missing, upgrade rim board connections, and address any fastener corrosion we find. This comprehensive approach ensures that your resurfaced deck meets modern Loudoun County building standards and will serve your family safely for decades to come."
     ]
   },
