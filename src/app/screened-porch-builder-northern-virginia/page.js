@@ -1,6 +1,5 @@
 import React from 'react';
 import Link from 'next/link';
-import Image from 'next/image';
 import CallLink from '@/components/CallLink';
 import PaidSearchLeadForm from '@/components/PaidSearchLeadForm';
 import styles from './page.module.css';
@@ -28,6 +27,13 @@ export const metadata = buildMetadata({
 });
 
 const PATH = '/screened-porch-builder-northern-virginia';
+// The hero photo is the mobile LCP element. Static AVIF avoids the image
+// optimizer, and the slot is the content column, not the full viewport.
+const HERO_SIZES = '(min-width: 960px) 560px, calc(100vw - 2.5rem)';
+const HERO_AVIF =
+  '/images/lcp/porch-640.avif 640w, /images/lcp/porch-828.avif 828w, /images/lcp/porch-1024.avif 1024w';
+const HERO_WEBP =
+  '/images/lcp/porch-640.webp 640w, /images/lcp/porch-828.webp 828w, /images/lcp/porch-1024.webp 1024w';
 const PAGE_CONTEXT = {
   pageType: 'paid_search_landing_page',
   service: 'screened_porch',
@@ -281,7 +287,30 @@ export default function ScreenedPorchBuilderNovaPage() {
             </div>
             <figure className={styles.heroFigure}>
               <div className={styles.photoFrame}>
-                <Image src="/images/projects/annandale-screened-porch/wood-ceiling-in-progress.png" alt="Wood ceiling and exposed framing on the Loudoun Decks screened porch project under construction in Annandale" fill priority sizes="(min-width: 960px) 48vw, 100vw" className={styles.photo} />
+                <link
+                  rel="preload"
+                  as="image"
+                  imageSrcSet={HERO_AVIF}
+                  imageSizes={HERO_SIZES}
+                  type="image/avif"
+                  fetchPriority="high"
+                />
+                <picture className={styles.photoPicture}>
+                  <source type="image/avif" srcSet={HERO_AVIF} sizes={HERO_SIZES} />
+                  <source type="image/webp" srcSet={HERO_WEBP} sizes={HERO_SIZES} />
+                  {/* Static srcset, not next/image: the source file is a 1.5 MB PNG and the optimizer sits on the LCP path. */}
+                  <img
+                    className={styles.photo}
+                    src="/images/lcp/porch-828.webp"
+                    srcSet={HERO_WEBP}
+                    alt="Wood ceiling and exposed framing on the Loudoun Decks screened porch project under construction in Annandale"
+                    width={1024}
+                    height={768}
+                    sizes={HERO_SIZES}
+                    fetchPriority="high"
+                    decoding="async"
+                  />
+                </picture>
                 <span className={styles.photoLabel}>Real Annandale project · In progress</span>
               </div>
               <figcaption className={styles.caption}>Wood ceiling details during construction. Screens and other work are not shown as complete.</figcaption>

@@ -16,7 +16,8 @@
 .trust { font-size: .78rem; line-height: 1.6; margin: 1rem 0 0; color: #4b5e5d; }
 .heroFigure { margin: 0; min-width: 0; }
 .photoFrame { position: relative; aspect-ratio: 4 / 3; overflow: hidden; border-radius: 10px; background: #d5c6a9; }
-.photo { object-fit: cover; }
+.photoPicture { position: absolute; inset: 0; width: 100%; height: 100%; }
+.photo { width: 100%; height: 100%; object-fit: cover; color: transparent; }
 .photoLabel { position: absolute; left: .75rem; right: .75rem; bottom: .75rem; width: fit-content; max-width: calc(100% - 1.5rem); padding: .55rem .75rem; border-radius: 4px; background: #142b31; color: #fff; font-size: .75rem; font-weight: 700; line-height: 1.45; }
 .caption { color: #4b5e5d; font-size: .78rem; line-height: 1.6; margin-top: .6rem; }
 .proof { display: grid; gap: 1rem; margin-top: 2rem; padding: 1.5rem 0; border-top: 1px solid #cbd0c6; }

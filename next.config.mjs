@@ -620,6 +620,12 @@ const nextConfig = {
         { key: 'Cache-Control', value: 'public, max-age=31536000, immutable' },
       ],
     });
+    headers.push({
+      source: '/:path*.avif',
+      headers: [
+        { key: 'Cache-Control', value: 'public, max-age=31536000, immutable' },
+      ],
+    });
 
     // Chrome Privacy Sandbox traffic-advice. Spec requires
     // Content-Type: application/trafficadvice+json (not application/json).

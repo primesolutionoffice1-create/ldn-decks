@@ -105,13 +105,13 @@ export default function RootLayout({ children }) {
           {`window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} try{var c=localStorage.getItem('ldn_cookie_consent');window.ldnConsentGranted=c==='accepted';}catch(e){window.ldnConsentGranted=false;} gtag('consent','default',{'ad_storage':window.ldnConsentGranted?'granted':'denied','ad_user_data':window.ldnConsentGranted?'granted':'denied','ad_personalization':window.ldnConsentGranted?'granted':'denied','analytics_storage':window.ldnConsentGranted?'granted':'denied'});`}
         </Script>
 
-        {/* Google Tag Manager — afterInteractive (not lazyOnload) so the
-            container loads close to user interaction. Earlier loading means
-            phone_click / form_submit events on fast-bouncing mobile traffic
-            are processed instead of being orphaned in the dataLayer queue. */}
+        {/* Google Tag Manager — lazyOnload so gtm.js and the tags it pulls
+            do not compete with the hero image. Consent defaults above still
+            run first, and queued dataLayer events flush when the container
+            arrives. */}
         <Script
           id="gtm-script"
-          strategy="afterInteractive"
+          strategy="lazyOnload"
           dangerouslySetInnerHTML={{
             __html: `(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
@@ -127,7 +127,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             deduplication. */}
         <Script
           id="meta-pixel"
-          strategy="afterInteractive"
+          strategy="lazyOnload"
           dangerouslySetInnerHTML={{
             __html: `function ldnLoadMetaPixel(){if(window.__ldnMetaLoaded||!window.ldnConsentGranted)return;window.__ldnMetaLoaded=true;!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','${META_PIXEL_ID}');fbq('track','PageView');}ldnLoadMetaPixel();window.addEventListener('ldn:consent-accepted',ldnLoadMetaPixel);`,
           }}
@@ -145,26 +145,23 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           }}
         />
         
-        {/* Ahrefs Web Analytics — cookieless and stores no personal data, so
-            it is not gated on the consent banner. Rendered as a plain async
-            <script> (not next/script or a consent-gated loader) so the tag is
-            present in the server HTML: Ahrefs' "Script installation" check
-            reads the page source and reported "Script isn't found" while the
-            tag was only injected client-side after consent. */}
+        {/* Ahrefs Web Analytics — cookieless, so it is not consent-gated.
+            The tag stays a plain async script in server HTML (Ahrefs reads
+            the page source). fetchPriority low keeps it off the hero image. */}
         <script
           async
+          fetchPriority="low"
           src="https://analytics.ahrefs.com/analytics.js"
           data-key="3i7ZUj2Ik0UT5pH1a3mooQ"
         />
 
-        {/* Microsoft Clarity — heatmaps & session recordings (CRO playbook
-            §Heatmap). afterInteractive captures the session early without
-            competing with mobile LCP. Renders only when the project ID env
-            var is set, so preview/unconfigured environments stay clean. */}
+        {/* Microsoft Clarity — heatmaps and session recordings. lazyOnload
+            so the tag does not compete with the hero image. Renders only
+            when the project ID env var is set. */}
         {CLARITY_PROJECT_ID && (
           <Script
             id="ms-clarity"
-            strategy="afterInteractive"
+            strategy="lazyOnload"
             dangerouslySetInnerHTML={{
               __html: `function ldnLoadClarity(){if(window.__ldnClarityLoaded||!window.ldnConsentGranted)return;window.__ldnClarityLoaded=true;(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,"clarity","script","${CLARITY_PROJECT_ID}");}ldnLoadClarity();window.addEventListener('ldn:consent-accepted',ldnLoadClarity);`,
             }}
@@ -187,14 +184,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <ConsentBanner />
         </ContactProvider>
         <XappChatWidget />
-        {/* CallRail dynamic number insertion. CallRail requires the swap
-            tag on every page, immediately before </body>. next/script
-            afterInteractive runs after hydration, then this loader appends
-            swap.js to document.body. The snippet sets visitor cookies and
-            reports sessions, so it uses the same optional-tracking gate as
-            Meta, Pinterest, and Clarity: window.ldnConsentGranted is set
-            before GTM, and ldn:consent-accepted fires when the visitor
-            accepts. */}
+        {/* CallRail dynamic number insertion. The loader appends swap.js
+            only after optional-tracking consent, so it does not download on
+            a first visit. strategy stays afterInteractive: the consent
+            check must run as soon as hydration finishes for visitors who
+            already accepted. */}
         <Script
           id="callrail-swap"
           strategy="afterInteractive"

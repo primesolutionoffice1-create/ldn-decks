@@ -1,9 +1,16 @@
 import styles from './Hero.module.css';
-import Image from 'next/image';
 import Link from 'next/link';
 import HeroCTA from './HeroCTA';
 import { BUSINESS } from '@/lib/business';
 import { AREAS_HUB_PATH, COVERAGE_SENTENCE } from '@/lib/serviceArea';
+
+// Static AVIF/WebP, not /_next/image. The optimizer's cold start was sitting
+// on the LCP path, and these files are already sized for the hero slot.
+const HERO_SIZES = '(min-width: 1200px) 1200px, 100vw';
+const HERO_AVIF =
+  '/images/lcp/home-640.avif 640w, /images/lcp/home-828.avif 828w, /images/lcp/home-1200.avif 1200w';
+const HERO_WEBP =
+  '/images/lcp/home-640.webp 640w, /images/lcp/home-828.webp 828w, /images/lcp/home-1200.webp 1200w';
 
 const MAPS_URL = BUSINESS.sameAs.find((url) => url.includes('google.com/maps'))
   || 'https://www.google.com/maps?cid=10508603141052545545';
@@ -13,16 +20,30 @@ const MAPS_URL = BUSINESS.sameAs.find((url) => url.includes('google.com/maps'))
 export default function Hero() {
   return (
     <section className={styles.heroSection}>
-      <Image
-        src="/home-page-ldn.webp"
-        alt="Luxury custom composite deck with Trex Transcend boards built by Loudoun Decks in Northern Virginia"
-        fill
-        priority
+      <link
+        rel="preload"
+        as="image"
+        imageSrcSet={HERO_AVIF}
+        imageSizes={HERO_SIZES}
+        type="image/avif"
         fetchPriority="high"
-        sizes="(min-width: 1200px) 1200px, 100vw"
-        quality={65}
-        style={{ objectFit: 'cover' }}
       />
+      <picture className={styles.heroPicture}>
+        <source type="image/avif" srcSet={HERO_AVIF} sizes={HERO_SIZES} />
+        <source type="image/webp" srcSet={HERO_WEBP} sizes={HERO_SIZES} />
+        {/* Static srcset, not next/image: the optimizer is a cold-start hop on the LCP image. */}
+        <img
+          className={styles.heroImage}
+          src="/images/lcp/home-828.webp"
+          srcSet={HERO_WEBP}
+          alt="Luxury custom composite deck with Trex Transcend boards built by Loudoun Decks in Northern Virginia"
+          width={1536}
+          height={1024}
+          sizes={HERO_SIZES}
+          fetchPriority="high"
+          decoding="async"
+        />
+      </picture>
       <div className={styles.overlay}></div>
       <div className={styles.content}>
         <div className={styles.subtextWrapper}>
