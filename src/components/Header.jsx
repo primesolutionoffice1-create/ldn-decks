@@ -345,8 +345,6 @@ export default function Header() {
             height={100}
             sizes="100px"
             style={{ objectFit: "contain", width: 100, height: 100 }}
-            loading="lazy"
-            fetchPriority="low"
           />
           <button
             className={styles.closeBtn}
