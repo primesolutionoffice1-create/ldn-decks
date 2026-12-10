@@ -13,8 +13,8 @@ import { calculatorFaqs } from '@/data/deckCostCalculatorFaqs';
 // Planner UI now lives in DeckCostCalculatorWidget and is shared
 // with /composite-deck-cost-northern-virginia.
 
-const PAGE_TITLE = 'Deck Cost Calculator Northern Virginia | Loudoun Decks';
-const PAGE_DESCRIPTION = 'Northern Virginia deck cost planner. Open decks quoted $61–$102 per sq ft, most $64–$68. Request a written Loudoun Decks estimate.';
+const PAGE_TITLE = 'Deck Project Planner Northern Virginia | Loudoun Decks';
+const PAGE_DESCRIPTION = 'Plan your Northern Virginia deck scope by size, material and options. This tool does not calculate a price; request a written Loudoun Decks estimate.';
 
 const metadataBase = buildMetadata({
   path: '/deck-cost-calculator',
@@ -63,7 +63,7 @@ export default function DeckCostCalculator() {
 
           <DeckCostCalculatorWidget defaultMaterial={2} defaultSqft={350} ctaLabel="Get Your Free Detailed Quote" />
           <p style={{ marginTop: '1rem', color: '#4a5568', lineHeight: 1.7 }}>
-            Want the more consultation-focused version? Use the <Link href="/tools/deck-cost-estimator-northern-virginia" style={{ color: '#d14817', fontWeight: 700 }}>Deck Cost Estimator Northern Virginia</Link> to explore permits, financing and the written estimate process.
+            Want the more consultation-focused version? Use the <Link href="/tools/deck-cost-estimator-northern-virginia" style={{ color: '#d14817', fontWeight: 700 }}>Northern Virginia Deck Scope Planner</Link> to explore permits, financing and the written estimate process.
           </p>
 
           <div style={{ margin: '2rem 0' }}>
@@ -94,7 +94,7 @@ export default function DeckCostCalculator() {
 
             <h3 style={{ fontSize: '1.5rem', fontWeight: 700, marginTop: '2.5rem', marginBottom: '1rem' }}>Compare Maintenance Without Assuming a Payback</h3>
             <p>
-              Compare actual installation quotes with the care requirements for the selected product. Exposure, cleaning frequency, repair needs and whether you hire maintenance help affect future spending. This calculator does not estimate maintenance savings, resale value or a break-even year.
+              Compare actual installation quotes with the care requirements for the selected product. Exposure, cleaning frequency, repair needs and whether you hire maintenance help affect future spending. This planner does not estimate maintenance savings, resale value or a break-even year.
             </p>
             <p>
               Composite and PVC decking still need care. Check the selected product&apos;s cleaning instructions and warranty terms in the <a href="https://www.trex.com/customer-support/trex-owners/downloads/" style={{ color: '#d14817', textDecoration: 'underline' }}>Trex documents</a> or <a href="https://www.timbertech.com/resources/installation-guides/" style={{ color: '#d14817', textDecoration: 'underline' }}>TimberTech installation and care guides</a>. A product warranty is not a promised service life for the existing frame.
@@ -111,7 +111,7 @@ export default function DeckCostCalculator() {
             <h3 style={{ fontSize: '1.5rem', fontWeight: 700, marginTop: '2.5rem', marginBottom: '1rem' }}>Factors Influencing Deck Costs in NoVA</h3>
             <ol style={{ paddingLeft: '1.5rem', marginBottom: '1.5rem' }}>
               <li style={{ marginBottom: '1rem' }}>
-                <strong>Height, access and structure:</strong> Confirm deck elevation, equipment access, footing conditions and support design during the site review. These conditions are not calculator inputs.
+                <strong>Height, access and structure:</strong> Confirm deck elevation, equipment access, footing conditions and support design during the site review. These conditions are not planner inputs.
               </li>
               <li style={{ marginBottom: '1rem' }}>
                 <strong>Permits and HOA review:</strong> Confirm the exact work with the local authority using <a href="https://www.loudoun.gov/1166/Decks" style={{ color: '#d14817', textDecoration: 'underline' }}>Loudoun&apos;s deck guidance</a> or <a href="https://www.fairfaxcounty.gov/landdevelopment/when-permit-required" style={{ color: '#d14817', textDecoration: 'underline' }}>Fairfax&apos;s permit guidance</a>. Ask who handles drawings, applications, fees and inspections. Check HOA requirements separately.
@@ -126,7 +126,7 @@ export default function DeckCostCalculator() {
           </article>
 
           <section style={{ marginTop: '4rem', padding: '2rem', background: '#fff8f1', border: '1px solid #f1d6bd', borderRadius: 8 }}>
-            <h2 style={{ fontSize: '1.5rem', fontWeight: 700, marginBottom: '1rem', color: '#1a202c' }}>Deck Cost Calculator FAQ</h2>
+            <h2 style={{ fontSize: '1.5rem', fontWeight: 700, marginBottom: '1rem', color: '#1a202c' }}>Deck Project Planner FAQ</h2>
             <div style={{ display: 'grid', gap: '0.85rem' }}>
               {calculatorFaqs.map((faq) => (
                 <details key={faq.q} style={{ background: '#ffffff', border: '1px solid #ead8ca', borderRadius: 8, padding: '1rem' }}>
@@ -139,9 +139,9 @@ export default function DeckCostCalculator() {
 
           {/* Embed Code Section — this is what makes the page a LINKABLE ASSET */}
           <div style={{ marginTop: '4rem', padding: '2rem', background: '#f7fafc', borderRadius: 12, border: '1px solid #e2e8f0' }}>
-            <h2 style={{ fontSize: '1.3rem', fontWeight: 700, marginBottom: '0.5rem' }}>Embed This Calculator on Your Website</h2>
+            <h2 style={{ fontSize: '1.3rem', fontWeight: 700, marginBottom: '0.5rem' }}>Embed This Planner on Your Website</h2>
             <p style={{ color: '#4a5568', marginBottom: '1rem', fontSize: '0.9rem' }}>
-              Real estate agents, home improvement bloggers, and HOA communities — feel free to embed this calculator. Just copy the code below:
+              Real estate agents, home improvement bloggers, and HOA communities — feel free to embed this planner. Just copy the code below:
             </p>
             <pre style={{ background: '#1a202c', color: '#68d391', padding: '1rem', borderRadius: 8, overflow: 'auto', fontSize: '0.8rem', lineHeight: 1.5 }}>
               {`<iframe
@@ -149,10 +149,10 @@ export default function DeckCostCalculator() {
   width="100%"
   height="900"
   frameborder="0"
-  title="Northern Virginia Deck Cost Calculator by Loudoun Decks"
+  title="Northern Virginia Deck Project Planner by Loudoun Decks"
 ></iframe>
 <p style="font-size:12px;color:#888;">
-  Calculator by <a href="https://ldndecks.com">Loudoun Decks</a> —
+  Planner by <a href="https://ldndecks.com">Loudoun Decks</a> —
   Northern Virginia's Trusted Deck Builder
 </p>`}
             </pre>
@@ -191,7 +191,7 @@ export default function DeckCostCalculator() {
                 <p style={{ fontSize: '0.85rem', color: '#4a5568' }}>Compare project cost with monthly payment options</p>
               </Link>
               <Link href="/tools/deck-cost-estimator-northern-virginia" style={{ padding: '1rem', border: '1px solid #e2e8f0', borderRadius: 8, textDecoration: 'none', color: 'inherit' }}>
-                <p style={{ fontWeight: 600, color: '#d14817' }}>Deck Cost Estimator Northern Virginia</p>
+                <p style={{ fontWeight: 600, color: '#d14817' }}>Northern Virginia Deck Scope Planner</p>
                 <p style={{ fontSize: '0.85rem', color: '#4a5568' }}>Plan a written estimate by size, materials, permits and add-ons</p>
               </Link>
               <Link href="/composite-deck-cost-by-size" style={{ padding: '1rem', border: '1px solid #e2e8f0', borderRadius: 8, textDecoration: 'none', color: 'inherit' }}>

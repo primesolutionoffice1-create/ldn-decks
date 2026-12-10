@@ -6,8 +6,8 @@ import JsonLd from '@/components/JsonLd';
 import WebPageSchema from '@/components/WebPageSchema';
 import { calculatorFaqs } from '@/data/deckCostCalculatorFaqs';
 
-const PAGE_TITLE = 'Deck Cost Calculator Northern Virginia | Loudoun Decks';
-const PAGE_DESCRIPTION = 'Northern Virginia deck cost planner. Open decks quoted $61–$102 per sq ft, most $64–$68. Request a written Loudoun Decks estimate.';
+const PAGE_TITLE = 'Deck Project Planner Northern Virginia | Loudoun Decks';
+const PAGE_DESCRIPTION = 'Plan your Northern Virginia deck scope by size, material and options. This tool does not calculate a price; request a written Loudoun Decks estimate.';
 
 const metadataBase = buildMetadata({
   path: '/deck-cost-calculator',

@@ -169,7 +169,7 @@ export default function PorchesPage() {
           </Link>
         </div>
         <p style={{ marginTop: '1.25rem', lineHeight: 1.7, color: '#444' }}>
-          This hub routes porch types. Hire from the builder page above. For Arlington County, see the{' '}
+          Compare open and screened porch options, then discuss the layout and site requirements with a porch builder. For Arlington County, see the{' '}
           <Link href="/screened-porch-contractor-arlington-county" style={{ color: 'var(--site-color)', fontWeight: 700 }}>screened porch contractor in Arlington County</Link>.
           {' '}For the cited planning range, see{' '}
           <Link href="/screened-porch-cost-northern-virginia" style={{ color: 'var(--site-color)', fontWeight: 700 }}>screened porch cost in Northern Virginia</Link>.
