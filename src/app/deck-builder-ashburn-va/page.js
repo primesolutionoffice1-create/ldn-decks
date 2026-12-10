@@ -203,8 +203,8 @@ export default function DeckBuilderAshburnPage() {
         question="Who is a deck builder in Ashburn, VA for composite deck replacement?"
         answer="Loudoun Decks plans composite deck replacement and outdoor living projects for Ashburn homeowners in Brambleton, Broadlands, Ashburn Village, One Loudoun, Ashburn Farm, and nearby Loudoun County communities. The best first step is a framing, ledger, post-base, HOA, and permit review so the homeowner can choose between resurfacing, full replacement, Trex, TimberTech, AZEK, railing, lighting, and financing paths."
         facts={[
-          'Primary buyer intent: composite deck replacement, resurfacing, HOA approval, and premium outdoor living.',
-          'Conversion path: written estimate, permit planning, and material comparison.'
+          'Compare resurfacing with full replacement after reviewing the existing framing and your planned layout.',
+          'Bring your material preferences and HOA requirements to the written estimate discussion.'
         ]}
         links={[
           { href: '/deck-resurfacing-vs-replacement', label: 'Resurface vs replace' },

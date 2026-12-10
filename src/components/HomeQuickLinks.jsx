@@ -15,8 +15,8 @@ const links = [
   },
   {
     href: '/deck-cost-calculator',
-    title: 'Deck Cost Calculator',
-    desc: 'Estimate project size, material tier, and budget range.',
+    title: 'Deck Project Planner',
+    desc: 'Record project size, material, and options for a written estimate.',
   },
   {
     href: '/deck-financing',

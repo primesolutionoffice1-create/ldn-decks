@@ -38,7 +38,7 @@ export default function ServiceMain({ title, subtitle, description, listTitle, l
           <h2 className={styles.title}>{title}</h2>
           <p className={styles.description}>{description}</p>
 
-          {listTitle && <h4 className={styles.listTitle}>{listTitle}</h4>}
+          {listTitle && <h3 className={styles.listTitle}>{listTitle}</h3>}
           <ul className={styles.list}>
             {listItems.map((item, idx) => (
               <li key={idx}>
