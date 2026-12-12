@@ -70,11 +70,24 @@ for (const route of [
     slug: 'screened_porch',
     aboveFoldLocation: 'paid_search_screened_porch_above_fold',
     terminalLocation: 'paid_search_screened_porch_terminal',
+    directQuickForm: true,
   },
 ]) {
-  assert.match(route.source, /<ServicesHeader[\s\S]*?showQuickForm[\s\S]*?\/>/, `${route.name} must mount its quick form inside the first hero`);
-  assert.ok(route.source.includes(`quickFormService="${route.service}"`), `${route.name} quick form must use its fixed service`);
-  assert.ok(route.source.includes(`quickFormLocation="${route.aboveFoldLocation}"`), `${route.name} quick form must use its fixed location`);
+  if (route.directQuickForm) {
+    // The porch page renders its own hero and form rather than ServicesHeader.
+    // Keep checking the actual destination and its fixed lead context.
+    const quickForm = route.source.match(/<PaidSearchLeadForm\b[\s\S]*?\/>/)?.[0] || '';
+    const formId = `${route.aboveFoldLocation}-form`;
+    assert.ok(route.source.includes(`href="#${formId}"`), `${route.name} hero CTA must target its quick form`);
+    assert.ok(quickForm.includes(`formId="${formId}"`), `${route.name} quick form must expose the CTA destination`);
+    assert.ok(quickForm.includes(`service="${route.service}"`), `${route.name} quick form must use its fixed service`);
+    assert.ok(quickForm.includes(`formLocation="${route.aboveFoldLocation}"`), `${route.name} quick form must use its fixed location`);
+    assert.ok(quickForm.includes('pageContext={PAGE_CONTEXT}'), `${route.name} quick form must preserve its page context`);
+  } else {
+    assert.match(route.source, /<ServicesHeader[\s\S]*?showQuickForm[\s\S]*?\/>/, `${route.name} must mount its quick form inside the first hero`);
+    assert.ok(route.source.includes(`quickFormService="${route.service}"`), `${route.name} quick form must use its fixed service`);
+    assert.ok(route.source.includes(`quickFormLocation="${route.aboveFoldLocation}"`), `${route.name} quick form must use its fixed location`);
+  }
   assert.ok(route.source.includes(`service: '${route.slug}'`), `${route.name} must expose route-specific page context`);
   assert.match(
     route.source,

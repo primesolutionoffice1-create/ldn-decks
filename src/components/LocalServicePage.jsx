@@ -49,7 +49,12 @@ const STATIC_DECK_BUILDER_CITY_SLUGS = new Set([
   'woodbridge',
 ]);
 
+const PORCH_FOCUS_CITIES = new Set(['ashburn', 'leesburg', 'fairfax']);
+
 function cityIntro(city, service) {
+  if (service.path === 'screened-porches' && PORCH_FOCUS_CITIES.has(city.citySlug)) {
+    return `Plan a screened porch in ${city.city}, VA with Loudoun Decks. Compare screened and three-season room options, then define the structure, roof connection and review requirements in a written estimate.`;
+  }
   const profile = buildCityProfile(city);
   return `${city.city} homeowners planning ${service.intro} need a contractor who understands ${profile.context}. Loudoun Decks designs and builds around ${profile.homeStyle}, with ${profile.permit} handled before crews arrive.`;
 }
@@ -58,7 +63,7 @@ function buildFaqs(city, service) {
   const profile = buildCityProfile(city);
   const buyerFaq = localServiceBuyerFaqs[`/${service.path}/${city.citySlug}`];
   return [
-    ...(buyerFaq ? [{ q: buyerFaq.q, a: buyerFaq.a }] : []),
+    ...(buyerFaq ? [{ q: buyerFaq.q, a: buyerFaq.a, sources: buyerFaq.sources }] : []),
     {
       q: `Do you build ${service.label.toLowerCase()} in ${city.city}, VA?`,
       a: `Yes. Loudoun Decks serves ${city.city} and nearby ${city.county} communities with ${service.intro}. We review the property, confirm permit and HOA requirements, and prepare a written scope before construction.`,
@@ -82,7 +87,7 @@ function buildQuickAnswers(city, service) {
   const profile = buildCityProfile(city);
   return [
     {
-      q: `How much does ${service.label.toLowerCase()} cost in ${city.city}?`,
+      q: `What affects the cost of ${service.label.toLowerCase()} in ${city.city}?`,
       a: `Loudoun Decks does not publish a fixed price for ${service.label.toLowerCase()} in ${city.city}. Size, elevation, materials, demolition, structure, stairs, railings, and permit review change the total. Request a written estimate for the project.`,
     },
     {
@@ -256,7 +261,7 @@ export default function LocalServicePage({ city, serviceKey }) {
             <TrackedLink href="/get-estimate" ctaLocation={`${service.path}_${city.citySlug}_hero`} ctaLabel="Request a Written Estimate" pageContext={pageContext} className={styles.primaryCta}>
               Request a Written Estimate
             </TrackedLink>
-            <CallLink className={styles.secondaryCta} ctaLocation={`${service.path}_${city.citySlug}_hero_phone`} pageContext={pageContext}>Call {city.city} Team</CallLink>
+            <CallLink className={styles.secondaryCta} ctaLocation={`${service.path}_${city.citySlug}_hero_phone`} pageContext={pageContext}>Call Loudoun Decks</CallLink>
           </div>
         </div>
         <div className={styles.heroImageWrap}>
@@ -289,6 +294,33 @@ export default function LocalServicePage({ city, serviceKey }) {
           <strong>{profile.projectFit}</strong>
         </div>
       </section>
+
+      {serviceKey === 'screened-porches' && PORCH_FOCUS_CITIES.has(city.citySlug) && (
+        <section className={styles.answerSection} aria-label="Screened porch estimate planning">
+          <div className={styles.sectionHeader}>
+            <p className={styles.kicker}>Before Your Estimate</p>
+            <h2>Plan Your {city.city} Screened Porch Scope</h2>
+            <p>Loudoun Decks is based in Centreville and serves {city.city}. Start with the decisions that shape your written estimate.</p>
+          </div>
+          <div className={styles.answerGrid}>
+            <article className={styles.answerCard}>
+              <h3>Choose the type of room</h3>
+              <p>Tell us whether you want an open screened porch or window enclosure options for a three-season room. Include how you plan to use the space and which seasons matter most.</p>
+              <Link href="/three-season-room-northern-virginia">Compare three-season room options</Link>
+            </article>
+            <article className={styles.answerCard}>
+              <h3>Assess the existing deck</h3>
+              <p>If you want to cover an existing deck, send photos of the framing, posts and house connection, plus any original plans. Reusing the structure needs an assessment; photographs alone do not confirm that it can support a roof.</p>
+              <Link href="/services/deck-inspection">Plan a deck assessment</Link>
+            </article>
+            <article className={styles.answerCard}>
+              <h3>Prepare the project details</h3>
+              <p>Have your project city, rough dimensions, roof preferences and HOA documents ready. The written scope should identify included work, exclusions and the review steps that apply to your address.</p>
+              <TrackedLink href="#local-service-inquiry" ctaLocation={`${service.path}_${city.citySlug}_planning`} ctaLabel="Start a screened porch inquiry" pageContext={pageContext}>Start a screened porch inquiry</TrackedLink>
+            </article>
+          </div>
+        </section>
+      )}
 
       <section className={styles.cityServiceNav} aria-label={`Compare Loudoun Decks services in ${city.city}`}>
         <div className={styles.sectionHeader}>
@@ -425,6 +457,9 @@ export default function LocalServicePage({ city, serviceKey }) {
             <article key={faq.q} className={styles.faqCard}>
               <h3>{faq.q}</h3>
               <p>{faq.a}</p>
+              {faq.sources?.map((source) => (
+                <p key={source.href}><a href={source.href} target="_blank" rel="noopener noreferrer">{source.label}</a></p>
+              ))}
             </article>
           ))}
         </div>
@@ -456,7 +491,7 @@ export default function LocalServicePage({ city, serviceKey }) {
 
       <NamedAuthor context={`${service.label} in ${city.city}, ${city.county}`} lastUpdated="2026-06-01" />
       <RelatedGuides currentPath={path} />
-      <ContactHome pageContext={pageContext} />
+      <ContactHome formId="local-service-inquiry" pageContext={pageContext} />
     </main>
   );
 }

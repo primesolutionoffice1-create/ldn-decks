@@ -15,8 +15,8 @@ export async function generateMetadata({ params }) {
   if (!cityData) return { title: 'Location Not Found', robots: { index: false, follow: false } };
   return buildMetadata({
     path: `/${servicePageTypes[serviceKey].path}/${cityData.citySlug}`,
-    title: `Screened Porch Builder ${cityData.city} VA | Three-Season Rooms`,
-    description: `Screened porch builder in ${cityData.city}, VA. Custom porches, covered deck conversions, EZE-Breeze options, permits and HOA support.`,
+    title: `Screened Porch Builder ${cityData.city} VA | Loudoun Decks`,
+    description: `Plan a screened porch in ${cityData.city}, VA with Loudoun Decks. Compare porch and three-season room options, review your existing deck, and request a written estimate.`,
     image: servicePageTypes[serviceKey].image,
     noIndex: !shouldIndexLocalServicePage(serviceKey, cityData.citySlug),
   });
