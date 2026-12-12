@@ -2931,7 +2931,7 @@ If your deck was built around 2016 and you are seeing soft boards, loose railing
     image: '/images/screened-porch-cost-northern-virginia-2026.jpg',
     imagePosition: '58% 20%',
     date: 'June 22, 2026',
-    dateModified: REVIEWED_ISO,
+    dateModified: '2026-12-03',
     author: 'Nick - Loudoun Decks',
     metaTitle: "Screened Porch Cost Northern Virginia 2026 | LDN Decks Pricing Guide",
     metaDescription: "Loudoun Decks 2026 quoted prices: a roofed or screened porch with an attached open deck about $77,000–$112,500. External benchmarks are labeled below.",
