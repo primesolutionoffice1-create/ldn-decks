@@ -112,6 +112,7 @@ const relatedLinkLabels = {
   '/composite-deck-vs-wood-deck-virginia': 'Composite vs. wood guide',
   '/services/new-decks': 'New deck construction',
   '/services/deck-replacement': 'Deck replacement service',
+  '/services/deck-repair': 'Northern Virginia deck repair',
   '/services/deck-repair-and-structural-maintenance': 'Structural deck repair',
   '/deck-safety-inspection-checklist': 'Deck safety inspection checklist',
   '/deck-resurfacing-vs-replacement': 'Resurface or replace guide',
@@ -352,6 +353,12 @@ export default function LocalServicePage({ city, serviceKey }) {
             <p>
               For {city.city} addresses near {proofAreas.join(', ')}, we plan the scope around the way the property is actually used: sun exposure, privacy, stair traffic, furniture zones, maintenance expectations, and the level of finish the neighborhood supports.
             </p>
+            {serviceKey === 'deck-repair' && (
+              <p>
+                This {city.city} page is for local planning. For repair and rebuild decisions across Loudoun, Fairfax, and Prince William, use the{' '}
+                <Link href="/services/deck-repair">Northern Virginia deck repair page</Link>.
+              </p>
+            )}
             <h3>Common {city.city} Projects</h3>
             <ul>
               {service.projectTypes.map((type) => <li key={type}>{type} for {profile.homeStyle}</li>)}
