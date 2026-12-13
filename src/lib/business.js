@@ -18,10 +18,10 @@ export const BUSINESS = {
     addressCountry: 'US',
   },
   geo: {
-    // 5-decimal precision (~1m accuracy) per Whitespark + schema.org recommendations.
-    // Verified against Google Maps pin for 13704 Winding Oak Cir, Centreville VA.
-    latitude: '38.83966',
-    longitude: '-77.43927',
+    // Existing GBP pin, corroborated within 4m by Fairfax County's current
+    // MAR parcel address point on 2026-12-13; not an entrance survey.
+    latitude: '38.8380112',
+    longitude: '-77.4214564',
   },
   openingHours: [
     { days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], opens: '08:00', closes: '18:00' },
