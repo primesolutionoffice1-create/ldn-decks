@@ -25,7 +25,15 @@ const MapIcon = () => (
   </svg>
 );
 
-export default function ContactHome({ formId, formType, formLocation, service, pageContext } = {}) {
+export default function ContactHome({
+  formId,
+  formType,
+  formLocation,
+  service,
+  pageContext,
+  submitLabel = 'Get My Free Quote →',
+  messagePlaceholder = 'Tell us about your project (size, materials, photos/repairs, stairs, railings, drainage)...',
+} = {}) {
   const [status, setStatus] = useState(null);
   const submissionGateRef = useRef(createSubmissionGate());
   const resolvedFormType = formType || (pageContext ? 'local_service' : 'homepage');
@@ -202,10 +210,10 @@ export default function ContactHome({ formId, formType, formLocation, service, p
                 </div>
               </div>
               <div className={styles.inputGroup}>
-                <textarea name="message" placeholder="Tell us about your project (size, materials, photos/repairs, stairs, railings, drainage)..." rows="5" required aria-label="Project Details"></textarea>
+                <textarea name="message" placeholder={messagePlaceholder} rows="5" required aria-label="Project Details"></textarea>
               </div>
               <button type="submit" disabled={status === "submitting" || status === "success"} className={styles.submitBtn}>
-                {status === "success" ? "Message Received" : status === "submitting" ? "Sending..." : "Get My Free Quote →"}
+                {status === "success" ? "Message Received" : status === "submitting" ? "Sending..." : submitLabel}
               </button>
               <p className={styles.privacyNote}>
                 By submitting, you ask us to contact you about this project. See our{' '}
