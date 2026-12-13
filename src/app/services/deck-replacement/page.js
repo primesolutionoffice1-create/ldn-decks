@@ -58,7 +58,7 @@ const replacementSections = [
   {
     title: "Our Specialized Rebuild Process",
     paragraphs: [
-      "We don't just 'slap new boards' on top of old wood. Our meticulous process ensures your new deck is built to last a lifetime."
+      "A deck replacement starts with a defined scope. We assess the existing conditions and plan the framing, decking, stairs and railings for the project. The written proposal identifies what will be replaced and any conditions that need further investigation."
     ],
     listItems: [
       { label: "Structural Audit", text: "We perform a deep-dive inspection of your existing framing to see what can be safely salvaged." },
