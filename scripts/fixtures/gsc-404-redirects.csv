@@ -16,7 +16,7 @@ old_path,status,gsc_impressions,proposed_target,confidence,note
 /blog/how-to-restored-faded-composite-decking,404,1,/blog/how-to-restore-faded-composite-decking,high,Typo: 'restored' instead of 'restore'.
 /blog/multi-level-deck-design,404,1,/blog/multi-level-deck-design-northern-virginia,high,Shorter slug of the live multi-level design post.
 /blog/screened-patios-with-eze-breeze,404,1,/three-season-room-northern-virginia,medium,No Eze-Breeze page in the sitemap; that product is used in three-season rooms. Alternate: /blog/screened-porch-vs-three-season-room-northern-virginia.
-/blog/screened-porch-cost-northern-virginia,404,1,/blog/screened-porch-cost-northern-virginia-2026,high,Same blog topic with a 2026 suffix. Root /screened-porch-cost-northern-virginia is also live.
+/blog/screened-porch-cost-northern-virginia,404,1,/screened-porch-cost-northern-virginia,high,The 2026 blog post is consolidated into the root cost page. This 404 goes there directly so it does not chain.
 /blog/trex-decking-colors-full-sun-northern-virginia,404,1,/blog/best-composite-deck-colors-full-sun-northern-virginia,medium,"Shares the full-sun slug; live title is generic composite, not Trex. Alternate Trex-specific: /blog/trex-deck-color-combinations-2026."
 /blog/trex-lineage-transcend-vs-signature,404,1,/blog/trex-lineage-vs-transcend-vs-signature,high,Missing 'vs' between Lineage and Transcend.
 /blog/trex-lineage-vs-transcend,404,1,/blog/trex-lineage-vs-transcend-vs-signature,high,Shorter slug of the live Lineage/Transcend/Signature comparison.

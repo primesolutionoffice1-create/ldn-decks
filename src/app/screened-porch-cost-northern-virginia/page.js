@@ -8,38 +8,89 @@ import RelatedGuides from '@/components/RelatedGuides';
 import TrustBanner from '@/components/TrustBanner';
 import NamedAuthor from '@/components/NamedAuthor';
 import { buildMetadata } from '@/lib/seo';
-import WebPageSchema from '@/components/WebPageSchema';
+import { FOUNDER_ID, ORG_ID, WEBSITE_ID } from '@/lib/business';
 import { PLANNING_DISCLAIMER, SCREENED_PORCH_ANGI_URL, SCREENED_PORCH_HOMEADVISOR_URL } from '@/lib/externalPlanningRanges';
 import QuotedPricesBlock from '@/components/QuotedPricesBlock';
-import { REVIEWED_ISO, REVIEWED_LABEL } from '@/lib/quotedPrices';
 
+const PAGE_PATH = '/screened-porch-cost-northern-virginia';
+const PAGE_URL = `https://ldndecks.com${PAGE_PATH}`;
+const PAGE_TITLE = '2026 Screened Porch Cost NoVA | Pricing Scenarios';
+const DATE_PUBLISHED = '2026-10-31';
+const DATE_MODIFIED = '2026-12-03';
+const DATE_MODIFIED_LABEL = 'December 3, 2026';
 const PORCH_PRICE_BLOCK =
-  'A roofed or screened porch with an attached open deck was $77,000–$112,500. A roof-only 10×12 was $17,013.';
-const description = 'Loudoun Decks 2026 quoted prices: a roofed or screened porch with an attached open deck was $77,000–$112,500. A roof-only 10×12 was $17,013. External benchmarks are labeled below. A written estimate is the only project price.';
-const porchAnswer = `${PORCH_PRICE_BLOCK} Loudoun Decks 2026 quoted prices (Sep–Oct 2026 quotes); your written estimate is the only price.`;
+  'A roofed or screened porch with an attached open deck was $77,000–$112,500 in recent written quotes.';
+const description = `${PORCH_PRICE_BLOCK} A written estimate is the only project price.`;
+const directAnswer = `${PORCH_PRICE_BLOCK} Screening an existing deck or porch is priced in a written estimate after a site visit.`;
+const costByType = [
+  ['A new roofed or screened porch with an attached open deck', '$77,000–$112,500 (recent written quotes)'],
+  ['Screening an existing deck or porch', 'Priced in a written estimate after a site visit'],
+];
 
 export const metadata = buildMetadata({
-  path: '/screened-porch-cost-northern-virginia',
-  title: '2026 Screened Porch Cost NoVA | Pricing Scenarios',
+  path: PAGE_PATH,
+  title: PAGE_TITLE,
   description,
   image: '/social/screened-porch-cost-northern-virginia-social.png',
 });
 
 const faqs = [
-  { q: 'How much does a screened porch cost in Northern Virginia?', a: porchAnswer },
+  { q: 'How much does a screened porch cost in Northern Virginia?', a: directAnswer },
   { q: 'Is a screened porch worth it?', a: 'Resale recovery is not a fixed percentage. The 2025 Cost vs Value report does not include a screened porch category, so this page does not publish an ROI figure. Loudoun Decks prices each porch in a written estimate.' },
-  { q: 'Can you add screens to an existing deck?', a: 'Often yes, if the framing supports the added weight. A roofed or screened porch with an attached open deck was $77,000–$112,500 in Loudoun Decks\' recent written quotes (September–October 2026). A roof-only 10×12 was $17,013. Those are quoted prices, not guarantees. National planning figures for screening an existing covered porch are in the external benchmark table below and are not a Loudoun Decks price. We inspect before quoting. The written estimate after a site visit is the only project price.' },
-  { q: 'What are EZE-Breeze windows?', a: 'Vinyl panels that convert a screened porch into a 3-season room. Slide up for airflow, close for wind and rain protection. EZE-Breeze was part of some roofed porch quotes inside the $77,000–$112,500 porch-and-deck set from September–October 2026. That is not a separate price and not a guarantee. The written estimate after a site visit is the only project price.' },
+  { q: 'Can you add screens to an existing deck?', a: 'Often yes, if the framing can carry the added roof. The $77,000–$112,500 range is for a new roofed or screened porch built with an attached open deck, from recent written quotes. It is not the price for screening an existing deck or porch. Screening an existing deck or porch is priced in a written estimate after a site visit.' },
+  { q: 'What are EZE-Breeze windows?', a: 'Vinyl panels that convert a screened porch into a 3-season room. Slide up for airflow, close for wind and rain protection. EZE-Breeze was part of some roofed porch quotes inside the $77,000–$112,500 porch-and-deck set from recent written quotes. That is not a separate price and not a guarantee. The written estimate after a site visit is the only project price.' },
+  { q: 'What changes a screened porch estimate the most?', a: 'Footprint and roof shape move the written estimate more than any single finish. A shed roof off the existing eave is a smaller roof scope than a gable or hip roof. The screening system, floor finish, ceiling, and electrical rough-in are separate lines in the same estimate. This page does not publish a price for each line.' },
+  { q: 'How long does a screened porch take?', a: 'The schedule depends on HOA review, county plan review, material lead times, and the construction scope. The written estimate states the schedule for that property.' },
 ];
 
-const faqSchema = {
+const faqEntities = faqs.map(({ q, a }) => ({
+  '@type': 'Question',
+  name: q,
+  acceptedAnswer: { '@type': 'Answer', text: a },
+}));
+
+const pageGraph = {
   '@context': 'https://schema.org',
-  '@type': 'FAQPage',
-  mainEntity: faqs.map(({ q, a }) => ({
-    '@type': 'Question',
-    name: q,
-    acceptedAnswer: { '@type': 'Answer', text: a },
-  })),
+  '@graph': [
+    {
+      '@type': 'WebPage',
+      '@id': `${PAGE_URL}#webpage`,
+      url: PAGE_URL,
+      name: PAGE_TITLE,
+      description,
+      isPartOf: { '@id': WEBSITE_ID },
+      publisher: { '@id': ORG_ID },
+      datePublished: DATE_PUBLISHED,
+      dateModified: DATE_MODIFIED,
+      speakable: {
+        '@type': 'SpeakableSpecification',
+        cssSelector: ['h1', '[data-speakable]'],
+      },
+    },
+    {
+      '@type': 'Article',
+      '@id': `${PAGE_URL}#article`,
+      headline: 'How Much Does a Screened Porch Cost in Northern Virginia?',
+      description,
+      url: PAGE_URL,
+      image: 'https://ldndecks.com/social/screened-porch-cost-northern-virginia-social.png',
+      datePublished: DATE_PUBLISHED,
+      dateModified: DATE_MODIFIED,
+      author: { '@id': FOUNDER_ID },
+      publisher: { '@id': ORG_ID },
+      mainEntityOfPage: { '@id': `${PAGE_URL}#webpage` },
+      speakable: {
+        '@type': 'SpeakableSpecification',
+        cssSelector: ['[data-speakable]'],
+      },
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': `${PAGE_URL}#faq`,
+      url: PAGE_URL,
+      mainEntity: faqEntities,
+    },
+  ],
 };
 
 const S = { h2: { fontSize: '1.8rem', fontWeight: 700, marginBottom: '1.5rem' }, h3: { fontSize: '1.2rem', fontWeight: 600, margin: '1.5rem 0 0.5rem' }, p: { marginBottom: '1rem', lineHeight: 1.7 }, th: { padding: '0.75rem', textAlign: 'left', borderBottom: '2px solid #ddd' }, td: { padding: '0.75rem', borderBottom: '1px solid #eee' } };
@@ -47,8 +98,7 @@ const S = { h2: { fontSize: '1.8rem', fontWeight: 700, marginBottom: '1.5rem' },
 export default function ScreenedPorchCostPage() {
   return (
     <>
-      <JsonLd data={faqSchema} />
-      <WebPageSchema dateModified={REVIEWED_ISO} url="https://ldndecks.com/screened-porch-cost-northern-virginia" name="2026 Screened Porch Cost NoVA | Pricing Scenarios" description={description} speakable />
+      <JsonLd data={pageGraph} />
 
       <section style={{ background: 'var(--color-dark)', color: '#fff', padding: '4rem 0' }}>
         <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
@@ -61,12 +111,30 @@ export default function ScreenedPorchCostPage() {
       <section style={{ background: '#fff3e0', borderLeft: '4px solid var(--color-primary)', padding: '1.5rem 0' }} data-speakable="true">
         <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
           <p style={{ fontWeight: 600, marginBottom: '0.5rem' }}>Quick Answer:</p>
-          <p data-speakable>{porchAnswer}</p>
+          <p data-speakable>{directAnswer}</p>
+          <h2 style={{ fontSize: '1.15rem', fontWeight: 700, margin: '1rem 0 0.75rem' }}>Cost by project type</h2>
+          <div style={{ overflowX: 'auto' }}>
+            <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.95rem', background: '#fff' }}>
+              <thead>
+                <tr>
+                  {['Project type', 'Cost'].map((heading) => <th key={heading} style={S.th}>{heading}</th>)}
+                </tr>
+              </thead>
+              <tbody>
+                {costByType.map(([type, cost]) => (
+                  <tr key={type}>
+                    <th style={{ ...S.td, fontWeight: 600 }}>{type}</th>
+                    <td style={S.td}>{cost}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
         </div>
       </section>
 
       <section style={{ maxWidth: 900, margin: '0 auto', padding: '1.5rem 1.5rem 0' }}>
-        <NamedAuthor context="Loudoun, Fairfax, and Prince William counties" lastUpdated={REVIEWED_LABEL} />
+        <NamedAuthor context="Loudoun, Fairfax, and Prince William counties" lastUpdated={DATE_MODIFIED_LABEL} />
       </section>
 
       <article style={{ padding: '4rem 0' }}>
@@ -123,13 +191,35 @@ export default function ScreenedPorchCostPage() {
           <p style={S.p}>Loudoun County says its Typical Deck detail cannot be used for a screened porch, which needs a full plan set, so this page does not publish a flat Loudoun screened-porch permit fee. Fairfax County requires a permit for screen porches and calculates the fee in PLUS. The published minimum base fee is $141.75 plus levy and surcharge (<a href="https://www.fairfaxcounty.gov/landdevelopment/sites/landdevelopment/files/assets/documents/fee-schedule.pdf" style={{ color: 'var(--color-primary)', fontWeight: 600 }}>2026 fee schedule</a>). That minimum is not a porch total. See <a href="https://www.loudoun.gov/1166/Decks" style={{ color: 'var(--color-primary)', fontWeight: 600 }}>Loudoun County Decks</a> (accessed October 18, 2026) and <a href="https://www.fairfaxcounty.gov/landdevelopment/when-permit-required" style={{ color: 'var(--color-primary)', fontWeight: 600 }}>Fairfax County permit rules</a>.</p>
 
           <h2 style={S.h2}>Scope examples, not prices</h2>
-          <p style={S.p}>These descriptions organize a written estimate. They are not priced tiers.</p>
-          <h3 style={S.h3}>Basic</h3>
-          <p style={S.p}>Pressure-treated wood frame and floor, fiberglass screen panels, standard ceiling fan, one electrical outlet.</p>
-          <h3 style={S.h3}>Mid-range</h3>
-          <p style={S.p}>Composite flooring (Trex or TimberTech), EZE-Breeze vinyl windows, tongue-and-groove ceiling, recessed lighting, multiple outlets, upgraded railing.</p>
+          <p style={S.p}>These descriptions organize a written estimate. They are not priced tiers, and they are not a screen-only price.</p>
+          <h3 style={S.h3}>Basic, about 150 to 200 square feet</h3>
+          <ul style={{ margin: '0 0 1rem 1.25rem', lineHeight: 1.7 }}>
+            <li>Concrete footings below the frost depth the county requires</li>
+            <li>Pressure-treated framing and a pressure-treated floor</li>
+            <li>Simple gable or shed roof with architectural shingles matched to the home</li>
+            <li>Standard aluminum-frame fiberglass screening</li>
+            <li>Painted trim and fascia, with an open-rafter ceiling, a ceiling fan, and one outlet</li>
+          </ul>
+          <h3 style={S.h3}>Mid-range, about 200 to 300 square feet</h3>
+          <ul style={{ margin: '0 0 1rem 1.25rem', lineHeight: 1.7 }}>
+            <li>Tongue-and-groove pine or cedar ceiling</li>
+            <li>Recessed lighting, a ceiling fan rough-in, and more than one outlet</li>
+            <li>EZE-Breeze or a heavier aluminum screen frame</li>
+            <li>Composite or cedar porch floor and an upgraded railing</li>
+            <li>Painted or stained interior trim matched to the home</li>
+          </ul>
           <h3 style={S.h3}>Premium</h3>
-          <p style={S.p}>Mid-range features plus mahogany or AZEK flooring, retractable screen walls, a fireplace or heater allowance, a TV mount with hidden wiring, custom trim, and a stained beadboard ceiling.</p>
+          <ul style={{ margin: '0 0 1rem 1.25rem', lineHeight: 1.7 }}>
+            <li>Gable or hip roof, including a standing-seam metal option</li>
+            <li>Finished ceiling, recessed lighting, more than one fan, and speaker rough-in</li>
+            <li>EZE-Breeze or motorized retractable screen panels</li>
+            <li>Tile, mahogany, or AZEK-style flooring</li>
+            <li>Built-in seating or storage, a fireplace or heater allowance, a TV mount with hidden wiring, and custom trim</li>
+          </ul>
+          <h2 style={S.h2}>What changes the written estimate</h2>
+          <p style={S.p}>Footprint is the first scope question, because every added square foot adds framing, roofing, and finish. Roof shape is next: a shed roof off the house eave is a smaller roof than a gable that opens the ceiling, and a hip roof with standing-seam metal is a larger roof scope. Standard aluminum screening is a smaller enclosure scope than EZE-Breeze panels or a motorized screen. A pressure-treated floor is a smaller floor scope than composite or tile. The difference for each of those choices is in the written estimate, not a published add-on price.</p>
+          <h2 style={S.h2}>Planning notes by community</h2>
+          <p style={S.p}>HOA architectural review applies in many planned communities, including Broadlands and Brambleton. Reston Association uses its own design review. Those reviews are separate from the county building permit. The written estimate can include permit preparation and the HOA submission. HOA fees vary by community and are not published here.</p>
 
           <h2 style={{ ...S.h2, marginTop: '2.5rem' }}>Screened porch vs open deck</h2>
           <div style={{ overflowX: 'auto', marginBottom: '2rem' }}>
@@ -176,6 +266,7 @@ export default function ScreenedPorchCostPage() {
           <h2 style={{ ...S.h2, marginTop: '2.5rem' }}>Related Guides</h2>
           <ul style={{ listStyle: 'none', padding: 0 }}>
             {[
+              ['/blog/screened-porch-vs-three-season-room-northern-virginia', 'screened porch vs. three-season room in Northern Virginia'],
               ['/screened-porch-builder-northern-virginia', 'screened porch builder in Northern Virginia'],
               ['/services/porches', 'porch services in Northern Virginia'],
               ['/covered-deck-cost-northern-virginia', 'Covered Deck Cost & Payment Planning Guide'],

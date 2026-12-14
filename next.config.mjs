@@ -35,6 +35,26 @@ const gscPathRedirects = gsc404Redirects.map(({ source, destination }) => ({
   statusCode: 301,
 }));
 
+// Screened porch duplicates. www copies stay above the www catch-all so each
+// old URL reaches the canonical in one hop.
+const screenedPorchRedirects = [
+  { source: '/blog/screened-porch-cost-northern-virginia-2026', destination: '/screened-porch-cost-northern-virginia' },
+  { source: '/blog/screened-porch-vs-three-season-room-virginia', destination: '/blog/screened-porch-vs-three-season-room-northern-virginia' },
+];
+
+const screenedPorchWwwRedirects = screenedPorchRedirects.map(({ source, destination }) => ({
+  source,
+  has: [{ type: 'host', value: 'www.ldndecks.com' }],
+  destination: `https://ldndecks.com${destination}`,
+  statusCode: 301,
+}));
+
+const screenedPorchPathRedirects = screenedPorchRedirects.map(({ source, destination }) => ({
+  source,
+  destination,
+  statusCode: 301,
+}));
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   trailingSlash: false,
@@ -51,6 +71,7 @@ const nextConfig = {
   async redirects() {
     return [
       ...gscWwwRedirects,
+      ...screenedPorchWwwRedirects,
       ...cityServiceWwwRedirects,
       { source: '/review-request', destination: 'https://ldndecks.com/review', statusCode: 301 },
       // Primary Domain Normalization (www -> non-www)
@@ -101,6 +122,7 @@ const nextConfig = {
       // BEAST plan Cluster H: legacy /blog/ URL competing with apex owner at #4
       // Explicit 301 (matches canonical-signal convention used for www→apex above)
       { source: '/blog/trex-vs-timbertech-vs-azek', destination: '/trex-vs-timbertech-vs-azek', statusCode: 301 },
+      ...screenedPorchPathRedirects,
       // P0 city canonical consolidation. These blog articles duplicate the
       // commercial city-page intent and are paired with canonicalPath in
       // blogData so redirected sources are not submitted in the sitemap.
