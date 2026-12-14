@@ -199,6 +199,8 @@ export default function DeckBuilderLeesburgPage() {
         links={[
           { href: '/deck-permit-loudoun-county-virginia', label: 'Loudoun permit guide' },
           { href: '/lansdowne-hoa-deck-rules', label: 'Lansdowne HOA guide' },
+          { href: '/composite-decks/leesburg', label: 'Composite decks in Leesburg' },
+          { href: '/screened-porches/leesburg', label: 'Screened porches in Leesburg' },
           { href: '/get-estimate', label: 'Get a Leesburg estimate' }
         ]}
       />
