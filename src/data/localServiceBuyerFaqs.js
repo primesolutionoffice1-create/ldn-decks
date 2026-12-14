@@ -10,7 +10,7 @@ export const localServiceBuyerFaqs = {
   },
   '/screened-porches/leesburg': {
     dateModified: '2026-12-13',
-    projectExample: 'We are planning a screened porch at our Leesburg property. Please confirm the property jurisdiction, assess the existing structure, and separate the roof, enclosure, finishes and utility work in the written estimate.',
+    projectExample: '“We’d like a screened dining area for six with a separate open deck and a clear path to the yard. Can you assess what we can reuse and show the porch and open deck costs separately?”',
     q: 'Which office reviews a screened porch project in Leesburg?',
     a: 'First confirm whether the property is inside the Town of Leesburg or has a Leesburg mailing address outside the town. The Town directs homeowners to obtain its zoning permit before Loudoun County issues the building permit. Check the requirements for your property and proposed porch with the relevant offices, and include any HOA review separately when planning the project. When reviewing a comparable porch example, ask which jurisdiction reviewed that project and which roof, enclosure and structural work its scope included. A Leesburg mailing address alone does not establish that the same review process applies to your property.',
     sources: [{ href: 'https://www.leesburgva.gov/departments/community-development/applications-and-checklists/home-improvement-projects', label: 'Town of Leesburg home improvement guidance' }],
