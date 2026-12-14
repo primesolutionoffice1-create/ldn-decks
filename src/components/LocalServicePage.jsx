@@ -92,7 +92,12 @@ function PorchEstimateComparison({ city, projectExample }) {
 }
 
 
+function isAshburnRepair(city, service) {
+  return service.path === 'deck-repair' && city.citySlug === 'ashburn';
+}
+
 function cityIntro(city, service) {
+  if (isAshburnRepair(city, service)) return `What changed on your Ashburn deck? Tell us if a railing moves, a stair feels uneven, or boards are wearing out. We’ll look at the affected area and the structure beneath it before recommending a repair, resurfacing, or replacement.`;
   if (service.path === 'screened-porches' && PORCH_FOCUS_CITIES.has(city.citySlug)) {
     return `Plan a screened porch in ${city.city}, VA with Loudoun Decks. Compare screened and three-season room options, then define the structure, roof connection and review requirements in a written estimate.`;
   }
@@ -105,7 +110,10 @@ function buildFaqs(city, service) {
   const buyerFaq = localServiceBuyerFaqs[`/${service.path}/${city.citySlug}`];
   return [
     ...(buyerFaq ? [{ q: buyerFaq.q, a: buyerFaq.a, sources: buyerFaq.sources, dateModified: buyerFaq.dateModified }] : []),
-    {
+    isAshburnRepair(city, service) ? {
+      q: `What deck repairs do you handle in Ashburn?`,
+      a: `We repair stairs, railings, deck boards, and ledger connections. When you request an estimate, tell us where you noticed the issue and when it started. Existing photos are helpful if you have them.`,
+    } : {
       q: `Do you build ${service.label.toLowerCase()} in ${city.city}, VA?`,
       a: `Yes. Loudoun Decks serves ${city.city} and nearby ${city.county} communities with ${service.intro}. We review the property, confirm permit and HOA requirements, and prepare a written scope before construction.`,
     },
@@ -386,13 +394,32 @@ export default function LocalServicePage({ city, serviceKey }) {
       <section className={styles.contentBand}>
         <div className={styles.contentGrid}>
           <article>
-            <h2>{city.city} {service.titleNoun}: Local Planning That Prevents Expensive Rework</h2>
-            <p>
-              A strong {service.label.toLowerCase()} project in {city.city} starts before the first footing or base excavation. We look at access, drainage, sun exposure, existing elevations, stair placement, door thresholds, property lines, and how the new space will connect to daily life inside the home.
-            </p>
-            <p>
-              In {city.county}, the small details matter: permit notes, railing height, footing depth, ledger flashing, HOA color rules, stormwater patterns, and inspection expectations. Loudoun Decks builds these items into the design package so the finished project feels polished and passes review cleanly.
-            </p>
+            {path === '/screened-porches/leesburg' ? (
+              <>
+                <h2>Where should the screened porch end and the open deck begin?</h2>
+                <p>Start with the door you use most. Picture carrying dinner outside, walking to the yard, and opening the screen door with chairs pulled back from the table. Those routes help determine the size of the screened area and where the stairs belong.</p>
+                <p>If you want to keep part of an existing deck open, tell us which section gets the most use. We’ll review how the proposed roof meets the house and where rainwater would drain before recommending a layout.</p>
+              </>
+            ) : (
+              <>
+                {isAshburnRepair(city, service) ? (
+                  <>
+                    <h2>Can the existing deck frame stay?</h2>
+                    <p>A worn surface and a damaged frame call for different work. For a loose railing, we check how the posts connect to the framing. For worn boards, we assess the joists and supports before discussing resurfacing. Ask us to identify what can stay and what needs replacement in your written estimate.</p>
+                  </>
+                ) : (
+                  <>
+                    <h2>{city.city} {service.titleNoun}: Local Planning That Prevents Expensive Rework</h2>
+                    <p>
+                      A strong {service.label.toLowerCase()} project in {city.city} starts before the first footing or base excavation. We look at access, drainage, sun exposure, existing elevations, stair placement, door thresholds, property lines, and how the new space will connect to daily life inside the home.
+                    </p>
+                  </>
+                )}
+                <p>
+                  In {city.county}, the small details matter: permit notes, railing height, footing depth, ledger flashing, HOA color rules, stormwater patterns, and inspection expectations. Loudoun Decks builds these items into the design package so the finished project feels polished and passes review cleanly.
+                </p>
+              </>
+            )}
             <p>
               For {city.city} addresses near {proofAreas.join(', ')}, we plan the scope around the way the property is actually used: sun exposure, privacy, stair traffic, furniture zones, maintenance expectations, and the level of finish the neighborhood supports.
             </p>
