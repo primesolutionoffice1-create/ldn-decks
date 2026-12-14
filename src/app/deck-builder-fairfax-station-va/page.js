@@ -174,6 +174,7 @@ export default function FairfaxStationDeckBuilderPage() {
             links={[
               { href: '/deck-permit-fairfax-county-virginia', label: 'Fairfax County permit guide' },
               { href: '/deck-safety-inspection-checklist', label: 'Deck safety checklist' },
+              { href: '/blog/deck-repair-or-rebuild-fairfax-station', label: 'Fairfax Station project: why a planned repair became a rebuild' },
               { href: '/deck-resurfacing-vs-replacement', label: 'Resurface vs replace' },
             ]}
           />
