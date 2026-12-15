@@ -20,7 +20,7 @@ const PATH = '/deck-builder-fairfax-station-va';
 
 export const metadata = buildMetadata({
   path: PATH,
-  title: 'Deck Builder in Fairfax Station, VA | Premium Composite Decks',
+  title: 'Deck Builder & Screened Porches in Fairfax Station, VA',
   description: 'Premium deck builder in Fairfax Station, VA for wooded lots, South Run, Crosspointe, Barrington, composite decks, screened porches, deck replacement, and Fairfax County permits.',
   image: '/social/deck-builder-fairfax-va-social.png',
 });
@@ -117,7 +117,7 @@ export default function FairfaxStationDeckBuilderPage() {
       <WebPageSchema
         dateModified="2026-11-01"
         url={`https://ldndecks.com${PATH}`}
-        name="Deck Builder in Fairfax Station, VA | Premium Composite Decks"
+        name="Deck Builder & Screened Porches in Fairfax Station, VA"
         description="Premium deck builder in Fairfax Station, VA for wooded lots, South Run, Crosspointe, Barrington, composite decks, screened porches, deck replacement, and Fairfax County permits."
         speakable
       />
@@ -131,7 +131,7 @@ export default function FairfaxStationDeckBuilderPage() {
             Composite Decks, Screened Porches, and Outdoor Living for Fairfax Station Homes
           </h1>
           <p style={{ color: '#d1d5db', fontSize: '1.12rem', lineHeight: 1.7, maxWidth: 760 }}>
-            Loudoun Decks plans premium deck replacement and outdoor living projects in Fairfax Station, South Run, Crosspointe, Barrington, and wooded south Fairfax County neighborhoods where privacy, drainage, access, permits, and long-term materials matter.
+            Planning a new deck or a screened porch in Fairfax Station? Tell us whether you want to replace the whole deck, keep an open area for dining, or add a screened space next to the house. If you’re considering a roof over an existing deck, we’ll assess the framing and supports before recommending what can stay.
           </p>
           <div style={{ marginTop: '1.5rem', display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
             <CallLink style={{ background: 'var(--color-primary)', color: '#fff', padding: '0.75rem 1.5rem', fontWeight: 800, borderRadius: 6, textDecoration: 'none' }}>
@@ -145,6 +145,8 @@ export default function FairfaxStationDeckBuilderPage() {
       </section>
 
       <CityLeadFormSection
+        formTitle="Request a Deck or Screened Porch Estimate in Fairfax Station"
+        formIntro="Share your neighborhood and what you’d like to change. If you’re deciding between a new deck and a screened porch, tell us how you’d like to use the space."
         city="Fairfax Station"
         county="Fairfax County"
         service="premium deck replacement, composite deck, or screened porch"
@@ -172,6 +174,7 @@ export default function FairfaxStationDeckBuilderPage() {
             links={[
               { href: '/deck-permit-fairfax-county-virginia', label: 'Fairfax County permit guide' },
               { href: '/deck-safety-inspection-checklist', label: 'Deck safety checklist' },
+              { href: '/blog/deck-repair-or-rebuild-fairfax-station', label: 'Fairfax Station project: why a planned repair became a rebuild' },
               { href: '/deck-resurfacing-vs-replacement', label: 'Resurface vs replace' },
             ]}
           />
