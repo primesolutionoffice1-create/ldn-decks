@@ -58,7 +58,7 @@
         "seo:validate-ai-discovery": "node scripts/validate-ai-discovery.mjs",
         "seo:validate-priority-internal-links": "node scripts/validate-priority-internal-links.mjs",
         "seo:validate-sitemap-freshness": "node scripts/validate-sitemap-freshness.mjs",
-        "seo:validate-image-sitemap": "node scripts/validate-image-sitemap.mjs",
+        "seo:validate-image-sitemap": "node scripts/validate-image-sitemap.mjs && node scripts/test-geo-image-regressions.mjs",
         "seo:validate-crawl-quality": "npm run seo:validate-ai-discovery && npm run seo:validate-priority-internal-links && npm run seo:validate-sitemap-freshness && npm run seo:validate-image-sitemap",
         "seo:validate-crawl-remediation": "node --no-warnings scripts/validate-seo-crawl-remediation.mjs",
         "seo:rank-track": "node scripts/rank-tracker-report.mjs",
