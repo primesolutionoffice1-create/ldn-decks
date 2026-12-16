@@ -196,8 +196,8 @@ export default function FairfaxDeckBuilderPage() {
             question="What should Fairfax homeowners check before replacing a deck?"
             answer="Fairfax homeowners should confirm whether the property is controlled by Fairfax County or the City of Fairfax, then inspect the deck framing, ledger flashing, posts, stairs, railings, and footings before choosing resurfacing or full replacement. Loudoun Decks uses that review to plan composite materials, permit drawings, HOA packets, and a written estimate for Fairfax, Mantua, Mosby Woods, Fair Lakes, and nearby neighborhoods."
             facts={[
-              'Primary buyer intent: aging deck replacement, permit-safe composite upgrades, and structural risk reduction.',
-              'Conversion path: safety inspection, Fairfax permit guide, and written estimate.'
+              'Have the existing structure reviewed before choosing composite resurfacing or full deck replacement.',
+              'Confirm your permit jurisdiction and include structural work in the written estimate.'
             ]}
             links={[
               { href: '/deck-permit-fairfax-county-virginia', label: 'Fairfax permit guide' },

@@ -46,7 +46,7 @@ const KNOWN_ROUTES = [
   ['/services/deck-maintenance', 'Deck Maintenance'],
 
   // Money pages
-  ['/deck-cost-calculator', 'Free Deck Cost Calculator'],
+  ['/deck-cost-calculator', 'Free Deck Project Planner'],
   ['/deck-payment-estimator', 'Deck Payment Estimator'],
   ['/deck-financing', 'Deck Financing Options'],
   ['/deck-roi-calculator-northern-virginia', 'Deck ROI Calculator'],
