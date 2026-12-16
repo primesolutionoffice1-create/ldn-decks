@@ -152,7 +152,7 @@ export default function McLeanDeckBuilderPage() {
       <section style={{ backgroundColor: '#fff5f2', padding: '24px 20px', borderBottom: '1px solid #ffdbd1' }}>
         <div style={{ maxWidth: '900px', margin: '0 auto', textAlign: 'center' }}>
           <p style={{ fontSize: '16px', color: '#d14817', margin: 0, fontWeight: '500' }}>
-            <strong style={{ color: '#111', fontSize: '18px' }}>McLean premium planning range: most serious projects start around a written estimate</strong>
+            <strong style={{ color: '#111', fontSize: '18px' }}>What to include in a McLean deck estimate</strong>
             <br />
             We focus on <strong style={{ color: '#111' }}>full replacement, composite, screened porch, and outdoor living scopes</strong>. Need a repair instead? Visit our <a href="/services/deck-repair" style={{ color: '#d14817', textDecoration: 'underline', fontWeight: 600 }}>deck repair service</a> for board replacement, railings, and structural fixes.
           </p>
