@@ -15,9 +15,11 @@ import {
   fitInsightText,
   INSIGHT_TITLE_LIMIT,
   getSoroArticles,
+  getSoroArticleBySlug,
   getSoroFeedUrl,
   DEFAULT_SORO_RSS_URL,
 } from '../src/lib/soro.js';
+import { BEST_COMPOSITE_DECKING_BRANDS_INSIGHT } from '../src/lib/bestCompositeDeckingBrandsInsight.js';
 
 const FIXTURE = path.resolve('src/lib/__fixtures__/soro-sample.xml');
 
@@ -168,8 +170,17 @@ console.log(`INFO live feed currently yields ${Array.isArray(live) ? live.length
 const previousUrl = process.env.SORO_RSS_URL;
 process.env.SORO_RSS_URL = 'https://127.0.0.1:9/unreachable-feed.xml';
 const unreachable = await getSoroArticles().catch((error) => error);
+const brandsFallback = await getSoroArticleBySlug(BEST_COMPOSITE_DECKING_BRANDS_INSIGHT.slug).catch((error) => error);
 if (previousUrl === undefined) delete process.env.SORO_RSS_URL; else process.env.SORO_RSS_URL = previousUrl;
 check('unreachable host → [] (no throw)', Array.isArray(unreachable) && unreachable.length === 0, String(unreachable));
+check(
+  'unreachable feed still resolves the pinned brands insight',
+  brandsFallback
+    && brandsFallback.slug === BEST_COMPOSITE_DECKING_BRANDS_INSIGHT.slug
+    && brandsFallback.contentHtml.includes('<h2>')
+    && brandsFallback.wordCount > 600,
+  brandsFallback && brandsFallback.slug,
+);
 
 if (failures) {
   console.error(`\n${failures} check(s) failed.`);

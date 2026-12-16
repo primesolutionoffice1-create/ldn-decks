@@ -93,7 +93,7 @@ export default function CertificationsPage() {
             <p style={{ marginBottom: '0.5rem' }}>13704 Winding Oak Cir, Centreville, VA 20121</p>
             <p style={{ marginBottom: '0.5rem' }}>Phone: <CallLink style={{ color: 'var(--color-primary)', fontWeight: 600 }}>(571) 655-7207</CallLink></p>
             <p style={{ marginBottom: '0.5rem' }}>Email: <a href="mailto:office@ldndecks.com" style={{ color: 'var(--color-primary)' }}>office@ldndecks.com</a></p>
-            <p>Hours: Mon–Fri 7 AM–7 PM, Sat 8 AM–5 PM, Sun closed</p>
+            <p>Hours: Monday to Saturday, 8:00 AM to 6:00 PM. Closed Sunday.</p>
           </div>
 
           <h2 style={{ fontSize: '1.8rem', fontWeight: 700, marginBottom: '1.5rem' }}>Related</h2>

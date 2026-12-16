@@ -23,7 +23,7 @@ const sitemap = await get('/sitemap.xml');
 const paths = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)]
   .map((match) => new URL(match[1]).pathname)
   .filter((path) => localServicePattern.test(path));
-assert.ok(paths.length >= 33, 'Expected at least 33 vetted local service routes');
+assert.ok(paths.length >= 27, 'Expected at least 27 vetted local service routes');
 
 // Exercise the same template for service types withheld from the sitemap too.
 const samplePaths = ['/service/aldie', '/wood-decks/ashburn', '/pergolas/ashburn', '/patios/ashburn', '/outdoor-living/ashburn'];

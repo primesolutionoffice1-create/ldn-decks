@@ -108,6 +108,13 @@ assert.doesNotMatch(
   /callrail|calltrk|ldnLoadCallRail/i,
   'the root layout must not load CallRail or retain its DNS hint/listener'
 );
+// Retirement alone must not enable the replacement vendor. The separately
+// held WhatConverts cutover needs its own consent and single-vendor review.
+assert.doesNotMatch(
+  layout,
+  /iconnode\.com|ldnLoadWhatConverts|__ldnWhatConvertsLoaded/i,
+  'CallRail retirement must not activate the held WhatConverts loader'
+);
 const nextConfig = fs.readFileSync(new URL('../next.config.mjs', import.meta.url), 'utf8');
 for (const directive of ['script-src', 'connect-src']) {
   const directiveLine = nextConfig.split('\n').find((line) => line.includes(`"${directive} `));

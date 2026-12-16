@@ -18,14 +18,13 @@ export const BUSINESS = {
     addressCountry: 'US',
   },
   geo: {
-    // 5-decimal precision (~1m accuracy) per Whitespark + schema.org recommendations.
-    // Verified against Google Maps pin for 13704 Winding Oak Cir, Centreville VA.
-    latitude: '38.83966',
-    longitude: '-77.43927',
+    // Existing GBP pin, corroborated within 4m by Fairfax County's current
+    // MAR parcel address point on 2026-12-13; not an entrance survey.
+    latitude: '38.8380112',
+    longitude: '-77.4214564',
   },
   openingHours: [
-    { days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: '07:00', closes: '19:00' },
-    { days: ['Saturday'], opens: '08:00', closes: '17:00' },
+    { days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], opens: '08:00', closes: '18:00' },
   ],
   areaServed: [
     'Loudoun County, VA',
@@ -51,6 +50,8 @@ export const BUSINESS = {
     { name: 'Vienna', containedIn: 'Fairfax County' },
     { name: 'Great Falls', containedIn: 'Fairfax County' },
     { name: 'Centreville', containedIn: 'Fairfax County' },
+    { name: 'Annandale', containedIn: 'Fairfax County' },
+    { name: 'Clifton', containedIn: 'Fairfax County' },
     { name: 'Manassas', type: 'independent-city' },
     { name: 'Manassas Park', type: 'independent-city' },
     { name: 'City of Fairfax', type: 'independent-city' },
@@ -83,6 +84,7 @@ export const BUSINESS = {
     'https://www.pinterest.com/loudoundecks/',
     'https://www.instagram.com/loudoundecks/',
     'https://www.facebook.com/profile.php?id=61574201228967',
+    'https://www.google.com/maps?cid=10508603141052545545',
     'https://www.google.com/maps/place/Loudoun+Decks/',
     'https://www.houzz.com/pro/webuser-782541997/loudoun-decks',
     'https://www.yelp.com/biz/loudoun-decks-centreville',
@@ -102,6 +104,16 @@ export const BUSINESS = {
       name: 'Class A Contractor License',
       category: 'license',
       recognizedBy: 'Virginia Department of Professional and Occupational Regulation',
+    },
+    {
+      name: 'Trex Platinum Partner',
+      category: 'program',
+      recognizedBy: 'Trex',
+    },
+    {
+      name: 'TimberTech Certified',
+      category: 'program',
+      recognizedBy: 'TimberTech',
     },
     {
       name: 'NADRA Builder/Contractor/Remodeler Membership',

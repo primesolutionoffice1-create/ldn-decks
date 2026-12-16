@@ -240,6 +240,83 @@
   overflow-x: auto;
 }
 
+/* A real table inside a scroller. contentBody sets overflow-wrap:anywhere,
+   which slices words when columns get narrow. Keep the table wide and scroll it. */
+.scrollTable {
+  overflow-x: auto;
+  margin: 0 0 30px;
+  -webkit-overflow-scrolling: touch;
+}
+
+.articleBody .scrollTable table {
+  display: table;
+  width: 720px;
+  min-width: 720px;
+  margin: 0;
+}
+
+.articleBody .scrollTable th,
+.articleBody .scrollTable td {
+  overflow-wrap: normal;
+  word-break: normal;
+}
+
+.articleBody .scrollTable caption {
+  caption-side: top;
+  text-align: left;
+  font-weight: 700;
+  color: #111;
+  padding: 0 0 12px;
+}
+
+@media screen and (max-width: 700px) {
+  .articleBody .scrollTable {
+    overflow: visible;
+  }
+
+  .articleBody .scrollTable table,
+  .articleBody .scrollTable tbody,
+  .articleBody .scrollTable tr,
+  .articleBody .scrollTable th,
+  .articleBody .scrollTable td {
+    display: block;
+    width: auto;
+    min-width: 0;
+  }
+
+  .articleBody .scrollTable table,
+  .articleBody .scrollTable caption {
+    display: block;
+    width: 100%;
+    white-space: normal;
+  }
+
+  .articleBody .scrollTable thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+  }
+
+  .articleBody .scrollTable tr {
+    margin: 0 0 16px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #e5e7eb;
+  }
+
+  .articleBody .scrollTable td::before {
+    content: attr(data-label);
+    display: block;
+    margin-bottom: 2px;
+    color: #666;
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+}
+
 .articleBody th {
   text-align: left;
   padding: 12px;

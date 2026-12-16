@@ -11,6 +11,7 @@ import { track as trackVercelEvent } from '@vercel/analytics';
 
 const firedLeadIds = new Set();
 const pendingFunnelContexts = new Map();
+const pendingFormContexts = new Map();
 
 function ensureTagLayer() {
   if (typeof window === 'undefined') return;
@@ -292,6 +293,10 @@ export function trackFormSubmit({
     utm_term: utmParams.utm_term || null,
   };
   pendingFunnelContexts.set(leadEventId, funnelContext);
+  pendingFormContexts.set(leadEventId, {
+    form_type: attributionPayload.form_type,
+    form_location: attributionPayload.form_location,
+  });
   storeLeadAttributionPayload(leadEventId, { ...attributionPayload, funnel_context: funnelContext });
 
   push({
@@ -453,12 +458,18 @@ export function trackLeadConfirmed({ eventId, confirmationPath = 'thank_you' } =
   }
 
   const attributionPayload = consumeLeadAttributionPayload(eventId);
+  const formContext = pendingFormContexts.get(eventId) || {};
+  pendingFormContexts.delete(eventId);
 
   push({
     event: 'lead_confirmed',
     event_id: eventId,
     transaction_id: eventId,
     ...attributionPayload,
+    // Use only context bound to this event, including the inline fallback
+    // when storage is blocked. Null clears GTM's previous form otherwise.
+    form_type: attributionPayload.form_type ?? formContext.form_type ?? null,
+    form_location: attributionPayload.form_location ?? formContext.form_location ?? null,
     page_location: window.location.href,
     page_path: window.location.pathname,
     page: window.location.pathname,

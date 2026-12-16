@@ -182,6 +182,7 @@ export default function DeckBuilderBurkePage() {
         <h2 style={{ fontSize: '1.5rem', fontWeight: 700, marginBottom: '1rem' }}>Related Guides</h2>
         <ul style={{ listStyle: 'none', padding: 0 }}>
           {[
+            ['/deck-builder-fairfax-va', 'Deck builder in Fairfax'],
             ['/composite-deck-builder-loudoun', 'Composite Deck Builder in Loudoun County'],
             ['/deck-permit-fairfax-county-virginia', 'Fairfax County Deck Permit Guide'],
             ['/hoa-deck-rules-northern-virginia', 'HOA Deck Rules in Northern Virginia'],
