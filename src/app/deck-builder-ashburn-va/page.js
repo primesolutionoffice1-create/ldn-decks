@@ -140,9 +140,9 @@ const expansionSections = [
   {
     title: "Re-Deck or Resurface? The Builder-Grade Decision Tree for Ashburn Homes",
     paragraphs: [
-      "Roughly 60% of Ashburn deck calls today are NOT new builds — they're replacement, resurface, or full structural rebuild of the original 2000s-era builder pressure-treated deck. The appropriate scope depends on the condition of the existing structure.",
-      "If your framing (joists, beams, ledger, posts) is structurally sound on inspection, resurfacing is the right call: tear off the surface boards and railings, replace with composite (Trex Transcend or TimberTech AZEK), upgrade the railings to cable or aluminum, optionally add lighting. Typical Ashburn resurface: a written estimate for 300-500 sqft, completed in 1-2 weeks. The original framing keeps the structural depreciation curve you've already paid for.",
-      "If framing shows rot at the ledger (the most common 15-year failure point on Ashburn builder decks), or if posts are settling, or if joists show structural sag, the right path is full replacement: tear-down, new footings, new framing, new surface, new railings. Typical Ashburn full replacement: a written estimate for 400-600 sqft.",
+      "For an existing Ashburn deck, compare repair, resurfacing and full replacement before choosing materials. An assessment of the framing, ledger, posts and footings helps determine what can remain and what needs to be replaced.",
+      "Repair may be enough when damage is limited to a few boards or a railing section. If the frame is suitable for reuse but the surface is worn throughout, ask for a resurfacing estimate that lists the new decking, rails and any stair work separately.",
+      "If the structure needs extensive work or you want to change the footprint, compare the cost of a rebuild. Ask which parts would be removed, whether the layout would change and what the estimate includes for demolition and disposal.",
       "The diagnostic visit is free. We climb under the deck, inspect the ledger flashing, probe the joist ends, check post bases, and give you the honest call. Whether an Ashburn builder deck is resurfaced or fully replaced depends on what that inspection finds, not on a fixed percentage. For reference, in Loudoun Decks' recent written quotes in Northern Virginia (September–October 2026), a Trex deck resurfacing was $9,020–$12,678. These are quoted prices, not guarantees; the written estimate after the site visit is the only project price. See [resurfacing vs replacement](/deck-resurfacing-vs-replacement)."
     ]
   },
