@@ -81,7 +81,7 @@ const whyLdnDecks = [
 const faqs = [
   {
     q: "How much do Trex railings cost in Northern Virginia?",
-    a: "Trex railing installation in Loudoun County and Fairfax County typically ranges from the amount in a written estimate per linear foot installed, including labor. A standard 40-linear-foot deck railing project with cocktail top averages a written estimate depending on the Trex system (Transcend vs. Select) and infill style chosen."
+    a: "Trex railing installation in Loudoun County and Fairfax County depends on the Trex system, the infill, the cocktail top, and the length of the run, including labor. A 40-linear-foot run is a common deck railing. Your price comes from a written estimate after a site visit."
   },
   {
     q: "What is the difference between cable, composite, and aluminum railings?",

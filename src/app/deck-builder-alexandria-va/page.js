@@ -52,7 +52,7 @@ const alexandriaFAQs = [
   },
   {
     q: "What is the cost of a composite deck in Alexandria?",
-    a: "A professional composite deck in Alexandria typically ranges from the amount in a written estimate, depending on size, materials, multi-level design, and add-ons like screened porches."
+    a: "A composite deck in Alexandria follows the size, the board, the railing, and whether you add a second level or a screened porch. Your price comes from a written estimate after a site visit."
   },
   {
     q: "Do you handle the Alexandria permitting process?",
@@ -91,7 +91,7 @@ const expansionSections = [
   {
     title: "Composite Decking Specialists for Alexandria Homes",
     paragraphs: [
-      "The humid Virginia summers make composite decking the ideal choice for Alexandria homeowners. We plan Trex, TimberTech, and AZEK decking options with low-maintenance boards selected for Virginia humidity and freeze-thaw exposure. Projects typically start around a written estimate and scale based on your specific design requirements.",
+      "The humid Virginia summers make composite decking the ideal choice for Alexandria homeowners. We plan Trex, TimberTech, and AZEK decking options with low-maintenance boards selected for Virginia humidity and freeze-thaw exposure. Projects scale with the design, the deck height, the railing, and site access.",
       "We specialize in designing decks that maximize the usable outdoor space of your property, even on tight townhome lots. Integrated lighting, custom railings, and built-in seating are standard requests that we execute flawlessly.",
       "Every composite deck proposal in Alexandria includes manufacturer warranty information for the selected product line and installation practices aligned with published manufacturer guidance."
     ],
@@ -132,7 +132,7 @@ export default function DeckBuilderAlexandriaPage() {
       <ServiceMain
         subtitle="Historic & Modern Craftsmanship"
         title="Deck Builder Alexandria VA  -  Premium Quality"
-        description="We build the outdoor spaces Alexandria homeowners love. Custom designs, HOA-ready plans, and premium composite materials starting at a written estimate."
+        description="We build the outdoor spaces Alexandria homeowners love. Custom designs, HOA-ready plans, and premium composite materials. The price follows the deck size, the railing, and the lot."
         listItems={[
           "Trex, TimberTech and AZEK material planning",
           "Full Alexandria & Fairfax County Permit management",
@@ -179,7 +179,7 @@ export default function DeckBuilderAlexandriaPage() {
       />
       <GeoAnswerBlock
         question="What should Alexandria homeowners check before planning a deck?"
-        answer="Alexandria deck projects should start by confirming whether the property follows City of Alexandria, Fairfax County, HOA, or historic-area requirements. Homeowners should also review lot access, drainage, privacy, railing style, screened porch options, and whether composite resurfacing or full deck replacement is the safer path before approving a written estimate."
+        answer="Alexandria deck projects should start by confirming whether the property follows City of Alexandria, Fairfax County, HOA, or historic-area requirements. Homeowners should also review lot access, drainage, privacy, railing style, screened porch options, and whether composite resurfacing or full deck replacement is the safer path before approving a price."
         facts={[
           'Primary buyer intent: Alexandria deck builder, historic or HOA planning, composite replacement, and screened porches.',
           'Conversion path: permit planning, material comparison, and written estimate.'

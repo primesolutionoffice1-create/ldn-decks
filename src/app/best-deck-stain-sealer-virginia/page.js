@@ -37,7 +37,7 @@ const faqs = [
   },
   {
     q: "How much does professional deck staining cost in Northern Virginia?",
-    a: "Professional deck staining in Northern Virginia is priced in a written estimate per square foot, including pressure washing, prep, and two coats. A typical 300 sqft deck is priced in a written estimate depending on condition and product choice. DIY is priced in a written estimate for materials only.",
+    a: "Professional staining includes the wash, the prep, and two coats. A 300 square foot deck is a typical visit, and the price moves with how weathered the boards are and which product we use. Doing it yourself covers materials only. Your price comes from a written estimate after a site visit.",
   },
   {
     q: "Should I stain or seal my new pressure-treated deck?",
@@ -126,16 +126,16 @@ export default function BestDeckStainSealerPage() {
               </thead>
               <tbody>
                 {[
-                  ['TWP 1500', 'Semi-Trans', 'Water', '200-300 sqft', '2-3 yrs', 'a written estimate', 'Overall best for Virginia'],
-                  ['Defy Extreme', 'Semi-Trans', 'Water', '150-250 sqft', '2-3 yrs', 'a written estimate', 'Best UV protection'],
-                  ['Benjamin Moore Arborcoat', 'Solid', 'Water', '250-350 sqft', '4-6 yrs', 'a written estimate', 'Older/weathered wood'],
-                  ['Cabot Australian Timber Oil', 'Semi-Trans', 'Oil', '200-400 sqft', '2-3 yrs', 'a written estimate', 'Hardwood decks (ipe, mahogany)'],
-                  ['Ready Seal', 'Semi-Trans', 'Oil', '150-250 sqft', '2-3 yrs', 'a written estimate', 'Easiest DIY application'],
-                  ['DEFY Epoxy Fortified', 'Semi-Trans', 'Water', '150-250 sqft', '3-4 yrs', 'a written estimate', 'High-traffic decks'],
-                  ['Sherwin-Williams SuperDeck', 'Semi-Trans', 'Water', '200-300 sqft', '2-3 yrs', 'a written estimate', 'Wide color selection'],
-                  ['Thompson\'s WaterSeal Signature', 'Semi-Trans', 'Water', '200-300 sqft', '2-3 yrs', 'a written estimate', 'Budget-friendly option'],
-                  ['Penofin Blue Label', 'Transparent', 'Oil', '300-500 sqft', '1-2 yrs', 'a written estimate', 'Natural cedar look'],
-                  ['Olympic Elite', 'Semi-Trans', 'Water', '200-250 sqft', '2-3 yrs', 'a written estimate', 'Pressure-treated pine'],
+                  ['TWP 1500', 'Semi-Trans', 'Water', '200-300 sqft', '2-3 yrs', 'Varies by size and materials', 'Overall best for Virginia'],
+                  ['Defy Extreme', 'Semi-Trans', 'Water', '150-250 sqft', '2-3 yrs', 'Varies by size and materials', 'Best UV protection'],
+                  ['Benjamin Moore Arborcoat', 'Solid', 'Water', '250-350 sqft', '4-6 yrs', 'Varies by size and materials', 'Older/weathered wood'],
+                  ['Cabot Australian Timber Oil', 'Semi-Trans', 'Oil', '200-400 sqft', '2-3 yrs', 'Varies by size and materials', 'Hardwood decks (ipe, mahogany)'],
+                  ['Ready Seal', 'Semi-Trans', 'Oil', '150-250 sqft', '2-3 yrs', 'Varies by size and materials', 'Easiest DIY application'],
+                  ['DEFY Epoxy Fortified', 'Semi-Trans', 'Water', '150-250 sqft', '3-4 yrs', 'Varies by size and materials', 'High-traffic decks'],
+                  ['Sherwin-Williams SuperDeck', 'Semi-Trans', 'Water', '200-300 sqft', '2-3 yrs', 'Varies by size and materials', 'Wide color selection'],
+                  ['Thompson\'s WaterSeal Signature', 'Semi-Trans', 'Water', '200-300 sqft', '2-3 yrs', 'Varies by size and materials', 'Budget-friendly option'],
+                  ['Penofin Blue Label', 'Transparent', 'Oil', '300-500 sqft', '1-2 yrs', 'Varies by size and materials', 'Natural cedar look'],
+                  ['Olympic Elite', 'Semi-Trans', 'Water', '200-250 sqft', '2-3 yrs', 'Varies by size and materials', 'Pressure-treated pine'],
                 ].map((row, i) => (
                   <tr key={i} style={{ background: i % 2 ? '#fafafa' : '#fff' }}>
                     {row.map((cell, j) => (
@@ -307,12 +307,12 @@ export default function BestDeckStainSealerPage() {
               </thead>
               <tbody>
                 {[
-                  ['Stain (2 gallons)', 'a written estimate', 'Included'],
-                  ['Pressure washer rental', 'a written estimate/day', 'Included'],
-                  ['Deck cleaner/brightener', 'a written estimate', 'Included'],
-                  ['Brushes, rollers, tape', 'a written estimate', 'Included'],
-                  ['Sander rental + sandpaper', 'a written estimate', 'Included'],
-                  ['Labor', 'a written estimate (your time)', 'a written estimate'],
+                  ['Stain (2 gallons)', 'Varies by size and materials', 'Included'],
+                  ['Pressure washer rental', 'Varies by size and materials', 'Included'],
+                  ['Deck cleaner/brightener', 'Varies by size and materials', 'Included'],
+                  ['Brushes, rollers, tape', 'Varies by size and materials', 'Included'],
+                  ['Sander rental + sandpaper', 'Varies by size and materials', 'Included'],
+                  ['Labor', 'Varies by size and materials', 'Varies by size and materials'],
                   ['Total (300 sqft)', 'Not published', 'See the written estimate'],
                   ['Cost per sqft', 'Not published', 'See the written estimate'],
                 ].map((row, i) => {

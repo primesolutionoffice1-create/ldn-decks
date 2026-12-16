@@ -40,7 +40,7 @@ const windowInclusions = [
 const windowFAQs = [
   {
     q: "How much does a typical window replacement cost in Loudoun County?",
-    a: "Standard vinyl replacement windows in Loudoun County are priced in a written estimate per opening, while high-end wood or fiberglass can exceed a written estimate including installation."
+    a: "A vinyl replacement window and a wood or fiberglass window are different products. The price follows the window material, the size of the opening, and how many windows are being replaced. The written estimate includes installation. Your price comes from a written estimate after a site visit."
   },
   {
     q: "What is the best type of window for Northern Virginia's climate?",
