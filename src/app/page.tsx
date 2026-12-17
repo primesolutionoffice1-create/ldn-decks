@@ -188,6 +188,11 @@ export default function Home() {
                 <li><Link href="/services/deck-repair" style={{ color: "var(--color-primary)", fontWeight: 700 }}>Deck repair near you in Northern Virginia</Link></li>
               </ul>
             </nav>
+            <aside aria-label="Deck replacement planning" style={{ maxWidth: 900, margin: "1rem auto", padding: "0 1.5rem", lineHeight: 1.6 }}>
+              <strong>Replacing an older deck?</strong>{" "}
+              <Link href="/deck-resurfacing-vs-replacement" style={{ textDecoration: "underline" }}>Compare resurfacing and replacement</Link>{" "}
+              or see <Link href="/blog/deck-repair-or-rebuild-fairfax-station" style={{ textDecoration: "underline" }}>why a Fairfax Station repair became a rebuild</Link>.
+            </aside>
             <TrustBanner
               ariaLabel="Owner and company experience"
               items={[
