@@ -64,6 +64,7 @@
         "seo:rank-track": "node scripts/rank-tracker-report.mjs",
         "seo:deployment-guard": "node scripts/verify-local-seo-deployment.mjs",
         "seo:geo-claim-watch": "node scripts/geo-claim-watch.mjs",
+        "seo:verify-partner-wording": "node scripts/verify-partner-wording.mjs",
         "seo:verify-local-entities": "node scripts/verify-local-service-entities.mjs",
         "local:authority-pack": "node scripts/generate-local-authority-pack.mjs",
         "ads:verify-meta-route": "node scripts/verify-meta-pixel-route-tracking.mjs",
