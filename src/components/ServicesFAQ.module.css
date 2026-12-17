@@ -59,7 +59,7 @@
 }
 
 .accordionContent.open {
-  max-height: 300px;
+  max-height: 960px;
 }
 
 .answerText {
@@ -67,4 +67,9 @@
   color: #666;
   font-size: 16px;
   line-height: 1.6;
+}
+
+.answerLink {
+  color: var(--color-primary);
+  font-weight: 700;
 }
