@@ -89,7 +89,7 @@ const expansionSections = [
   {
     title: "Composite Decking Specialists for Chantilly Homes",
     paragraphs: [
-      "The humid Virginia summers make composite decking the ideal choice for Chantilly homeowners. We plan Trex, TimberTech, and AZEK decking options with low-maintenance boards selected for Virginia humidity and freeze-thaw exposure. Projects typically start around a written estimate and scale based on your specific design requirements.",
+      "The humid Virginia summers make composite decking the ideal choice for Chantilly homeowners. We plan Trex, TimberTech, and AZEK decking options with low-maintenance boards selected for Virginia humidity and freeze-thaw exposure. When comparing composite boards, ask for the same layout and railing in both estimates so you can see the material price difference.",
       "We specialize in designing decks that maximize the usable outdoor space of your property. Integrated lighting, custom railings, and built-in seating are standard requests that we execute flawlessly.",
       "Every composite deck proposal in Chantilly includes manufacturer warranty information for the selected product line and installation practices aligned with published manufacturer guidance."
     ],
