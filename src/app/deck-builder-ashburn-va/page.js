@@ -187,6 +187,32 @@ export default function DeckBuilderAshburnPage() {
         service="deck replacement or composite deck"
         formLocation="local_city_ashburn_deck_builder"
       />
+      {ashburnProject && (
+        <section aria-labelledby="ashburn-project-heading" style={{ maxWidth: 900, margin: '0 auto 2rem', padding: '0 1.5rem' }}>
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '1.5rem', padding: '1.5rem', border: '1px solid #e5e5e5', borderRadius: 12 }}>
+            <div style={{ flex: '1 1 260px', minWidth: 0 }}>
+              <Image
+                src={ashburnProject.photos[0].src}
+                alt={ashburnProject.photos[0].alt}
+                width={640}
+                height={480}
+                sizes="(max-width: 700px) 100vw, 400px"
+                style={{ width: '100%', height: 'auto', borderRadius: 8 }}
+              />
+            </div>
+            <div style={{ flex: '1 1 260px', minWidth: 0, alignSelf: 'center' }}>
+              <h2 id="ashburn-project-heading" style={{ color: 'var(--color-primary)', marginBottom: '0.75rem' }}>An Ashburn composite deck project</h2>
+              <p style={{ lineHeight: 1.7, marginBottom: '1rem' }}>
+                {ashburnProject.scope} in {ashburnProject.city}, {ashburnProject.county}. Showcase record: {ashburnProject.completedLabel}.
+                {' '}View the project photograph and details while planning your own deck.
+              </p>
+              <Link href={`/projects/${ashburnProject.slug}`} style={{ color: 'var(--color-primary)', fontWeight: 600 }}>
+                View this Ashburn composite deck project
+              </Link>
+            </div>
+          </div>
+        </section>
+      )}
       <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
         <NamedAuthor context="Ashburn and Loudoun County" lastUpdated="2026-11-01" />
       </div>
@@ -217,32 +243,6 @@ export default function DeckBuilderAshburnPage() {
           { href: '/get-estimate', label: 'Get an Ashburn estimate' }
         ]}
       />
-      {ashburnProject && (
-        <section aria-labelledby="ashburn-project-heading" style={{ maxWidth: 900, margin: '0 auto 2rem', padding: '0 1.5rem' }}>
-          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '1.5rem', padding: '1.5rem', border: '1px solid #e5e5e5', borderRadius: 12 }}>
-            <div style={{ flex: '1 1 260px', minWidth: 0 }}>
-              <Image
-                src={ashburnProject.photos[0].src}
-                alt={ashburnProject.photos[0].alt}
-                width={640}
-                height={480}
-                sizes="(max-width: 700px) 100vw, 400px"
-                style={{ width: '100%', height: 'auto', borderRadius: 8 }}
-              />
-            </div>
-            <div style={{ flex: '1 1 260px', minWidth: 0, alignSelf: 'center' }}>
-              <h2 id="ashburn-project-heading" style={{ color: 'var(--color-primary)', marginBottom: '0.75rem' }}>An Ashburn composite deck project</h2>
-              <p style={{ lineHeight: 1.7, marginBottom: '1rem' }}>
-                {ashburnProject.scope} in {ashburnProject.city}, {ashburnProject.county}. Showcase record: {ashburnProject.completedLabel}.
-                {' '}View the project photograph and details while planning your own deck.
-              </p>
-              <Link href={`/projects/${ashburnProject.slug}`} style={{ color: 'var(--color-primary)', fontWeight: 600 }}>
-                View this Ashburn composite deck project
-              </Link>
-            </div>
-          </div>
-        </section>
-      )}
       <ServiceContentExpansion sections={expansionSections} />
       <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
         <div style={{ position: 'relative', width: '100%', height: '400px', borderRadius: '12px', overflow: 'hidden', marginBottom: '2rem' }}>
