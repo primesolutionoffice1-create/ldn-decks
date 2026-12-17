@@ -185,6 +185,21 @@ export default function DeckBuilderLeesburgPage() {
           <Link href="/composite-decks/leesburg">Compare composite deck options</Link>
         </div>
       </section>
+      <section aria-labelledby="leesburg-gallery" style={{ maxWidth: 1050, margin: '2rem auto', padding: '0 1.5rem' }}>
+        <h2 id="leesburg-gallery" style={{ color: 'var(--color-primary)' }}>Before and after in Leesburg, VA</h2>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 320px), 1fr))', gap: '1rem', marginBlock: '1rem' }}>
+          {['Before', 'After'].map(label => (
+            <figure key={label} style={{ margin: 0 }}>
+              <Image src={`/Projectsbeforeandafter/project1${label.toLowerCase()}.jpeg`}
+                alt={label === 'Before' ? 'Original Leesburg deck viewed from the yard' : 'Leesburg deck with white posts and dark railings'}
+                width={960} height={720} sizes="(max-width: 703px) 100vw, (max-width: 1050px) 50vw, 493px"
+                style={{ display: 'block', width: '100%', height: 'auto' }} />
+              <figcaption style={{ marginTop: '0.5rem', fontWeight: 600 }}>{label}</figcaption>
+            </figure>
+          ))}
+        </div>
+        <p>Notice how the white posts and dark railings change the view from the yard. Which details would you keep on your deck?</p>
+      </section>
       <PlanningUpdate
         market="Leesburg decks in 2026"
         notes={[
