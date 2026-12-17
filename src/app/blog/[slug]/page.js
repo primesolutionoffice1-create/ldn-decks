@@ -47,7 +47,7 @@ export async function generateMetadata({ params }) {
 function renderInline(text, keyPrefix = 'i') {
   const nodes = [];
   let cursor = 0;
-  const linkBoldRegex = /(\*\*([^*]+)\*\*)|(\[([^\]]+)\]\(([^)]+)\))/g;
+  const linkBoldRegex = /(\*\*([^*]+)\*\*)|(\[([^\]]+)\]\(([^)]+)\))|(https:\/\/ldndecks\.com\/get-estimate)/g;
   let match;
   let n = 0;
   while ((match = linkBoldRegex.exec(text)) !== null) {
@@ -66,6 +66,10 @@ function renderInline(text, keyPrefix = 'i') {
           <a key={`${keyPrefix}-a-${n++}`} href={href} target="_blank" rel="noopener noreferrer">{label}</a>
         );
       }
+    } else if (match[6]) {
+      nodes.push(
+        <Link key={`${keyPrefix}-e-${n++}`} href="/get-estimate">{match[6]}</Link>
+      );
     }
     cursor = match.index + match[0].length;
   }
