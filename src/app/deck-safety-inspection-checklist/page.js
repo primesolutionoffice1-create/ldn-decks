@@ -6,40 +6,109 @@ import SimpleCTA from '@/components/SimpleCTA';
 import ContactHome from '@/components/ContactHome';
 import RelatedGuides from '@/components/RelatedGuides';
 import { buildMetadata } from '@/lib/seo';
-import WebPageSchema from '@/components/WebPageSchema';
 import NamedAuthor from '@/components/NamedAuthor';
 import CallLink from '@/components/CallLink';
+import { BUSINESS_PHONE_DISPLAY, ORG_ID, WEBSITE_ID } from '@/lib/business';
+
+const PAGE_PATH = '/deck-safety-inspection-checklist';
+const PAGE_URL = `https://ldndecks.com${PAGE_PATH}`;
+const PAGE_NAME = 'Deck Safety Inspection Checklist | Is Your Deck Safe? (2026)';
+const PAGE_DESCRIPTION = '15-point deck safety inspection checklist. Check for rot, structural issues, railing stability, and code compliance. Free professional inspection available.';
+const PAGE_UPDATED = '2026-12-03';
 
 export const metadata = buildMetadata({
-  path: '/deck-safety-inspection-checklist',
-  title: 'Deck Safety Inspection Checklist | Is Your Deck Safe? (2026)',
-  description: '15-point deck safety inspection checklist. Check for rot, structural issues, railing stability, and code compliance. Free professional inspection available.',
+  path: PAGE_PATH,
+  title: PAGE_NAME,
+  description: PAGE_DESCRIPTION,
   image: '/social/deck-safety-inspection-checklist-social.png',
 });
 
+const INSPECTION_SERVICE = '/services/deck-inspection';
+
 const faqs = [
   {
-    q: "How do I know if my deck is safe?",
-    a: "Inspect these 5 critical areas: 1) Ledger board look for gaps between deck and house, rust stains, or water damage on the wall below. 2) Support posts check bases for rot (poke test with screwdriver). 3) Joists look under the deck for sagging, cracks, or soft wood. 4) Railings push-test every post; they should not wobble. 5) Deck surface check for soft spots, severe splintering, or boards that flex underfoot.",
+    q: 'How often should a homeowner in Northern Virginia inspect a deck?',
+    parts: [
+      { text: 'Check the deck in spring, after winter weather, and again in fall, before cold weather. Include the house connection, posts, and hardware, including on a composite deck. When the deck is older, has never been checked, or you are planning work, book a ' },
+      { text: 'professional deck inspection in Northern Virginia', href: INSPECTION_SERVICE },
+      { text: '.' },
+    ],
   },
   {
-    q: "How often should I inspect my deck?",
-    a: "Inspect twice yearly spring (after winter damage) and fall (before winter). Wood decks over 10 years old should get a professional structural inspection annually. Composite decks need less frequent inspection but should still be checked yearly for hardware and connection points.",
+    q: 'What warning signs mean a deck needs a closer look?',
+    parts: [
+      { text: 'Look for a gap or water staining where the deck meets the house, soft wood at posts or joists, bounce underfoot, and railings or stairs that move when you push them. Ledger separation, where the deck pulls away from the house, is the condition to treat as urgent. These signs are clues. A ' },
+      { text: 'deck inspection in Loudoun, Fairfax, and Prince William counties', href: INSPECTION_SERVICE },
+      { text: ' separates a surface issue from a framing problem.' },
+    ],
   },
   {
-    q: "What is the most dangerous deck failure?",
-    a: "Ledger board failure is where the deck detaches from the house. It happens when the ledger attachment corrodes, rots, or was improperly installed. Check the ledger connection annually.",
+    q: 'What does a deck inspection check?',
+    parts: [
+      { text: 'An inspection checks the ledger and flashing, posts and the footings that can be seen, beams and joists, hangers and fasteners, railings, and stairs. The list on this page is the homeowner walk-through. A ' },
+      { text: 'deck safety inspection from Loudoun Decks', href: INSPECTION_SERVICE },
+      { text: ' is the on-site review, with a written note on repair, resurfacing, or replacement.' },
+    ],
+  },
+  {
+    q: 'Should I get a deck inspection before replacement?',
+    parts: [
+      { text: 'Yes. Inspect the frame before you replace the deck or cover it with new boards. New decking does not repair a weak ledger, post, beam, or joist. A ' },
+      { text: 'deck inspection before replacement', href: INSPECTION_SERVICE },
+      { text: ' shows what can stay and what the written scope should include.' },
+    ],
+  },
+  {
+    q: 'Who should I call for a deck inspection in Northern Virginia?',
+    parts: [
+      { text: 'Call Loudoun Decks at ' },
+      { text: BUSINESS_PHONE_DISPLAY, tel: true },
+      { text: '. We inspect residential decks for homeowners in Loudoun County, Fairfax County, Prince William County, Arlington County, Alexandria, Falls Church, and Stafford County. The visit follows the structural items on this checklist and ends with a written recommendation, with no obligation to start a project. You can ' },
+      { text: 'request a Northern Virginia deck inspection', href: INSPECTION_SERVICE },
+      { text: ' when you are ready.' },
+    ],
   },
 ];
 
-const faqSchema = {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  mainEntity: faqs.map(({ q, a }) => ({
-    "@type": "Question",
-    name: q,
-    acceptedAnswer: { "@type": "Answer", text: a },
-  })),
+function faqAnswerText(parts) {
+  return parts.map((part) => part.text).join('');
+}
+
+const pageGraph = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebPage',
+      '@id': `${PAGE_URL}#webpage`,
+      url: PAGE_URL,
+      name: PAGE_NAME,
+      description: PAGE_DESCRIPTION,
+      isPartOf: { '@id': WEBSITE_ID },
+      about: { '@id': ORG_ID },
+      publisher: { '@id': ORG_ID },
+      dateModified: PAGE_UPDATED,
+      mainEntity: { '@id': `${PAGE_URL}#faq` },
+      speakable: {
+        '@type': 'SpeakableSpecification',
+        cssSelector: ['h1', '[data-speakable]'],
+      },
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': `${PAGE_URL}#faq`,
+      url: PAGE_URL,
+      isPartOf: { '@id': `${PAGE_URL}#webpage` },
+      mainEntity: faqs.map((faq, index) => ({
+        '@type': 'Question',
+        '@id': `${PAGE_URL}#faq-${index + 1}`,
+        name: faq.q,
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: faqAnswerText(faq.parts),
+        },
+      })),
+    },
+  ],
 };
 
 export default function DeckInspectionPage() {
@@ -98,8 +167,7 @@ export default function DeckInspectionPage() {
   // HowTo sentinel in scripts/validate-seo-schema.mjs.
   return (
     <>
-      <JsonLd data={faqSchema} />
-      <WebPageSchema dateModified="2026-11-16" url="https://ldndecks.com/deck-safety-inspection-checklist" name="Deck Safety Inspection Checklist | Is Your Deck Safe? (2026)" description="15-point deck safety inspection checklist. Check for rot, structural issues, railing stability, and code compliance. Free professional inspection available." speakable />
+      <JsonLd data={pageGraph} />
       <section style={{ background: 'var(--color-dark)', color: '#fff', padding: '4rem 0' }}>
         <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
           <div style={{ position: 'relative', width: '100%', height: '400px', borderRadius: '12px', overflow: 'hidden', marginBottom: '2rem' }}>
@@ -180,12 +248,29 @@ export default function DeckInspectionPage() {
             {' '}that often show up during county inspections or home-sale reviews.
           </p>
 
+          <h2 style={{ fontSize: '1.8rem', fontWeight: 700, marginBottom: '1rem' }}>How this checklist differs from the structural guide</h2>
+          <p style={{ marginBottom: '2rem', lineHeight: 1.7 }}>
+            This page is the homeowner walk-through: five areas, a pass or fail score, and the point at which to stop using the deck.
+            The{' '}
+            <Link href="/insights/structural-deck-inspection-guide-for-homeowners" style={{ color: 'var(--color-primary)', fontWeight: 600 }}>structural deck inspection guide for homeowners</Link>
+            {' '}is a different page. It explains when a professional evaluation is useful before resurfacing, replacement, or a heavier use, what a visual review cannot confirm, and which questions to ask. Use this checklist to look. Use that guide to plan the visit.
+          </p>
+
           <h2 style={{ fontSize: '1.8rem', fontWeight: 700, marginBottom: '1.5rem' }}>FAQ</h2>
-          {/* Literal markup so apostrophes stay in the HTML source and match FAQPage text. */}
           {faqs.map((faq) => (
             <details key={faq.q} style={{ border: '1px solid #e5e5e5', borderRadius: 8, padding: '1.25rem', marginBottom: '0.75rem' }}>
-              <summary style={{ fontWeight: 600, cursor: 'pointer', fontSize: '1.05rem' }} dangerouslySetInnerHTML={{ __html: faq.q }} />
-              <p style={{ marginTop: '1rem', lineHeight: 1.7, color: '#555' }} dangerouslySetInnerHTML={{ __html: faq.a }} />
+              <summary style={{ fontWeight: 600, cursor: 'pointer', fontSize: '1.05rem' }}>{faq.q}</summary>
+              <p style={{ marginTop: '1rem', lineHeight: 1.7, color: '#555' }}>
+                {faq.parts.map((part, index) => {
+                  if (part.href) {
+                    return <Link key={`${faq.q}-${index}`} href={part.href} style={{ color: 'var(--color-primary)', fontWeight: 600 }}>{part.text}</Link>;
+                  }
+                  if (part.tel) {
+                    return <CallLink key={`${faq.q}-${index}`} style={{ color: 'var(--color-primary)', fontWeight: 600 }}>{part.text}</CallLink>;
+                  }
+                  return <span key={`${faq.q}-${index}`}>{part.text}</span>;
+                })}
+              </p>
             </details>
           ))}
 
@@ -211,7 +296,7 @@ export default function DeckInspectionPage() {
         </div>
       </article>
       <SimpleCTA title="Free Professional Deck Inspection" buttonText="Schedule Inspection" link="/get-estimate" />
-      <NamedAuthor context="Northern Virginia" lastUpdated="2026-11-16" />
+      <NamedAuthor context="Northern Virginia" lastUpdated={PAGE_UPDATED} />
 
       <RelatedGuides currentPath="/deck-safety-inspection-checklist" />
 
