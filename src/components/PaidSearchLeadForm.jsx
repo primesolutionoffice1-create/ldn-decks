@@ -4,6 +4,7 @@ import { useRef, useState } from 'react';
 import { useLeadSubmit } from '@/hooks/useLeadSubmit';
 import { createSubmissionGate } from '@/lib/submissionGate';
 import CallLink, { BUSINESS_PHONE_DISPLAY } from '@/components/CallLink';
+import LeadRequestMessageInput from '@/components/LeadRequestMessageInput';
 import styles from './PaidSearchLeadForm.module.css';
 
 export default function PaidSearchLeadForm({
@@ -62,7 +63,7 @@ export default function PaidSearchLeadForm({
       <input type="hidden" name="page_type" value={pageContext?.pageType || 'paid_search_landing_page'} />
       <input type="hidden" name="page_city" value={pageContext?.city || ''} />
       <input type="hidden" name="page_county" value={pageContext?.county || ''} />
-      <input type="hidden" name="message" value={`Paid search written estimate request for ${service}.`} />
+      <LeadRequestMessageInput service={service} />
 
       <div className={styles.header}>
         <p className={styles.eyebrow}>Priority homeowner review</p>
