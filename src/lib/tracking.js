@@ -479,7 +479,7 @@ export function trackLeadConfirmed({ eventId, confirmationPath = 'thank_you' } =
   if (hasAnalyticsConsent()) {
     trackVercelEvent('lead_confirmed', {
       path: safePagePath(window.location.pathname),
-      channel: ['chatgpt_paid','chatgpt_organic','other_tagged','direct_or_unknown'].includes(funnel.attribution_channel) ? funnel.attribution_channel : 'direct_or_unknown',
+      channel: ['chatgpt_paid','chatgpt_organic','other_tagged','google_business_profile','direct_or_unknown'].includes(funnel.attribution_channel) ? funnel.attribution_channel : 'direct_or_unknown',
       attribution_basis: ['utm_session','persisted_last_non_direct','legacy_cookie','external_referral'].includes(funnel.attribution_basis) ? funnel.attribution_basis : 'unknown',
       campaign: safeCampaign(funnel.campaign),
       first_landing_path: safePagePath(funnel.first_landing_path),
