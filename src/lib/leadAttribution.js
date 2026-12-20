@@ -42,7 +42,7 @@ export function normalizeLeadAttribution(formData) {
     } catch { formData.set(key, ''); }
   }
   for (const key of ['first_landing_path', 'submit_page_path']) formData.set(key, consent ? safePagePath(formData.get(key)) : '');
-  for (const key of ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','gclid','gbraid','wbraid','fbclid','msclkid']) {
+  for (const key of ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','gclid','gbraid','wbraid','fbclid','msclkid','rdt_cid']) {
     formData.set(key, consent ? String(formData.get(key) || '').replace(/[\u0000-\u001f\u007f]/g, '').slice(0,200) : '');
   }
   const basis = ['utm_session', 'persisted_last_non_direct', 'legacy_cookie'].includes(formData.get('attribution_basis')) ? formData.get('attribution_basis') : 'utm_session';

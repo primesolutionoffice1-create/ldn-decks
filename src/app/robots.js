@@ -29,6 +29,7 @@ export default function robots() {
     '/*?*gclid=',
     '/*?*fbclid=',
     '/*?*msclkid=',
+    '/*?*rdt_cid=',
   ];
   const DISALLOWS = [...PRIVATE_DISALLOWS, ...TRACKING_DISALLOWS];
 

@@ -1,6 +1,7 @@
 'use client';
 import { OPEN_DECK_RANGE, QUOTE_LABEL } from '@/lib/quotedPrices';
-import React, { useState } from 'react';
+import React, { useRef, useState } from 'react';
+import { trackRedditCalculatorComplete } from '@/lib/redditTracking';
 import Link from 'next/link';
 import CallLink from '@/components/CallLink';
 import { MATERIALS, ADDONS } from '@/lib/deckBudgetModel';
@@ -18,6 +19,13 @@ export default function DeckCostCalculatorWidget({
   const [sqft, setSqft] = useState(defaultSqft);
   const [material, setMaterial] = useState(defaultMaterial);
   const [selectedAddons, setSelectedAddons] = useState(defaultAddons);
+  const completedRef = useRef(false);
+
+  const markCalculatorComplete = () => {
+    if (completedRef.current) return;
+    completedRef.current = true;
+    void trackRedditCalculatorComplete().catch(() => {});
+  };
 
   const mat = MATERIALS[material];
   const selectedNames = selectedAddons.map((index) => ADDONS[index].name);
@@ -42,7 +50,10 @@ export default function DeckCostCalculatorWidget({
           min={100}
           max={800}
           value={sqft}
-          onChange={(e) => setSqft(Number(e.target.value))}
+          onChange={(e) => {
+            setSqft(Number(e.target.value));
+            markCalculatorComplete();
+          }}
           style={{ width: '100%', marginBottom: '1.5rem' }}
         />
         <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.8rem', color: '#4a5568', marginTop: '-1rem', marginBottom: '1.5rem' }}>
@@ -56,7 +67,10 @@ export default function DeckCostCalculatorWidget({
               key={i}
               type="button"
               aria-pressed={i === material}
-              onClick={() => setMaterial(i)}
+              onClick={() => {
+                setMaterial(i);
+                markCalculatorComplete();
+              }}
               style={{
                 padding: '0.75rem 1rem',
                 border: i === material ? '2px solid #d14817' : '1px solid #cbd5e0',
@@ -76,7 +90,14 @@ export default function DeckCostCalculatorWidget({
         <div style={{ display: 'flex', flexDirection: 'column', gap: '0.35rem', marginBottom: '1rem' }}>
           {ADDONS.map((a, i) => (
             <label key={i} style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '0.5rem', padding: '0.5rem', borderRadius: 6, background: selectedAddons.includes(i) ? '#ebf8ff' : '#f7fafc', cursor: 'pointer' }}>
-              <input type="checkbox" checked={selectedAddons.includes(i)} onChange={() => toggleAddon(i)} />
+              <input
+                type="checkbox"
+                checked={selectedAddons.includes(i)}
+                onChange={() => {
+                  toggleAddon(i);
+                  markCalculatorComplete();
+                }}
+              />
               <span>{a.name}</span>
             </label>
           ))}

@@ -1,7 +1,7 @@
 'use client';
 import { useRef } from 'react';
 import { useRouter } from 'next/navigation';
-import { sendConfirmedMetaLeadEvent, sendContactEmail } from '@/server/sendEmail';
+import { sendConfirmedMetaLeadEvent, sendConfirmedRedditLeadEvent, sendContactEmail } from '@/server/sendEmail';
 import {
   markLeadConfirmationPending,
   trackFormSubmit,
@@ -149,6 +149,9 @@ export function useLeadSubmit({ formType = 'quote', pageContext } = {}) {
               sendConfirmedMetaLeadEvent(formData, result.confirmationToken).catch((error) => {
                 console.error('Meta CAPI post-confirmation error:', error?.message || error);
               });
+              sendConfirmedRedditLeadEvent(formData, result.confirmationToken).catch(() => {
+                console.error('Reddit CAPI post-confirmation error: request_failed');
+              });
             }
             markLeadConfirmationPending(eventId);
             router.push('/thank-you');
@@ -161,6 +164,11 @@ export function useLeadSubmit({ formType = 'quote', pageContext } = {}) {
             if (await verifyLeadConfirmation(eventId, result.confirmationToken)) {
               inlineConfirmed = true;
               trackLeadConfirmed({ eventId, confirmationPath: 'inline' });
+              if (formData.get('optional_tracking_consent') === 'accepted') {
+                sendConfirmedRedditLeadEvent(formData, result.confirmationToken).catch(() => {
+                  console.error('Reddit CAPI post-confirmation error: request_failed');
+                });
+              }
             }
           } catch { /* A measurement failure cannot turn delivery into a retry. */ }
 
