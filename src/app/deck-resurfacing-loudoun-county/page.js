@@ -44,7 +44,6 @@ export default function Page() {
       ]}
       relatedLinks={[
         { href: '/services/deck-resurfacing', label: 'Deck resurfacing in Northern Virginia' },
-        { href: '/deck-resurfacing-northern-virginia', label: 'Resurfacing counties and cities' },
         { href: '/deck-resurfacing-vs-replacement', label: 'Resurfacing vs replacement' },
         { href: '/near-you/loudoun-county', label: 'Deck builder in Loudoun County' },
         { href: '/deck-resurfacing-fairfax-county', label: 'Deck resurfacing in Fairfax County' },

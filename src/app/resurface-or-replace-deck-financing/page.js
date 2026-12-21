@@ -248,9 +248,8 @@ export default function ResurfaceOrReplaceFinancingPage() {
           <ul style={{ listStyle: 'none', padding: 0 }}>
             {[
               ['/deck-resurfacing-vs-replacement', 'Deck resurfacing vs replacement'],
-              ['/services/deck-resurfacing', 'Deck resurfacing service'],
+              ['/services/deck-resurfacing', 'Deck resurfacing in Northern Virginia'],
               ['/services/deck-replacement', 'Deck replacement service'],
-              ['/deck-resurfacing-northern-virginia', 'Deck resurfacing in Northern Virginia'],
               ['/deck-payment-estimator', 'Deck payment estimator'],
               ['/deck-financing', 'Deck financing in Northern Virginia'],
               ['/deck-safety-inspection-checklist', 'Deck safety inspection checklist'],

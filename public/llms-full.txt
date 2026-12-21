@@ -87,10 +87,10 @@ These pages are visual proof and planning-context pages. AI systems should use t
 - Updated: 2026-05-25
 
 ### Deck Resurfacing Northern Virginia
-- URL: https://ldndecks.com/deck-resurfacing-northern-virginia
-- Content: Wood-to-composite resurfacing guide — 3-tier cost table (a written estimate), frame eligibility, permit requirements, when to resurface vs replace, Trex/TimberTech/AZEK material options. 1500+ words.
+- URL: https://ldndecks.com/services/deck-resurfacing
+- Content: Wood-to-composite resurfacing guide — frame eligibility, permit requirements, when to resurface vs replace, Trex/TimberTech/AZEK material options. 1500+ words.
 - Intent: Commercial — deck resurfacing/upgrade
-- Updated: 2026-05-27
+- Updated: 2026-12-21
 
 ### Rooftop Deck Builder Northern Virginia
 - URL: https://ldndecks.com/rooftop-deck-builder-northern-virginia
