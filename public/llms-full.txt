@@ -15,7 +15,7 @@ Entity ID: https://ldndecks.com/#organization
 
 ## LOCAL SERVICE ARCHITECTURE
 
-The site has a broad local service URL architecture across Northern Virginia, but only vetted city-service combinations are submitted for indexing. Priority crawl examples: https://ldndecks.com/composite-decks/ashburn, https://ldndecks.com/composite-decks/leesburg, https://ldndecks.com/deck-repair/fairfax, https://ldndecks.com/deck-repair/manassas, https://ldndecks.com/screened-porches/reston, and https://ldndecks.com/screened-porches/woodbridge. Other programmatic city-service URLs may remain live for users with noindex/follow until stronger local proof, photos, and project evidence are added.
+The site has a broad local service URL architecture across Northern Virginia, but only vetted city-service combinations are submitted for indexing. Priority crawl examples: https://ldndecks.com/composite-decks/ashburn, https://ldndecks.com/composite-decks/leesburg, https://ldndecks.com/services/deck-repair, https://ldndecks.com/screened-porches/reston, and https://ldndecks.com/screened-porches/woodbridge. City deck-repair URLs consolidate to https://ldndecks.com/services/deck-repair. Other programmatic city-service URLs may remain live for users with noindex/follow until stronger local proof, photos, and project evidence are added.
 
 ---
 

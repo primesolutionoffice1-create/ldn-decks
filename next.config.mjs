@@ -468,7 +468,9 @@ const nextConfig = {
       // copies land on /services/deck-repair. Screened-porch copies land on
       // the Fairfax, Loudoun, or Northern Virginia porch page. Cascades is
       // not sent to Sterling. Broadlands, Lansdowne, and One Loudoun are not
-      // sent to Ashburn. Fairfax Station is not included.
+      // sent to Ashburn. The remaining 45 /deck-repair/{city} URLs also
+      // 308 to /services/deck-repair; their composite and screened-porch
+      // city pages stay live.
       // PR #264 (open) only adds /deck-builder-sterling, a different source.
       // /service/lansdowne and /service/broadlands were the two dedicated
       // deck-builder cities still missing from the /service/ list above.

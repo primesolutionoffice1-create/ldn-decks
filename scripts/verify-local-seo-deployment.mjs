@@ -15,8 +15,11 @@ const FETCH_ORIGIN = (process.env.SEO_AUDIT_ORIGIN || CANONICAL_ORIGIN).replace(
 // 2026-11-29: Sterling and Centreville composite, deck-repair, and
 // screened-porch URLs redirect, so those 6 leave the sitemap. The vetted
 // local-service floor drops from 33 (11 cities × 3) to 27 (9 × 3).
+// O3 Step 1: remaining indexable /deck-repair/{city} URLs redirect to
+// /services/deck-repair, so those 9 leave the sitemap. The vetted
+// local-service floor drops from 27 to 18 (9 composite + 9 screened-porch).
 const EXPECTED_SITEMAP_URLS = Number(process.env.EXPECTED_SITEMAP_URLS || 355);
-const EXPECTED_LOCAL_SERVICE_URLS = Number(process.env.EXPECTED_LOCAL_SERVICE_URLS || 27);
+const EXPECTED_LOCAL_SERVICE_URLS = Number(process.env.EXPECTED_LOCAL_SERVICE_URLS || 18);
 const KNOWN_BAD_SITEMAP_URLS = Number(process.env.KNOWN_BAD_SITEMAP_URLS || 260);
 const TIMEOUT_MS = Number(process.env.SEO_DEPLOYMENT_GUARD_TIMEOUT_MS || 12000);
 
@@ -24,10 +27,10 @@ const localServicePattern = /\/(service|composite-decks|wood-decks|deck-repair|s
 
 const priorityPaths = [
   '/composite-decks/leesburg',
-  '/deck-repair/fairfax',
+  '/services/deck-repair',
   '/screened-porches/ashburn',
   '/composite-decks/mclean',
-  '/deck-repair/woodbridge',
+  '/deck-repair-loudoun-county',
   '/screened-porches/reston',
 ];
 
