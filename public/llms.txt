@@ -93,13 +93,13 @@ Use showcase pages as visual planning context and proof of project categories. D
 - [Deck Replacement](https://ldndecks.com/services/deck-replacement): Full tear-off and composite rebuild
 - [Deck Resurfacing](https://ldndecks.com/services/deck-resurfacing): Board-only upgrade on existing frame
 - [Deck Resurfacing NoVA](https://ldndecks.com/deck-resurfacing-northern-virginia): Wood-to-composite resurfacing guide with cost tiers, frame eligibility, and permit planning
-- [Deck Resurfacing Loudoun County](https://ldndecks.com/deck-resurfacing-loudoun-county): Loudoun County resurfacing hub. Trex resurfacing quote $9,020–$12,678 is a Chantilly project, not a Loudoun-only rate
-- [Deck Resurfacing Fairfax County](https://ldndecks.com/deck-resurfacing-fairfax-county): Fairfax County resurfacing hub. The Chantilly Trex quote is $9,020–$12,678, not a guarantee
-- [Deck Resurfacing Prince William County](https://ldndecks.com/deck-resurfacing-prince-william-county): Prince William County resurfacing hub. The same quoted range is not a county rate
+- [Deck Resurfacing Loudoun County](https://ldndecks.com/deck-resurfacing-loudoun-county): Loudoun County resurfacing hub. Frame inspection first, then a written estimate
+- [Deck Resurfacing Fairfax County](https://ldndecks.com/deck-resurfacing-fairfax-county): Fairfax County resurfacing hub. Frame inspection first, then a written estimate
+- [Deck Resurfacing Prince William County](https://ldndecks.com/deck-resurfacing-prince-william-county): Prince William County resurfacing hub. Frame inspection first, then a written estimate
 - [Deck Repair](https://ldndecks.com/services/deck-repair): Structural fixes — rotted posts, ledger boards, failed inspections
 - [Structural Deck Repair](https://ldndecks.com/services/deck-repair): Repair path for posts, ledgers, stairs, railings, failed inspections, and repair-vs-replacement triage
 - [Deck Inspection](https://ldndecks.com/services/deck-inspection): Safety and structural assessments
-- [Deck Resurfacing](https://ldndecks.com/services/deck-resurfacing): Trex deck resurfacing was $9,020–$12,678 in a recent Loudoun Decks quote, not a guarantee; external resurfacing benchmarks are not a Loudoun Decks price; a written estimate is the only project price
+- [Deck Resurfacing](https://ldndecks.com/services/deck-resurfacing): Deck resurfacing in Northern Virginia after a frame inspection; a written estimate is the only project price
 - [Deck Repair](https://ldndecks.com/services/deck-repair): Structural and cosmetic repair services
 - [Deck Repair Loudoun](https://ldndecks.com/deck-repair-loudoun-county): Loudoun County deck repair
 - [Resurfacing vs Replacement](https://ldndecks.com/deck-resurfacing-vs-replacement): Decision guide with cost comparison
