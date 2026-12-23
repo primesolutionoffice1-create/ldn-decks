@@ -41,6 +41,9 @@ jobs:
       - name: Lint
         run: npm run lint
 
+      - name: Verify partner wording
+        run: npm run seo:verify-partner-wording
+
       - name: Build
         run: npm run build
 

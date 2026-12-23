@@ -6,6 +6,7 @@ import { buildMetadata } from '@/lib/seo';
 import WebPageSchema from '@/components/WebPageSchema';
 import NamedAuthor from '@/components/NamedAuthor';
 import { BUSINESS } from '@/lib/business';
+import { PARTNER_SENTENCE } from '@/lib/partnerBrands';
 import CallLink from '@/components/CallLink';
 
 export const metadata = buildMetadata({
@@ -23,7 +24,7 @@ export default function CertificationsPage() {
   const credentialCards = [
     { title: 'Virginia Contractor License', detail: 'Class A Licensed Contractor — Virginia Department of Professional and Occupational Regulation (DPOR). Authorized for residential and commercial projects of any value in Virginia.', verify: 'Verify at dpor.virginia.gov → License Lookup', badge: 'DPOR Licensed' },
     { title: 'Insurance certificate', detail: 'A current general-liability or workers\' compensation certificate is not published on this page. Do not treat this page as proof of coverage.', verify: 'Ask for the certificate with the written estimate: office@ldndecks.com', badge: 'Not published here' },
-    { title: 'Trex Product-Line Verification', detail: 'Trex product-line planning and installation experience. Homeowners should verify any current Trex profile details directly through Trex before citing status.', verify: 'Verify at trex.com/find-a-builder', badge: 'Trex Verify' },
+    { title: 'Trex Platinum Partner', detail: `${PARTNER_SENTENCE} Homeowners can verify the public Trex profile directly through Trex.`, verify: 'Verify at trex.com/find-a-builder', badge: 'Trex Platinum Partner' },
     { title: 'NADRA Member Profile', detail: 'North American Deck and Railing Association Builder/Contractor/Remodeler membership. The public profile is linked directly for consumer verification.', verify: 'View NADRA member profile', verifyHref: nadraMembership?.directoryUrl, badge: 'NADRA Member' },
     { title: 'Google Review Profile', detail: 'Public Google reviews from Northern Virginia homeowners across Loudoun, Fairfax, and Prince William counties.', verify: 'Search "Loudoun Decks" on Google Maps and verify current count/rating directly', badge: 'Public reviews' },
     { title: 'Written Workmanship Warranty Terms', detail: 'Project paperwork documents workmanship warranty terms, coverage scope, and how manufacturer material warranties are handled for the selected products.', verify: 'Warranty terms provided in writing with project paperwork', badge: 'Written Warranty' },
@@ -32,7 +33,7 @@ export default function CertificationsPage() {
 
   return (
     <>
-      <WebPageSchema dateModified="2026-10-25" url="https://ldndecks.com/about/certifications-and-licenses" name="Certifications &amp; Licenses | Loudoun Decks | Verified Contractor" description="Loudoun Decks is operated by Prime Solution LLC (Virginia contractor license #2705191673). Loudoun County building permits are filed under Prime Solution." speakable />
+      <WebPageSchema dateModified="2026-11-30" url="https://ldndecks.com/about/certifications-and-licenses" name="Certifications &amp; Licenses | Loudoun Decks | Verified Contractor" description="Loudoun Decks is operated by Prime Solution LLC (Virginia contractor license #2705191673). Loudoun County building permits are filed under Prime Solution." speakable />
       <section style={{ background: 'var(--color-dark)', color: '#fff', padding: '4rem 0' }}>
         <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
           <h1 style={{ fontSize: '2.5rem', fontWeight: 700, marginBottom: '1rem' }}>Certifications &amp; Licenses</h1>
@@ -42,7 +43,7 @@ export default function CertificationsPage() {
       <article style={{ padding: '4rem 0' }}>
         <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
 
-          <p style={{ marginBottom: '2rem', lineHeight: 1.7 }}>Loudoun Decks is operated by Prime Solution LLC (Virginia contractor license #2705191673). Loudoun County building permits are filed under Prime Solution.</p>
+          <p style={{ marginBottom: '2rem', lineHeight: 1.7 }}>Loudoun Decks is operated by Prime Solution LLC (Virginia contractor license #2705191673). Loudoun County building permits are filed under Prime Solution. {PARTNER_SENTENCE}</p>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 280px), 1fr))', gap: '1.5rem', marginBottom: '3rem' }}>
             {credentialCards.map((item) => (
               <div key={item.title} style={{ background: '#f9f9f9', borderRadius: 8, padding: '1.5rem', border: '1px solid #e5e5e5' }}>
@@ -112,7 +113,7 @@ export default function CertificationsPage() {
         </div>
       </article>
       <SimpleCTA title="Request a written estimate" buttonText="Get Free Estimate" link="/get-estimate" />
-      <NamedAuthor context="Northern Virginia" lastUpdated="2026-10-25" />
+      <NamedAuthor context="Northern Virginia" lastUpdated="2026-11-30" />
 
       <ContactHome />
     </>
