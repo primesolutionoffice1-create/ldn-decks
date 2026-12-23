@@ -83,6 +83,7 @@ export default function RootLayout({ children }) {
         <link rel="dns-prefetch" href="https://www.facebook.com" />
         {CLARITY_PROJECT_ID && <link rel="dns-prefetch" href="https://www.clarity.ms" />}
         <link rel="dns-prefetch" href="https://cdn.callrail.com" />
+        <link rel="dns-prefetch" href="https://scripts.iconnode.com" />
         
         {process.env.AGENT_SEARCH_ENABLED === 'true' && <link rel="search" type="text/markdown" href="https://ldndecks.com/.well-known/search?q={searchTerms}" title="Loudoun Decks public search" />}
         {/* AI content discovery — llms.txt standard */}
@@ -200,6 +201,19 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           strategy="afterInteractive"
           dangerouslySetInnerHTML={{
             __html: `function ldnLoadCallRail(){if(window.__ldnCallRailLoaded||!window.ldnConsentGranted)return;window.__ldnCallRailLoaded=true;var s=document.createElement("script");s.type="text/javascript";s.src="https://cdn.callrail.com/companies/651128722/18c17fb63aefc9b12216/12/swap.js";s.async=false;document.body.appendChild(s);}ldnLoadCallRail();window.addEventListener("ldn:consent-accepted",ldnLoadCallRail);`,
+          }}
+        />
+        {/* WhatConverts profile 180908. Same optional-tracking gate as
+            CallRail and Meta: window.ldnConsentGranted is set from
+            localStorage ldn_cookie_consent === 'accepted' before GTM, and
+            ldn:consent-accepted loads the script when the visitor accepts.
+            Keep number swapping off in WhatConverts while CallRail swap.js
+            is still installed. */}
+        <Script
+          id="whatconverts-tracking"
+          strategy="afterInteractive"
+          dangerouslySetInnerHTML={{
+            __html: `function ldnLoadWhatConverts(){if(window.__ldnWhatConvertsLoaded||!window.ldnConsentGranted)return;window.__ldnWhatConvertsLoaded=true;var s=document.createElement("script");s.type="text/javascript";s.src="https://scripts.iconnode.com/180908.js";s.async=true;document.body.appendChild(s);}ldnLoadWhatConverts();window.addEventListener("ldn:consent-accepted",ldnLoadWhatConverts);`,
           }}
         />
       </body>
