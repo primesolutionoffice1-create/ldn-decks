@@ -59,6 +59,21 @@ const rawTelMatches = appAndComponents
 
 const consentDefaultIndex = layout.indexOf('id="gtm-consent-defaults"');
 const gtmScriptIndex = layout.indexOf('id="gtm-script"');
+const consentDefaultsBlockMatch = layout.match(/id="gtm-consent-defaults"[\s\S]*?<\/Script>/);
+const consentDefaultsBlock = consentDefaultsBlockMatch ? consentDefaultsBlockMatch[0] : '';
+const urlPassthroughCallIndex = layout.search(/gtag\(\s*['"]set['"]\s*,\s*['"]url_passthrough['"]\s*,\s*true\s*\)/);
+const deniedConsentDefaultPatterns = [
+  /['"]ad_storage['"]\s*:\s*window\.ldnConsentGranted\s*\?\s*['"]granted['"]\s*:\s*['"]denied['"]/,
+  /['"]ad_user_data['"]\s*:\s*window\.ldnConsentGranted\s*\?\s*['"]granted['"]\s*:\s*['"]denied['"]/,
+  /['"]ad_personalization['"]\s*:\s*window\.ldnConsentGranted\s*\?\s*['"]granted['"]\s*:\s*['"]denied['"]/,
+  /['"]analytics_storage['"]\s*:\s*window\.ldnConsentGranted\s*\?\s*['"]granted['"]\s*:\s*['"]denied['"]/,
+];
+const consentDefaultsStayDenied = deniedConsentDefaultPatterns.every((pattern) => pattern.test(consentDefaultsBlock));
+const urlPassthroughBeforeGtm =
+  urlPassthroughCallIndex !== -1 &&
+  gtmScriptIndex !== -1 &&
+  urlPassthroughCallIndex < gtmScriptIndex &&
+  /gtag\(\s*['"]set['"]\s*,\s*['"]url_passthrough['"]\s*,\s*true\s*\)/.test(consentDefaultsBlock);
 const proofProjectCount = (proofData?.snippets || []).filter((item) => item.type === 'project_case_study').length;
 const reviewSourceCount = (proofData?.snippets || []).filter((item) => item.type === 'public_review_source').length;
 const skippedProofCount = (proofData?.skipped || []).length;
@@ -73,14 +88,14 @@ const checks = [
   check(
     'consent-mode-default',
     'Consent Mode defaults run before GTM',
-    consentDefaultIndex !== -1 && gtmScriptIndex !== -1 && consentDefaultIndex < gtmScriptIndex ? 'PASS' : 'FAIL',
-    'gtm-consent-defaults appears before gtm-script in src/app/layout.js.'
+    consentDefaultIndex !== -1 && gtmScriptIndex !== -1 && consentDefaultIndex < gtmScriptIndex && consentDefaultsStayDenied ? 'PASS' : 'FAIL',
+    'gtm-consent-defaults appears before gtm-script and keeps ad_storage, ad_user_data, ad_personalization, and analytics_storage denied until Accept.'
   ),
   check(
     'url-passthrough',
     'Consent Mode enables url_passthrough before GTM',
-    layout.includes("gtag('set','url_passthrough',true)") && consentDefaultIndex !== -1 && consentDefaultIndex < gtmScriptIndex ? 'PASS' : 'FAIL',
-    'gtm-consent-defaults sets url_passthrough so gclid/gbraid/wbraid stay on internal URLs while ad_storage is denied.'
+    urlPassthroughBeforeGtm && consentDefaultsStayDenied ? 'PASS' : 'FAIL',
+    'gtag(set, url_passthrough, true) is inside gtm-consent-defaults and rendered before gtm-script, with the four Consent Mode v2 defaults still denied until Accept.'
   ),
   check(
     'consent-actions',
@@ -91,8 +106,8 @@ const checks = [
   check(
     'click-id-capture',
     'Paid click IDs are captured on landing',
-    ['gclid', 'gbraid', 'wbraid', 'fbclid', 'msclkid'].every((key) => layout.includes(key)) && layout.includes('click-id-capture') ? 'PASS' : 'FAIL',
-    'beforeInteractive capture keeps paid IDs in page memory and writes 90-day first-party cookies only after explicit acceptance.'
+    ['gclid', 'gbraid', 'wbraid', 'fbclid', 'msclkid'].every((key) => layout.includes(key)) && layout.includes('click-id-capture') && layout.includes('history.pushState') && layout.includes('history.replaceState') ? 'PASS' : 'FAIL',
+    'beforeInteractive capture keeps paid IDs in page memory, restores them onto Next.js client-route URLs, and writes 90-day first-party cookies only after explicit acceptance.'
   ),
   check(
     'raw-tel-scan',

@@ -95,11 +95,28 @@ async function captureLeadSubmission(consentValue, receiptStored = true) {
 
 const capture = layout.match(/id="click-id-capture"[\s\S]*?<\/Script>/)[0];
 assert.equal(capture.includes('document.cookie'), false, 'initial capture must never write cookies');
+assert.match(capture, /history\.pushState/, 'Next.js client navigations must restore pending click IDs onto the URL');
+assert.match(capture, /history\.replaceState/, 'history.replaceState must keep pending click IDs on same-origin URLs');
+assert.match(capture, /__ldnPendingAttribution/, 'URL passthrough must read the in-memory landing attribution');
+const consentDefaultsBlock = layout.match(/id="gtm-consent-defaults"[\s\S]*?<\/Script>/)?.[0] || '';
+const urlPassthroughCallIndex = layout.search(/gtag\(\s*['"]set['"]\s*,\s*['"]url_passthrough['"]\s*,\s*true\s*\)/);
+const gtmScriptIndex = layout.indexOf('id="gtm-script"');
 assert.match(
-  layout,
-  /gtag\('set','url_passthrough',true\)/,
+  consentDefaultsBlock,
+  /gtag\(\s*['"]set['"]\s*,\s*['"]url_passthrough['"]\s*,\s*true\s*\)/,
   'Consent Mode must enable url_passthrough so paid click IDs survive navigation before cookies are accepted'
 );
+assert.ok(
+  urlPassthroughCallIndex !== -1 && gtmScriptIndex !== -1 && urlPassthroughCallIndex < gtmScriptIndex,
+  'url_passthrough must be rendered before the GTM container script'
+);
+for (const consentKey of ['ad_storage', 'ad_user_data', 'ad_personalization', 'analytics_storage']) {
+  assert.match(
+    consentDefaultsBlock,
+    new RegExp(`['"]${consentKey}['"]\\s*:\\s*window\\.ldnConsentGranted\\s*\\?\\s*['"]granted['"]\\s*:\\s*['"]denied['"]`),
+    `${consentKey} must stay denied until the visitor accepts optional tracking`
+  );
+}
 assert.equal(layout.includes('googletagmanager.com/ns.html'), false, 'GTM noscript bypass must be removed');
 assert.equal(layout.includes('facebook.com/tr?id='), false, 'Meta noscript bypass must be removed');
 assert.equal(layout.includes('ct.pinterest.com/v3/'), false, 'Pinterest noscript bypass must be removed');
