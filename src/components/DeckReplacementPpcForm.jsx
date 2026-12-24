@@ -24,8 +24,6 @@ export default function DeckReplacementPpcForm({
 
   async function handleSubmit(event) {
     event.preventDefault();
-    event.stopPropagation();
-    event.nativeEvent?.stopImmediatePropagation?.();
     if (status === 'success') return;
 
     setStatus('submitting');

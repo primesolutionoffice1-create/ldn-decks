@@ -1,7 +1,6 @@
 'use client';
 
 import { useEffect } from 'react';
-import { usePathname } from 'next/navigation';
 import { XAPP_SCRIPT_ID, XAPP_WIDGET_SRC } from '@/lib/xappWidget';
 
 const INTERACTION_EVENTS = ['pointerdown', 'keydown', 'touchstart'];
@@ -20,11 +19,7 @@ export function mountXappChatWidget() {
 // schedules the script on requestIdleCallback so the bundle does not run on
 // the interaction task or during first paint.
 export default function XappChatWidget() {
-  const pathname = usePathname();
-  const hideOnPpcLanding = pathname === '/deck-replacement-northern-virginia';
-
   useEffect(() => {
-    if (hideOnPpcLanding) return undefined;
     let idleId = 0;
     let timeoutId = 0;
     let started = false;
@@ -50,7 +45,7 @@ export default function XappChatWidget() {
       if (idleId && typeof window.cancelIdleCallback === 'function') window.cancelIdleCallback(idleId);
       if (timeoutId) window.clearTimeout(timeoutId);
     };
-  }, [hideOnPpcLanding]);
+  }, []);
 
   return null;
 }

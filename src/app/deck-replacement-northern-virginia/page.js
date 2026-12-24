@@ -2,6 +2,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import CallLink, { BUSINESS_PHONE_DISPLAY } from '@/components/CallLink';
 import DeckReplacementPpcForm from '@/components/DeckReplacementPpcForm';
+import HidePpcChatWidget from './HidePpcChatWidget';
 import { buildMetadata } from '@/lib/seo';
 import { REPLACEMENT_TIMELINE } from '@/lib/externalPlanningRanges';
 import styles from './page.module.css';
@@ -33,6 +34,7 @@ const trustItems = [
 export default function DeckReplacementNorthernVirginiaPage() {
   return (
     <div className={styles.page}>
+      <HidePpcChatWidget />
       <header className={styles.header}>
         <Link href="/" className={styles.brand} aria-label="Loudoun Decks home">
           <Image

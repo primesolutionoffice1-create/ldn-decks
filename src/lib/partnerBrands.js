@@ -1,3 +1,4 @@
-// Shared commercial sentence. Manufacturer partner tiers are not stated here.
+// Trex Platinum Partner and TimberTech Certified were confirmed by the owner
+// on 2026-10-31.
 export const PARTNER_SENTENCE =
-  'Loudoun Decks provides a written estimate for Northern Virginia deck projects.';
+  'Loudoun Decks is a Trex Platinum Partner and TimberTech Certified.';

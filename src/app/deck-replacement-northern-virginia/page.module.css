@@ -2,7 +2,7 @@
   min-height: 100vh;
   background: #ffffff;
   color: #13202a;
-  padding-bottom: 7.5rem;
+  padding-bottom: 8.5rem;
 }
 
 .header {
@@ -214,17 +214,22 @@
   }
 
   .heroInner {
-    gap: 1.1rem;
-    padding-top: 1.15rem;
-    padding-bottom: 1.4rem;
+    gap: 0.9rem;
+    padding-top: 0.9rem;
+    padding-bottom: 11.5rem;
+  }
+
+  .formWrap {
+    order: -1;
   }
 
   .hero h1 {
-    font-size: 1.85rem;
+    font-size: 1.7rem;
   }
 
-  .lead {
-    font-size: 0.98rem;
+  .lead,
+  .area {
+    display: none;
   }
 }
 

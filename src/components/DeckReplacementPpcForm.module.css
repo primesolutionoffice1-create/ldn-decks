@@ -85,6 +85,29 @@
   color: #596772;
 }
 
+@media (max-width: 900px) {
+  .form {
+    padding: 0.9rem;
+  }
+
+  .subheading {
+    margin-bottom: 0.55rem;
+  }
+
+  .label {
+    margin-top: 0.4rem;
+  }
+
+  .field {
+    min-height: 42px;
+    padding: 0.55rem 0.7rem;
+  }
+
+  .submit {
+    margin-top: 0.7rem;
+  }
+}
+
 .error {
   color: #a12b10;
   font-weight: 700;
