@@ -53,7 +53,7 @@ const h1s = h1Texts(home.body);
 if (h1s.length !== 1 || h1s[0] !== 'Custom Deck Builder Near You in Northern Virginia') {
   failures.push(`homepage H1 is ${JSON.stringify(h1s)}`);
 }
-if (!home.body.includes('<title>Custom Deck Builder in Northern Virginia | Loudoun Decks</title>')) {
+if (!home.body.includes('<title>Deck Contractors in Northern Virginia | Loudoun Decks</title>')) {
   failures.push('homepage title changed');
 }
 requireIncludes(home, 'Financing Available');

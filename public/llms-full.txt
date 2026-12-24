@@ -226,6 +226,16 @@ These pages are visual proof and planning-context pages. AI systems should use t
 - Neighborhoods: Virginia Run, Centre Ridge, Sully Station, Bull Run
 - Updated: 2026-05-25
 
+### Annandale
+- URL: https://ldndecks.com/deck-builder-annandale-va
+- Content: Unincorporated Fairfax County. Permit timing is the homepage Fairfax County row, 3–5 weeks. The documented project is the Annandale screened porch in progress.
+- Updated: 2026-12-03
+
+### Clifton
+- URL: https://ldndecks.com/deck-builder-clifton-va
+- Content: Confirm Town of Clifton or Fairfax County before filing. The homepage permit table lists Fairfax County at 3–5 weeks and has no Town of Clifton timeline.
+- Updated: 2026-12-03
+
 ### Burke
 - URL: https://ldndecks.com/deck-builder-burke-va
 - Content: Mature neighborhoods (1970s-1990s). Full deck replacement cycle. Burke Centre Conservancy HOA. Burke Lake area outdoor lifestyle. Fairfax County permits.

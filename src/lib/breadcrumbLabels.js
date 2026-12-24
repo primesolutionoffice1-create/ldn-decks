@@ -83,6 +83,8 @@ export const SEGMENT_LABELS = {
   'deck-builder-herndon-va': 'Deck Builder Herndon, VA',
   'deck-builder-mclean-va': 'Deck Builder McLean, VA',
   'deck-builder-centreville-va': 'Deck Builder Centreville, VA',
+  'deck-builder-annandale-va': 'Deck Builder Annandale, VA',
+  'deck-builder-clifton-va': 'Deck Builder Clifton, VA',
   'deck-builder-chantilly-va': 'Deck Builder Chantilly, VA',
   'deck-builder-falls-church-va': 'Deck Builder Falls Church, VA',
   'deck-builder-burke-va': 'Deck Builder Burke, VA',

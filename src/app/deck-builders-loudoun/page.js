@@ -131,7 +131,7 @@ export default function DeckBuildersLoudounPage() {
                                 title="Custom Deck Builders Serving Loudoun County"
                                 description={(
                                   <>
-                                    Loudoun Decks builds high-end composite and wood decks in Ashburn, Leesburg, and across Loudoun County with permit, HOA, and written estimate support. For walkout and upper-level framing, see the <Link href="/insights/second-story-deck-builder-northern-virginia">second story deck builder in Northern Virginia</Link>. For a three-season room in Ashburn, see the <Link href="/screened-porches/ashburn">screened porch builder in Ashburn</Link>.
+                                    Loudoun Decks builds high-end composite and wood decks in Ashburn, <Link href="/deck-builder-leesburg-va">Leesburg</Link>, and across Loudoun County with permit, HOA, and written estimate support. For walkout and upper-level framing, see the <Link href="/insights/second-story-deck-builder-northern-virginia">second story deck builder in Northern Virginia</Link>. For a three-season room in Ashburn, see the <Link href="/screened-porches/ashburn">screened porch builder in Ashburn</Link>.
                                   </>
                                 )}
                         />
@@ -165,6 +165,7 @@ export default function DeckBuildersLoudounPage() {
                         <section style={{ padding: '2rem 1.5rem', maxWidth: 900, margin: '0 auto' }}>
                           <h2 style={{ fontSize: '1.5rem', fontWeight: 700, marginBottom: '1rem' }}>Loudoun County services</h2>
                           <ul style={{ listStyle: 'none', padding: 0 }}>
+                            <li style={{ marginBottom: '0.5rem' }}><Link href="/deck-builder-leesburg-va" style={{ color: 'var(--color-primary)', fontWeight: 600 }}>Deck builder in Leesburg</Link></li>
                             <li style={{ marginBottom: '0.5rem' }}><Link href="/screened-porch-contractor-loudoun-county" style={{ color: 'var(--color-primary)', fontWeight: 600 }}>Screened porch contractor in Loudoun County</Link></li>
                             <li style={{ marginBottom: '0.5rem' }}><Link href="/patio-contractor-loudoun-county" style={{ color: 'var(--color-primary)', fontWeight: 600 }}>Patio contractor in Loudoun County</Link></li>
                             <li style={{ marginBottom: '0.5rem' }}><Link href="/deck-resurfacing-loudoun-county" style={{ color: 'var(--color-primary)', fontWeight: 600 }}>Deck resurfacing in Loudoun County</Link></li>
