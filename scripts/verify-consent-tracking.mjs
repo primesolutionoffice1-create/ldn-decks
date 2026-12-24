@@ -95,6 +95,11 @@ async function captureLeadSubmission(consentValue, receiptStored = true) {
 
 const capture = layout.match(/id="click-id-capture"[\s\S]*?<\/Script>/)[0];
 assert.equal(capture.includes('document.cookie'), false, 'initial capture must never write cookies');
+assert.match(
+  layout,
+  /gtag\('set','url_passthrough',true\)/,
+  'Consent Mode must enable url_passthrough so paid click IDs survive navigation before cookies are accepted'
+);
 assert.equal(layout.includes('googletagmanager.com/ns.html'), false, 'GTM noscript bypass must be removed');
 assert.equal(layout.includes('facebook.com/tr?id='), false, 'Meta noscript bypass must be removed');
 assert.equal(layout.includes('ct.pinterest.com/v3/'), false, 'Pinterest noscript bypass must be removed');

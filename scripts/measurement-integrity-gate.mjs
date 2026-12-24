@@ -77,6 +77,12 @@ const checks = [
     'gtm-consent-defaults appears before gtm-script in src/app/layout.js.'
   ),
   check(
+    'url-passthrough',
+    'Consent Mode enables url_passthrough before GTM',
+    layout.includes("gtag('set','url_passthrough',true)") && consentDefaultIndex !== -1 && consentDefaultIndex < gtmScriptIndex ? 'PASS' : 'FAIL',
+    'gtm-consent-defaults sets url_passthrough so gclid/gbraid/wbraid stay on internal URLs while ad_storage is denied.'
+  ),
+  check(
     'consent-actions',
     'CMP has accept/decline and updates consent state',
     consent.includes("updateConsent('accepted')") && consent.includes("updateConsent('declined')") && consent.includes("gtag('consent', 'update'") ? 'PASS' : 'FAIL',

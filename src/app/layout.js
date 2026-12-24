@@ -100,9 +100,12 @@ export default function RootLayout({ children }) {
             so tags fire with explicit consent state from the very first event.
             beforeInteractive guarantees this script executes before any
             afterInteractive / lazyOnload script regardless of network order.
-            Optional tracking stays denied until the visitor accepts the CMP. */}
+            Optional tracking stays denied until the visitor accepts the CMP.
+            url_passthrough keeps gclid/gbraid/wbraid on internal navigations
+            while ad_storage is denied, so Paid Search attribution is not lost
+            before the visitor accepts cookies. */}
         <Script id="gtm-consent-defaults" strategy="beforeInteractive">
-          {`window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} try{var c=localStorage.getItem('ldn_cookie_consent');window.ldnConsentGranted=c==='accepted';}catch(e){window.ldnConsentGranted=false;} gtag('consent','default',{'ad_storage':window.ldnConsentGranted?'granted':'denied','ad_user_data':window.ldnConsentGranted?'granted':'denied','ad_personalization':window.ldnConsentGranted?'granted':'denied','analytics_storage':window.ldnConsentGranted?'granted':'denied'});`}
+          {`window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} try{var c=localStorage.getItem('ldn_cookie_consent');window.ldnConsentGranted=c==='accepted';}catch(e){window.ldnConsentGranted=false;} gtag('consent','default',{'ad_storage':window.ldnConsentGranted?'granted':'denied','ad_user_data':window.ldnConsentGranted?'granted':'denied','ad_personalization':window.ldnConsentGranted?'granted':'denied','analytics_storage':window.ldnConsentGranted?'granted':'denied'}); gtag('set','url_passthrough',true);`}
         </Script>
 
         {/* Google Tag Manager — afterInteractive (not lazyOnload) so the
