@@ -130,7 +130,7 @@ export default function Page() {
         },
         {
           q: 'What materials are used on an Arlington screened porch?',
-          a: 'Loudoun Decks is a Trex Platinum Partner and TimberTech Certified. Deck boards, when the porch includes a deck, are named from those lines in the written estimate. The roof, posts, and screen system are specified in the same scope. A product option is included only when that estimate lists it.',
+          a: 'Loudoun Decks is a Virginia Class A contractor (#2705191673), BBB A+ Accredited, and backs projects with a 5-Year Workmanship Warranty. Deck boards, when the porch includes a deck, are named from those lines in the written estimate. The roof, posts, and screen system are specified in the same scope. A product option is included only when that estimate lists it.',
         },
         {
           q: 'What license and warranty apply?',

@@ -12,7 +12,10 @@ import TrustBlock from '@/components/TrustBlock';
 // lastUpdated: optional freshness signal (e.g. "May 2026"). When present,
 // renders a small "Last reviewed/updated" line for AI citation confidence.
 export default function NamedAuthor({ context = 'Northern Virginia', lastUpdated = null }) {
-  const programLabels = TRUST.programs.map((program) => program.label).join(' and ');
+  const labels = TRUST.programs.map((program) => program.label);
+  const programLabels = labels.length <= 1
+    ? labels.join('')
+    : `${labels.slice(0, -1).join(', ')}, and ${labels[labels.length - 1]}`;
 
   return (
     <>
@@ -51,7 +54,7 @@ export default function NamedAuthor({ context = 'Northern Virginia', lastUpdated
           <span style={{ fontWeight: 500, color: '#555' }} itemProp="jobTitle">{BUSINESS.founder.jobTitle}, Loudoun Decks</span>
         </p>
         <p style={{ margin: 0, fontSize: '0.85rem', color: '#555', lineHeight: 1.55 }} itemProp="description">
-          {BUSINESS.founder.hasCredential}. Deck planning in {context} is scoped in the written estimate. {programLabels}.{' '}
+          {BUSINESS.founder.hasCredential}. Deck planning in {context} is scoped in the written estimate.{programLabels ? ` ${programLabels}.` : ''}{' '}
           <Link href="/team" style={{ color: 'var(--color-primary)', fontWeight: 600 }}>Meet the team</Link>
         </p>
         {lastUpdated && (

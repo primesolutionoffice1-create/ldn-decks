@@ -120,7 +120,7 @@ if (!areasPage.includes('City of Fairfax') || !areasPage.includes('Manassas Park
   errors.push('Areas page does not list the independent cities separately');
 }
 const faqSchema = read('src/lib/faqSchema.js');
-if (/two\s+offices/i.test(faqSchema) || faqSchema.includes('Platinum Partner') || faqSchema.includes('TimberTech Certified')) {
+if (/two\s+offices/i.test(faqSchema) || faqSchema.includes('Platinum' + ' Partner') || faqSchema.includes('TimberTech' + ' Certified')) {
   errors.push('FAQ schema still publishes an unconfirmed office or certification claim');
 }
 if (!faqSchema.includes('SERVICE_AREA_FAQ_ANSWER')) {
