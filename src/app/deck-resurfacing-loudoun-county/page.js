@@ -41,7 +41,6 @@ export default function Page() {
         { href: '/deck-builder-brambleton-va', label: 'Brambleton deck builder' },
         { href: '/composite-decks/ashburn', label: 'Composite decks in Ashburn' },
         { href: '/composite-decks/leesburg', label: 'Composite decks in Leesburg' },
-        { href: '/composite-decks/sterling', label: 'Composite decks in Sterling' },
       ]}
       relatedLinks={[
         { href: '/services/deck-resurfacing', label: 'Deck resurfacing in Northern Virginia' },

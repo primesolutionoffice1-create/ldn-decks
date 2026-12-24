@@ -16,14 +16,35 @@ import PlanningUpdate from '@/components/PlanningUpdate';
 import GeoAnswerBlock from '@/components/GeoAnswerBlock';
 import { BUSINESS } from '@/lib/business';
 import PaidSearchLeadForm from '@/components/PaidSearchLeadForm';
+import CallLink from '@/components/CallLink';
 import { buildMetadata } from '@/lib/seo';
 
-export const metadata = buildMetadata({
+const PAGE_TITLE = 'Northern VA Deck Builder by City | Loudoun Decks';
+const PAGE_DESCRIPTION = 'Find your city: Loudoun, Fairfax, Prince William, Arlington and Stafford. Virginia Class A contractor, DPOR #2705191673. Call (571) 655-7207 or request a written estimate.';
+const META_DESCRIPTION = 'Deck builder for Loudoun, Fairfax, Prince William, Arlington and Stafford. Virginia Class A, DPOR #2705191673. Call (571) 655-7207 for a written estimate.';
+
+const metadataBase = buildMetadata({
   path: '/deck-builder-northern-virginia',
-  title: 'Custom Deck Builder Northern Virginia | LDN Decks',
-  description: 'Custom deck builder in Northern Virginia for composite decks, Trex, TimberTech, deck replacement, permits and HOA approvals across Loudoun and Fairfax.',
+  title: PAGE_TITLE,
+  description: META_DESCRIPTION,
   image: '/social/deck-builder-northern-virginia-social.png',
 });
+
+export const metadata = {
+  ...metadataBase,
+  title: PAGE_TITLE,
+  description: META_DESCRIPTION,
+  openGraph: {
+    ...metadataBase.openGraph,
+    title: PAGE_TITLE,
+    description: META_DESCRIPTION,
+  },
+  twitter: {
+    ...metadataBase.twitter,
+    title: PAGE_TITLE,
+    description: META_DESCRIPTION,
+  },
+};
 
 const inclusions = [
   {
@@ -118,79 +139,104 @@ const expansionSections = [
   },
 ];
 
-function ServiceLinkGrid() {
-  const links = [
-    ['/deck-builder-ashburn-va', 'Ashburn'],
-    ['/deck-builder-leesburg-va', 'Leesburg'],
-    ['/deck-builder-sterling-va', 'Sterling'],
-    ['/deck-builder-purcellville-va', 'Purcellville'],
-    ['/deck-builder-reston-va', 'Reston'],
-    ['/deck-builder-herndon-va', 'Herndon'],
-    ['/deck-builder-mclean-va', 'McLean'],
-    ['/deck-builder-vienna-va', 'Vienna'],
-    ['/deck-builder-tysons-va', 'Tysons'],
-    ['/deck-builder-fairfax-va', 'Fairfax'],
-    ['/deck-builder-centreville-va', 'Centreville'],
-    ['/deck-builder-chantilly-va', 'Chantilly'],
-    ['/deck-builder-burke-va', 'Burke'],
-    ['/deck-builder-arlington-va', 'Arlington'],
-    ['/deck-builder-alexandria-va', 'Alexandria'],
-    ['/deck-builder-manassas-va', 'Manassas'],
-    ['/deck-builder-great-falls-va', 'Great Falls'],
-  ];
+const CITY_DIRECTORY = [
+  {
+    county: 'Loudoun County',
+    cities: [
+      ['/deck-builder-aldie-va', 'Aldie'],
+      ['/deck-builder-ashburn-va', 'Ashburn'],
+      ['/deck-builder-brambleton-va', 'Brambleton'],
+      ['/deck-builder-broadlands-va', 'Broadlands'],
+      ['/deck-builder-cascades-va', 'Cascades'],
+      ['/deck-builder-lansdowne-va', 'Lansdowne'],
+      ['/deck-builder-leesburg-va', 'Leesburg'],
+      ['/deck-builder-one-loudoun-va', 'One Loudoun'],
+      ['/deck-builder-purcellville-va', 'Purcellville'],
+      ['/deck-builder-south-riding-va', 'South Riding'],
+      ['/deck-builder-sterling-va', 'Sterling'],
+    ],
+  },
+  {
+    county: 'Fairfax County',
+    cities: [
+      ['/deck-builder-alexandria-va', 'Alexandria'],
+      ['/deck-builder-annandale-va', 'Annandale'],
+      ['/deck-builder-burke-va', 'Burke'],
+      ['/deck-builder-centreville-va', 'Centreville'],
+      ['/deck-builder-chantilly-va', 'Chantilly'],
+      ['/deck-builder-clifton-va', 'Clifton'],
+      ['/deck-builder-fairfax-va', 'Fairfax'],
+      ['/deck-builder-fairfax-station-va', 'Fairfax Station'],
+      ['/deck-builder-falls-church-va', 'Falls Church'],
+      ['/deck-builder-great-falls-va', 'Great Falls'],
+      ['/deck-builder-herndon-va', 'Herndon'],
+      ['/deck-builder-lorton-va', 'Lorton'],
+      ['/deck-builder-mclean-va', 'McLean'],
+      ['/deck-builder-oakton-va', 'Oakton'],
+      ['/deck-builder-reston-va', 'Reston'],
+      ['/deck-builder-springfield-va', 'Springfield'],
+      ['/deck-builder-tysons-va', 'Tysons'],
+      ['/deck-builder-vienna-va', 'Vienna'],
+    ],
+  },
+  {
+    county: 'Prince William County',
+    cities: [
+      ['/deck-builder-bristow-va', 'Bristow'],
+      ['/deck-builder-gainesville-va', 'Gainesville'],
+      ['/deck-builder-haymarket-va', 'Haymarket'],
+      ['/deck-builder-manassas-va', 'Manassas'],
+      ['/deck-builder-woodbridge-va', 'Woodbridge'],
+    ],
+  },
+  {
+    county: 'Arlington County',
+    cities: [
+      ['/deck-builder-arlington-va', 'Arlington'],
+    ],
+  },
+  {
+    county: 'Stafford County',
+    cities: [
+      ['/deck-builder-stafford-va', 'Stafford'],
+    ],
+  },
+];
 
+function CityDirectory() {
   return (
     <section style={{ background: '#fff', padding: '3rem 0' }}>
       <div style={{ maxWidth: 1000, margin: '0 auto', padding: '0 1.5rem' }}>
         <h2 style={{ fontSize: '1.8rem', fontWeight: 700, marginBottom: '1rem' }}>
-          Deck Builder Service Areas in Northern Virginia
+          Deck builder pages by county
         </h2>
         <p style={{ color: '#555', lineHeight: 1.7, maxWidth: 760, marginBottom: '1.5rem' }}>
-          Use these local pages when you want city-specific examples, permit notes and neighborhood context.
+          Alexandria, Falls Church, and the City of Fairfax are independent cities. They are grouped with Fairfax County because that is how the areas page lists them. Manassas is an independent city grouped with Prince William County on that page.
         </p>
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 180px), 1fr))', gap: '0.75rem' }}>
-          {links.map(([href, label]) => (
-            <Link
-              key={href}
-              href={href}
-              style={{
-                border: '1px solid #e5e5e5',
-                borderRadius: 8,
-                padding: '0.9rem 1rem',
-                color: 'var(--color-primary)',
-                fontWeight: 700,
-                textDecoration: 'none',
-                background: '#fafafa',
-              }}
-            >
-              {label} deck builder
-            </Link>
-          ))}
-        </div>
-        <div style={{ marginTop: '1.5rem', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 220px), 1fr))', gap: '0.75rem' }}>
-          {[
-            ['/near-you/loudoun-county', 'Loudoun County planning hub'],
-            ['/near-you/fairfax-county', 'Fairfax County planning hub'],
-            ['/near-you/prince-william-county', 'Prince William County planning hub'],
-            ['/near-you/arlington-county', 'Arlington County planning hub'],
-          ].map(([href, label]) => (
-            <Link
-              key={href}
-              href={href}
-              style={{
-                border: '1px solid #deded8',
-                borderRadius: 8,
-                padding: '0.9rem 1rem',
-                color: '#222',
-                fontWeight: 700,
-                textDecoration: 'none',
-                background: '#fff',
-              }}
-            >
-              {label}
-            </Link>
-          ))}
-        </div>
+        {CITY_DIRECTORY.map((group) => (
+          <div key={group.county} style={{ marginBottom: '1.75rem' }}>
+            <h3 style={{ fontSize: '1.2rem', fontWeight: 800, marginBottom: '0.75rem' }}>{group.county}</h3>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 180px), 1fr))', gap: '0.75rem' }}>
+              {group.cities.map(([href, label]) => (
+                <Link
+                  key={href}
+                  href={href}
+                  style={{
+                    border: '1px solid #e5e5e5',
+                    borderRadius: 8,
+                    padding: '0.9rem 1rem',
+                    color: 'var(--color-primary)',
+                    fontWeight: 700,
+                    textDecoration: 'none',
+                    background: '#fafafa',
+                  }}
+                >
+                  {label} deck builder
+                </Link>
+              ))}
+            </div>
+          </div>
+        ))}
       </div>
     </section>
   );
@@ -258,11 +304,11 @@ export default function DeckBuilderNorthernVirginiaPage() {
   return (
     <main>
       <JsonLd data={faqSchema} />
-      <WebPageSchema dateModified="2026-10-18" url="https://ldndecks.com/deck-builder-northern-virginia" name="Custom Deck Builder in Northern Virginia" description="Custom deck builder in Northern Virginia for composite, PVC, wood, replacement, permits and HOA approvals. Serving Loudoun, Fairfax and Prince William." speakable />
+      <WebPageSchema dateModified="2026-12-03" url="https://ldndecks.com/deck-builder-northern-virginia" name={PAGE_TITLE} description={PAGE_DESCRIPTION} speakable />
       <ServiceSchema
         url="https://ldndecks.com/deck-builder-northern-virginia"
-        name="Custom Deck Builder in Northern Virginia"
-        description="Custom composite, PVC and wood deck construction, deck replacement, permits, HOA support and outdoor living design across Northern Virginia."
+        name="Northern Virginia deck builder directory"
+        description={PAGE_DESCRIPTION}
         areaServed={[
           { '@type': 'Place', name: 'Northern Virginia' },
           { '@type': 'AdministrativeArea', name: 'Loudoun County, VA' },
@@ -273,13 +319,24 @@ export default function DeckBuilderNorthernVirginiaPage() {
         ]}
       />
       <ServicesHeader
-        subtext="Northern Virginia Deck Builder"
-        title="Custom Deck Builder in Northern Virginia"
-        description="Loudoun Decks designs and builds permitted custom decks for homeowners across Loudoun, Fairfax, Prince William, Arlington and Stafford counties."
+        subtext="City directory"
+        title="Northern VA Deck Builder by City"
+        description={PAGE_DESCRIPTION}
       />
+      <CityDirectory />
+      <section style={{ background: '#fff', padding: '2rem 1.5rem 0' }}>
+        <div style={{ maxWidth: 900, margin: '0 auto' }}>
+          <p style={{ color: '#333', lineHeight: 1.7, fontSize: '1.05rem' }}>
+            Open the city page for the property. The list above groups every city page by county. A written estimate follows a look at the house, the grade, and the county.
+          </p>
+          <p style={{ marginTop: '0.8rem' }}>
+            <CallLink ctaLocation="deck_builder_northern_virginia_intro" pageContext={{ pageType: 'service', county: 'Northern Virginia', service: 'Deck builder' }} />
+          </p>
+        </div>
+      </section>
       <GeoAnswerBlock
-        question="Who is the deck builder for Northern Virginia?"
-        answer={`${BUSINESS.name} (${BUSINESS.alternateName}) designs and builds custom decks for homeowners in ${BUSINESS.areaServed.join(', ')}. The company is a Virginia Class A contractor, license #2705191673, based at ${BUSINESS.address.streetAddress}, ${BUSINESS.address.addressLocality}, ${BUSINESS.address.addressRegion} ${BUSINESS.address.postalCode}. A written estimate is the next step after the property, scope, and county requirements are reviewed.`}
+        question="Where is the Loudoun Decks page for my city?"
+        answer={`This page lists the city pages for ${BUSINESS.areaServed.join(', ')}. ${BUSINESS.name} (${BUSINESS.alternateName}) is a Virginia Class A contractor, license #2705191673, based at ${BUSINESS.address.streetAddress}, ${BUSINESS.address.addressLocality}, ${BUSINESS.address.addressRegion} ${BUSINESS.address.postalCode}. Open the city page, then call or request a written estimate.`}
         facts={[
           `Phone: (571) 655-7207`,
           `License: ${BUSINESS.founder.hasCredential}`,
@@ -349,7 +406,6 @@ export default function DeckBuilderNorthernVirginiaPage() {
         items={inclusions}
       />
       <ServiceContentExpansion sections={expansionSections} />
-      <ServiceLinkGrid />
       <ProjectProcessSection />
       <FaqSection />
       <ServiceAreasGrid />

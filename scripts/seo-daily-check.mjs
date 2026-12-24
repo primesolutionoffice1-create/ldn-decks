@@ -22,7 +22,9 @@ const CANONICAL_ORIGIN = (
 // vetted city pages. Broadlands replaces its near-you URL in the sitemap, so
 // the clean sitemap floor remains 377.
 const EXPECTED_SITEMAP_URLS = Number(process.env.EXPECTED_SITEMAP_URLS || 377);
-const EXPECTED_LOCAL_SERVICE_URLS = Number(process.env.EXPECTED_LOCAL_SERVICE_URLS || 33);
+// Aligned with verify-local-seo-deployment.mjs. Sterling and Centreville
+// service copies now redirect, so the vetted local-service floor is 27.
+const EXPECTED_LOCAL_SERVICE_URLS = Number(process.env.EXPECTED_LOCAL_SERVICE_URLS || 27);
 const KNOWN_BAD_SITEMAP_URLS = Number(process.env.KNOWN_BAD_SITEMAP_URLS || 260);
 const localServicePattern = /\/(service|composite-decks|wood-decks|deck-repair|screened-porches|pergolas|patios|outdoor-living)\//;
 const submitIndexNowRequested = process.argv.includes('--submit-indexnow');

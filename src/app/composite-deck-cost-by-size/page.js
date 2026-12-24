@@ -259,6 +259,15 @@ export default function CompositeDeckCostBySizePage() {
             </li>
           </ul>
 
+          <h2 style={S.h2}>Comparing Quotes for the Same Deck Size</h2>
+          <p style={S.p}>
+            Compare proposals for the same type of work: new construction, full replacement, or resurfacing. Ask each contractor to identify framing, demolition, stairs, railings, site access, and approvals, along with exclusions and how hidden damage would be handled.
+          </p>
+          <p style={S.p}>
+            Share your approximate dimensions, location, and whether you are replacing an existing deck when you{' '}
+            <Link href="/get-estimate" style={S.link}>request a written deck estimate</Link>.
+          </p>
+
           <h2 style={S.h2}>Estimate Your Monthly Payment</h2>
           <p style={S.p}>
             After you have a written project amount, use the{' '}

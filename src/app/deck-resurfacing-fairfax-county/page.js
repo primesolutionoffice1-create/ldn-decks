@@ -39,7 +39,6 @@ export default function Page() {
         { href: '/deck-builder-chantilly-va', label: 'Chantilly deck builder' },
         { href: '/deck-builder-vienna-va', label: 'Vienna deck builder' },
         { href: '/deck-builder-reston-va', label: 'Reston deck builder' },
-        { href: '/composite-decks/centreville', label: 'Composite decks in Centreville' },
         { href: '/composite-decks/fairfax', label: 'Composite decks in Fairfax' },
         { href: '/screened-porches/fairfax', label: 'Screened porch builder in Fairfax' },
       ]}

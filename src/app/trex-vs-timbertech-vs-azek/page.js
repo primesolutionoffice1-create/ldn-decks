@@ -267,7 +267,7 @@ export default function TrexVsTimberTechPage() {
               ['/composite-deck-cost-northern-virginia', 'Composite deck cost and scope planning'],
               ['/trex-deck-cost-monthly-payment', 'Trex deck cost and monthly payment planning'],
               ['/timbertech-azek-deck-cost-northern-virginia', 'TimberTech and Advanced PVC cost planning'],
-              ['/timbertech-decks', 'TimberTech deck planning'],
+              ['/timbertech-decks', 'AZEK and TimberTech deck builder in NoVA'],
               ['/trex-decks', 'Trex deck planning'],
               ['/deck-materials-comparison-virginia', 'Deck materials comparison for Virginia homes'],
               ['/deck-payment-estimator', 'Deck payment estimator'],

@@ -189,7 +189,7 @@ const expansionSections = [
       { label: "EZE-Breeze enclosures", text: "Sliding vinyl panels that look like glass. Convert a screened porch into a three-season room. Open fully for airflow or close for rain and wind protection." },
       { label: "Vaulted ceilings", text: "Cathedral or exposed-beam ceilings that add volume and architectural interest. Beadboard or tongue-and-groove finish options." },
       { label: "Ceiling fans and lighting", text: "Wet-rated ceiling fans, recessed LED downlights, and perimeter rope lighting for evening ambiance. All electrical is pre-wired during framing." },
-      { label: "Outdoor fireplaces", text: "Gas or wood-burning stone fireplaces built into the screened porch for fall and winter use. Requires gas line and additional structural support." },
+      { label: "Outdoor fireplaces", text: "A fireplace may be possible depending on the porch design and the selected appliance. Confirm structural support, clearances, venting, fuel supply and applicable permits before selecting a unit." },
     ]
   },
 ];
@@ -460,6 +460,7 @@ export default function ScreenedPorchBuilderNovaPage() {
         <ul style={{ listStyle: 'none', padding: 0 }}>
           {[
             ['/screened-porch-contractor-loudoun-county', 'Screened porch contractor in Loudoun County'],
+            ['/screened-porch-contractor-arlington-county', 'Screened porch and 3-season room builder in Arlington'],
             ['/screened-porches/fairfax', 'Screened porch builder in Fairfax'],
             ['/screened-porch-contractor-prince-william-county', 'Screened porch contractor in Prince William County'],
             ['/screened-porch-cost-northern-virginia', 'screened porch cost in Northern Virginia'],

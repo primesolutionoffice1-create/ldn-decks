@@ -15,7 +15,7 @@ const LeafIcon = () => (
 );
 
 const LicensedIcon = () => (
-  <svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor" aria-label="Licensed and insured certificate icon">
+  <svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor" aria-label="Contractor license certificate icon">
     <path d="M19 2H5C3.35 2 2 3.35 2 5v14c0 1.65 1.35 3 3 3h14c1.65 0 3-1.35 3-3V5c0-1.65-1.35-3-3-3zm1 17c0 .55-.45 1-1 1H5c-.55 0-1-.45-1-1V5c0-.55.45-1 1-1h14c.55 0 1 .45 1 1v14z"/>
     <path d="M15.5 14c-1.38 0-2.5 1.12-2.5 2.5s1.12 2.5 2.5 2.5 2.5-1.12 2.5-2.5-1.12-2.5-2.5-2.5zm0 3.5c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1zM7 6h10v2H7zM7 10h10v2H7zM7 14h4v2H7z"/>
     <path d="M17 19.5c-.13 0-.26-.05-.35-.15l-1.5-1.5c-.2-.2-.2-.51 0-.71s.51-.2.71 0l1.15 1.15 2.65-2.65c.2-.2.51-.2.71 0s.2.51 0 .71l-3 3c-.1.1-.23.15-.37.15z"/>

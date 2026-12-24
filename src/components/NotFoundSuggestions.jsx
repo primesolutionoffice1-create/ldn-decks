@@ -9,7 +9,7 @@ import Link from 'next/link';
 // likely to be intending. Add new high-value pages here when launched.
 const KNOWN_ROUTES = [
   // Hubs
-  ['/deck-builder-northern-virginia', 'Northern Virginia Deck Builder'],
+  ['/deck-builder-northern-virginia', 'Northern VA Deck Builder by City'],
   ['/deck-builders-loudoun', 'Loudoun County Deck Builder'],
   ['/services', 'Our Services'],
   ['/showcase', 'Project Showcase'],

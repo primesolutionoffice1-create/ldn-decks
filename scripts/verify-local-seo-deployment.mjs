@@ -12,8 +12,11 @@ const FETCH_ORIGIN = (process.env.SEO_AUDIT_ORIGIN || CANONICAL_ORIGIN).replace(
 // 2026-08-07: 22 /blog/deck-builder-*-va posts were 301-redirected to their
 // canonical city pages and removed from the sitemap (cannibalization fix),
 // lowering the intentional canonical total to 355.
+// 2026-11-29: Sterling and Centreville composite, deck-repair, and
+// screened-porch URLs redirect, so those 6 leave the sitemap. The vetted
+// local-service floor drops from 33 (11 cities × 3) to 27 (9 × 3).
 const EXPECTED_SITEMAP_URLS = Number(process.env.EXPECTED_SITEMAP_URLS || 355);
-const EXPECTED_LOCAL_SERVICE_URLS = Number(process.env.EXPECTED_LOCAL_SERVICE_URLS || 33);
+const EXPECTED_LOCAL_SERVICE_URLS = Number(process.env.EXPECTED_LOCAL_SERVICE_URLS || 27);
 const KNOWN_BAD_SITEMAP_URLS = Number(process.env.KNOWN_BAD_SITEMAP_URLS || 260);
 const TIMEOUT_MS = Number(process.env.SEO_DEPLOYMENT_GUARD_TIMEOUT_MS || 12000);
 

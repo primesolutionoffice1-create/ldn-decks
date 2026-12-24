@@ -25,12 +25,22 @@ const MapIcon = () => (
   </svg>
 );
 
-export default function ContactHome({ formType, formLocation, service, pageContext } = {}) {
+export default function ContactHome({
+  formId,
+  formType,
+  formLocation,
+  service,
+  pageContext,
+  submitLabel = 'Get My Free Quote →',
+  messagePlaceholder = 'Tell us about your project (size, materials, photos/repairs, stairs, railings, drainage)...',
+} = {}) {
   const [status, setStatus] = useState(null);
   const submissionGateRef = useRef(createSubmissionGate());
   const resolvedFormType = formType || (pageContext ? 'local_service' : 'homepage');
   const resolvedFormLocation = formLocation || (pageContext ? 'local_service_contact_form' : 'homepage_contact_form');
-  const resolvedService = service || pageContext?.serviceLabel || '';
+  const selectableServices = ['New Decks', 'Deck Replacement', 'Deck Resurfacing', 'Screened Porches', 'Fencing', 'Other'];
+  const requestedService = service || pageContext?.serviceLabel || pageContext?.service || '';
+  const resolvedService = selectableServices.includes(requestedService) ? requestedService : '';
   const restrictLowBudget = ['Deck Replacement', 'Deck Resurfacing'].includes(resolvedService);
   const submit = useLeadSubmit({ formType: resolvedFormType, pageContext });
 
@@ -64,7 +74,7 @@ export default function ContactHome({ formType, formLocation, service, pageConte
             <span className={styles.line}></span>
             <span className={styles.subtext}>Get In Touch</span>
           </div>
-          <h2 className={styles.title}>Ready To Build Your<br/>Dream Deck?</h2>
+          <h2 className={styles.title}>Ready To Build Your<br/>{resolvedService === 'Screened Porches' ? 'Screened Porch?' : 'Dream Deck?'}</h2>
           <p className={styles.description}>
             Reach out to our team of expert craftsmen today. Whether you have a firm plan in mind or need inspiration, we are here to prepare a useful written estimate path for your outdoor project.
           </p>
@@ -97,7 +107,7 @@ export default function ContactHome({ formType, formLocation, service, pageConte
         </div>
 
         <div className={styles.rightCol}>
-            <form onSubmit={handleSubmit} className={styles.contactForm} data-form-location={resolvedFormLocation}>
+            <form id={formId} onSubmit={handleSubmit} className={styles.contactForm} data-form-location={resolvedFormLocation}>
               {/* Honeypot — bots auto-fill every input, real users never see this.
                   Server-side check in sendEmail.js silently accepts then drops. */}
               <input
@@ -161,7 +171,7 @@ export default function ContactHome({ formType, formLocation, service, pageConte
                 </div>
               <div className={styles.formGrid}>
                 <div className={styles.inputGroup}>
-                  <input type="text" name="city" placeholder="City (e.g. Ashburn)" aria-label="Project City" autoComplete="address-level2" />
+                  <input type="text" name="city" defaultValue={pageContext?.city || ''} placeholder="City (e.g. Ashburn)" aria-label="Project City" autoComplete="address-level2" />
                 </div>
                 <div className={styles.inputGroup}>
                   <select name="budgetRange" defaultValue="" aria-label="Approximate Budget Range">
@@ -200,10 +210,10 @@ export default function ContactHome({ formType, formLocation, service, pageConte
                 </div>
               </div>
               <div className={styles.inputGroup}>
-                <textarea name="message" placeholder="Tell us about your project (size, materials, photos/repairs, stairs, railings, drainage)..." rows="5" required aria-label="Project Details"></textarea>
+                <textarea name="message" placeholder={messagePlaceholder} rows="5" required aria-label="Project Details"></textarea>
               </div>
               <button type="submit" disabled={status === "submitting" || status === "success"} className={styles.submitBtn}>
-                {status === "success" ? "Message Received" : status === "submitting" ? "Sending..." : "Get My Free Quote →"}
+                {status === "success" ? "Message Received" : status === "submitting" ? "Sending..." : submitLabel}
               </button>
               <p className={styles.privacyNote}>
                 By submitting, you ask us to contact you about this project. See our{' '}

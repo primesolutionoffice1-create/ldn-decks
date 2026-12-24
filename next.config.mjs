@@ -1,17 +1,57 @@
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { gsc404Redirects } from './src/lib/gsc404Redirects.mjs';
+import { competingCityServiceRedirects } from './src/lib/consolidatedCityUrls.mjs';
+
+const cityServiceRedirects = [
+  ...competingCityServiceRedirects(),
+  { source: '/service/lansdowne', destination: '/deck-builder-lansdowne-va', permanent: true },
+  { source: '/service/broadlands', destination: '/deck-builder-broadlands-va', permanent: true },
+];
+
+// www host rules must stay above the www catch-all so these city URLs
+// reach the deck-builder page in one hop.
+const cityServiceWwwRedirects = cityServiceRedirects.map(({ source, destination }) => ({
+  source,
+  has: [{ type: 'host', value: 'www.ldndecks.com' }],
+  destination: `https://ldndecks.com${destination}`,
+  statusCode: 301,
+}));
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
+
+// Host-specific copies go before the www catch-all so www.ldndecks.com/old
+// lands on the apex target in one hop when this app sees the www host.
+const gscWwwRedirects = gsc404Redirects.map(({ source, destination }) => ({
+  source,
+  has: [{ type: 'host', value: 'www.ldndecks.com' }],
+  destination: `https://ldndecks.com${destination}`,
+  statusCode: 301,
+}));
+
+const gscPathRedirects = gsc404Redirects.map(({ source, destination }) => ({
+  source,
+  destination,
+  statusCode: 301,
+}));
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   trailingSlash: false,
+  // Next otherwise inserts `/:path+/` -> `/:path+` at the front of redirects().
+  // That 308 runs before every legacy rule, so /old/ becomes /old and then the
+  // real destination (two hops). Skipping it lets each rule match /old and
+  // /old/ itself — Next makes the trailing slash optional on redirect sources.
+  // The same strip is appended at the end of redirects() for every other URL.
+  skipTrailingSlashRedirect: true,
   outputFileTracingRoot: __dirname,
   turbopack: {
     root: __dirname,
   },
   async redirects() {
     return [
+      ...gscWwwRedirects,
+      ...cityServiceWwwRedirects,
       { source: '/review-request', destination: 'https://ldndecks.com/review', statusCode: 301 },
       // Primary Domain Normalization (www -> non-www)
       // Moving this to the top ensures 1-hop redirection for Googlebot.
@@ -152,6 +192,8 @@ const nextConfig = {
       { source: '/blog/deck-builder-herndon-va', destination: '/deck-builder-herndon-va', permanent: true },
       { source: '/blog/deck-builder-great-falls-va', destination: '/deck-builder-great-falls-va', permanent: true },
       { source: '/blog/deck-builder-centreville-va', destination: '/deck-builder-centreville-va', permanent: true },
+      { source: '/blog/deck-builder-annandale-va', destination: '/deck-builder-annandale-va', permanent: true },
+      { source: '/blog/deck-builder-clifton-va', destination: '/deck-builder-clifton-va', permanent: true },
       { source: '/blog/deck-builder-chantilly-va', destination: '/deck-builder-chantilly-va', permanent: true },
       { source: '/blog/deck-builder-fairfax-va', destination: '/deck-builder-fairfax-va', permanent: true },
       { source: '/blog/deck-builder-burke-va', destination: '/deck-builder-burke-va', permanent: true },
@@ -261,6 +303,10 @@ const nextConfig = {
       { source: '/near-you/mclean', destination: '/deck-builder-mclean-va', permanent: true },
       { source: '/near-you/centreville-va', destination: '/deck-builder-centreville-va', permanent: true },
       { source: '/near-you/centreville', destination: '/deck-builder-centreville-va', permanent: true },
+      { source: '/near-you/annandale-va', destination: '/deck-builder-annandale-va', permanent: true },
+      { source: '/near-you/annandale', destination: '/deck-builder-annandale-va', permanent: true },
+      { source: '/near-you/clifton-va', destination: '/deck-builder-clifton-va', permanent: true },
+      { source: '/near-you/clifton', destination: '/deck-builder-clifton-va', permanent: true },
 
       // Prince William County Cities
       { source: '/near-you/manassas-va', destination: '/deck-builder-manassas-va', permanent: true },
@@ -291,6 +337,8 @@ const nextConfig = {
       { source: '/near-you/fairfax-county/herndon', destination: '/deck-builder-herndon-va', permanent: true },
       { source: '/near-you/fairfax-county/mclean', destination: '/deck-builder-mclean-va', permanent: true },
       { source: '/near-you/fairfax-county/centreville', destination: '/deck-builder-centreville-va', permanent: true },
+      { source: '/near-you/fairfax-county/annandale', destination: '/deck-builder-annandale-va', permanent: true },
+      { source: '/near-you/fairfax-county/clifton', destination: '/deck-builder-clifton-va', permanent: true },
       { source: '/near-you/fairfax-county/chantilly', destination: '/deck-builder-chantilly-va', permanent: true },
       { source: '/near-you/fairfax-county/falls-church', destination: '/deck-builder-falls-church-va', permanent: true },
       { source: '/near-you/fairfax-county/burke', destination: '/deck-builder-burke-va', permanent: true },
@@ -341,7 +389,7 @@ const nextConfig = {
       { source: '/top-decks-build-near-you/deck-builder-in-great-falls', destination: '/deck-builder-great-falls-va', permanent: true },
       { source: '/top-decks-build-near-you/deck-builder-in-lorton', destination: '/deck-builder-lorton-va', permanent: true },
       { source: '/top-decks-build-near-you/deck-builder-in-tysons', destination: '/deck-builder-tysons-va', permanent: true },
-      { source: '/top-decks-build-near-you/deck-builder-in-annandale', destination: '/near-you/fairfax-county/annandale', permanent: true },
+      { source: '/top-decks-build-near-you/deck-builder-in-annandale', destination: '/deck-builder-annandale-va', permanent: true },
 
       // Prince William County cities
       { source: '/top-decks-build-near-you/deck-builder-in-manassas', destination: '/deck-builder-manassas-va', permanent: true },
@@ -415,6 +463,17 @@ const nextConfig = {
       { source: '/service/one-loudoun', destination: '/deck-builder-one-loudoun-va', permanent: true },
       { source: '/service/stafford', destination: '/deck-builder-stafford-va', permanent: true },
 
+      // Competing city-service copies for the 14 deck-builder pages.
+      // Composite copies land on that city's deck-builder page. Deck-repair
+      // copies land on /services/deck-repair. Screened-porch copies land on
+      // the Fairfax, Loudoun, or Northern Virginia porch page. Cascades is
+      // not sent to Sterling. Broadlands, Lansdowne, and One Loudoun are not
+      // sent to Ashburn. Fairfax Station is not included.
+      // PR #264 (open) only adds /deck-builder-sterling, a different source.
+      // /service/lansdowne and /service/broadlands were the two dedicated
+      // deck-builder cities still missing from the /service/ list above.
+      ...cityServiceRedirects,
+
       // Legacy WordPress image redirects (broken 404s from old WP upload paths)
       { source: '/wp-content/uploads/2024/09/ldndecks-logo-new-e1731874431860.webp', destination: '/ldndecks-logo.webp', permanent: true },
       { source: '/wp-content/uploads/2024/09/ldndecks-logo-new.png', destination: '/ldndecks-logo.webp', permanent: true },
@@ -464,10 +523,19 @@ const nextConfig = {
       { source: '/custom-fence-heavy-gate-falls-church-va', destination: '/showcase/fence-gate-falls-church', permanent: true },
       { source: '/deck-ledger-board-flashing', destination: '/education/ledger-board-flashing-deck-attachment-virginia', permanent: true },
 
+      // GSC 404 history (2026-11-27). Exact paths only. High, medium, and the
+      // one low-confidence Yorkshire URL. /drafts and the orphaned wp-content
+      // images are intentionally absent — they stay 410 / 403.
+      ...gscPathRedirects,
 
       // Single-hop www → non-www canonical redirect
       // Eliminates 2-hop chain: http://www → https://www → https://non-www
       // Now: http://www → https://non-www (1 hop)
+
+      // Trailing-slash strip for URLs that are not redirect sources above.
+      // Must stay last. With skipTrailingSlashRedirect, earlier rules already
+      // match their own /path and /path/ forms in one hop.
+      { source: '/:path+/', destination: '/:path+', permanent: true },
     ];
   },
   async headers() {

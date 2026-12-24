@@ -4,6 +4,7 @@ import { Analytics } from "@vercel/analytics/react";
 import "./variables.css";
 import "./globals.css";
 import Script from "next/script";
+import XappChatWidget from "@/components/XappChatWidget";
 import StructuredData from "../components/StructuredData";
 import WebVitalsReporter from "../components/WebVitalsReporter";
 import MetaPixelRouteTracker from "@/components/MetaPixelRouteTracker";
@@ -83,6 +84,7 @@ export default function RootLayout({ children }) {
         {CLARITY_PROJECT_ID && <link rel="dns-prefetch" href="https://www.clarity.ms" />}
         <link rel="dns-prefetch" href="https://cdn.callrail.com" />
         
+        {process.env.AGENT_SEARCH_ENABLED === 'true' && <link rel="search" type="text/markdown" href="https://ldndecks.com/.well-known/search?q={searchTerms}" title="Loudoun Decks public search" />}
         {/* AI content discovery — llms.txt standard */}
         <link rel="alternate" type="text/plain" href="https://ldndecks.com/llms.txt" title="LLM content index" />
         <link rel="alternate" type="text/plain" href="https://ldndecks.com/llms-full.txt" title="LLM full content" />
@@ -184,11 +186,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <OpenAIMeasurement />
                     <ConsentBanner />
         </ContactProvider>
-        <Script
-          id="xapp-widget"
-          src="https://widget.xapp.ai/xapp-chat-widget.js?key=ab9437fd-cfae-4e99-8d67-5ba6dd4a0f5d"
-          strategy="afterInteractive"
-        />
+        <XappChatWidget />
         {/* CallRail dynamic number insertion. CallRail requires the swap
             tag on every page, immediately before </body>. next/script
             afterInteractive runs after hydration, then this loader appends
