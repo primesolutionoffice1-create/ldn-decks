@@ -21,14 +21,14 @@ const PATH = '/deck-builder-fairfax-station-va';
 export const metadata = buildMetadata({
   path: PATH,
   title: 'Deck Builder & Screened Porches in Fairfax Station, VA',
-  description: 'Premium deck builder in Fairfax Station, VA for wooded lots, South Run, Crosspointe, Barrington, composite decks, screened porches, deck replacement, and Fairfax County permits.',
+  description: 'Plan a composite deck replacement or screened porch in Fairfax Station, VA. Discuss your existing structure, wooded-lot access and a written estimate.',
   image: '/social/deck-builder-fairfax-va-social.png',
 });
 
 const faqs = [
   {
     q: 'How much does a composite deck cost in Fairfax Station?',
-    a: 'Most Fairfax Station composite deck projects start around a written estimate for a serious replacement and are priced in a written estimate when the scope includes a larger footprint, stairs, lighting, premium railings, screened porch work, or complex wooded-lot access. The best estimate comes after checking the existing framing, ledger, footings, site slope, and permit requirements.',
+    a: 'Two decks of the same size can cost different amounts. A sloped lot may require longer stairs, and limited access between trees can change how materials reach the yard. For a written estimate, share the approximate dimensions, a photo of the stairs and a view of the yard. We check the existing structure on site before pricing what can stay and what needs replacing.',
   },
   {
     q: 'Do Fairfax Station deck projects need Fairfax County permits?',
@@ -118,7 +118,7 @@ export default function FairfaxStationDeckBuilderPage() {
         dateModified="2026-11-01"
         url={`https://ldndecks.com${PATH}`}
         name="Deck Builder & Screened Porches in Fairfax Station, VA"
-        description="Premium deck builder in Fairfax Station, VA for wooded lots, South Run, Crosspointe, Barrington, composite decks, screened porches, deck replacement, and Fairfax County permits."
+        description="Plan a composite deck replacement or screened porch in Fairfax Station, VA. Discuss your existing structure, wooded-lot access and a written estimate."
         speakable
       />
 
@@ -158,7 +158,7 @@ export default function FairfaxStationDeckBuilderPage() {
           <div style={{ borderLeft: '4px solid var(--color-primary)', background: '#fff8f1', padding: '1.25rem 1.5rem', borderRadius: 6, marginBottom: '2rem' }}>
             <strong style={{ display: 'block', marginBottom: '0.5rem', fontSize: '1.05rem' }}>Quick Answer</strong>
             <p style={{ margin: 0, lineHeight: 1.7 }} data-speakable>
-              Fairfax Station deck projects should be planned as premium structural work, not basic deck add-ons. Most serious composite deck replacements start around a written estimate, with larger wooded-lot, screened porch, railing, lighting, and outdoor living scopes often reaching the amount in a written estimate. The key steps are confirming Fairfax County permit needs, checking the existing structure, planning drainage and access, and choosing materials that handle shade, moisture, and tree debris.
+              Can you keep the frame and replace just the boards? On one Fairfax Station project, a planned repair became a full rebuild. Before choosing new decking, compare what each option includes for the frame, stairs and railings.
             </p>
           </div>
 

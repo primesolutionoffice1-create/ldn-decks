@@ -140,7 +140,7 @@ export function getLeadAttributionContext() {
   const context = captureAttributionContext();
   if (!context) return {};
   const utm = getUtmParams();
-  const resolved = resolveLeadAttribution({ source: utm.utm_source, medium: utm.utm_medium, referrer: context.referrer, consent: true, basis: context.touch ? context.basis : 'legacy_cookie' });
+  const resolved = resolveLeadAttribution({ source: utm.utm_source, medium: utm.utm_medium, campaign: utm.utm_campaign, referrer: context.referrer, consent: true, basis: context.touch ? context.basis : 'legacy_cookie' });
   return { arrival_referrer: context.referrer || '', arrival_campaign: context.arrival?.campaign || 'unknown', arrival_channel: context.arrival?.channel || 'unknown', arrival_observed: context.arrival_recorded === true, attribution_channel: resolved.channel, attribution_basis: resolved.basis, campaign: safeCampaign(utm.utm_campaign), first_landing_path: safePagePath(context.first_landing_path), submit_page_path: safePagePath(window.location.href) };
 }
 export function claimChatGPTArrival() {
@@ -148,7 +148,7 @@ export function claimChatGPTArrival() {
   if (!context || context.arrival_recorded) return null;
   // Persisted campaign cookies alone do not establish a new paid arrival.
   const utm = context.touch || {};
-  const resolved = resolveLeadAttribution({ source: utm.utm_source, medium: utm.utm_medium, referrer: context.referrer, consent: true });
+  const resolved = resolveLeadAttribution({ source: utm.utm_source, medium: utm.utm_medium, campaign: utm.utm_campaign, referrer: context.referrer, consent: true });
   if (!resolved.channel.startsWith('chatgpt_')) return null;
   context.arrival_recorded = true;
   context.arrival = { channel: resolved.channel, campaign: safeCampaign(utm.utm_campaign), first_landing_path: safePagePath(context.first_landing_path) };
