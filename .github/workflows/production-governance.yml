@@ -41,6 +41,9 @@ jobs:
       - name: Lint
         run: npm run lint
 
+      - name: Unit and component tests
+        run: npm run test:cta
+
       - name: Build
         run: npm run build
 

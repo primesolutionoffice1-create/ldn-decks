@@ -122,6 +122,7 @@
         "verify:blog-routes": "node scripts/verify-blog-routes.mjs",
         "verify:audit-fixes": "node scripts/verify-audit-fixes.mjs",
         "test:gsc-redirects": "node --test scripts/gsc-404-redirects.test.mjs",
+        "test:cta": "node --import ./scripts/jsx-test-register.mjs --test src/lib/articleCtaSlots.test.mjs src/lib/leadRequestMessage.test.mjs src/components/LeadRequestMessageInput.test.mjs src/components/InlineEstimateCta.test.mjs src/components/PaidSearchLeadForm.message.test.mjs",
         "verify:gsc-redirects": "node scripts/verify-gsc-404-redirects.mjs"
     },
     "dependencies": {

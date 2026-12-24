@@ -11,6 +11,8 @@ import CallLink from '@/components/CallLink';
 import NamedAuthor from '@/components/NamedAuthor';
 import GuideCommercialLinks from '@/components/GuideCommercialLinks';
 import MidArticleCta from '@/components/MidArticleCta';
+import InlineEstimateCta from '@/components/InlineEstimateCta';
+import { articleCtaIndexes } from '@/lib/articleCtaSlots';
 import JsonLd from '@/components/JsonLd';
 import { BUSINESS, FOUNDER_ID, ORG_ID, WEBSITE_ID } from '@/lib/business';
 import styles from './BlogContent.module.css';
@@ -197,18 +199,7 @@ export default async function SingleBlogPage({ params }) {
 
   // Pre-split the content by double newline to render paragraphs cleanly
   const paragraphs = post.content.split('\n\n');
-
-  // Mid-article CTA slot: the H2 boundary nearest the article midpoint, so
-  // the aside lands between sections instead of splitting one. Short posts
-  // (under 16 blocks) skip it — the conclusionBox is close enough there.
-  const h2Indexes = paragraphs
-    .map((para, i) => (para.startsWith('## ') ? i : -1))
-    .filter((i) => i > 0);
-  const midCtaIdx = paragraphs.length >= 16 && h2Indexes.length
-    ? h2Indexes.reduce((best, i) =>
-        Math.abs(i - paragraphs.length / 2) < Math.abs(best - paragraphs.length / 2) ? i : best,
-      h2Indexes[0])
-    : -1;
+  const { inlineIndex, midIndex: midCtaIdx } = articleCtaIndexes(post.content, post.slug);
 
   const postDate = new Date(post.date);
   const postModifiedDate = new Date(post.dateModified || post.date);
@@ -273,6 +264,7 @@ export default async function SingleBlogPage({ params }) {
                  if (para.startsWith('## ')) {
                    return (
                      <React.Fragment key={idx}>
+                       {idx === inlineIndex && <InlineEstimateCta pageSlug={post.slug} />}
                        {idx === midCtaIdx && <MidArticleCta />}
                        <h2 style={{ marginTop: '40px', marginBottom: '20px', color: '#111' }}>{para.replace('## ', '')}</h2>
                      </React.Fragment>
