@@ -303,6 +303,7 @@ export default function DeckRepairPage() {
             'Ask for damage photos, scope, exclusions and written change-order terms.',
           ]}
           links={[
+            { href: '/blog/deck-repair-or-rebuild-fairfax-station', label: 'See what changed the repair plan on a Fairfax Station deck' },
             { href: '/deck-resurfacing-vs-replacement', label: 'Resurface vs replace' },
             { href: '/services/deck-replacement', label: 'Deck replacement' },
             { href: '/deck-safety-inspection-checklist', label: 'Deck safety checklist' },

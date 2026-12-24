@@ -172,10 +172,19 @@ export default function DeckBuilderLeesburgPage() {
         image2="/images/img37.jpeg"
       />
       <CityLeadFormSection
+        formIntro="Request a written estimate for your Leesburg deck replacement, composite deck or screened porch. Have your neighborhood, approximate dimensions and photos of the existing deck ready for the follow-up. If you are unsure about resurfacing versus replacement, tell us what you want to change."
         city="Leesburg"
         county="Loudoun County / Town of Leesburg"
         service="deck replacement, composite deck, or screened porch"
       />
+      <section aria-labelledby="leesburg-frame" style={{ maxWidth: 900, margin: '0 auto 2rem', padding: '0 1.5rem', lineHeight: 1.7 }}>
+        <h2 id="leesburg-frame" style={{ color: 'var(--color-primary)' }}>Keep the frame or replace the deck?</h2>
+        <p>Want to keep your current layout? Start with a frame assessment before choosing new boards. If you want to move the stairs or change the deck footprint, show us the path to your yard and where you’d like the landing. Ask us to separate decking, railings and stairs in your estimate.</p>
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem 1.5rem', marginTop: '1rem', fontWeight: 600, textDecoration: 'underline' }}>
+          <Link href="/deck-repair/leesburg">Explore deck repair in Leesburg</Link>
+          <Link href="/composite-decks/leesburg">Compare composite deck options</Link>
+        </div>
+      </section>
       <PlanningUpdate
         market="Leesburg decks in 2026"
         notes={[
@@ -199,6 +208,8 @@ export default function DeckBuilderLeesburgPage() {
         links={[
           { href: '/deck-permit-loudoun-county-virginia', label: 'Loudoun permit guide' },
           { href: '/lansdowne-hoa-deck-rules', label: 'Lansdowne HOA guide' },
+          { href: '/composite-decks/leesburg', label: 'Composite decks in Leesburg' },
+          { href: '/screened-porches/leesburg', label: 'Screened porches in Leesburg' },
           { href: '/get-estimate', label: 'Get a Leesburg estimate' }
         ]}
       />

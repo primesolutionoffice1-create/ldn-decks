@@ -84,6 +84,7 @@ export default function RootLayout({ children }) {
         {CLARITY_PROJECT_ID && <link rel="dns-prefetch" href="https://www.clarity.ms" />}
         <link rel="dns-prefetch" href="https://cdn.callrail.com" />
         
+        {process.env.AGENT_SEARCH_ENABLED === 'true' && <link rel="search" type="text/markdown" href="https://ldndecks.com/.well-known/search?q={searchTerms}" title="Loudoun Decks public search" />}
         {/* AI content discovery — llms.txt standard */}
         <link rel="alternate" type="text/plain" href="https://ldndecks.com/llms.txt" title="LLM content index" />
         <link rel="alternate" type="text/plain" href="https://ldndecks.com/llms-full.txt" title="LLM full content" />
