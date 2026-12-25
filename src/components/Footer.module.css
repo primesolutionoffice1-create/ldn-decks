@@ -5,13 +5,21 @@
 }
 
 .topFooter {
-  background-color: var(--black); 
-  background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('/footer-bg.jpg');
+  background-color: var(--black);
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
   padding: 100px 0;
   position: relative;
+}
+
+/* The photo is decorative and below the fold. Keep the URL out of the
+   base rule so a phone does not download footer-bg.jpg while the homepage
+   hero is the LCP image. Desktop still gets the same darkened photo. */
+@media screen and (min-width: 769px) {
+  .topFooter {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('/footer-bg.jpg');
+  }
 }
 
 .container {
