@@ -498,9 +498,9 @@ Fairfax County and Prince William County deck-builder pages remain `/near-you/fa
 
 ### Covered Deck Cost Northern Virginia
 - URL: https://ldndecks.com/covered-deck-cost-northern-virginia
-- Content: Loudoun Decks 2026 quoted prices: a roofed or screened porch with an attached open deck about $77,000–$112,500, and a roof-only 10×12 shed roof at $17,013. External benchmarks are not a Loudoun Decks price.
+- Content: Loudoun Decks 2026 quoted prices: a roofed or screened porch with an attached open deck about $77,000–$112,500. The price for a roof-only cover comes from a written estimate after a site visit (https://ldndecks.com/get-estimate). External benchmarks are not a Loudoun Decks price.
 - Intent: Informational/commercial — covered deck budget planning
-- Updated: 2026-05-27
+- Updated: 2026-12-03
 
 ### Ashburn Composite Deck Cost & Financing
 - URL: https://ldndecks.com/ashburn-composite-deck-cost-financing

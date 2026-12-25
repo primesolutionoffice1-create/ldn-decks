@@ -9,13 +9,14 @@ import { buildMetadata } from '@/lib/seo';
 import WebPageSchema from '@/components/WebPageSchema';
 import NamedAuthor from '@/components/NamedAuthor';
 import QuotedPricesBlock from '@/components/QuotedPricesBlock';
-import { OPEN_DECK_QUOTED, PORCH_QUOTED, QUOTE_SOURCE, REVIEWED_ISO } from '@/lib/quotedPrices';
+import { OPEN_DECK_QUOTED, PORCH_QUOTED, QUOTE_SOURCE } from '@/lib/quotedPrices';
+import { ESTIMATE_URL } from '@/components/linkEstimateUrl';
 
 const PAGE_PATH = '/porch-vs-deck-which-should-you-build';
 const PAGE_TITLE = 'Porch vs Deck: Which Should You Build? (NoVA Cost & Use)';
 const PAGE_DESCRIPTION = 'Compare an open deck and a screened porch in Northern Virginia. Loudoun Decks 2026 quoted prices lead; external cost benchmarks are labeled below.';
 const PAGE_URL = 'https://ldndecks.com/porch-vs-deck-which-should-you-build';
-const REVIEWED = REVIEWED_ISO;
+const REVIEWED = '2026-12-03';
 
 const deckBenchmark = `${QUOTE_SOURCE} ${OPEN_DECK_QUOTED} External benchmarks: for a simple, low-height composite deck with standard railing and without complex stairs or elevation, installed cost is about $35–$80 per square foot (RemodelCalculators, reviewed October 11, 2026, https://remodelcalculators.com/deck-cost ; Angi lists $30–$60 per square foot for deck construction, updated September 24, 2026, https://www.angi.com/articles/how-much-does-it-cost-build-deck.htm). For 300 sq ft that external rate is about $10,500–$24,000. These external figures are not Loudoun Decks prices.`;
 
@@ -70,9 +71,15 @@ function LinkedText({ text }) {
     if (match.index > last) nodes.push(text.slice(last, match.index));
     const url = match[0];
     nodes.push(
-      <a key={`${i}-${url}`} href={url} target="_blank" rel="noopener noreferrer" style={S.link}>
-        {url}
-      </a>
+      url === ESTIMATE_URL ? (
+        <Link key={`${i}-${url}`} href="/get-estimate" style={S.link}>
+          {url}
+        </Link>
+      ) : (
+        <a key={`${i}-${url}`} href={url} target="_blank" rel="noopener noreferrer" style={S.link}>
+          {url}
+        </a>
+      )
     );
     last = match.index + url.length;
     i += 1;

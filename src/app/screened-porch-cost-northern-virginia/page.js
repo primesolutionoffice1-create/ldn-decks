@@ -11,11 +11,12 @@ import { buildMetadata } from '@/lib/seo';
 import WebPageSchema from '@/components/WebPageSchema';
 import { PLANNING_DISCLAIMER, SCREENED_PORCH_ANGI_URL, SCREENED_PORCH_HOMEADVISOR_URL } from '@/lib/externalPlanningRanges';
 import QuotedPricesBlock from '@/components/QuotedPricesBlock';
-import { REVIEWED_ISO, REVIEWED_LABEL } from '@/lib/quotedPrices';
+import { ROOF_ONLY_PUBLIC_CTA } from '@/lib/quotedPrices';
+import { linkEstimateUrl } from '@/components/linkEstimateUrl';
 
 const PORCH_PRICE_BLOCK =
-  'A roofed or screened porch with an attached open deck was $77,000–$112,500. A roof-only 10×12 was $17,013.';
-const description = 'Loudoun Decks 2026 quoted prices: a roofed or screened porch with an attached open deck was $77,000–$112,500. A roof-only 10×12 was $17,013. External benchmarks are labeled below. A written estimate is the only project price.';
+  `A roofed or screened porch with an attached open deck was $77,000–$112,500. ${ROOF_ONLY_PUBLIC_CTA}`;
+const description = `Loudoun Decks 2026 quoted prices: a roofed or screened porch with an attached open deck was $77,000–$112,500. ${ROOF_ONLY_PUBLIC_CTA} External benchmarks are labeled below. A written estimate is the only project price.`;
 const porchAnswer = `${PORCH_PRICE_BLOCK} Loudoun Decks 2026 quoted prices (Sep–Oct 2026 quotes); your written estimate is the only price.`;
 
 export const metadata = buildMetadata({
@@ -28,7 +29,7 @@ export const metadata = buildMetadata({
 const faqs = [
   { q: 'How much does a screened porch cost in Northern Virginia?', a: porchAnswer },
   { q: 'Is a screened porch worth it?', a: 'Resale recovery is not a fixed percentage. The 2025 Cost vs Value report does not include a screened porch category, so this page does not publish an ROI figure. Loudoun Decks prices each porch in a written estimate.' },
-  { q: 'Can you add screens to an existing deck?', a: 'Often yes, if the framing supports the added weight. A roofed or screened porch with an attached open deck was $77,000–$112,500 in Loudoun Decks\' recent written quotes (September–October 2026). A roof-only 10×12 was $17,013. Those are quoted prices, not guarantees. National planning figures for screening an existing covered porch are in the external benchmark table below and are not a Loudoun Decks price. We inspect before quoting. The written estimate after a site visit is the only project price.' },
+  { q: 'Can you add screens to an existing deck?', a: `Often yes, if the framing supports the added weight. A roofed or screened porch with an attached open deck was $77,000–$112,500 in Loudoun Decks' recent written quotes (September–October 2026). ${ROOF_ONLY_PUBLIC_CTA} Those are quoted prices, not guarantees. National planning figures for screening an existing covered porch are in the external benchmark table below and are not a Loudoun Decks price. We inspect before quoting. The written estimate after a site visit is the only project price.` },
   { q: 'What are EZE-Breeze windows?', a: 'Vinyl panels that convert a screened porch into a 3-season room. Slide up for airflow, close for wind and rain protection. EZE-Breeze was part of some roofed porch quotes inside the $77,000–$112,500 porch-and-deck set from September–October 2026. That is not a separate price and not a guarantee. The written estimate after a site visit is the only project price.' },
 ];
 
@@ -48,7 +49,7 @@ export default function ScreenedPorchCostPage() {
   return (
     <>
       <JsonLd data={faqSchema} />
-      <WebPageSchema dateModified={REVIEWED_ISO} url="https://ldndecks.com/screened-porch-cost-northern-virginia" name="2026 Screened Porch Cost NoVA | Pricing Scenarios" description={description} speakable />
+      <WebPageSchema dateModified="2026-12-03" url="https://ldndecks.com/screened-porch-cost-northern-virginia" name="2026 Screened Porch Cost NoVA | Pricing Scenarios" description={description} speakable />
 
       <section style={{ background: 'var(--color-dark)', color: '#fff', padding: '4rem 0' }}>
         <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
@@ -61,12 +62,12 @@ export default function ScreenedPorchCostPage() {
       <section style={{ background: '#fff3e0', borderLeft: '4px solid var(--color-primary)', padding: '1.5rem 0' }} data-speakable="true">
         <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
           <p style={{ fontWeight: 600, marginBottom: '0.5rem' }}>Quick Answer:</p>
-          <p data-speakable>{porchAnswer}</p>
+          <p data-speakable>{linkEstimateUrl(porchAnswer, 'quick')}</p>
         </div>
       </section>
 
       <section style={{ maxWidth: 900, margin: '0 auto', padding: '1.5rem 1.5rem 0' }}>
-        <NamedAuthor context="Loudoun, Fairfax, and Prince William counties" lastUpdated={REVIEWED_LABEL} />
+        <NamedAuthor context="Loudoun, Fairfax, and Prince William counties" lastUpdated="2026-12-03" />
       </section>
 
       <article style={{ padding: '4rem 0' }}>
@@ -169,7 +170,7 @@ export default function ScreenedPorchCostPage() {
           {faqs.map((faq) => (
             <details key={faq.q} style={{ border: '1px solid #e5e5e5', borderRadius: 8, padding: '1.25rem', marginBottom: '0.75rem' }}>
               <summary style={{ fontWeight: 600, cursor: 'pointer', fontSize: '1.05rem' }}>{faq.q}</summary>
-              <p style={{ marginTop: '1rem', lineHeight: 1.7, color: '#555' }}>{faq.a}</p>
+              <p style={{ marginTop: '1rem', lineHeight: 1.7, color: '#555' }}>{linkEstimateUrl(faq.a, faq.q)}</p>
             </details>
           ))}
 
