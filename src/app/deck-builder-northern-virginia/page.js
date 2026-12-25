@@ -21,27 +21,28 @@ import { buildMetadata } from '@/lib/seo';
 
 const PAGE_TITLE = 'Northern VA Deck Builder by City | Loudoun Decks';
 const PAGE_DESCRIPTION = 'Find your city: Loudoun, Fairfax, Prince William, Arlington and Stafford. Virginia Class A contractor, DPOR #2705191673. Call (571) 655-7207 or request a written estimate.';
+const META_DESCRIPTION = 'Deck builder for Loudoun, Fairfax, Prince William, Arlington and Stafford. Virginia Class A, DPOR #2705191673. Call (571) 655-7207 for a written estimate.';
 
 const metadataBase = buildMetadata({
   path: '/deck-builder-northern-virginia',
   title: PAGE_TITLE,
-  description: PAGE_DESCRIPTION,
+  description: META_DESCRIPTION,
   image: '/social/deck-builder-northern-virginia-social.png',
 });
 
 export const metadata = {
   ...metadataBase,
   title: PAGE_TITLE,
-  description: PAGE_DESCRIPTION,
+  description: META_DESCRIPTION,
   openGraph: {
     ...metadataBase.openGraph,
     title: PAGE_TITLE,
-    description: PAGE_DESCRIPTION,
+    description: META_DESCRIPTION,
   },
   twitter: {
     ...metadataBase.twitter,
     title: PAGE_TITLE,
-    description: PAGE_DESCRIPTION,
+    description: META_DESCRIPTION,
   },
 };
 
