@@ -30,6 +30,7 @@ const SOURCE_TAGS = {
   Website: 'source-website',
   'Website Form': 'source-website',
   'Local SEO city page': 'source-local-seo',
+  'Google Ads Deck Replacement': 'source-google-search',
   Other: 'source-other',
 };
 

@@ -1,0 +1,288 @@
+.page {
+  min-height: 100vh;
+  background: #ffffff;
+  color: #13202a;
+  padding-bottom: 8.5rem;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  max-width: 1180px;
+  min-height: 78px;
+  margin: 0 auto;
+  padding: 0.5rem 1.25rem;
+}
+
+.brand img {
+  width: 118px;
+  height: auto;
+}
+
+.headerCall,
+.heroCall {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  border-radius: 6px;
+  background: #c8491b;
+  color: #ffffff;
+  font-weight: 800;
+  padding: 0.7rem 1rem;
+  text-decoration: none;
+}
+
+.hero {
+  background: #14232d;
+  color: #ffffff;
+}
+
+.heroInner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(320px, 0.95fr);
+  align-items: start;
+  gap: 2.5rem;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 2.4rem 1.25rem 2.6rem;
+}
+
+.eyebrow {
+  margin: 0 0 0.7rem;
+  color: #ef7b50;
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: clamp(2rem, 4.4vw, 3.4rem);
+  line-height: 1.08;
+}
+
+.lead {
+  margin: 1rem 0 0;
+  color: #d5dde2;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+.heroCall {
+  margin-top: 1.2rem;
+}
+
+.area {
+  margin: 0.9rem 0 0;
+  color: #b9c5cc;
+  font-size: 0.9rem;
+}
+
+.formWrap {
+  width: 100%;
+}
+
+.section,
+.trust {
+  padding: 3rem 0;
+}
+
+.trust {
+  background: #f5f7f8;
+}
+
+.sectionInner {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+.section h2,
+.trust h2,
+.finalCta h2 {
+  margin: 0 0 0.8rem;
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  line-height: 1.2;
+}
+
+.sectionLead {
+  margin: 0 0 1.2rem;
+  color: #3d4c56;
+  line-height: 1.6;
+}
+
+.tableWrap {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+}
+
+.table th,
+.table td {
+  border: 1px solid #d9e0e5;
+  padding: 0.85rem 0.9rem;
+  text-align: left;
+  vertical-align: top;
+  line-height: 1.5;
+}
+
+.table thead th {
+  background: #14232d;
+  color: #fff;
+}
+
+.table tbody th {
+  width: 18%;
+  background: #f5f7f8;
+}
+
+.compareCards {
+  display: none;
+}
+
+.trustGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.9rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.trustGrid li {
+  display: grid;
+  gap: 0.35rem;
+  padding: 1rem;
+  border: 1px solid #d9e0e5;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.trustGrid span {
+  color: #4b5b66;
+  line-height: 1.45;
+}
+
+.finalCta {
+  background: #eef3f1;
+  border-top: 1px solid #dfe7e3;
+}
+
+.finalInner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 2.4rem 1.25rem;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 1.25rem;
+  color: #60707b;
+  font-size: 0.85rem;
+}
+
+.footer div {
+  display: flex;
+  gap: 1rem;
+}
+
+.footer a {
+  color: #25343e;
+  font-weight: 700;
+}
+
+@media (max-width: 900px) {
+  .heroInner,
+  .trustGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .heroInner {
+    gap: 0.9rem;
+    padding-top: 0.9rem;
+    padding-bottom: 11.5rem;
+  }
+
+  .formWrap {
+    order: -1;
+  }
+
+  .hero h1 {
+    font-size: 1.7rem;
+  }
+
+  .lead,
+  .area {
+    display: none;
+  }
+}
+
+@media (max-width: 720px) {
+  .tableWrap {
+    display: none;
+  }
+
+  .compareCards {
+    display: grid;
+    gap: 0.8rem;
+  }
+
+  .compareCards article {
+    padding: 1rem;
+    border: 1px solid #d9e0e5;
+    border-radius: 8px;
+    background: #fff;
+  }
+
+  .compareCards h3 {
+    margin: 0 0 0.5rem;
+    font-size: 1.05rem;
+  }
+
+  .compareCards p {
+    margin: 0 0 0.45rem;
+    line-height: 1.5;
+  }
+}
+
+@media (max-width: 620px) {
+  .header,
+  .heroInner,
+  .sectionInner,
+  .finalInner,
+  .footer {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .headerCall {
+    font-size: 0.86rem;
+    padding: 0.65rem 0.75rem;
+  }
+
+  .finalInner,
+  .footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .heroCall {
+    width: 100%;
+  }
+}
