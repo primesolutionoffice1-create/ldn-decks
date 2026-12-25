@@ -51,7 +51,7 @@ Google Ads Editor imports structure well, but these settings should be confirmed
 - Campaigns and ads remain paused until real-lead validation and Google Ads diagnostics are complete.
 - GTM Version 25 is live per `docs/tracking-audit/FINAL-ATTRIBUTION-SIGNOFF.md`, but campaigns should still stay paused until 5-10 real leads and Google Ads Enhanced Conversions diagnostics are reviewed.
 - GBP location asset is connected.
-- Call asset schedule is Monday-Friday, 8am-6pm.
+- Call asset schedule is Monday-Saturday, 8am-6pm. Sunday is closed.
 - Shared negative list is attached to all Search campaigns.
 - Repair/refinishing/restoration negatives are attached at the Composite campaign level.
 - Replacement + Resurfacing keeps replacement/resurface intent open, but blocks refinishing, staining, pressure-washing, small-repair, and observed competitor queries.

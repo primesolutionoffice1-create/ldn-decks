@@ -48,7 +48,7 @@ old_path,status,gsc_impressions,proposed_target,confidence,note
 /paver-vs-patio-northern-virginia,404,1,/paver-vs-flagstone-patio-northern-virginia,high,Live slug inserts 'flagstone'.
 /porch-repair-vs-replacement-costs-inspection-in-nova,404,1,/porch-repair-vs-replacement-northern-virginia,high,Same repair-vs-replacement guide; live slug uses northern-virginia.
 /screened-porch-northern-virginia,404,2,/screened-porch-builder-northern-virginia,high,Generic service slug; live builder page is the closest sitemap match.
-/screened-porches-in-clifton-va,404,1,/screened-porch-contractor-fairfax-county,medium,No Clifton screened-porch page; Clifton is in Fairfax County. Alternate location post: /blog/deck-builder-clifton-va.
+/screened-porches-in-clifton-va,404,1,/screened-porch-contractor-fairfax-county,medium,No Clifton screened-porch page; Clifton is in Fairfax County. Alternate location page: /deck-builder-clifton-va.
 /screened-porth-builder-northern-virginia,404,1,/screened-porch-builder-northern-virginia,high,Typo: 'porth' instead of 'porch'.
 /services/porches/front-porches,404,1,/services/porches/front-porch,high,Plural 'front-porches' vs live singular.
 /trex-timbertech-azek,404,1,/trex-vs-timbertech-vs-azek,high,Missing the 'vs' words in the live comparison slug.
