@@ -66,7 +66,7 @@ forbid(home, 'With Platinum installer');
 forbid(home, '10+ years');
 forbid(home, 'two offices');
 
-requireIncludes(warranty, 'does not state a TrexPro');
+requireIncludes(warranty, 'does not state a contractor-program level');
 forbid(warranty, 'With Platinum installer');
 
 requireIncludes(cost, 'Planning ranges based on external');

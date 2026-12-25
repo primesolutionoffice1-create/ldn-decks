@@ -2,7 +2,7 @@ import React from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { BUSINESS } from '@/lib/business';
-import { TRUST } from '@/lib/trust';
+import { PARTNER_SENTENCE } from '@/lib/partnerBrands';
 import TrustBlock from '@/components/TrustBlock';
 
 // Surfaces a named project lead on commercial service pages.
@@ -12,7 +12,7 @@ import TrustBlock from '@/components/TrustBlock';
 // lastUpdated: optional freshness signal (e.g. "May 2026"). When present,
 // renders a small "Last reviewed/updated" line for AI citation confidence.
 export default function NamedAuthor({ context = 'Northern Virginia', lastUpdated = null }) {
-  const programLabels = TRUST.programs.map((program) => program.label).join(' and ');
+  const programLabels = PARTNER_SENTENCE.replace(/\.$/, '');
 
   return (
     <>

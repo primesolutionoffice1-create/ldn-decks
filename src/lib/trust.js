@@ -4,18 +4,9 @@
 // markup on the business's own pages is not eligible for review stars.
 
 export const TRUST = {
-  programs: [
-    {
-      id: 'trex-platinum-partner',
-      label: 'Trex Platinum Partner',
-      confirmedOn: '2026-10-31',
-    },
-    {
-      id: 'timbertech-certified',
-      label: 'TimberTech Certified',
-      confirmedOn: '2026-10-31',
-    },
-  ],
+  // Manufacturer program tiers stay off the page until a certificate, dealer
+  // ID, or locator listing is on file.
+  programs: [],
   google: {
     // Turn this off to hide the rating slot without removing the config.
     show: true,
