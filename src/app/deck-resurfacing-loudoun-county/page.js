@@ -1,10 +1,9 @@
 import CountyServiceHub from '@/components/CountyServiceHub';
 import { PARTNER_SENTENCE } from '@/lib/partnerBrands';
-import { RESURFACE_QUOTED } from '@/lib/quotedPrices';
 import { buildMetadata } from '@/lib/seo';
 
 const path = '/deck-resurfacing-loudoun-county';
-const description = 'Deck resurfacing in Loudoun County. Loudoun Decks 2026 quoted prices: Trex resurfacing $9,020–$12,678. Written estimate only.';
+const description = 'Deck resurfacing in Loudoun County after a frame inspection. Written estimate only. Call (571) 655-7207.';
 
 export const metadata = buildMetadata({
   path,
@@ -26,11 +25,10 @@ export default function Page() {
       countySlug="loudoun-county"
       areaServedName="Loudoun County, VA"
       question="Who resurfaces decks in Loudoun County?"
-      answer={`Loudoun Decks resurfaces decks in Loudoun County, including Ashburn, Leesburg, Sterling, Cascades, Brambleton, and South Riding, when the frame passes inspection. ${PARTNER_SENTENCE} ${RESURFACE_QUOTED} Call (571) 655-7207 or request a written estimate.`}
-      priceParagraphs={[RESURFACE_QUOTED]}
+      answer={`Loudoun Decks resurfaces decks in Loudoun County, including Ashburn, Leesburg, Sterling, Cascades, Brambleton, and South Riding, when the frame passes inspection. ${PARTNER_SENTENCE} We inspect the frame first and price each project in a written estimate. Call (571) 655-7207 or request a written estimate.`}
       localParagraphs={[
         'Resurfacing replaces the boards and railings on a frame that is sound. Aging decks in Sterling, Cascades, Ashburn, and Leesburg are candidates only after posts, beams, joists, the ledger, and the footings are inspected. A failed frame is a replacement, not a resurface.',
-        'The Trex resurfacing quote in this set was a Chantilly project. Use it as a Northern Virginia quoted range, not as a Loudoun County rate and not as an open-deck per-square-foot rate.',
+        'Loudoun Decks prices each Loudoun County resurfacing project in a written estimate after the frame inspection. Size, stairs, railings, and any needed repairs change the scope.',
       ]}
       permitHref="/deck-permit-loudoun-county-virginia"
       permitLabel="Loudoun County permit guide"
@@ -64,7 +62,7 @@ export default function Page() {
         },
         {
           q: 'How much does deck resurfacing cost in Loudoun County?',
-          a: 'Loudoun Decks 2026 quoted prices: Trex deck resurfacing was $9,020–$12,678 in a recent Chantilly quote. That is a Northern Virginia quoted price, not a Loudoun County rate and not a per-square-foot guarantee. The written estimate after inspection is the only project price.',
+          a: 'Resurfacing cost depends on the deck size, the boards and railings you choose, the stairs, and what the frame inspection finds. Loudoun Decks prices each Loudoun County project in a written estimate after that inspection. Call (571) 655-7207 to request one.',
         },
         {
           q: 'Can every Loudoun County deck be resurfaced?',

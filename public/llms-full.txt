@@ -382,17 +382,17 @@ Fairfax County and Prince William County deck-builder pages remain `/near-you/fa
 
 #### Deck Resurfacing, Loudoun County
 - URL: https://ldndecks.com/deck-resurfacing-loudoun-county
-- Content: Resurfacing when the frame passes inspection. Trex resurfacing quote $9,020–$12,678 was a Chantilly project, not a Loudoun rate.
+- Content: Resurfacing when the frame passes inspection. Loudoun Decks prices each Loudoun County project in a written estimate after that inspection.
 - Updated: 2026-11-01
 
 #### Deck Resurfacing, Fairfax County
 - URL: https://ldndecks.com/deck-resurfacing-fairfax-county
-- Content: Fairfax County resurfacing hub. The Chantilly Trex quote is $9,020–$12,678. A written estimate is the only project price.
+- Content: Fairfax County resurfacing hub. Frame inspection first, then a written estimate.
 - Updated: 2026-11-01
 
 #### Deck Resurfacing, Prince William County
 - URL: https://ldndecks.com/deck-resurfacing-prince-william-county
-- Content: Prince William County resurfacing hub for Woodbridge, Lake Ridge, Gainesville, Haymarket, and Bristow. The quoted range is not a county rate.
+- Content: Prince William County resurfacing hub for Woodbridge, Lake Ridge, Gainesville, Haymarket, and Bristow. Frame inspection first, then a written estimate.
 - Updated: 2026-11-01
 
 ---
