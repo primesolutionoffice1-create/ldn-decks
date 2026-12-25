@@ -93,7 +93,7 @@ export default function RootLayout({ children }) {
             visitor accepts optional tracking. Only then are first-party
             attribution cookies written for offline conversion matching. */}
         <Script id="click-id-capture" strategy="beforeInteractive">
-          {`(function(){try{var u=new URL(window.location.href);var keys=['gclid','gbraid','wbraid','fbclid','msclkid','utm_source','utm_medium','utm_campaign','utm_content','utm_term'];window.__ldnFirstLanding=u.origin+u.pathname;var pending={};keys.forEach(function(k){var v=u.searchParams.get(k);if(v){pending[k]=v;}});window.__ldnPendingAttribution=pending;}catch(e){}})();`}
+          {`(function(){try{var u=new URL(window.location.href);var keys=['gclid','gbraid','wbraid','fbclid','msclkid','rdt_cid','utm_source','utm_medium','utm_campaign','utm_content','utm_term'];window.__ldnFirstLanding=u.origin+u.pathname;var pending={};keys.forEach(function(k){var v=u.searchParams.get(k);if(v){pending[k]=v;}});window.__ldnPendingAttribution=pending;}catch(e){}})();`}
         </Script>
 
         {/* Consent Mode defaults — MUST run before the GTM container script

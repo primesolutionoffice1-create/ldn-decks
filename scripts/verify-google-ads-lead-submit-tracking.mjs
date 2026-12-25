@@ -46,6 +46,11 @@ function loadLeadSubmit({ sendResult, googleAdsCalls = [], eventId = 'event-123'
     getUtmParams() {
       return {};
     },
+    getLeadAttributionContext() {
+      return {};
+    },
+    async sendConfirmedMetaLeadEvent() {},
+    async sendConfirmedRedditLeadEvent() {},
     getOptionalTrackingConsent() {
       return 'declined';
     },

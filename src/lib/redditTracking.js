@@ -1,5 +1,25 @@
-// Reddit receives no form fields or customer match keys from this integration.
+// Reddit Pixel helpers. Match keys stay off the browser pixel; hashed email
+// and phone, when approved, are sent only through the server Conversions API.
 export const REDDIT_PIXEL_ID = 'a2_iwh4hjnt917a';
+
+const VIEW_CONTENT_EXACT = new Set([
+  '/composite-decks',
+  '/screened-porches',
+  '/trex-decks',
+  '/timbertech-decks',
+  '/covered-deck-builder-northern-virginia',
+  '/screened-porch-builder-northern-virginia',
+  '/projects',
+  '/before-and-after',
+  '/deck-cost-calculator',
+  '/trex-vs-timbertech-vs-azek',
+  '/services',
+  '/get-estimate',
+  '/composite-deck-cost-northern-virginia',
+  '/timbertech-azek-deck-cost-northern-virginia',
+  '/monthly-payment-composite-deck-northern-virginia',
+  '/trex-deck-cost-monthly-payment',
+]);
 
 function allowed() {
   if (typeof window === 'undefined' || window.ldnConsentGranted !== true) return false;
@@ -11,7 +31,8 @@ function allowed() {
 
 function state() {
   return window.__ldnReddit || (window.__ldnReddit = {
-    loading: null, ready: false, initialized: false, page: null, leads: new Set(),
+    loading: null, ready: false, initialized: false, page: null, viewContent: null,
+    leads: new Set(), custom: new Set(),
   });
 }
 
@@ -50,6 +71,27 @@ function initialize() {
   }
 }
 
+function sessionSeen(key) {
+  try { return Boolean(window.sessionStorage.getItem(key)); } catch { return false; }
+}
+
+function markSession(key) {
+  try { window.sessionStorage.setItem(key, '1'); } catch {}
+}
+
+export function isRedditViewContentPath(pathname = '') {
+  const path = String(pathname || '').split('?')[0].replace(/\/+$/, '') || '/';
+  if (VIEW_CONTENT_EXACT.has(path)) return true;
+  if (path.startsWith('/services/')) return true;
+  if (path.startsWith('/projects/')) return true;
+  if (path.startsWith('/composite-decks/')) return true;
+  if (path.startsWith('/screened-porches/')) return true;
+  if (/^\/deck-builder-[a-z0-9-]+-va$/.test(path)) return true;
+  if (/^\/(outdoor-living|patios|pergolas|wood-decks|service)\/[a-z0-9-]+$/.test(path)) return true;
+  if (/(^|\/)(.*-)?(cost|calculator|monthly-payment|financing)(-|\/|$)/.test(path)) return true;
+  return false;
+}
+
 export async function trackRedditPageVisit() {
   if (!allowed() || !(await load()) || !allowed()) return false;
   initialize();
@@ -59,6 +101,51 @@ export async function trackRedditPageVisit() {
   window.rdt('track', 'PageVisit');
   s.page = page;
   return true;
+}
+
+export async function trackRedditViewContent() {
+  if (!allowed() || !isRedditViewContentPath(window.location.pathname)) return false;
+  if (!(await load()) || !allowed()) return false;
+  initialize();
+  const s = state();
+  const page = window.location.pathname;
+  if (s.viewContent === page) return false;
+  window.rdt('track', 'ViewContent');
+  s.viewContent = page;
+  return true;
+}
+
+export async function trackRedditCustomEvent(customEventName, { onceKey } = {}) {
+  if (!customEventName || !allowed()) return false;
+  if (!(await load()) || !allowed()) return false;
+  initialize();
+  const s = state();
+  const key = onceKey || '';
+  if (key) {
+    if (s.custom.has(key) || sessionSeen(`ldn_reddit_custom_${key}`)) return false;
+  }
+  window.rdt('track', 'Custom', { customEventName });
+  if (key) {
+    s.custom.add(key);
+    markSession(`ldn_reddit_custom_${key}`);
+  }
+  return true;
+}
+
+export async function trackRedditEstimateFormStart({ formLocation } = {}) {
+  const location = String(formLocation || 'estimate_form').slice(0, 80);
+  const page = typeof window === 'undefined' ? '' : window.location.pathname;
+  return trackRedditCustomEvent('EstimateFormStart', {
+    onceKey: `estimate_form_start_${page}_${location}`,
+  });
+}
+
+export async function trackRedditCalculatorComplete() {
+  return trackRedditCustomEvent('CalculatorComplete', { onceKey: 'calculator_complete' });
+}
+
+export async function trackRedditPhoneClick() {
+  return trackRedditCustomEvent('PhoneClick');
 }
 
 // Called exclusively from the existing server-verified lead_confirmed path.

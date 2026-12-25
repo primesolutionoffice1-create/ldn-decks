@@ -69,9 +69,15 @@ async function captureLeadSubmission(consentValue, receiptStored = true) {
       confirmationOrder.push('receipt');
       return receiptStored;
     },
+    async verifyLeadConfirmation() { return true; },
+    trackLeadConfirmed() { confirmationOrder.push('inline-lead'); },
     async sendConfirmedMetaLeadEvent(_formData, token) {
       assert.equal(token, 'proof', 'the stored confirmation proof must reach the Meta server action');
       confirmationOrder.push('meta');
+    },
+    async sendConfirmedRedditLeadEvent(_formData, token) {
+      assert.equal(token, 'proof', 'the stored confirmation proof must reach the Reddit server action');
+      confirmationOrder.push('reddit');
     },
     async sendContactEmail(formData) {
       submittedFormData = formData;
@@ -222,16 +228,16 @@ for (const consentValue of ['accepted', 'declined']) {
   assert.deepEqual(
     confirmationOrder,
     consentValue === 'accepted'
-      ? ['receipt', 'meta', 'pending', 'navigation']
+      ? ['receipt', 'meta', 'reddit', 'pending', 'navigation']
       : ['receipt', 'pending', 'navigation'],
-    'Meta CAPI may start only after the browser stores the confirmation receipt'
+    'Meta and Reddit CAPI may start only after the browser stores the confirmation receipt'
   );
 }
 const unavailableStorage = await captureLeadSubmission('accepted', false);
 assert.deepEqual(
   unavailableStorage.confirmationOrder,
-  ['receipt'],
-  'Meta CAPI and confirmation navigation must remain suppressed when receipt storage fails'
+  ['receipt', 'inline-lead', 'reddit'],
+  'inline confirmation may send Reddit CAPI after proof verification, while Meta CAPI and navigation stay suppressed'
 );
 assert.equal(unavailableStorage.result.confirmationReady, false);
 
@@ -255,6 +261,11 @@ assert.match(
   leadSubmit,
   /sendConfirmedMetaLeadEvent\(formData,\s*result\.confirmationToken\)/,
   'the client must pass the signed receipt proof to the post-confirmation Meta action'
+);
+assert.match(
+  leadSubmit,
+  /sendConfirmedRedditLeadEvent\(formData,\s*result\.confirmationToken\)/,
+  'the client must pass the signed receipt proof to the post-confirmation Reddit action'
 );
 assert.match(
   sendEmail,
@@ -292,6 +303,7 @@ const sendEmailContext = {
     };
   },
   async sendMetaLeadEvent(lead) { callerMetaEvents.push(lead); return { success: true }; },
+  async sendRedditLeadEvent() { return { success: true }; },
   verifyLeadConfirmationToken(eventId, token) {
     return token === `proof-${eventId}`
       ? { ok: true }
@@ -305,7 +317,7 @@ const sendEmailContext = {
   sanitizeLeadUrl,
 };
 vm.runInNewContext(
-  `${sendEmailSource}\nglobalThis.__sendEmail = { sendContactEmail, sendConfirmedMetaLeadEvent };`,
+  `${sendEmailSource}\nglobalThis.__sendEmail = { sendContactEmail, sendConfirmedMetaLeadEvent, sendConfirmedRedditLeadEvent };`,
   sendEmailContext,
   { filename: 'src/server/sendEmail.js' }
 );
