@@ -91,18 +91,24 @@ export default function RootLayout({ children }) {
         
         {/* Attribution capture — query values stay in page memory until the
             visitor accepts optional tracking. Only then are first-party
-            attribution cookies written for offline conversion matching. */}
+            attribution cookies written for offline conversion matching.
+            Next.js client routing uses history.pushState, which bypasses
+            GTM anchor decoration, so pending click IDs are restored onto
+            same-origin URLs without writing cookies. */}
         <Script id="click-id-capture" strategy="beforeInteractive">
-          {`(function(){try{var u=new URL(window.location.href);var keys=['gclid','gbraid','wbraid','fbclid','msclkid','utm_source','utm_medium','utm_campaign','utm_content','utm_term'];window.__ldnFirstLanding=u.origin+u.pathname;var pending={};keys.forEach(function(k){var v=u.searchParams.get(k);if(v){pending[k]=v;}});window.__ldnPendingAttribution=pending;}catch(e){}})();`}
+          {`(function(){try{var keys=['gclid','gbraid','wbraid','fbclid','msclkid','utm_source','utm_medium','utm_campaign','utm_content','utm_term'];var u=new URL(window.location.href);window.__ldnFirstLanding=u.origin+u.pathname;var pending={};keys.forEach(function(k){var v=u.searchParams.get(k);if(v){pending[k]=v;}});window.__ldnPendingAttribution=pending;function decorate(url){if(url==null||url==='')return url;var store=window.__ldnPendingAttribution||{};if(!keys.some(function(k){return store[k];}))return url;var next=new URL(String(url),window.location.href);if(next.origin!==window.location.origin)return url;var changed=false;keys.forEach(function(k){if(store[k]&&!next.searchParams.get(k)){next.searchParams.set(k,store[k]);changed=true;}});return changed?next.pathname+next.search+next.hash:url;}var push=history.pushState.bind(history);var replace=history.replaceState.bind(history);history.pushState=function(state,title,url){return push(state,title,decorate(url));};history.replaceState=function(state,title,url){return replace(state,title,decorate(url));};}catch(e){}})();`}
         </Script>
 
         {/* Consent Mode defaults — MUST run before the GTM container script
             so tags fire with explicit consent state from the very first event.
             beforeInteractive guarantees this script executes before any
             afterInteractive / lazyOnload script regardless of network order.
-            Optional tracking stays denied until the visitor accepts the CMP. */}
+            Optional tracking stays denied until the visitor accepts the CMP.
+            url_passthrough asks Google tags to keep gclid/gbraid/wbraid on
+            decorated anchors while ad_storage is denied. Next.js client
+            routing still needs the history passthrough above. */}
         <Script id="gtm-consent-defaults" strategy="beforeInteractive">
-          {`window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} try{var c=localStorage.getItem('ldn_cookie_consent');window.ldnConsentGranted=c==='accepted';}catch(e){window.ldnConsentGranted=false;} gtag('consent','default',{'ad_storage':window.ldnConsentGranted?'granted':'denied','ad_user_data':window.ldnConsentGranted?'granted':'denied','ad_personalization':window.ldnConsentGranted?'granted':'denied','analytics_storage':window.ldnConsentGranted?'granted':'denied'});`}
+          {`window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} try{var c=localStorage.getItem('ldn_cookie_consent');window.ldnConsentGranted=c==='accepted';}catch(e){window.ldnConsentGranted=false;} gtag('consent','default',{'ad_storage':window.ldnConsentGranted?'granted':'denied','ad_user_data':window.ldnConsentGranted?'granted':'denied','ad_personalization':window.ldnConsentGranted?'granted':'denied','analytics_storage':window.ldnConsentGranted?'granted':'denied'}); gtag('set','url_passthrough',true);`}
         </Script>
 
         {/* Google Tag Manager — afterInteractive (not lazyOnload) so the
