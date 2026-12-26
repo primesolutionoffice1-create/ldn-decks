@@ -22,7 +22,7 @@ export const metadata = buildMetadata({
 const permitFaqs = [
   {
     q: "How much does a deck permit cost in Loudoun County?",
-    a: "Loudoun County publishes current deck permit fees on its official deck page. Fees can differ by project and jurisdiction, including whether county plan specifications are used, so verify the current amount on that official page before budgeting or filing.",
+    a: "Loudoun County publishes current deck permit fees on its official deck page. Fees can differ by project and jurisdiction, including whether county plan specifications are used, so verify the current amount on the official Loudoun County building permits page before budgeting or filing.",
   },
   {
     q: "Do all decks need a permit in Loudoun County?",
@@ -269,7 +269,15 @@ export default function LoudounPermitPage() {
           {permitFaqs.map((faq) => (
             <details key={faq.q} style={{ border: '1px solid #e5e5e5', borderRadius: 8, padding: '1.25rem', marginBottom: '0.75rem' }}>
               <summary style={{ fontWeight: 700, cursor: 'pointer', fontSize: '1.05rem' }}>{faq.q}</summary>
-              <p style={{ margin: '1rem 0 0', lineHeight: 1.7, color: '#555' }}>{faq.a}</p>
+              <p style={{ margin: '1rem 0 0', lineHeight: 1.7, color: '#555' }}>
+                {faq.a.includes('official Loudoun County building permits page') ? (
+                  <>
+                    Loudoun County publishes current deck permit fees on its official deck page. Fees can differ by project and jurisdiction, including whether county plan specifications are used, so verify the current amount on the{' '}
+                    <a href="https://www.loudoun.gov/buildingpermits" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--color-primary)', fontWeight: 700 }}>official Loudoun County building permits page</a>
+                    {' '}before budgeting or filing.
+                  </>
+                ) : faq.a}
+              </p>
             </details>
           ))}
 
