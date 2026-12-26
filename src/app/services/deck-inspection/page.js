@@ -189,6 +189,10 @@ export default function DeckInspectionPage() {
           {' '}before repairs begin. Let our experts assess your structure with a comprehensive a written estimate inspection to
           keep your outdoor living space safe, secure, and beautiful for years to come.
         </p>
+        <p style={{ fontSize: '18px', marginBottom: '20px' }}>
+          If you want to walk the deck yourself first, use the <Link href="/deck-safety-inspection-checklist" style={{ color: 'var(--color-primary)', fontWeight: 600 }}>deck safety inspection checklist for Northern Virginia</Link>.
+          That page is a homeowner pass-or-fail list. This page is the on-site inspection.
+        </p>
         <section style={{ marginTop: '40px', padding: '30px', backgroundColor: '#f9f9f9', borderRadius: '12px', textAlign: 'center' }}>
           <h4 style={{ fontSize: '22px', marginBottom: '15px' }}>Check Your Local Safety Standards</h4>
           <p style={{ marginBottom: '20px', fontSize: '16px' }}>Verify if your deck meets the latest safety and building codes in Northern Virginia:</p>
