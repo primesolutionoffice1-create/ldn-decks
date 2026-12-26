@@ -106,14 +106,9 @@ export const BUSINESS = {
       recognizedBy: 'Virginia Department of Professional and Occupational Regulation',
     },
     {
-      name: 'Trex Platinum Partner',
+      name: 'TrexPro Contractor',
       category: 'program',
       recognizedBy: 'Trex',
-    },
-    {
-      name: 'TimberTech Certified',
-      category: 'program',
-      recognizedBy: 'TimberTech',
     },
     {
       name: 'NADRA Builder/Contractor/Remodeler Membership',

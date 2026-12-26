@@ -54,7 +54,7 @@ const faqs = [
   },
   {
     q: "Where can I view the official BBB profile?",
-    a: "You can view the official Loudoun Decks BBB Business Profile on the BBB website. The profile shows our accreditation status, A+ rating, contact information, and listed Virginia contractor license."
+    a: "You can view the official Loudoun Decks BBB Business Profile on the BBB website. The profile shows our accreditation status, contact information, and listed Virginia contractor license."
   }
 ];
 
@@ -222,7 +222,7 @@ export default function BBBPage() {
 
           <h2 style={S.h2}>Verify Loudoun Decks on BBB</h2>
           <p style={S.p}>
-            We encourage every prospective client to independently verify our credentials. Visit our BBB Business Profile to review accreditation status, A+ rating, license information, and any customer feedback on file:
+            We encourage every prospective client to independently verify our credentials. Visit our BBB Business Profile to review accreditation status, license information, and any customer feedback on file:
           </p>
           <div style={{ background: '#f9f9f9', borderRadius: 12, padding: '1.5rem', marginBottom: '2rem', textAlign: 'center' }}>
             <p style={{ marginBottom: '1rem', fontWeight: 600 }}>Official BBB Business Profile</p>
