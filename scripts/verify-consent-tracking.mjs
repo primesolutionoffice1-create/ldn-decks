@@ -98,6 +98,7 @@ assert.equal(capture.includes('document.cookie'), false, 'initial capture must n
 assert.match(capture, /history\.pushState/, 'Next.js client navigations must restore pending click IDs onto the URL');
 assert.match(capture, /history\.replaceState/, 'history.replaceState must keep pending click IDs on same-origin URLs');
 assert.match(capture, /__ldnPendingAttribution/, 'URL passthrough must read the in-memory landing attribution');
+assert.match(capture, /ldn_xp/, 'internally copied click IDs must be marked so session expiry can discard them');
 const consentDefaultsBlock = layout.match(/id="gtm-consent-defaults"[\s\S]*?<\/Script>/)?.[0] || '';
 const urlPassthroughCallIndex = layout.search(/gtag\(\s*['"]set['"]\s*,\s*['"]url_passthrough['"]\s*,\s*true\s*\)/);
 const gtmScriptIndex = layout.indexOf('id="gtm-script"');

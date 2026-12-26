@@ -106,8 +106,8 @@ const checks = [
   check(
     'click-id-capture',
     'Paid click IDs are captured on landing',
-    ['gclid', 'gbraid', 'wbraid', 'fbclid', 'msclkid'].every((key) => layout.includes(key)) && layout.includes('click-id-capture') && layout.includes('history.pushState') && layout.includes('history.replaceState') ? 'PASS' : 'FAIL',
-    'beforeInteractive capture keeps paid IDs in page memory, restores them onto Next.js client-route URLs, and writes 90-day first-party cookies only after explicit acceptance.'
+    ['gclid', 'gbraid', 'wbraid', 'fbclid', 'msclkid'].every((key) => layout.includes(key)) && layout.includes('click-id-capture') && layout.includes('history.pushState') && layout.includes('history.replaceState') && layout.includes('ldn_xp') ? 'PASS' : 'FAIL',
+    'beforeInteractive capture keeps paid IDs in page memory, restores them onto Next.js client-route URLs with an ldn_xp marker, and writes 90-day first-party cookies only after explicit acceptance.'
   ),
   check(
     'raw-tel-scan',
