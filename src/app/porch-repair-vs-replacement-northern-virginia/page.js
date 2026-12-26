@@ -10,7 +10,7 @@ import WebPageSchema from '@/components/WebPageSchema';
 import NamedAuthor from '@/components/NamedAuthor';
 import { QUOTE_LABEL } from '@/lib/quotedPrices';
 
-const PORCH_RANGE = 'A roofed or screened porch with an attached open deck (120–236 sq ft of deck) was about $77,000–$112,500 in recent quotes.';
+const PORCH_RANGE = 'A roofed or screened porch with an attached open deck was about $77,000–$112,500 in recent quotes.';
 const REPAIR_RULE = 'Repair when the damage is limited to surface boards, screens, or trim and the structure is solid. Replace when posts are rotting at the base, the roof is sagging, the foundation is shifting, or the framing is soft. When the repair quote is a large share of a full replacement quote for the same porch, replacement is usually the better long-term investment. The written estimate compares both scopes.';
 
 export const metadata = buildMetadata({
@@ -35,7 +35,7 @@ export default function PorchRepairPage() {
   return (
     <>
       <JsonLd data={faqSchema} />
-      <WebPageSchema dateModified="2026-11-01" url="https://ldndecks.com/porch-repair-vs-replacement-northern-virginia" name="Porch Repair vs Replacement" description="Repair your porch for a written estimate or replace for a written estimate. When each makes sense, inspection checklist, and cost comparison for Northern Virginia." speakable />
+      <WebPageSchema dateModified="2026-12-03" url="https://ldndecks.com/porch-repair-vs-replacement-northern-virginia" name="Porch Repair vs Replacement" description="Repair your porch for a written estimate or replace for a written estimate. When each makes sense, inspection checklist, and cost comparison for Northern Virginia." speakable />
       <section style={{ background: 'var(--color-dark)', color: '#fff', padding: '4rem 0' }}>
         <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
           <h1 style={{ fontSize: '2.5rem', fontWeight: 700, marginBottom: '1rem' }}>Porch Repair vs Replacement: Which Saves You Money?</h1>
@@ -123,7 +123,7 @@ export default function PorchRepairPage() {
             <li style={{ marginBottom: '0.5rem', lineHeight: 1.7 }}>New construction brings the porch up to current building code (required at sale anyway)</li>
             <li style={{ marginBottom: '0.5rem', lineHeight: 1.7 }}>Composite materials mean the new porch needs near-zero maintenance going forward</li>
           </ul>
-          <p style={S.p}><strong>Example:</strong> {QUOTE_LABEL}: {PORCH_RANGE} Those are quoted prices, not a repair total and not a guarantee. If the repair quote is a small share of a new porch quote, repair can be the right scope. If the repair quote is close to the replacement quote, replacement is usually the better investment. The written estimate shows both numbers for the porch. Last reviewed November 1, 2026.</p>
+          <p style={S.p}><strong>Example:</strong> {QUOTE_LABEL}: {PORCH_RANGE} Those are quoted prices, not a repair total and not a guarantee. If the repair quote is a small share of a new porch quote, repair can be the right scope. If the repair quote is close to the replacement quote, replacement is usually the better investment. The written estimate shows both numbers for the porch. Last reviewed December 3, 2026.</p>
 
           <h2 style={S.h2}>Free Porch Inspection</h2>
           <p style={S.p}>Not sure if your porch needs repair or replacement? We offer <strong>free on-site inspections</strong>. We check every structural element posts, beams, joists, ledger, roof, footings and give you an honest assessment with photos. No obligation, no pressure. If the issue is tied to the deck structure, stairs, railings, or ledger connection rather than the porch roof system, start with our <Link href="/services/deck-repair" style={{ color: 'var(--color-primary)', fontWeight: 600 }}>deck repair service</Link>, compare stair parts with the <Link href="/education/deck-stair-construction-diagram" style={{ color: 'var(--color-primary)', fontWeight: 600 }}>deck stair construction diagram</Link>, and review the <Link href="/education/ledger-board-flashing-deck-attachment-virginia" style={{ color: 'var(--color-primary)', fontWeight: 600 }}>ledger board flashing guide</Link>.</p>
@@ -156,7 +156,7 @@ export default function PorchRepairPage() {
         </div>
       </article>
       <SimpleCTA title="Not Sure? Free Porch Inspection" buttonText="Get Free Estimate" link="/get-estimate" />
-      <NamedAuthor context="Northern Virginia" lastUpdated="2026-11-01" />
+      <NamedAuthor context="Northern Virginia" lastUpdated="2026-12-03" />
 
       <RelatedGuides currentPath="/porch-repair-vs-replacement-northern-virginia" />
 

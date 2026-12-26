@@ -23,8 +23,9 @@ export default function DeckCostCalculatorWidget({
 
   const markCalculatorComplete = () => {
     if (completedRef.current) return;
-    completedRef.current = true;
-    void trackRedditCalculatorComplete().catch(() => {});
+    void trackRedditCalculatorComplete().then((sent) => {
+      if (sent) completedRef.current = true;
+    }).catch(() => {});
   };
 
   const mat = MATERIALS[material];

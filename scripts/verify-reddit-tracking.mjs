@@ -49,6 +49,9 @@ assert.equal(f.events().filter(e=>e[1]==='ViewContent').length,1);
 assert.equal(await f.ctx.view(), false);
 f.window.location.pathname='/';
 assert.equal(await f.ctx.view(), false);
+f.window.location.pathname='/composite-decks';
+assert.equal(await f.ctx.view(), true);
+assert.equal(f.events().filter(e=>e[1]==='ViewContent').length,2);
 
 f=fixture({pathname:'/contact'});
 a=f.ctx.formStart({formLocation:'contact_form'});f.scripts[0].onload();assert.equal(await a, true);

@@ -110,7 +110,7 @@ export default function Page() {
         'https://ldndecks.com/services/porches',
         'https://ldndecks.com/covered-deck-builder-northern-virginia',
       ]}
-      dateModified="2026-11-29"
+      dateModified="2026-12-03"
       faqs={[
         {
           q: 'Who is a screened porch contractor in Arlington VA?',
@@ -138,7 +138,7 @@ export default function Page() {
         },
         {
           q: 'How much does a screened porch cost in Arlington County?',
-          a: 'Loudoun Decks 2026 quoted prices: a roofed or screened porch with an attached open deck (120–236 sq ft of deck) was about $77,000–$112,500 in recent quotes. Those figures are Northern Virginia quotes, not an Arlington-only rate and not a guarantee. The written estimate is the only project price.',
+          a: 'Loudoun Decks 2026 quoted prices: a roofed or screened porch with an attached open deck was about $77,000–$112,500 in recent quotes. Those figures are Northern Virginia quotes, not an Arlington-only rate and not a guarantee. The written estimate is the only project price.',
         },
       ]}
     />

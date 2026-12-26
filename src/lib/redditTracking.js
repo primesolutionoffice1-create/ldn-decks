@@ -104,11 +104,16 @@ export async function trackRedditPageVisit() {
 }
 
 export async function trackRedditViewContent() {
-  if (!allowed() || !isRedditViewContentPath(window.location.pathname)) return false;
-  if (!(await load()) || !allowed()) return false;
-  initialize();
+  if (typeof window === 'undefined') return false;
   const s = state();
   const page = window.location.pathname;
+  if (!isRedditViewContentPath(page)) {
+    s.viewContent = null;
+    return false;
+  }
+  if (!allowed()) return false;
+  if (!(await load()) || !allowed()) return false;
+  initialize();
   if (s.viewContent === page) return false;
   window.rdt('track', 'ViewContent');
   s.viewContent = page;
