@@ -167,6 +167,7 @@ const nextConfig = {
       { source: '/the-ultimate-deck-building-guide-avoid-these-common-mistakes', destination: '/blog', permanent: true },
       { source: '/composite-decks-essential-tips-for-choosing-the-perfect-builder', destination: '/how-to-choose-a-deck-builder-northern-virginia', permanent: true },
       { source: '/deck-builder-fairfax-county', destination: '/near-you/fairfax-county', permanent: true },
+      { source: '/deck-builder-prince-william-county', destination: '/near-you/prince-william-county', permanent: true },
       { source: '/tag/deck-contractor-in-loudoun-county', destination: '/near-you/loudoun-county', permanent: true },
       { source: '/tag/deck-builder-near-me', destination: '/near-you', permanent: true },
       { source: '/tag/deck-installation', destination: '/services/new-decks', permanent: true },
@@ -233,6 +234,7 @@ const nextConfig = {
       { source: '/tag/:path*', destination: '/near-you', permanent: true }, // Catch-all for any remaining tag URLs
       { source: '/about-loudoun-deck-company', destination: '/about', permanent: true },
       { source: '/why-choose-us', destination: '/about/why-choose-us', permanent: true },
+      { source: '/certifications', destination: '/about/certifications-and-licenses', permanent: true },
       { source: '/our-process', destination: '/about/process', permanent: true },
       { source: '/faq-deck-building', destination: '/faqs', permanent: true },
       { source: '/project-gallery', destination: '/showcase', permanent: true },
@@ -421,6 +423,7 @@ const nextConfig = {
       { source: '/deck-builder-reston', destination: '/deck-builder-reston-va', permanent: true },
       { source: '/deck-builder-centreville', destination: '/deck-builder-centreville-va', permanent: true },
       { source: '/deck-builder-manassas', destination: '/deck-builder-manassas-va', permanent: true },
+      { source: '/deck-builder-lovettsville-va', destination: '/deck-builders-loudoun', permanent: true },
 
       // Old /decks-build-near-you/ pattern (typo variant without "top-")
       { source: '/decks-build-near-you/deck-builder-in-loudoun-county', destination: '/near-you/loudoun-county', permanent: true },
