@@ -16,6 +16,7 @@ import AnswerBlock from '@/components/AnswerBlock';
 import WebPageSchema from '@/components/WebPageSchema';
 
 import NamedAuthor from '@/components/NamedAuthor';
+import { ROOF_ONLY_PUBLIC_CTA } from '@/lib/quotedPrices';
 export const metadata = buildMetadata({
   path: "/services/porches",
   title: 'Premium Porch Builder NoVA | Screened & Open Porch Design',
@@ -108,7 +109,7 @@ export default function PorchesPage() {
         relatedServices={['https://ldndecks.com/screened-porch-builder-northern-virginia', 'https://ldndecks.com/screened-porch-builder-northern-virginia', 'https://ldndecks.com/services/porches/front-porch']}
       />
       <JsonLd data={porchFaqSchema} />
-      <WebPageSchema dateModified="2026-10-18" url="https://ldndecks.com/services/porches" name="Premium Porch Builder NoVA | Screened &amp; Open Porch Design" description="Trusted porch contractor in Northern Virginia. Custom screened porches, open-air pavilions and front porches with local permit and design guidance." speakable />
+      <WebPageSchema dateModified="2026-12-03" url="https://ldndecks.com/services/porches" name="Premium Porch Builder NoVA | Screened &amp; Open Porch Design" description="Trusted porch contractor in Northern Virginia. Custom screened porches, open-air pavilions and front porches with local permit and design guidance." speakable />
       <ServicesHeader
         subtext="Permit-Aware Porch Builder"
         title="Custom Porch Design & Construction"
@@ -116,11 +117,11 @@ export default function PorchesPage() {
       >
         <AnswerBlock
           where="Loudoun, Fairfax, and Prince William counties"
-          price="A roofed or screened porch with an attached open deck was $77,000–$112,500. A roof-only 10×12 was $17,013."
+          price={`A roofed or screened porch with an attached open deck was $77,000–$112,500. ${ROOF_ONLY_PUBLIC_CTA}`}
         />
       </ServicesHeader>
       <section style={{ maxWidth: 900, margin: '0 auto', padding: '1.5rem 1.5rem 0' }}>
-        <NamedAuthor context="Loudoun, Fairfax, and Prince William counties" lastUpdated="2026-10-18" />
+        <NamedAuthor context="Loudoun, Fairfax, and Prince William counties" lastUpdated="2026-12-03" />
       </section>
 
       {/* Pricing Anchor */}
