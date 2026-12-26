@@ -40,6 +40,12 @@ export async function generateMetadata({ params }) {
   };
 }
 
+function plainSchemaText(text) {
+  return text
+    .replace(/\*\*([^*]+)\*\*/g, '$1')
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1');
+}
+
 function renderInline(text, keyPrefix = 'i') {
   const nodes = [];
   let cursor = 0;
@@ -70,11 +76,22 @@ function renderInline(text, keyPrefix = 'i') {
 }
 
 function renderContentBlock(para, idx) {
-  if (para.startsWith('## ')) {
-    return <h2 key={idx} style={{ marginTop: '40px', marginBottom: '20px', color: '#111' }}>{para.replace('## ', '')}</h2>;
-  }
-  if (para.startsWith('### ')) {
-    return <h3 key={idx} style={{ marginTop: '30px', marginBottom: '15px', color: '#222' }}>{para.replace('### ', '')}</h3>;
+  if (para.startsWith('## ') || para.startsWith('### ')) {
+    const newlineIndex = para.indexOf('\n');
+    const headingLine = newlineIndex === -1 ? para : para.slice(0, newlineIndex);
+    const rest = newlineIndex === -1 ? '' : para.slice(newlineIndex + 1).trim();
+    const isH3 = headingLine.startsWith('### ');
+    const headingText = headingLine.replace(isH3 ? '### ' : '## ', '');
+    const heading = isH3
+      ? <h3 key={`${idx}-h`} style={{ marginTop: '30px', marginBottom: '15px', color: '#222' }}>{renderInline(headingText, `h3${idx}`)}</h3>
+      : <h2 key={`${idx}-h`} style={{ marginTop: '40px', marginBottom: '20px', color: '#111' }}>{renderInline(headingText, `h2${idx}`)}</h2>;
+    if (!rest) return heading;
+    return (
+      <React.Fragment key={idx}>
+        {heading}
+        {renderContentBlock(rest, `${idx}-rest`)}
+      </React.Fragment>
+    );
   }
 
   const lines = para.split('\n').filter(Boolean);
@@ -120,8 +137,8 @@ function buildArticleSchema(article, clampedDate, clampedModifiedDate) {
   const contentText = [article.excerpt, article.content]
     .filter(Boolean)
     .join(' ')
-    .replace(/\*\*([^*]+)\*\*/g, 'a written estimate')
-    .replace(/\[([^\]]+)\]\([^)]+\)/g, 'a written estimate');
+    .replace(/\*\*([^*]+)\*\*/g, '$1')
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1');
   const relatedMentions = (article.relatedLinks || []).map((item) => ({
     '@type': 'WebPage',
     '@id': `${BUSINESS.url}${item.href}`,
@@ -133,7 +150,7 @@ function buildArticleSchema(article, clampedDate, clampedModifiedDate) {
     '@type': 'WebPageElement',
     '@id': `${articleUrl}#quick-answer-${index + 1}`,
     name: `Quick answer ${index + 1}`,
-    text: text.replace(/\*\*([^*]+)\*\*/g, 'a written estimate').replace(/\[([^\]]+)\]\([^)]+\)/g, 'a written estimate'),
+    text: plainSchemaText(text),
     isPartOf: { '@id': `${articleUrl}#article` },
   }));
 
@@ -211,7 +228,7 @@ export default async function SingleEducationPage({ params }) {
       "isPartOf": { "@id": `${BUSINESS.url}/education/${article.slug}#faq` },
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": item.a.replace(/\*\*([^*]+)\*\*/g, 'a written estimate').replace(/\[([^\]]+)\]\([^)]+\)/g, 'a written estimate'),
+        "text": plainSchemaText(item.a),
       },
     })),
   } : null;

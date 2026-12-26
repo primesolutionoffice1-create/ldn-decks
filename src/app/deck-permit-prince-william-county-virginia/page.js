@@ -12,8 +12,8 @@ import NamedAuthor from '@/components/NamedAuthor';
 
 export const metadata = buildMetadata({
   path: '/deck-permit-prince-william-county-virginia',
-  title: 'Prince William County Deck Permit Guide 2026 | Cost & Process',
-  description: 'Deck permits in Prince William County, VA: 2–4 week plan review, a written estimate cost, 3 required inspections. Full process explained — we handle it for you.',
+  title: 'Prince William County Deck Permits 2026',
+  description: 'Prince William County deck permit guide for 2026: review timing, inspections, local jurisdictions, and how Loudoun Decks coordinates the process.',
   image: '/social/deck-permit-prince-william-county-social.png',
 });
 
@@ -28,7 +28,7 @@ const permitFaqs = [
   },
   {
     q: "How much does a deck permit cost in Prince William County?",
-    a: "Prince William County deck permits commonly are priced in a written estimate depending on project scope and construction valuation. We include permit costs in the estimate so homeowners are not surprised by county fees later.",
+    a: "Prince William County deck permit fees depend on project scope and construction valuation. Confirm the current fee with the reviewing jurisdiction. We include permit costs in the written estimate so homeowners can see county fees before work starts.",
   },
   {
     q: "Which Prince William-area jurisdiction reviews my deck?",
@@ -61,7 +61,7 @@ export default function PWCountyPermitPage() {
   return (
     <>
       <JsonLd data={faqSchema} />
-      <WebPageSchema dateModified="2026-10-18" url="https://ldndecks.com/deck-permit-prince-william-county-virginia" name="Prince William County Deck Permit Guide 2026 | Cost &amp; Process" description="Deck permits in Prince William County, VA: 2–4 week plan review, a written estimate cost, 3 required inspections. Full process explained — we handle it for you." speakable />
+      <WebPageSchema dateModified="2026-10-18" url="https://ldndecks.com/deck-permit-prince-william-county-virginia" name="Prince William County Deck Permits 2026" description="Prince William County deck permit guide for 2026: review timing, inspections, local jurisdictions, and how Loudoun Decks coordinates the process." speakable />
       <section style={{ background: 'var(--color-dark)', color: '#fff', padding: '4rem 0' }}>
         <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
           <h1 style={{ fontSize: '2.5rem', fontWeight: 700, marginBottom: '1rem' }}>Deck Permit Guide: Prince William County, VA</h1>
@@ -71,7 +71,7 @@ export default function PWCountyPermitPage() {
       <section style={{ background: '#fff3e0', borderLeft: '4px solid var(--color-primary)', padding: '1.5rem 0' }} data-speakable="true">
         <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
           <p style={{ fontWeight: 600, marginBottom: '0.5rem' }}>Quick Answer:</p>
-          <p data-speakable><strong>Yes permits are required.</strong> Plan review takes <strong>2–4 weeks</strong> (faster than Fairfax). Cost: <strong>a written estimate</strong>. Three inspections: footings, framing, final. <strong>We handle everything.</strong></p>
+          <p data-speakable><strong>Yes permits are required.</strong> Plan review takes <strong>2–4 weeks</strong> (faster than Fairfax). Permit fees depend on project scope and construction valuation. Three inspections: footings, framing, final. <strong>We handle everything.</strong></p>
         </div>
       </section>
       <article style={{ padding: '4rem 0' }}>

@@ -1,7 +1,7 @@
 import { QUOTE_LABEL, QUOTE_SOURCE } from '@/lib/quotedPrices';
 import { linkEstimateUrl } from '@/components/linkEstimateUrl';
 
-export default function QuotedPricesBlock({ paragraphs = [] }) {
+export default function QuotedPricesBlock({ paragraphs = [], estimateLinkLabel }) {
   return (
     <section
       aria-labelledby="ldn-quoted-prices-heading"
@@ -20,7 +20,7 @@ export default function QuotedPricesBlock({ paragraphs = [] }) {
       <p style={{ margin: '0 0 0.75rem', lineHeight: 1.7 }}>{QUOTE_SOURCE}</p>
       {paragraphs.map((paragraph) => (
         <p key={paragraph.slice(0, 48)} style={{ margin: '0 0 0.75rem', lineHeight: 1.7 }}>
-          {linkEstimateUrl(paragraph, paragraph.slice(0, 24))}
+          {linkEstimateUrl(paragraph, paragraph.slice(0, 24), estimateLinkLabel)}
         </p>
       ))}
     </section>
