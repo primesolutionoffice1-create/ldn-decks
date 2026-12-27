@@ -24,7 +24,7 @@ export const BUSINESS = {
     longitude: '-77.4214564',
   },
   openingHours: [
-    { days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], opens: '08:00', closes: '18:00' },
+    { days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], opens: '08:00', closes: '17:00' },
   ],
   areaServed: [
     'Loudoun County, VA',
