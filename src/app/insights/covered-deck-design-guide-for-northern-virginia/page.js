@@ -52,7 +52,7 @@ const FAQS = [
   },
   {
     q: 'What changes the price of a covered deck?',
-    a: 'The roof structure, whether the house roof is altered, whether new footings are required, the ceiling and gutters, electrical work, screens, decking, railings, height, and stairs. Recent written quotes, including shed, gable, and flat roofs, are on the covered deck cost page. Those figures are quoted prices from September through October 2026, and the written estimate is the only project price.',
+    a: 'The roof structure, whether the house roof is altered, whether new footings are required, the ceiling and gutters, electrical work, screens, decking, railings, height, and stairs. Cost depends on size, materials and design; request a free estimate. The written estimate is the only project price.',
   },
   {
     q: 'How long does a covered deck take from design to first use?',

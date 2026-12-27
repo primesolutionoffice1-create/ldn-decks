@@ -281,7 +281,7 @@ export default function ScreenedPorchBuilderNovaPage() {
                 Loudoun Decks builds screened porches for homeowners in Fairfax, Prince William, and Loudoun counties. A project includes the roof, framing, insect screens, and the county permit path from drawings through inspection. Request a <Link href="/get-estimate">written estimate</Link> for your home after a site visit.
               </p>
               <p className={styles.quoteNote}>
-                A roofed or screened porch with an attached open deck was about $77,000–$112,500 in recent written quotes. See <Link href="/screened-porch-cost-northern-virginia">screened porch cost in Northern Virginia</Link>. Those figures are quoted prices, not guarantees. The written estimate after a site visit is the project price.
+                Cost depends on size, materials and design; request a free estimate. See <Link href="/screened-porch-cost-northern-virginia">screened porch cost in Northern Virginia</Link>. The written estimate after a site visit is the project price.
               </p>
               <p className={styles.intro}>Plan a shaded outdoor space for slow mornings, family meals and fresh air with fewer insects. We build screened porches around your home, your priorities and a clear written scope.</p>
               <p className={styles.coverage}>Serving homeowners in Fairfax, Loudoun and Prince William counties.</p>
