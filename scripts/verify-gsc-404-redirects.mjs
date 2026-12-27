@@ -7,7 +7,8 @@
 // target, and that target is 200 with no further redirect. Also checks the
 // trailing-slash and www forms are one hop, legacy slash chains collapse,
 // /drafts stays 410, wp-content images are not redirected, robots.txt lists
-// news-sitemap.xml, and every sitemap.xml URL returns 200.
+// sitemap.xml and does not list news-sitemap.xml, and every sitemap.xml URL
+// returns 200.
 
 import http from 'node:http';
 import https from 'node:https';
@@ -206,8 +207,15 @@ async function main() {
     req.on('error', reject);
     req.end();
   });
-  if (robots.status !== 200 || !robots.body.includes('Sitemap: https://ldndecks.com/news-sitemap.xml')) {
-    fail('robots.txt does not list https://ldndecks.com/news-sitemap.xml');
+  if (robots.status !== 200 || !robots.body.includes('Sitemap: https://ldndecks.com/sitemap.xml')) {
+    fail('robots.txt does not list https://ldndecks.com/sitemap.xml');
+  }
+  if (robots.body.includes('news-sitemap.xml')) {
+    fail('robots.txt still lists news-sitemap.xml');
+  }
+  const newsSitemap = await request('/news-sitemap.xml');
+  if (newsSitemap.status !== 404) {
+    fail(`/news-sitemap.xml expected 404, got ${newsSitemap.status}`);
   }
 
   const rooftop = await new Promise((resolve, reject) => {
