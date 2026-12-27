@@ -34,7 +34,8 @@ export function resolveLeadAttribution({ source = '', medium = '', campaign = ''
   return { channel: 'direct_or_unknown', basis: 'unknown' };
 }
 export function normalizeLeadAttribution(formData) {
-  const consent = formData.get('optional_tracking_consent') === 'accepted';
+  const consent = formData.get('optional_tracking_consent') !== 'declined'
+    && formData.get('lead_attribution_consent') !== 'declined';
   for (const key of ['source_url', 'referrer', 'arrival_referrer']) {
     try {
       const u = new URL(String(formData.get(key) || ''));

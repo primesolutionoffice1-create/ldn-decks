@@ -58,7 +58,7 @@ check('blocked storage/cookies retain current explicit consent and memory dedup'
  const b=browser({blocked:true});assert.equal(b.api.getLeadAttributionContext().attribution_channel,'chatgpt_paid');assert.ok(b.api.claimChatGPTArrival());assert.equal(b.api.claimChatGPTArrival(),null);
 });
 check('decline and revocation remove optional session and block reads',()=>{
- const b=browser();b.api.claimChatGPTArrival();b.window.ldnConsentGranted=false;b.api.clearAttributionCookies();assert.equal(b.cookies.size,0);assert.equal(b.api.claimChatGPTArrival(),null);assert.equal(Object.keys(b.api.getUtmParams()).length,0);
+ const b=browser();b.api.claimChatGPTArrival();b.window.ldnConsentGranted=false;b.window.ldnAttributionAllowed=false;b.window.localStorage={getItem(){return 'declined';}};b.api.clearAttributionCookies();assert.equal(b.cookies.size,0);assert.equal(b.api.claimChatGPTArrival(),null);assert.equal(Object.keys(b.api.getUtmParams()).length,0);
 });
 check('30 minute session expiry does not invent paid arrival from legacy cookies',()=>{
  const b=browser();b.api.claimChatGPTArrival();b.window.location=new URL('https://ldndecks.com/get-estimate');b.advance(30*60*1000+1);assert.equal(b.api.claimChatGPTArrival(),null);assert.equal(b.api.getLeadAttributionContext().attribution_basis,'legacy_cookie');
@@ -66,7 +66,8 @@ check('30 minute session expiry does not invent paid arrival from legacy cookies
 check('server boundary strips sensitive URLs/control chars before all sinks',()=>{
  const f=new FormData();for(const [k,v] of Object.entries({optional_tracking_consent:'accepted',utm_source:'chatgpt',utm_medium:'paid',utm_campaign:'ldn_deck_replacement\n',source_url:'https://ldndecks.com/get-estimate?proof=private#p',referrer:'javascript:alert(1)',first_landing_path:'',submit_page_path:'/get-estimate?email=private'})) f.set(k,v);
  const out=pure.normalizeLeadAttribution(f);assert.equal(out.channel,'chatgpt_paid');assert.equal(f.get('source_url'),'https://ldndecks.com/get-estimate');assert.equal(f.get('referrer'),'');assert.equal(f.get('first_landing_path'),'');assert.equal(f.get('submit_page_path'),'/get-estimate');assert.equal(f.get('utm_campaign'),'ldn_deck_replacement');
- f.set('optional_tracking_consent','declined');pure.normalizeLeadAttribution(f);assert.equal(f.get('utm_source'),'');assert.equal(f.get('attribution_channel'),'consent_not_granted');
+ f.set('optional_tracking_consent','unset');f.set('lead_attribution_consent','accepted');pure.normalizeLeadAttribution(f);assert.equal(f.get('utm_source'),'chatgpt');
+ f.set('optional_tracking_consent','declined');f.set('lead_attribution_consent','declined');pure.normalizeLeadAttribution(f);assert.equal(f.get('utm_source'),'');assert.equal(f.get('attribution_channel'),'consent_not_granted');
 });
 // Execute actual GHL sender against a stub transport, never a network request.
 for (const [channel,tag] of [['chatgpt_paid','source-chatgpt-paid'],['chatgpt_organic','source-chatgpt-organic']]) {

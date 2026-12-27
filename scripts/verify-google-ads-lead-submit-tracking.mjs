@@ -46,7 +46,13 @@ function loadLeadSubmit({ sendResult, googleAdsCalls = [], eventId = 'event-123'
     getUtmParams() {
       return {};
     },
+    getLeadAttributionContext() {
+      return {};
+    },
     getOptionalTrackingConsent() {
+      return 'declined';
+    },
+    getLeadAttributionConsent() {
       return 'declined';
     },
     sanitizeLeadUrl(value) {

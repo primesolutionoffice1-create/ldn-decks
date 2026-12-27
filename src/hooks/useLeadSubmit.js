@@ -8,7 +8,7 @@ import {
   trackLeadConfirmed,
 } from '@/lib/tracking';
 import { getClickIds, getFbp, getUtmParams, CLICK_ID_KEYS, UTM_KEYS, getLeadAttributionContext } from '@/lib/clickIds';
-import { getOptionalTrackingConsent, sanitizeLeadUrl } from '@/lib/leadPrivacy';
+import { getLeadAttributionConsent, getOptionalTrackingConsent, sanitizeLeadUrl } from '@/lib/leadPrivacy';
 import { storeLeadConfirmationReceipt, verifyLeadConfirmation } from '@/lib/leadConfirmationClient';
 
 // Shared submission pipeline for every lead form on the site.
@@ -62,6 +62,7 @@ export function useLeadSubmit({ formType = 'quote', pageContext } = {}) {
         : `${Date.now()}-${Math.random().toString(36).slice(2)}`;
       formData.append('event_id', eventId);
       formData.append('optional_tracking_consent', getOptionalTrackingConsent());
+      formData.append('lead_attribution_consent', getLeadAttributionConsent());
 
       if (typeof window !== 'undefined') {
         const sourceUrl = sanitizeLeadUrl(window.location.href);

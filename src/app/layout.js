@@ -89,13 +89,13 @@ export default function RootLayout({ children }) {
         <link rel="alternate" type="text/plain" href="https://ldndecks.com/llms.txt" title="LLM content index" />
         <link rel="alternate" type="text/plain" href="https://ldndecks.com/llms-full.txt" title="LLM full content" />
         
-        {/* Attribution capture — query values stay in page memory until the
-            visitor accepts optional tracking. Only then are first-party
-            attribution cookies written for offline conversion matching.
+        {/* Attribution capture — query values stay in page memory on landing.
+            First-party attribution cookies are written unless the visitor
+            declined optional tracking or Global Privacy Control is on.
             Next.js client routing uses history.pushState, which bypasses
             GTM anchor decoration, so pending click IDs are restored onto
-            same-origin URLs without writing cookies. Copied params are
-            marked with ldn_xp=1 so a later session expiry can discard them. */}
+            same-origin URLs. Copied params are marked with ldn_xp=1 so a
+            later session expiry can discard them. */}
         <Script id="click-id-capture" strategy="beforeInteractive">
           {`(function(){try{var keys=['gclid','gbraid','wbraid','fbclid','msclkid','utm_source','utm_medium','utm_campaign','utm_content','utm_term'];var u=new URL(window.location.href);window.__ldnFirstLanding=u.origin+u.pathname;window.__ldnPropagatedAttribution=u.searchParams.get('ldn_xp')==='1';var pending={};keys.forEach(function(k){var v=u.searchParams.get(k);if(v){pending[k]=v;}});window.__ldnPendingAttribution=pending;function decorate(url){if(url==null||url==='')return url;var store=window.__ldnPendingAttribution||{};if(!keys.some(function(k){return store[k];}))return url;var next=new URL(String(url),window.location.href);if(next.origin!==window.location.origin)return url;var changed=false;keys.forEach(function(k){if(store[k]&&!next.searchParams.get(k)){next.searchParams.set(k,store[k]);changed=true;}});if(changed||next.searchParams.get('ldn_xp')==='1'){next.searchParams.set('ldn_xp','1');changed=true;}return changed?next.pathname+next.search+next.hash:url;}var push=history.pushState.bind(history);var replace=history.replaceState.bind(history);history.pushState=function(state,title,url){return push(state,title,decorate(url));};history.replaceState=function(state,title,url){return replace(state,title,decorate(url));};}catch(e){}})();`}
         </Script>
@@ -104,12 +104,16 @@ export default function RootLayout({ children }) {
             so tags fire with explicit consent state from the very first event.
             beforeInteractive guarantees this script executes before any
             afterInteractive / lazyOnload script regardless of network order.
-            Optional tracking stays denied until the visitor accepts the CMP.
+            Stored Decline or Global Privacy Control denies all four signals
+            globally. Stored Accept grants them globally. Otherwise EEA/UK/CH
+            stay denied until Accept, and every other region defaults granted
+            so paid clicks can reach GA4 as google/cpc. Pixel loaders still
+            wait for an explicit Accept via window.ldnConsentGranted.
             url_passthrough asks Google tags to keep gclid/gbraid/wbraid on
             decorated anchors while ad_storage is denied. Next.js client
             routing still needs the history passthrough above. */}
         <Script id="gtm-consent-defaults" strategy="beforeInteractive">
-          {`window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} try{var c=localStorage.getItem('ldn_cookie_consent');window.ldnConsentGranted=c==='accepted';}catch(e){window.ldnConsentGranted=false;} gtag('consent','default',{'ad_storage':window.ldnConsentGranted?'granted':'denied','ad_user_data':window.ldnConsentGranted?'granted':'denied','ad_personalization':window.ldnConsentGranted?'granted':'denied','analytics_storage':window.ldnConsentGranted?'granted':'denied'}); gtag('set','url_passthrough',true);`}
+          {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}var c=null;try{c=localStorage.getItem('ldn_cookie_consent');}catch(e){}var gpc=false;try{gpc=navigator.globalPrivacyControl===true;}catch(e){}window.ldnConsentGranted=c==='accepted';window.ldnAttributionAllowed=c==='accepted'?true:(c==='declined'||gpc?false:true);var denied={ad_storage:'denied',analytics_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'};var granted={ad_storage:'granted',analytics_storage:'granted',ad_user_data:'granted',ad_personalization:'granted'};if(c==='declined'||(gpc&&c!=='accepted')){gtag('consent','default',denied);}else if(c==='accepted'){gtag('consent','default',granted);}else{gtag('consent','default',{ad_storage:'denied',analytics_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',wait_for_update:500,region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']});gtag('consent','default',granted);}gtag('set','url_passthrough',true);`}
         </Script>
 
         {/* Google Tag Manager — afterInteractive (not lazyOnload) so the
@@ -194,7 +198,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <ConsentBanner />
         </ContactProvider>
         <XappChatWidget />
-        {/* WhatConverts profile 180908. Same optional-tracking gate as
+        {/* WhatConverts profile 180908. Same explicit-Accept gate as
             Meta: window.ldnConsentGranted is set from
             localStorage ldn_cookie_consent === 'accepted' before GTM, and
             ldn:consent-accepted loads the script when the visitor accepts. */}
