@@ -5,8 +5,17 @@
 // feed is down live in sibling modules and are merged only as a fallback.
 
 import { BEST_COMPOSITE_DECKING_BRANDS_INSIGHT } from './bestCompositeDeckingBrandsInsight.js';
+import { COVERED_DECK_VS_SUNROOM_INSIGHT } from './coveredDeckVsSunroomInsight.js';
 
-export { BEST_COMPOSITE_DECKING_BRANDS_INSIGHT };
+export { BEST_COMPOSITE_DECKING_BRANDS_INSIGHT, COVERED_DECK_VS_SUNROOM_INSIGHT };
+
+// Feed articles pinned in the sitemap. The live feed wins when the slug is
+// present. These records are only merged when a build or request cannot see
+// that slug.
+const FEED_FALLBACK_INSIGHTS = [
+  BEST_COMPOSITE_DECKING_BRANDS_INSIGHT,
+  COVERED_DECK_VS_SUNROOM_INSIGHT,
+];
 
 export const COVERED_DECK_DESIGN_GUIDE = {
   slug: 'covered-deck-design-guide-for-northern-virginia',
@@ -21,10 +30,7 @@ export const COVERED_DECK_DESIGN_GUIDE = {
 };
 
 export function localInsightFallback(slug) {
-  if (slug === BEST_COMPOSITE_DECKING_BRANDS_INSIGHT.slug) {
-    return BEST_COMPOSITE_DECKING_BRANDS_INSIGHT;
-  }
-  return null;
+  return FEED_FALLBACK_INSIGHTS.find((article) => article.slug === slug) || null;
 }
 
 export function mergeLocalInsights(articles) {
@@ -43,11 +49,12 @@ export function mergeLocalInsights(articles) {
     categories: COVERED_DECK_DESIGN_GUIDE.categories,
     wordCount: 0,
   };
-  const brandsSlug = BEST_COMPOSITE_DECKING_BRANDS_INSIGHT.slug;
-  const withBrands = rest.some((article) => article.slug === brandsSlug)
-    ? rest
-    : [BEST_COMPOSITE_DECKING_BRANDS_INSIGHT, ...rest];
-  return [card, ...withBrands].sort((a, b) => {
+  const withFallbacks = FEED_FALLBACK_INSIGHTS.reduce((articles, insight) => {
+    return articles.some((article) => article.slug === insight.slug)
+      ? articles
+      : [insight, ...articles];
+  }, rest);
+  return [card, ...withFallbacks].sort((a, b) => {
     const ta = a.date ? Date.parse(a.date) : 0;
     const tb = b.date ? Date.parse(b.date) : 0;
     return tb - ta;

@@ -20,6 +20,7 @@ import {
   DEFAULT_SORO_RSS_URL,
 } from '../src/lib/soro.js';
 import { BEST_COMPOSITE_DECKING_BRANDS_INSIGHT } from '../src/lib/bestCompositeDeckingBrandsInsight.js';
+import { COVERED_DECK_VS_SUNROOM_INSIGHT } from '../src/lib/coveredDeckVsSunroomInsight.js';
 
 const FIXTURE = path.resolve('src/lib/__fixtures__/soro-sample.xml');
 
@@ -171,6 +172,7 @@ const previousUrl = process.env.SORO_RSS_URL;
 process.env.SORO_RSS_URL = 'https://127.0.0.1:9/unreachable-feed.xml';
 const unreachable = await getSoroArticles().catch((error) => error);
 const brandsFallback = await getSoroArticleBySlug(BEST_COMPOSITE_DECKING_BRANDS_INSIGHT.slug).catch((error) => error);
+const sunroomFallback = await getSoroArticleBySlug(COVERED_DECK_VS_SUNROOM_INSIGHT.slug).catch((error) => error);
 if (previousUrl === undefined) delete process.env.SORO_RSS_URL; else process.env.SORO_RSS_URL = previousUrl;
 check('unreachable host → [] (no throw)', Array.isArray(unreachable) && unreachable.length === 0, String(unreachable));
 check(
@@ -180,6 +182,15 @@ check(
     && brandsFallback.contentHtml.includes('<h2>')
     && brandsFallback.wordCount > 600,
   brandsFallback && brandsFallback.slug,
+);
+check(
+  'unreachable feed still resolves the pinned covered-deck vs sunroom insight',
+  sunroomFallback
+    && sunroomFallback.slug === COVERED_DECK_VS_SUNROOM_INSIGHT.slug
+    && sunroomFallback.date === '2026-12-07T02:44:37.000Z'
+    && sunroomFallback.contentHtml.includes('<h2>')
+    && sunroomFallback.wordCount > 600,
+  sunroomFallback && sunroomFallback.slug,
 );
 
 if (failures) {

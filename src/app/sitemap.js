@@ -10,7 +10,7 @@ import { SITE_URL } from '@/lib/seo';
 import { getIndexableLocalServicePages } from '@/data/localServicePages';
 import { localServiceBuyerFaqs } from '@/data/localServiceBuyerFaqs';
 import { publishedProjectCaseStudies } from '@/data/projectCaseStudies';
-import { BEST_COMPOSITE_DECKING_BRANDS_INSIGHT, COVERED_DECK_DESIGN_GUIDE } from '@/lib/localInsights';
+import { BEST_COMPOSITE_DECKING_BRANDS_INSIGHT, COVERED_DECK_DESIGN_GUIDE, COVERED_DECK_VS_SUNROOM_INSIGHT } from '@/lib/localInsights';
 
 // Tier dates are fallbacks for entries whose source file we cannot resolve
 // (blog posts, education articles, showcase projects come from data files,
@@ -254,6 +254,12 @@ export default async function sitemap() {
                 // copy in src/lib/bestCompositeDeckingBrandsInsight.js. The feed copy
                 // of the same slug is filtered out below.
                 { path: BEST_COMPOSITE_DECKING_BRANDS_INSIGHT.path, priority: 0.65, lastMod: BEST_COMPOSITE_DECKING_BRANDS_INSIGHT.date.slice(0, 10), freq: "monthly" },
+                // Published 2026-12-07 and linked from /insights. Pinned so a
+                // build that runs before this Soro item is in the feed, or a
+                // disabled feed, cannot drop it. The article page falls back
+                // to the local copy in src/lib/coveredDeckVsSunroomInsight.js.
+                // The feed copy of the same slug is filtered out below.
+                { path: COVERED_DECK_VS_SUNROOM_INSIGHT.path, priority: 0.65, lastMod: COVERED_DECK_VS_SUNROOM_INSIGHT.date.slice(0, 10), freq: "monthly" },
                 { path: "/education",                    priority: 0.75, lastMod: TIER1, freq: "weekly" },
                 { path: "/contact",                      priority: 0.70, lastMod: TIER3, freq: "monthly" },
                 { path: "/referral-partners",            priority: 0.70, lastMod: TIER3, freq: "monthly" },
@@ -486,7 +492,8 @@ export default async function sitemap() {
                 .filter((article) => {
                         const path = `/insights/${article.slug}`;
                         return path !== COVERED_DECK_DESIGN_GUIDE.path
-                                && path !== BEST_COMPOSITE_DECKING_BRANDS_INSIGHT.path;
+                                && path !== BEST_COMPOSITE_DECKING_BRANDS_INSIGHT.path
+                                && path !== COVERED_DECK_VS_SUNROOM_INSIGHT.path;
                 })
                 .map(article => ({
                 path: `/insights/${article.slug}`,
