@@ -22,6 +22,7 @@ export default function ContactPage() {
           <main>
             <WebPageSchema dateModified="2026-06-01" url="https://ldndecks.com/contact" name="Contact Loudoun Decks | Free Deck Estimate Northern VA" description={contactDescription} speakable />
             <ContactHeader />
+            <p>Showroom in Manassas (8735 Quarry Rd Unit 102), by appointment only</p>
             <ContactForm />
             <ContactMap />
             <ServicesFooterInfo />

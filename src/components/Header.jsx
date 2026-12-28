@@ -558,13 +558,7 @@ export default function Header() {
               target="_blank" 
               rel="nofollow"
             >
-              <Image
-                src="/badges/bbb-a-plus-seal.png"
-                width={154}
-                height={50}
-                style={{ border: 0 }}
-                alt="Loudoun Decks BBB Business Review"
-              />
+              BBB profile
             </a>
             <CallLink className={styles.callNowBtn} style={{ width: '100%', justifyContent: 'center' }}>
               <PhoneIcon />

@@ -67,13 +67,7 @@ export default function TrustSection() {
             rel="nofollow"
             className={styles.credentialLink}
           >
-            <Image
-              src="/badges/bbb-a-plus-seal.png"
-              className={styles.bbbSealImg}
-              alt="Loudoun Decks BBB Business Review"
-              width={160}
-              height={52}
-            />
+            BBB profile
           </a>
           <a
             href={nadraDirectoryUrl}
