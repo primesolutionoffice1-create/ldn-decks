@@ -21,13 +21,14 @@ const leadPrivacySource = fs.readFileSync(LEAD_PRIVACY, 'utf8')
   .replaceAll('export function ', 'function ');
 const leadPrivacyContext = { URL };
 vm.runInNewContext(
-  `${leadPrivacySource}\nglobalThis.__leadPrivacy = { sanitizeLeadUrl, getOptionalTrackingConsent, deriveServerLeadSource };`,
+  `${leadPrivacySource}\nglobalThis.__leadPrivacy = { sanitizeLeadUrl, getOptionalTrackingConsent, getLeadAttributionConsent, deriveServerLeadSource };`,
   leadPrivacyContext,
   { filename: 'src/lib/leadPrivacy.js' }
 );
 const {
   sanitizeLeadUrl,
   getOptionalTrackingConsent,
+  getLeadAttributionConsent,
   deriveServerLeadSource,
 } = leadPrivacyContext.__leadPrivacy;
 
@@ -61,7 +62,8 @@ async function captureLeadSubmission(consentValue, receiptStored = true) {
     crypto: { randomUUID() { return 'event-consent'; } },
     document: { referrer: 'https://search.example/results?q=private#fragment' },
     getClickIds() { return {}; }, getFbp() { return ''; }, getUtmParams() { return {}; },
-    getOptionalTrackingConsent() { return consentValue === 'accepted' ? 'accepted' : 'declined'; },
+    getOptionalTrackingConsent() { return consentValue === 'accepted' ? 'accepted' : (consentValue === 'declined' ? 'declined' : 'unset'); },
+    getLeadAttributionConsent() { return consentValue === 'declined' ? 'declined' : 'accepted'; },
     sanitizeLeadUrl,
     markLeadConfirmationPending() { confirmationOrder.push('pending'); },
     trackFormSubmit() {},
@@ -111,13 +113,75 @@ assert.ok(
   urlPassthroughCallIndex !== -1 && gtmScriptIndex !== -1 && urlPassthroughCallIndex < gtmScriptIndex,
   'url_passthrough must be rendered before the GTM container script'
 );
-for (const consentKey of ['ad_storage', 'ad_user_data', 'ad_personalization', 'analytics_storage']) {
-  assert.match(
-    consentDefaultsBlock,
-    new RegExp(`['"]${consentKey}['"]\\s*:\\s*window\\.ldnConsentGranted\\s*\\?\\s*['"]granted['"]\\s*:\\s*['"]denied['"]`),
-    `${consentKey} must stay denied until the visitor accepts optional tracking`
-  );
+assert.match(consentDefaultsBlock, /wait_for_update['"]?\s*:\s*500/, 'EEA Consent Mode defaults must wait for a CMP update');
+assert.match(consentDefaultsBlock, /region\s*:\s*\[/, 'Consent Mode must set a region-scoped denied default');
+for (const regionCode of ['AT', 'DE', 'FR', 'IE', 'GB', 'CH', 'IS', 'LI', 'NO']) {
+  assert.match(consentDefaultsBlock, new RegExp(`['"]${regionCode}['"]`), `region-scoped denied default must include ${regionCode}`);
 }
+assert.match(consentDefaultsBlock, /globalPrivacyControl/, 'Consent defaults must honor Global Privacy Control');
+assert.match(consentDefaultsBlock, /ldn_cookie_consent/, 'Consent defaults must read the stored CMP choice before GTM');
+assert.match(
+  consentDefaultsBlock,
+  /gtag\('consent','default',granted\)/,
+  'regions outside the denied list must default Consent Mode v2 signals to granted'
+);
+assert.doesNotMatch(
+  consentDefaultsBlock,
+  /window\.ldnConsentGranted\s*\?\s*['"]granted['"]\s*:\s*['"]denied['"]/,
+  'Consent Mode defaults must no longer deny every visitor until Accept'
+);
+
+function runConsentDefaults({ consentValue = null, gpc = false, storageThrows = false } = {}) {
+  const script = consentDefaultsBlock.match(/\{`([\s\S]*?)`\}/)?.[1];
+  assert.ok(script, 'consent default inline script must be extractable');
+  const dataLayer = [];
+  const localStorage = {
+    getItem(key) {
+      if (storageThrows) throw new Error('blocked');
+      return key === 'ldn_cookie_consent' ? consentValue : null;
+    },
+  };
+  const context = {
+    window: { dataLayer, localStorage, navigator: { globalPrivacyControl: gpc } },
+    localStorage,
+    navigator: { globalPrivacyControl: gpc },
+    dataLayer,
+  };
+  context.window.dataLayer = dataLayer;
+  vm.runInNewContext(script, context, { filename: 'gtm-consent-defaults.js' });
+  const defaults = dataLayer.filter((entry) => entry[0] === 'consent' && entry[1] === 'default').map((entry) => entry[2]);
+  return { context, defaults, dataLayer };
+}
+
+const usDefaults = runConsentDefaults();
+assert.equal(usDefaults.defaults.length, 2, 'undecided visitors must receive a region default and a global default');
+assert.equal(usDefaults.defaults[0].analytics_storage, 'denied');
+assert.equal(usDefaults.defaults[0].wait_for_update, 500);
+assert.ok(Array.isArray(usDefaults.defaults[0].region) && usDefaults.defaults[0].region.includes('DE') && usDefaults.defaults[0].region.includes('GB'));
+assert.equal(usDefaults.defaults[1].analytics_storage, 'granted');
+assert.equal(usDefaults.defaults[1].ad_storage, 'granted');
+assert.equal(usDefaults.defaults[1].region, undefined);
+assert.equal(usDefaults.context.window.ldnConsentGranted, false, 'pixel loaders must still wait for explicit Accept');
+assert.equal(usDefaults.context.window.ldnAttributionAllowed, true, 'undecided visitors may keep first-party click IDs');
+
+const declinedDefaults = runConsentDefaults({ consentValue: 'declined' });
+assert.equal(declinedDefaults.defaults.length, 1);
+assert.equal(declinedDefaults.defaults[0].analytics_storage, 'denied');
+assert.equal(declinedDefaults.defaults[0].ad_storage, 'denied');
+assert.equal(declinedDefaults.context.window.ldnAttributionAllowed, false);
+
+const acceptedDefaults = runConsentDefaults({ consentValue: 'accepted' });
+assert.equal(acceptedDefaults.defaults.length, 1);
+assert.equal(acceptedDefaults.defaults[0].analytics_storage, 'granted');
+assert.equal(acceptedDefaults.context.window.ldnConsentGranted, true);
+
+const gpcDefaults = runConsentDefaults({ gpc: true });
+assert.equal(gpcDefaults.defaults.length, 1);
+assert.equal(gpcDefaults.defaults[0].ad_user_data, 'denied');
+assert.equal(gpcDefaults.context.window.ldnAttributionAllowed, false);
+
+const blockedStorageDefaults = runConsentDefaults({ storageThrows: true });
+assert.equal(blockedStorageDefaults.defaults[1].analytics_storage, 'granted', 'blocked storage must still apply region defaults');
 assert.equal(layout.includes('googletagmanager.com/ns.html'), false, 'GTM noscript bypass must be removed');
 assert.equal(layout.includes('facebook.com/tr?id='), false, 'Meta noscript bypass must be removed');
 assert.equal(layout.includes('ct.pinterest.com/v3/'), false, 'Pinterest noscript bypass must be removed');
@@ -225,20 +289,27 @@ assert.equal(declinedWhatConverts.scripts[0].type, 'text/javascript');
 const acceptedWhatConverts = runWhatConvertsLoader(true);
 assert.equal(acceptedWhatConverts.scripts.length, 1, 'stored consent must insert the WhatConverts script on load');
 
-for (const consentValue of ['accepted', 'declined']) {
+for (const consentValue of ['accepted', 'declined', null]) {
   leadPrivacyContext.window = {
     localStorage: { getItem() { return consentValue; } },
+    navigator: { globalPrivacyControl: false },
   };
+  const expectedOptional = consentValue === 'accepted' ? 'accepted' : (consentValue === 'declined' ? 'declined' : 'unset');
   assert.equal(
     getOptionalTrackingConsent(),
-    consentValue,
-    `consent helper must preserve exact ${consentValue} state`
+    expectedOptional,
+    `consent helper must preserve exact ${expectedOptional} state`
+  );
+  assert.equal(
+    getLeadAttributionConsent(),
+    consentValue === 'declined' ? 'declined' : 'accepted',
+    'click IDs must forward unless the visitor declined optional tracking'
   );
   const { submittedFormData: submitted, confirmationOrder } = await captureLeadSubmission(consentValue);
   assert.equal(
     submitted.get('optional_tracking_consent'),
-    consentValue,
-    `the client must pass the exact ${consentValue} consent state`
+    expectedOptional,
+    `the client must pass the exact ${expectedOptional} consent state`
   );
   assert.equal(submitted.get('source_url'), 'https://ldndecks.com/contact');
   assert.equal(submitted.get('referrer'), 'https://search.example/results');
@@ -250,6 +321,24 @@ for (const consentValue of ['accepted', 'declined']) {
     'Meta CAPI may start only after the browser stores the confirmation receipt'
   );
 }
+leadPrivacyContext.window = {
+  localStorage: { getItem() { return null; } },
+  navigator: { globalPrivacyControl: true },
+};
+assert.equal(getOptionalTrackingConsent(), 'declined', 'Global Privacy Control must count as a Decline for optional tracking');
+assert.equal(getLeadAttributionConsent(), 'declined', 'Global Privacy Control must block click-ID forwarding');
+leadPrivacyContext.window = {
+  ldnConsentGranted: false,
+  ldnAttributionAllowed: false,
+  localStorage: { getItem() { return 'accepted'; } },
+  navigator: { globalPrivacyControl: false },
+};
+assert.equal(
+  getOptionalTrackingConsent(),
+  'declined',
+  'an in-memory Decline must override a stale stored Accept when localStorage writes fail'
+);
+assert.equal(getLeadAttributionConsent(), 'declined');
 const unavailableStorage = await captureLeadSubmission('accepted', false);
 assert.deepEqual(
   unavailableStorage.confirmationOrder,

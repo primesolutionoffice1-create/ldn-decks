@@ -36,6 +36,7 @@ export default function ConsentBanner() {
 
     const accepted = value === 'accepted';
     window.ldnConsentGranted = accepted;
+    window.ldnAttributionAllowed = accepted;
     window.ldnOpenAIConsentGranted = accepted && OPENAI_MEASUREMENT_ENABLED;
     if (OPENAI_MEASUREMENT_ENABLED || !accepted) {
       try { localStorage.setItem(OPENAI_CONSENT_KEY, accepted ? 'accepted' : 'declined'); } catch {}
@@ -71,11 +72,11 @@ export default function ConsentBanner() {
   if (!visible) return null;
 
   return (
-    <aside className={styles.banner} aria-label="Cookie consent">
+    <aside className={styles.banner} aria-label="Cookie and tracking notice">
       <div className={styles.copy}>
-        <strong>Privacy choices</strong>
+        <strong>Privacy notice</strong>
         <span>
-          We use cookies for analytics, ads attribution, and site improvement. You can accept or decline optional tracking.
+          We use cookies and similar tools for analytics, ads measurement, and site improvement. You can decline optional tracking.
           {OPENAI_MEASUREMENT_ENABLED && ' Optional OpenAI ad measurement can also detect and hash contact details entered on this site to match estimate requests to ads.'}
         </span>
         <Link href="/privacy-policy">Privacy Policy</Link>

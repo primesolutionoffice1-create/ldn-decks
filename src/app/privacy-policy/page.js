@@ -12,7 +12,7 @@ export default function PrivacyPolicy() {
   return (
     <div style={{ maxWidth: '800px', margin: '0 auto', padding: '100px 20px', lineHeight: '1.6', color: '#333' }}>
       <h1>Privacy Policy</h1>
-      <p>Last Updated: November 2026</p>
+      <p>Last Updated: December 2026</p>
       
       <section style={{ marginTop: '40px' }}>
         <h2>1. Information We Collect</h2>
@@ -24,10 +24,10 @@ export default function PrivacyPolicy() {
       <section style={{ marginTop: '30px' }}>
         <h2>2. Cookies and Web Beacons</h2>
         <p>
-          Loudoun Decks uses essential browser storage to remember your privacy choice. If you accept optional tracking, we may also store advertising click identifiers and campaign parameters, such as gclid and UTM values, in first-party cookies for up to 90 days. We use those values to understand which marketing source produced an estimate request and to support offline conversion reporting.
+          Loudoun Decks uses essential browser storage to remember your privacy choice. Unless you decline optional tracking, we may store advertising click identifiers and campaign parameters, such as gclid and UTM values, in first-party cookies for up to 90 days. We use those values to understand which marketing source produced an estimate request and to support offline conversion reporting.
         </p>
         <p>
-          Optional analytics and advertising storage is denied by default. You can accept or decline it in the privacy banner. Your choice is stored in your browser and can be reset by clearing site data for ldndecks.com.
+          For visitors in the EEA, the United Kingdom, and Switzerland, optional analytics and advertising storage stays denied until you accept. In other regions, including the United States, that storage is granted unless you decline or your browser sends a Global Privacy Control signal. You can accept or decline in the privacy notice. Your choice is stored in your browser and can be reset by clearing site data for ldndecks.com.
         </p>
       </section>
 

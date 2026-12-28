@@ -10,12 +10,21 @@ export const PROPAGATED_ATTRIBUTION_PARAM = 'ldn_xp';
 
 export function hasAnalyticsConsent() {
   if (typeof window === 'undefined') return false;
-  if (typeof window.ldnConsentGranted === 'boolean') return window.ldnConsentGranted;
+  if (typeof window.ldnAttributionAllowed === 'boolean') return window.ldnAttributionAllowed;
   try {
-    return window.localStorage?.getItem(CONSENT_KEY) === 'accepted';
+    const choice = window.localStorage?.getItem(CONSENT_KEY);
+    if (choice === 'declined') return false;
+    if (choice === 'accepted') return true;
   } catch {
-    return false;
+    // Fall through to the in-memory Accept flag and Global Privacy Control.
   }
+  if (window.ldnConsentGranted === true) return true;
+  try {
+    if (window.navigator?.globalPrivacyControl === true) return false;
+  } catch {
+    // Ignore GPC lookup failures and keep the opt-out default.
+  }
+  return true;
 }
 
 function readCookie(name) {

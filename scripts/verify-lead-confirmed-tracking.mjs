@@ -100,6 +100,7 @@ function loadLeadSubmit({ formLocation, googleAdsCalls = [], sessionStorage = ma
     safePagePath(value) { return value || ''; },
     safeCampaign() { return 'unknown'; },
     getOptionalTrackingConsent() { return 'declined'; },
+    getLeadAttributionConsent() { return 'declined'; },
     sanitizeLeadUrl(value) {
       if (!value) return '';
       const parsed = new URL(value);
