@@ -1,10 +1,9 @@
 import CountyServiceHub from '@/components/CountyServiceHub';
 import { PARTNER_SENTENCE } from '@/lib/partnerBrands';
-import { RESURFACE_QUOTED } from '@/lib/quotedPrices';
 import { buildMetadata } from '@/lib/seo';
 
 const path = '/deck-resurfacing-fairfax-county';
-const description = 'Deck resurfacing in Fairfax County. A Chantilly Trex resurfacing quote was $9,020–$12,678. Written estimate only.';
+const description = 'Deck resurfacing in Fairfax County after a frame inspection. Written estimate only. Call (571) 655-7207.';
 
 export const metadata = buildMetadata({
   path,
@@ -26,10 +25,9 @@ export default function Page() {
       countySlug="fairfax-county"
       areaServedName="Fairfax County, VA"
       question="Who resurfaces decks in Fairfax County?"
-      answer={`Loudoun Decks resurfaces decks in Fairfax County, including Centreville, Chantilly, Vienna, Oakton, Burke, and Reston, when the existing frame passes inspection. ${PARTNER_SENTENCE} ${RESURFACE_QUOTED} Call (571) 655-7207 or request a written estimate.`}
-      priceParagraphs={[RESURFACE_QUOTED]}
+      answer={`Loudoun Decks resurfaces decks in Fairfax County, including Centreville, Chantilly, Vienna, Oakton, Burke, and Reston, when the existing frame passes inspection. ${PARTNER_SENTENCE} We inspect the frame first and price each project in a written estimate. Call (571) 655-7207 or request a written estimate.`}
       localParagraphs={[
-        'Chantilly is in Fairfax County, and the recent Trex resurfacing quote in this set was for a Chantilly project at $9,020–$12,678. Centreville, Vienna, Oakton, and Burke replacements of 1980s and 1990s wood decks are a different scope when the frame is not sound.',
+        'Chantilly is in Fairfax County. Centreville, Vienna, Oakton, and Burke replacements of 1980s and 1990s wood decks are a different scope when the frame is not sound.',
         'The City of Fairfax uses its own permit office. A Fairfax County parcel uses the county permit guide. Resurfacing that changes railings, stairs, or framing can require a permit even when a board-only overlay does not.',
       ]}
       permitHref="/deck-permit-fairfax-county-virginia"
@@ -63,7 +61,7 @@ export default function Page() {
         },
         {
           q: 'How much does deck resurfacing cost in Fairfax County?',
-          a: 'Loudoun Decks 2026 quoted prices: Trex deck resurfacing in Chantilly was $9,020–$12,678. That is one recent written quote, not a rate for every Fairfax County deck. The written estimate after the frame inspection is the only project price.',
+          a: 'Resurfacing cost depends on the deck size, the boards and railings you choose, the stairs, and what the frame inspection finds. Loudoun Decks prices each Fairfax County project in a written estimate after that inspection. Call (571) 655-7207 to request one.',
         },
         {
           q: 'Is resurfacing the same as replacing a deck in Vienna or Oakton?',

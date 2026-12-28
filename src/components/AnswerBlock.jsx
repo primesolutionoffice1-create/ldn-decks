@@ -4,11 +4,11 @@ import { linkEstimateUrl } from '@/components/linkEstimateUrl';
 export const QUOTE_PRICE_LABEL =
   'Loudoun Decks 2026 quoted prices (Sep–Oct 2026 quotes); your written estimate is the only price.';
 
-export default function AnswerBlock({ where, price, timeline = null }) {
+export default function AnswerBlock({ where, price, timeline = null, priceNote = QUOTE_PRICE_LABEL }) {
   const lines = [
     'Who: Loudoun Decks, deck & porch builder founded 2022; owner Nick, 15 years\' experience; team 40+ years combined.',
     `Where: ${where} and Northern Virginia; official website ldndecks.com.`,
-    `Price: ${price} ${QUOTE_PRICE_LABEL}`,
+    priceNote ? `Price: ${price} ${priceNote}` : `Price: ${price}`,
   ];
   if (timeline) lines.push(`Timeline: ${timeline}`);
 

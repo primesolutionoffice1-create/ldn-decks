@@ -1,10 +1,9 @@
 import CountyServiceHub from '@/components/CountyServiceHub';
 import { PARTNER_SENTENCE } from '@/lib/partnerBrands';
-import { RESURFACE_QUOTED } from '@/lib/quotedPrices';
 import { buildMetadata } from '@/lib/seo';
 
 const path = '/deck-resurfacing-prince-william-county';
-const description = 'Deck resurfacing in Prince William County. One Chantilly Trex resurfacing quote was $9,020–$12,678. Written estimate only.';
+const description = 'Deck resurfacing in Prince William County after a frame inspection. Written estimate only. Call (571) 655-7207.';
 
 export const metadata = buildMetadata({
   path,
@@ -26,11 +25,10 @@ export default function Page() {
       countySlug="prince-william-county"
       areaServedName="Prince William County, VA"
       question="Who resurfaces decks in Prince William County?"
-      answer={`Loudoun Decks resurfaces decks in Prince William County, including Woodbridge, Lake Ridge, Gainesville, Haymarket, and Bristow, when the frame passes inspection. Manassas and Manassas Park are independent cities. ${PARTNER_SENTENCE} ${RESURFACE_QUOTED} Call (571) 655-7207 or request a written estimate.`}
-      priceParagraphs={[RESURFACE_QUOTED]}
+      answer={`Loudoun Decks resurfaces decks in Prince William County, including Woodbridge, Lake Ridge, Gainesville, Haymarket, and Bristow, when the frame passes inspection. Manassas and Manassas Park are independent cities. ${PARTNER_SENTENCE} We inspect the frame first and price each project in a written estimate. Call (571) 655-7207 or request a written estimate.`}
       localParagraphs={[
         'Composite upgrades from aging pressure-treated decks are a common request in Woodbridge and Lake Ridge. Resurfacing applies only when the posts, beams, joists, ledger, and footings pass inspection. Gainesville and Haymarket decks on newer homes are more often new builds than resurfaces.',
-        'The $9,020–$12,678 Trex resurfacing quote was a Chantilly project. It is a Northern Virginia quoted price, not a Prince William County rate. Manassas projects stay on the Manassas city page for the city permit office.',
+        'Loudoun Decks prices each Prince William County resurfacing project in a written estimate after the frame inspection. Manassas projects stay on the Manassas city page for the city permit office.',
       ]}
       permitHref="/deck-permit-prince-william-county-virginia"
       permitLabel="Prince William County permit guide"
@@ -64,7 +62,7 @@ export default function Page() {
         },
         {
           q: 'How much does deck resurfacing cost in Prince William County?',
-          a: 'Loudoun Decks 2026 quoted prices: Trex deck resurfacing was $9,020–$12,678 in a recent Chantilly quote. That is not a Prince William County rate. The written estimate after inspection is the only project price.',
+          a: 'Resurfacing cost depends on the deck size, the boards and railings you choose, the stairs, and what the frame inspection finds. Loudoun Decks prices each Prince William County project in a written estimate after that inspection. Call (571) 655-7207 to request one.',
         },
         {
           q: 'Does Prince William County issue Manassas resurfacing permits?',
