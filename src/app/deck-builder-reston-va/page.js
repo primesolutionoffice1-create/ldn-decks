@@ -91,7 +91,7 @@ const expansionSections = [
     title: "Why Composite Wins on a Shaded Reston Lot",
     paragraphs: [
       "Reston's tree canopy is beautiful and unforgiving. Constant shade, falling leaves and sap keep a wood deck damp and feed mildew, which forces a scrub-and-refinish cycle nobody enjoys. Composite sidesteps all of it  -  our Trex, TimberTech, and AZEK product experience cover the board lines engineered for precisely this shaded, debris-heavy setting.",
-      "Material color matters here too: darker, earth-toned composite blends into the wooded backdrop the Reston covenants are written to protect. On sloped lots  -  common across Reston  -  an elevated or multi-level deck turns the grade into usable rooms, and glass or cable railing keeps lake and woodland views open. Reston projects typically start around a written estimate and scale with elevation, levels and railing choice.",
+      "Material color matters here too: darker, earth-toned composite blends into the wooded backdrop the Reston covenants are written to protect. On sloped lots  -  common across Reston  -  an elevated or multi-level deck turns the grade into usable rooms, and glass or cable railing keeps lake and woodland views open. For a Reston estimate, tell us how high the deck sits above the yard, how many levels you want and which railing you prefer.",
       "A Reston composite deck trades that seasonal upkeep for a decades-long manufacturer material warranty  -  one that stays enforceable because the certified installation behind it meets the manufacturer's spec."
     ],
     listItems: [
