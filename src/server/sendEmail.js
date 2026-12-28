@@ -2,6 +2,7 @@
 
 import { headers } from 'next/headers';
 import { sendMetaLeadEvent } from './metaCapi';
+import { sendRedditLeadEvent } from './redditCapi';
 import { createLeadConfirmationToken, verifyLeadConfirmationToken } from './leadConfirmationToken';
 import { sendGhlLead } from './ghl';
 import { sendN8nWebsiteLead } from './n8nLeadForwarder';
@@ -62,6 +63,7 @@ export async function sendContactEmail(formData) {
     const wbraid = formData.get('wbraid');
     const fbclid = formData.get('fbclid');
     const msclkid = formData.get('msclkid');
+    const rdtCid = formData.get('rdt_cid');
     const utmSource = formData.get('utm_source');
     const utmMedium = formData.get('utm_medium');
     const utmCampaign = formData.get('utm_campaign');
@@ -115,6 +117,7 @@ export async function sendContactEmail(formData) {
       wbraid && `<p style="color:#666;font-size:11px;margin:2px 0"><strong>wbraid:</strong> ${escapeHtml(wbraid)}</p>`,
       fbclid && `<p style="color:#666;font-size:11px;margin:2px 0"><strong>fbclid:</strong> ${escapeHtml(fbclid)}</p>`,
       msclkid && `<p style="color:#666;font-size:11px;margin:2px 0"><strong>msclkid:</strong> ${escapeHtml(msclkid)}</p>`,
+      rdtCid && `<p style="color:#666;font-size:11px;margin:2px 0"><strong>rdt_cid:</strong> ${escapeHtml(rdtCid)}</p>`,
       utmSource && `<p style="color:#666;font-size:11px;margin:2px 0"><strong>utm_source:</strong> ${escapeHtml(utmSource)}</p>`,
       utmMedium && `<p style="color:#666;font-size:11px;margin:2px 0"><strong>utm_medium:</strong> ${escapeHtml(utmMedium)}</p>`,
       utmCampaign && `<p style="color:#666;font-size:11px;margin:2px 0"><strong>utm_campaign:</strong> ${escapeHtml(utmCampaign)}</p>`,
@@ -254,4 +257,51 @@ export async function sendConfirmedMetaLeadEvent(formData, confirmationToken) {
     userAgent,
     optionalTrackingConsent,
   });
+}
+
+export async function sendConfirmedRedditLeadEvent(formData, confirmationToken) {
+  try {
+    const optionalTrackingConsent = formData.get('optional_tracking_consent');
+    const eventId = formData.get('event_id');
+    if (optionalTrackingConsent !== 'accepted' || !eventId || !confirmationToken) {
+      return { success: false, skipped: true };
+    }
+
+    const proof = verifyLeadConfirmationToken(eventId, confirmationToken);
+    if (!proof.ok) {
+      return { success: false, skipped: true, error: 'invalid confirmation proof' };
+    }
+
+    let ipAddress = null;
+    let userAgent = null;
+    let requestReferrer = '';
+    try {
+      const h = await headers();
+      const xff = h.get('x-forwarded-for') || '';
+      ipAddress = xff.split(',')[0].trim() || h.get('x-real-ip') || null;
+      userAgent = h.get('user-agent') || null;
+      requestReferrer = h.get('referer') || '';
+    } catch {
+      // The transport still degrades safely when request headers are unavailable.
+    }
+
+    const eventSourceUrl = deriveServerLeadSource({
+      requestReferrer,
+      submittedSourceUrl: formData.get('source_url'),
+    }) || 'https://ldndecks.com/contact';
+
+    return sendRedditLeadEvent({
+      email: formData.get('email'),
+      phone: formData.get('phone'),
+      clickId: formData.get('rdt_cid'),
+      eventId,
+      eventSourceUrl,
+      ipAddress,
+      userAgent,
+      optionalTrackingConsent,
+    });
+  } catch (error) {
+    console.error('Reddit CAPI post-confirmation error:', error?.message ? 'request_failed' : 'request_failed');
+    return { success: false, error: 'Reddit CAPI request failed' };
+  }
 }

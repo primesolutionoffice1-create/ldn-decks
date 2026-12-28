@@ -1,6 +1,6 @@
 import { resolveLeadAttribution, safeCampaign, safePagePath } from './leadAttribution';
 // Shared attribution helpers for forms, analytics, and offline conversion imports.
-export const CLICK_ID_KEYS = ['gclid', 'gbraid', 'wbraid', 'fbclid', 'msclkid'];
+export const CLICK_ID_KEYS = ['gclid', 'gbraid', 'wbraid', 'fbclid', 'msclkid', 'rdt_cid'];
 export const UTM_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'];
 
 const ATTRIBUTION_KEYS = [...CLICK_ID_KEYS, ...UTM_KEYS];

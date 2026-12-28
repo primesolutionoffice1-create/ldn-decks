@@ -12,7 +12,7 @@ export default function PrivacyPolicy() {
   return (
     <div style={{ maxWidth: '800px', margin: '0 auto', padding: '100px 20px', lineHeight: '1.6', color: '#333' }}>
       <h1>Privacy Policy</h1>
-      <p>Last Updated: November 2026</p>
+      <p>Last Updated: December 2026</p>
       
       <section style={{ marginTop: '40px' }}>
         <h2>1. Information We Collect</h2>
@@ -24,19 +24,37 @@ export default function PrivacyPolicy() {
       <section style={{ marginTop: '30px' }}>
         <h2>2. Cookies and Web Beacons</h2>
         <p>
-          Loudoun Decks uses essential browser storage to remember your privacy choice. If you accept optional tracking, we may also store advertising click identifiers and campaign parameters, such as gclid and UTM values, in first-party cookies for up to 90 days. We use those values to understand which marketing source produced an estimate request and to support offline conversion reporting.
+          Loudoun Decks uses essential browser storage to remember your privacy choice. If you accept optional tracking, we may also store advertising click identifiers and campaign parameters, such as gclid, Reddit click ID (rdt_cid), and UTM values, in first-party cookies for up to 90 days. We use those values to understand which marketing source produced an estimate request and to support offline conversion reporting.
         </p>
         <p>
           Optional analytics and advertising storage is denied by default. You can accept or decline it in the privacy banner. Your choice is stored in your browser and can be reset by clearing site data for ldndecks.com.
         </p>
       </section>
 
-      <p>
-        If you accept optional advertising tracking, we use the Reddit Pixel to measure page visits
-        and confirmed estimate requests. Reddit may receive browser and device information and
-        advertising identifiers. We do not send your form answers, email address, or phone number
-        through this integration, and automatic email and phone matching is disabled.
-      </p>
+      <section style={{ marginTop: '30px' }}>
+        <h3>Reddit advertising measurement</h3>
+        <p>
+          If you accept optional advertising tracking, we use the Reddit Pixel to measure page visits,
+          views of service, location, and cost pages, estimate-form starts, payment-calculator
+          completions, phone-link clicks, and confirmed estimate requests. Reddit may receive browser
+          and device information and advertising identifiers. The Reddit Pixel on this site does not
+          turn on automatic email and phone matching.
+        </p>
+        <p style={{ marginTop: '12px' }}>
+          After a confirmed estimate request, our server may also send Reddit a matching Lead event
+          through the Reddit Conversions API. The browser Pixel and the server event share the same
+          conversion ID so Reddit can count that request once. We may include the Reddit click ID
+          (rdt_cid) captured after you accept optional tracking, plus IP address and browser user
+          agent, to attribute the request to a Reddit ad click.
+        </p>
+        <p style={{ marginTop: '12px' }}>
+          When hashed matching is enabled, we normalize and SHA-256 hash the email address and phone
+          number from that confirmed request and send only those hashes to Reddit for conversion
+          matching. Hashing is not anonymization. We send these match keys only after you accept
+          optional tracking cookies. Declining optional tracking prevents the Reddit Pixel from
+          loading and prevents this server-side Reddit reporting.
+        </p>
+      </section>
       <section style={{ marginTop: '30px' }}>
         <h3>OpenAI advertising measurement</h3>
         <p>

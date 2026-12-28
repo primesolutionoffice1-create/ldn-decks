@@ -4,7 +4,7 @@
 import { recordDedupHit } from '@/lib/attribution-debug';
 import { getClickIds, getUtmParams, hasAnalyticsConsent, claimChatGPTArrival, getLeadAttributionContext } from '@/lib/clickIds';
 import { BUSINESS } from '@/lib/business';
-import { trackRedditConfirmedLead } from '@/lib/redditTracking';
+import { trackRedditCalculatorComplete, trackRedditConfirmedLead } from '@/lib/redditTracking';
 import { safeCampaign, safePagePath } from '@/lib/leadAttribution';
 import { trackOpenAIConfirmedLead, isOpenAIMeasurementAllowed } from '@/lib/openaiTracking';
 import { track as trackVercelEvent } from '@vercel/analytics';
@@ -139,6 +139,10 @@ export function trackEstimatorEvent(eventName, {
   if (typeof window === 'undefined' || !eventName) return;
   const eventKey = dedupeKey ? `estimator_${eventName}_${dedupeKey}` : null;
   if (hasSessionEventFired(eventKey)) return;
+
+  if (eventName === 'estimator_completed') {
+    void trackRedditCalculatorComplete().catch(() => {});
+  }
 
   push({
     event: eventName,

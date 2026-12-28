@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useEffect, useRef, useState } from 'react';
+import { trackRedditCalculatorComplete } from '@/lib/redditTracking';
 
 // Enhancify Monthly Payment Calculator widget — interactive calculator that
 // lets visitors model a project amount → monthly payment, distinct from the
@@ -54,6 +55,23 @@ export default function EnhancifyPaymentCalculator() {
         scriptEl.removeEventListener('load', handleLoad);
         scriptEl.removeEventListener('error', handleError);
       }
+    };
+  }, []);
+
+  useEffect(() => {
+    const node = containerRef.current;
+    if (!node) return undefined;
+    const markComplete = () => { void trackRedditCalculatorComplete().catch(() => {}); };
+    const onFrameFocus = () => {
+      if (node.contains(document.activeElement)) markComplete();
+    };
+    node.addEventListener('pointerdown', markComplete);
+    node.addEventListener('focusin', markComplete);
+    window.addEventListener('blur', onFrameFocus);
+    return () => {
+      node.removeEventListener('pointerdown', markComplete);
+      node.removeEventListener('focusin', markComplete);
+      window.removeEventListener('blur', onFrameFocus);
     };
   }, []);
 

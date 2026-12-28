@@ -45,6 +45,7 @@ function loadTracking({ gtagCalls = [], sessionStorage = makeSessionStorage() } 
     safePagePath(value) { return value || ''; },
     safeCampaign() { return 'unknown'; },
     async trackRedditConfirmedLead() {},
+    async trackRedditCalculatorComplete() {},
     async trackOpenAIConfirmedLead(event) { openAIEvents.push(event); },
     trackVercelEvent(name, properties) { vercelEvents.push({ name, properties }); },
     window: {
