@@ -1,18 +1,13 @@
 import React from 'react';
 import Link from 'next/link';
 import ServicesHeader from '@/components/ServicesHeader';
-import ServiceMain from '@/components/ServiceMain';
-import ServiceInclusions from '@/components/ServiceInclusions';
-import ServiceContentExpansion from '@/components/ServiceContentExpansion';
 import ContactHome from '@/components/ContactHome';
 import RelatedGuides from '@/components/RelatedGuides';
-import ServiceAreasGrid from '@/components/ServiceAreasGrid';
 import ServiceSchema from '@/components/ServiceSchema';
 import WebPageSchema from '@/components/WebPageSchema';
 import NamedAuthor from '@/components/NamedAuthor';
 import SimpleCTA from '@/components/SimpleCTA';
 import JsonLd from '@/components/JsonLd';
-import PlanningUpdate from '@/components/PlanningUpdate';
 import GeoAnswerBlock from '@/components/GeoAnswerBlock';
 import { BUSINESS } from '@/lib/business';
 import PaidSearchLeadForm from '@/components/PaidSearchLeadForm';
@@ -45,21 +40,6 @@ export const metadata = {
     description: META_DESCRIPTION,
   },
 };
-
-const inclusions = [
-  {
-    title: 'Permit-ready planning',
-    desc: 'Structural drawings, county permit coordination, footing inspections, framing inspections and final approval are handled as part of the build.',
-  },
-  {
-    title: 'Composite and PVC expertise',
-    desc: 'Trex, TimberTech and AZEK deck systems selected for Northern Virginia heat, humidity, freeze-thaw cycles and HOA standards.',
-  },
-  {
-    title: 'Local code and HOA support',
-    desc: 'Design packages account for county requirements, setbacks, railing rules, stair safety and HOA architectural review.',
-  },
-];
 
 const serviceFAQs = [
   {
@@ -94,50 +74,6 @@ const faqSchema = {
     acceptedAnswer: { '@type': 'Answer', text: a },
   })),
 };
-
-const expansionSections = [
-  {
-    title: 'A Northern Virginia deck builder focused on the full system',
-    paragraphs: [
-      'A great deck is not just boards and railings. It is a permitted structure that has to work with your house, grade, drainage, HOA rules, material warranties and the way your family uses the yard. Loudoun Decks builds custom decks across Northern Virginia with the planning discipline those details require.',
-      'Our work covers new deck construction, [composite decks](/composite-decks), [wood decks](/wood-decks), [deck replacement](/services/deck-replacement), resurfacing, railings, stairs, lighting, screened porches and connected outdoor living spaces. The goal is simple: a deck that looks intentional on day one and still feels solid years later.',
-    ],
-  },
-  {
-    title: 'Local counties, local constraints',
-    paragraphs: [
-      'Northern Virginia deck projects often move through more than one approval layer. A homeowner may need county permit approval, HOA architectural approval, utility awareness, site access planning and inspection scheduling before the first board is installed. That process is different in Loudoun, Fairfax, Prince William, Arlington and Stafford.',
-      'We plan around those local constraints from the first conversation. For deeper planning, start with the [Northern Virginia deck building guide](/northern-virginia-deck-building-guide), check basic footing depth assumptions with the [Deck Footing Depth Calculator Virginia](/tools/deck-footing-depth-calculator-virginia), then compare county-specific permit notes for [Loudoun County](/deck-permit-loudoun-county-virginia), [Fairfax County](/deck-permit-fairfax-county-virginia) and [Prince William County](/deck-permit-prince-william-county-virginia).',
-    ],
-    listItems: [
-      { label: 'Loudoun County', text: 'Ashburn, Leesburg, Sterling, Brambleton, South Riding, Purcellville and nearby communities.' },
-      { label: 'Fairfax County', text: 'Reston, Herndon, Vienna, McLean, Fairfax, Oakton, Chantilly, Burke and Falls Church.' },
-      { label: 'Prince William County', text: 'Manassas, Gainesville, Haymarket, Bristow and Woodbridge.' },
-      { label: 'Northern Virginia homes', text: 'Colonials, townhomes, estate homes, walkout basements, sloped lots and HOA-governed communities.' },
-    ],
-  },
-  {
-    title: 'Materials chosen for Virginia weather',
-    paragraphs: [
-      'Northern Virginia decks deal with humidity, fast temperature swings, pollen, leaf debris, heavy summer sun and winter freeze-thaw cycles. That is why material selection matters. Composite and PVC decking reduce maintenance, resist staining and hold up better than basic pressure-treated boards when the homeowner wants a low-maintenance outdoor space.',
-      'For homeowners comparing materials, we connect the deck design to real performance questions: Trex vs TimberTech, PVC vs composite, wood vs composite, railing durability, stair safety and long-term maintenance. See our [Trex vs TimberTech vs AZEK comparison](/trex-vs-timbertech-vs-azek) and [composite vs wood deck guide](/composite-deck-vs-wood-deck-virginia).',
-    ],
-  },
-  {
-    title: 'What a Northern Virginia deck project costs',
-    paragraphs: [
-      'Deck pricing in Northern Virginia varies by size, materials, elevation and site conditions. Most homeowners are priced in a written estimate for a professionally built composite deck. A straightforward 300 sq ft Trex Enhance deck starts around a written estimate, a mid-range 400–500 sq ft Trex Transcend build lands in the a written estimate range, and larger multi-level projects or outdoor living packages with screened porches, pergolas and lighting can reach a written estimate.',
-      'We publish transparent [cost data for Northern Virginia decks](/composite-deck-cost-northern-virginia), a [composite deck cost breakdown](/composite-deck-cost-northern-virginia) and a [monthly payment estimator](/deck-payment-estimator) so you can plan before the first conversation. Every written estimate from Loudoun Decks includes materials, labor, permits, inspections and cleanup — no surprise line items.',
-    ],
-  },
-  {
-    title: 'Screened porches, outdoor kitchens and full outdoor living',
-    paragraphs: [
-      'Many Northern Virginia homeowners start with a deck and expand into a connected outdoor living space. A [screened porch](/screened-porch-builder-northern-virginia) turns a three-season deck into a year-round room, free from Loudoun and Fairfax County insects and pollen. [Covered decks](/covered-deck-builder-northern-virginia), [louvered pergolas](/louvered-pergola-northern-virginia) and [outdoor kitchens](/outdoor-kitchen-builder-northern-virginia) are the most common additions we design alongside new deck builds.',
-      'For homeowners focused on composite materials specifically, our [composite deck builder in Loudoun County](/composite-deck-builder-loudoun) page covers material selection, HOA handling and planning price ranges in the communities where we build most often.',
-    ],
-  },
-];
 
 const CITY_DIRECTORY = [
   {
@@ -242,37 +178,6 @@ function CityDirectory() {
   );
 }
 
-function ProjectProcessSection() {
-  const steps = [
-    ['01', 'Consultation', 'We review the project goals, rough size, material preferences, access, timing and whether the home is likely to need HOA approval.'],
-    ['02', 'Site review', 'The property is checked for elevation, ledger conditions, stairs, drainage, utilities, access and county-specific constraints.'],
-    ['03', 'Scope and approvals', 'The design, materials, permit path, HOA package needs, timeline and written estimate are aligned before construction starts.'],
-    ['04', 'Permitted build', 'Construction moves through footing, framing and final inspection milestones with a clean closeout and homeowner handoff.'],
-  ];
-
-  return (
-    <section style={{ background: '#111', color: '#fff', padding: '4rem 0' }}>
-      <div style={{ maxWidth: 1100, margin: '0 auto', padding: '0 1.5rem' }}>
-        <h2 style={{ fontSize: '1.9rem', fontWeight: 800, marginBottom: '0.75rem' }}>
-          How the Deck Build Moves
-        </h2>
-        <p style={{ color: '#d6d6d6', lineHeight: 1.7, maxWidth: 760, marginBottom: '2rem' }}>
-          The process is designed to remove uncertainty before materials arrive: scope first, approvals second, construction third.
-        </p>
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 220px), 1fr))', gap: '1rem' }}>
-          {steps.map(([number, title, desc]) => (
-            <div key={number} style={{ border: '1px solid rgba(255,255,255,0.16)', borderRadius: 8, padding: '1.25rem', background: 'rgba(255,255,255,0.04)' }}>
-              <p style={{ color: 'var(--color-primary)', fontSize: '0.8rem', fontWeight: 800, marginBottom: '0.75rem' }}>{number}</p>
-              <h3 style={{ fontSize: '1.15rem', fontWeight: 800, marginBottom: '0.5rem' }}>{title}</h3>
-              <p style={{ color: '#d6d6d6', lineHeight: 1.6, margin: 0 }}>{desc}</p>
-            </div>
-          ))}
-        </div>
-      </div>
-    </section>
-  );
-}
-
 function FaqSection() {
   return (
     <section style={{ background: '#f7f7f5', padding: '4rem 0' }}>
@@ -348,32 +253,14 @@ export default function DeckBuilderNorthernVirginiaPage() {
           { href: '/about/certifications-and-licenses', label: 'License and certifications' },
         ]}
       />
-      <ServiceMain
-        subtitle="Design, permits and build"
-        title="Decks Built for Northern Virginia Homes"
-        description="From a simple composite replacement to a multi-level outdoor living space, we plan the structure, materials, approvals and finish details together so the finished deck fits the home and the county requirements."
-        listTitle="Core deck services"
-        listItems={[
-          'Custom composite, PVC and wood deck construction',
-          'Deck replacement, resurfacing and structural upgrades',
-          'Trex, TimberTech and AZEK material guidance',
-          'County permits, inspections and HOA package support',
-          'Railings, stairs, lighting, privacy screens and under-deck options',
-        ]}
-        image1="/images/img36.jpeg"
-        image2="/images/img25.jpeg"
-      />
       <section style={{ background: '#fff7f2', padding: '2.5rem 1.5rem' }}>
         <div style={{ maxWidth: 980, margin: '0 auto', display: 'grid', gridTemplateColumns: 'minmax(0, 1fr)', gap: '1rem' }}>
           <div style={{ maxWidth: 760, margin: '0 auto', textAlign: 'center' }}>
-            <p style={{ margin: '0 0 0.4rem', color: '#d14817', fontSize: '0.78rem', fontWeight: 900, textTransform: 'uppercase' }}>
-              For Google Search homeowners
-            </p>
             <h2 style={{ margin: 0, color: '#181818', fontSize: 'clamp(1.55rem, 2.4vw, 2.15rem)', lineHeight: 1.2, fontWeight: 900 }}>
-              Deck Replacement and Composite Deck Estimates Near You
+              Request a written estimate
             </h2>
             <p style={{ margin: '0.8rem auto 0', color: '#5c514b', lineHeight: 1.65, maxWidth: 700 }}>
-              If you are comparing deck builders near you, use the short form below for a same-week estimate path. We prioritize homeowners planning deck replacement, composite deck builds, and full outdoor living projects in Northern Virginia.
+              After you open the city page, use this form for a written estimate. The form does not replace the city page.
             </p>
           </div>
           <PaidSearchLeadForm
@@ -384,31 +271,10 @@ export default function DeckBuilderNorthernVirginiaPage() {
           />
         </div>
       </section>
-      <PlanningUpdate
-        market="Northern Virginia deck projects"
-        notes={[
-          'County permit, HOA review, material selection and structural scope should be aligned before construction dates are treated as firm.',
-          'Deck replacement and resurfacing decisions should start with a frame, ledger, post and footing inspection.',
-          'Composite and PVC pricing remains sensitive to material tier, railing choice, stairs, elevation and 2026 supply conditions.',
-        ]}
-        links={[
-          { href: '/composite-deck-cost-northern-virginia', label: 'Composite deck cost' },
-          { href: '/deck-permit-loudoun-county-virginia', label: 'Loudoun permits' },
-          { href: '/deck-permit-fairfax-county-virginia', label: 'Fairfax permits' },
-        ]}
-      />
       <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
-        <NamedAuthor context="Northern Virginia" lastUpdated="2026-10-18" />
+        <NamedAuthor context="Northern Virginia" lastUpdated="2026-12-03" />
       </div>
-      <ServiceInclusions
-        title="What Homeowners Get With Loudoun Decks"
-        description="A deck project should be clear before construction starts: scope, materials, permits, approvals, inspections, cost and timeline."
-        items={inclusions}
-      />
-      <ServiceContentExpansion sections={expansionSections} />
-      <ProjectProcessSection />
       <FaqSection />
-      <ServiceAreasGrid />
       <section style={{ padding: '2rem 1.5rem', maxWidth: 900, margin: '0 auto' }}>
         <h2 style={{ fontSize: '1.5rem', fontWeight: 700, marginBottom: '1rem' }}>Related Guides</h2>
         <ul style={{ listStyle: 'none', padding: 0 }}>

@@ -131,7 +131,7 @@ const premiumGeoLocations = [
 ];
 
 const requiredCallPhone = '+15716557207';
-const requiredCallSchedule = 'Mon-Fri 08:00-18:00';
+const requiredCallSchedule = 'Mon-Sat 08:00-18:00';
 const expectedAdGroupFinalUrls = new Map([
   ['SRCH | Composite | 3 Counties | Calls||Trex', 'https://www.ldndecks.com/composite-decks/'],
   ['SRCH | Composite | 3 Counties | Calls||TimberTech/AZEK', 'https://www.ldndecks.com/timbertech-decks/'],

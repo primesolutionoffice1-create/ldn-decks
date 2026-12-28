@@ -671,8 +671,8 @@ writeCsv('08-pmax-remarketing-assets.csv', [
 
 writeCsv('09-call-asset.csv', [
   ['Campaign', 'Phone number', 'Country', 'Schedule', 'Conversion action', 'Status'],
-  ...campaigns.map(c => [c.name, '+15716557207', 'US', 'Mon-Fri 08:00-18:00', 'Qualified Call (Ads) - 60s', 'Paused']),
-  [pmax.campaign, '+15716557207', 'US', 'Mon-Fri 08:00-18:00', 'Qualified Call (Ads) - 60s', 'Paused'],
+  ...campaigns.map(c => [c.name, '+15716557207', 'US', 'Mon-Sat 08:00-18:00', 'Qualified Call (Ads) - 60s', 'Paused']),
+  [pmax.campaign, '+15716557207', 'US', 'Mon-Sat 08:00-18:00', 'Qualified Call (Ads) - 60s', 'Paused'],
 ]);
 
 writeCsv('10-location-targets.csv', [
@@ -720,7 +720,7 @@ writeCsvToDir(premiumGeoOutDir, '06-callouts.csv', [
 
 writeCsvToDir(premiumGeoOutDir, '07-call-asset.csv', [
   ['Campaign', 'Phone number', 'Country', 'Schedule', 'Conversion action', 'Status'],
-  [premiumGeoCampaign.name, '+15716557207', 'US', 'Mon-Fri 08:00-18:00', 'Qualified Call (Ads) - 60s', 'Paused'],
+  [premiumGeoCampaign.name, '+15716557207', 'US', 'Mon-Sat 08:00-18:00', 'Qualified Call (Ads) - 60s', 'Paused'],
 ]);
 
 writeCsvToDir(premiumGeoOutDir, '08-location-targets.csv', [
