@@ -1,5 +1,6 @@
 "use client";
 import React, { useState, useId, useEffect, useMemo } from 'react';
+import Link from 'next/link';
 import JsonLd from './JsonLd';
 import styles from './ServicesFAQ.module.css';
 
@@ -58,6 +59,28 @@ function sanitizeAnswerText(input) {
 // persistent identifier across crawls. Anchoring on canonicalUrl#faq and
 // canonicalUrl#faq-N guarantees no collisions across pages.
 // -----------------------------------------------------------------------------
+function renderAnswer(item) {
+  const links = Array.isArray(item.links) ? item.links : [];
+  if (links.length === 0) return item.a;
+
+  const nodes = [];
+  let remaining = item.a;
+  links.forEach((link) => {
+    if (!link?.phrase || !link?.href) return;
+    const index = remaining.indexOf(link.phrase);
+    if (index === -1) return;
+    if (index > 0) nodes.push(remaining.slice(0, index));
+    nodes.push(
+      <Link key={`${link.href}-${link.phrase}`} href={link.href} className={styles.answerLink}>
+        {link.phrase}
+      </Link>
+    );
+    remaining = remaining.slice(index + link.phrase.length);
+  });
+  if (remaining) nodes.push(remaining);
+  return nodes;
+}
+
 function buildFaqSchema({ faqs, canonicalUrl, withSpeakable }) {
   const schema = {
     "@context": "https://schema.org",
@@ -185,7 +208,7 @@ export default function ServicesFAQ({
                   aria-hidden={!isOpen}
                   className={`${styles.accordionContent} ${isOpen ? styles.open : ''} faq-answer`}
                 >
-                  <div className={styles.answerText}>{item.a}</div>
+                  <div className={styles.answerText}>{renderAnswer(item)}</div>
                 </div>
               </div>
             );
