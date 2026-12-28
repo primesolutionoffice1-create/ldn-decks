@@ -127,7 +127,7 @@ export default function ViennaDeckBuilderPage() {
       <ServicesHeader
         subtext="Vienna, VA Deck Builder"
         title="Custom Deck Builder in Vienna, VA"
-        description="Loudoun Decks builds premium composite and wood decks in Vienna, Tysons, and across Fairfax County. Trex product-line planning. publicly documented reputation."
+        description="Loudoun Decks builds premium composite and wood decks in Vienna, Tysons, and across Fairfax County. Trex product-line planning."
       />
 
       {/* Pricing Anchor - Conversion Filtering */}
@@ -177,10 +177,6 @@ export default function ViennaDeckBuilderPage() {
       <GeoAnswerBlock
         question="What should Vienna homeowners confirm before building or replacing a deck?"
         answer="Vienna deck projects should begin with a jurisdiction check because Town of Vienna and Fairfax County addresses can follow different permit paths. Homeowners should also review mature trees, rear-yard visibility, older framing, HOA or town documentation, composite material options, stairs, railings, and whether the project is a repair, resurfacing, or full replacement."
-        facts={[
-          'Primary buyer intent: Town of Vienna permit clarity, composite deck replacement, screened porches, and mature-lot planning.',
-          'Conversion path: Fairfax permit guide, safety checklist, composite cost guide, and written estimate.'
-        ]}
         links={[
           { href: '/deck-permit-fairfax-county-virginia', label: 'Fairfax permit guide' },
           { href: '/deck-safety-inspection-checklist', label: 'Safety checklist' },

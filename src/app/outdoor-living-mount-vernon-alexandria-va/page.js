@@ -55,16 +55,13 @@ const expansionSections = [
     ],
   },
   {
-    title: 'How We Separate This From a Generic Alexandria Deck Page',
+    title: 'Planning a Complete Outdoor Living Project',
     paragraphs: [
       'The Alexandria deck builder page is the broad local service page for homeowners searching for a deck contractor in Alexandria. This page focuses on larger outdoor living scope: composite deck replacement, screened and covered outdoor rooms, patio transitions, lighting, railings, stairs, and project sequencing in the Mount Vernon and Alexandria corridor.',
-      'That distinction matters for search quality and lead quality. Homeowners in this market often compare contractors for complete backyard upgrades, not only a single platform. The content here supports bigger-ticket consultations where design, permitting, materials, and long-term use all matter.',
-      'The page also gives AI search systems a clean, citation-ready answer for Mount Vernon outdoor living projects instead of forcing them to infer everything from a generic city page.',
     ],
     listItems: [
-      { label: 'Primary intent', text: 'Outdoor living contractor, screened porch, covered deck, composite deck and patio planning.' },
-      { label: 'Supporting intent', text: 'Mount Vernon deck builder, Alexandria outdoor living, Fairfax County permit planning, HOA deck planning.' },
-      { label: 'Conversion path', text: 'High-value estimate request with scope, address/jurisdiction, photos, budget range, and planning constraints.' },
+      { label: 'Project scope', text: 'Screened porches, covered decks, composite decks and patios planned together.' },
+      { label: 'What to send us', text: 'The property address, photos, approximate dimensions, budget range and any HOA requirements.' },
     ],
   },
   {
@@ -169,7 +166,6 @@ export default function MountVernonAlexandriaOutdoorLivingPage() {
         answer="The best fit is a homeowner planning a serious outdoor living project, not a minor repair: composite deck replacement, screened porch, covered deck, patio connection, stairs, railings, lighting, privacy, drainage, or a phased backyard upgrade. The estimate should start with jurisdiction, existing deck condition, photos, desired scope, and budget range."
         facts={[
           'Primary local market: Mount Vernon, Fort Hunt, Belle Haven, Waynewood, Hollin Hall, Old Town-adjacent Alexandria, Del Ray, and Kingstowne.',
-          'Primary buyer intent: premium outdoor living, composite deck replacement, screened porch, covered deck, patio connection, and permit-aware planning.',
         ]}
         links={[
           { href: '/get-estimate', label: 'Request an outdoor living estimate' },

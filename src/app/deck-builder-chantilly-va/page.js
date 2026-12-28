@@ -118,7 +118,7 @@ export default function DeckBuilderChantillyPage() {
       <ServicesHeader
         subtext="Chantilly, VA's Trusted Deck Company"
         title="Custom Deck Builder in Chantilly, VA"
-        description="Loudoun Decks builds premium composite decks and screened porches in Chantilly. Trex product-line planning. publicly documented reputation."
+        description="Loudoun Decks builds premium composite decks and screened porches in Chantilly. Trex product-line planning."
       />
       <ServiceMain
         subtitle="Sully District Craftsmanship"
@@ -150,10 +150,6 @@ export default function DeckBuilderChantillyPage() {
       <GeoAnswerBlock
         question="Why do Chantilly deck projects need early HOA and permit planning?"
         answer="Chantilly deck projects often involve Fairfax County Sully District requirements, Route 50 corridor neighborhoods, HOA architectural review, and older wood deck replacement. Homeowners should check framing, ledger flashing, stairs, railings, material choices, HOA packet requirements, and Fairfax County permit details before choosing resurfacing, full replacement, or a screened porch addition."
-        facts={[
-          'Primary buyer intent: Chantilly deck builder, HOA-ready replacement, composite upgrades, and screened porches.',
-          'Conversion path: Fairfax permit guide, HOA guide, and written estimate.'
-        ]}
         links={[
           { href: '/deck-permit-fairfax-county-virginia', label: 'Fairfax permit guide' },
           { href: '/hoa-deck-rules-northern-virginia', label: 'HOA deck rules' },

@@ -118,10 +118,6 @@ export default function PrinceWilliamCountyPage() {
       <GeoAnswerBlock
         question="Who plans deck replacement across Prince William County, VA?"
         answer="Loudoun Decks plans deck replacement, resurfacing, composite upgrades, patios, porches, and outdoor living projects in Prince William County, including Woodbridge, Gainesville, Haymarket, and Bristow. Manassas and Manassas Park are independent cities, not parts of the county. Confirm the parcel before choosing a permit office."
-        facts={[
-          'Primary buyer intent: Prince William County deck builder, replacement, composite upgrades, and permit guidance.',
-          'Conversion path: Prince William permit guide, Manassas page, and written estimate.'
-        ]}
         links={[
           { href: '/deck-permit-prince-william-county-virginia', label: 'Prince William permit guide' },
           { href: '/screened-porch-contractor-prince-william-county', label: 'Prince William screened porch contractor' },

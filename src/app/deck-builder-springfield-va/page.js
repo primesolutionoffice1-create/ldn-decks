@@ -43,8 +43,8 @@ const faqs = [
     "a": "Loudoun Decks identifies permit triggers and structural-drawing needs, and prepares the county building permit and the HOA architectural review package so the two can run concurrently. What the written scope includes is confirmed in that scope. The permit note used here is the one published on the Loudoun Decks homepage. The table lists Fairfax County plan review at 3–5 weeks through PLUS / Building Development Division, calls Fairfax County the most documentation-heavy jurisdiction in Northern Virginia, and says sealed structural drawings, ledger bolt schedules, and footing depths are required up front. Loudoun Decks handles every submission, so the homeowner does not log into the county portal."
   },
   {
-    "q": "Which documented project does this Springfield page cite?",
-    "a": "No Springfield project page was found. The documented project cited here is the November 2024 multi-level wood deck gallery record in Chantilly, not Springfield."
+    "q": "Have you published a deck project in Springfield?",
+    "a": "We have not published a Springfield project yet. The closest example in our gallery is the November 2024 multi-level wood deck project in Chantilly."
   },
   {
     "q": "How do I contact Loudoun Decks about a Springfield deck?",

@@ -45,8 +45,8 @@ const faqs = [
     a: `Loudoun Decks identifies permit triggers and structural-drawing needs, and prepares the county building permit and any association review package so the two can run concurrently. What the written scope includes is confirmed in that scope. ${FAIRFAX_PERMIT_NOTE}`,
   },
   {
-    q: 'Which documented project does this Annandale page cite?',
-    a: 'The documented Annandale project on this site is the screened porch construction update. That page says the project is in progress and the photos are not finished-porch photos.',
+    q: 'Have you published a deck project in Annandale?',
+    a: 'Our published Annandale project is a screened porch construction update. The photos show work in progress, not the finished porch.',
   },
   {
     q: 'How do I contact Loudoun Decks about an Annandale deck?',

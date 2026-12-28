@@ -98,10 +98,6 @@ export default function ArlingtonDeckBuilderPage() {
       <GeoAnswerBlock
         question="What should Arlington homeowners plan before building a deck?"
         answer="Arlington deck projects should start with CPHD permit requirements, setbacks, lot access, privacy, drainage, railing style, and whether the home is in or near a historic district such as Lyon Park or Maywood. Loudoun Decks plans compact composite decks, screened porches, rooftop or balcony rebuilds, and replacement scopes around Arlington’s tighter lots and review requirements."
-        facts={[
-          'Primary buyer intent: compact outdoor living, screened porches, historic-review planning, and composite replacement.',
-          'Conversion path: cost guide, safety checklist, railing options, and written estimate.'
-        ]}
         links={[
           { href: '/composite-deck-cost-northern-virginia', label: 'Composite deck cost' },
           { href: '/deck-railing-options-northern-virginia', label: 'Railing options' },

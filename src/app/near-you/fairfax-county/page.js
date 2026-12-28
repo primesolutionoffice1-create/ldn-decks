@@ -119,10 +119,6 @@ export default function FairfaxCountyPage() {
       <GeoAnswerBlock
         question="What should Fairfax County homeowners know before building or replacing a deck?"
         answer="Fairfax County deck projects should start with jurisdiction, permit, HOA, and structural planning because requirements can differ between Fairfax County, City of Fairfax, Vienna, Herndon, Arlington-adjacent areas, and local associations. Homeowners should inspect older framing, compare composite materials, confirm setbacks, and choose resurfacing or replacement before approving a written estimate."
-        facts={[
-          'Primary buyer intent: Fairfax County deck builder, permit-safe replacement, composite upgrades, and structural review.',
-          'Conversion path: Fairfax permit guide, safety checklist, city pages, and written estimate.'
-        ]}
         links={[
           { href: '/deck-permit-fairfax-county-virginia', label: 'Fairfax permit guide' },
           { href: '/patio-contractor-fairfax-county', label: 'Fairfax County patio contractor' },

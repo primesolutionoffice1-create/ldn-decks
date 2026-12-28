@@ -43,8 +43,8 @@ const faqs = [
     "a": "Loudoun Decks identifies permit triggers and structural-drawing needs, and prepares the county building permit and the HOA architectural review package so the two can run concurrently. What the written scope includes is confirmed in that scope. The permit note used here is the one published on the Loudoun Decks homepage. The table lists Prince William County plan review at 2–4 weeks through the ePortal and says attached decks on single-family homes always need a permit. Loudoun Decks handles every submission, so the homeowner does not log into the county portal."
   },
   {
-    "q": "Which documented project does this Haymarket page cite?",
-    "a": "No Haymarket project page was found. The documented project cited here is the September 20, 2026 article about a Trex Foggy Wharf deck in Gainesville, not Haymarket. The article says Loudoun Decks built that Gainesville deck with Trex Enhance in Foggy Wharf, matching fascia, a Foggy Wharf cocktail rail top, and Trex Enhance Classic Black-on-Black railings."
+    "q": "Have you published a deck project in Haymarket?",
+    "a": "We have not published a Haymarket project yet. The closest published example is a Trex Foggy Wharf deck in Gainesville, featured in our September 20, 2026 article. We built it with Trex Enhance in Foggy Wharf, matching fascia, a Foggy Wharf cocktail rail top, and Trex Enhance Classic Black-on-Black railings."
   },
   {
     "q": "How do I contact Loudoun Decks about a Haymarket deck?",

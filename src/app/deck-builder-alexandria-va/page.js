@@ -127,7 +127,7 @@ export default function DeckBuilderAlexandriaPage() {
       <ServicesHeader
         subtext="Alexandria, VA's Trusted Deck Company"
         title="Custom Deck Builder in Alexandria, VA"
-        description="Loudoun Decks builds premium composite decks and screened porches in Alexandria. Trex product-line planning. publicly documented reputation."
+        description="Loudoun Decks builds premium composite decks and screened porches in Alexandria. Trex product-line planning."
       />
       <ServiceMain
         subtitle="Historic & Modern Craftsmanship"
@@ -180,10 +180,6 @@ export default function DeckBuilderAlexandriaPage() {
       <GeoAnswerBlock
         question="What should Alexandria homeowners check before planning a deck?"
         answer="Alexandria deck projects should start by confirming whether the property follows City of Alexandria, Fairfax County, HOA, or historic-area requirements. Homeowners should also review lot access, drainage, privacy, railing style, screened porch options, and whether composite resurfacing or full deck replacement is the safer path before approving a written estimate."
-        facts={[
-          'Primary buyer intent: Alexandria deck builder, historic or HOA planning, composite replacement, and screened porches.',
-          'Conversion path: permit planning, material comparison, and written estimate.'
-        ]}
         links={[
           { href: '/deck-permit-fairfax-county-virginia', label: 'Fairfax permit guide' },
           { href: '/deck-resurfacing-vs-replacement', label: 'Resurface vs replace' },

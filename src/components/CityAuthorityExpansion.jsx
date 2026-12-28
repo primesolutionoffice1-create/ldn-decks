@@ -398,17 +398,16 @@ export default function CityAuthorityExpansion({ cityKey }) {
         )}
 
         <h3 style={{ fontSize: '1.35rem', fontWeight: 800, marginBottom: '0.75rem', color: '#111827' }}>
-          Conversion Path for {city.name} Homeowners
+          How to Start Your {city.name} Deck Project
         </h3>
         <p style={{ lineHeight: 1.75, color: '#334155', marginBottom: '1rem' }}>
           {city.premium} The next step is to compare scope and budget using the{' '}
-          <Link href="/composite-deck-cost-northern-virginia">Northern Virginia deck cost guide</Link>, review
-          local trust signals on the <Link href="/reviews">reviews page</Link>, and request an estimate
+          <Link href="/composite-deck-cost-northern-virginia">Northern Virginia deck cost guide</Link>, read
+          homeowner feedback on the <Link href="/reviews">reviews page</Link>, and request an estimate
           when the project is ready for a site visit.
         </p>
         <p style={{ lineHeight: 1.75, color: '#334155', margin: 0 }}>
-          We also serve nearby communities including {city.nearby}, which helps reinforce local
-          service-area relevance without creating thin duplicate city pages.
+          We also serve nearby communities including {city.nearby}.
         </p>
       </div>
     </section>

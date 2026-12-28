@@ -43,8 +43,8 @@ const faqs = [
     "a": "Loudoun Decks identifies permit triggers and structural-drawing needs, and prepares the county building permit and the HOA architectural review package so the two can run concurrently. What the written scope includes is confirmed in that scope. The permit note used here is the one published on the Loudoun Decks homepage. The table lists Fairfax County plan review at 3–5 weeks through PLUS / Building Development Division, calls Fairfax County the most documentation-heavy jurisdiction in Northern Virginia, and says sealed structural drawings, ledger bolt schedules, and footing depths are required up front. Loudoun Decks handles every submission, so the homeowner does not log into the county portal."
   },
   {
-    "q": "Which documented project does this Oakton page cite?",
-    "a": "No Oakton project page was found. The documented project cited here is the February 2025 deck-construction gallery record in Reston, not Oakton. That record does not name a decking brand."
+    "q": "Have you published a deck project in Oakton?",
+    "a": "We have not published an Oakton project yet. The closest example in our gallery is the February 2025 deck-construction project in Reston."
   },
   {
     "q": "How do I contact Loudoun Decks about a Oakton deck?",

@@ -45,8 +45,8 @@ const faqs = [
     "a": "Loudoun Decks identifies permit triggers and structural-drawing needs, and prepares the county building permit and the HOA architectural review package so the two can run concurrently. What the written scope includes is confirmed in that scope. The permit note used here is the one published on the Loudoun Decks homepage. Decks over 256 sqft, attached to a house, or more than 16.5″ above grade require a permit. The same table lists Loudoun County plan review at 2–4 weeks through the LOLA online portal. Loudoun Decks handles every submission, so the homeowner does not log into the county portal."
   },
   {
-    "q": "Which documented project does this Lansdowne page cite?",
-    "a": "No Lansdowne project page was found. The documented project cited here is the October 2024 composite deck gallery record in Ashburn, not Lansdowne."
+    "q": "Have you published a deck project in Lansdowne?",
+    "a": "We have not published a Lansdowne project yet. The closest example in our gallery is the October 2024 composite deck project in Ashburn."
   },
   {
     "q": "How do I contact Loudoun Decks about a Lansdowne deck?",

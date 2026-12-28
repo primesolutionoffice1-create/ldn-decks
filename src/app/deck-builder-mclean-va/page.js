@@ -195,10 +195,6 @@ export default function McLeanDeckBuilderPage() {
       <GeoAnswerBlock
         question="Who plans premium composite decks in McLean, VA?"
         answer="McLean deck projects usually need premium material planning, Fairfax County permit review, slope and drainage checks, privacy planning, and early decisions on railings, lighting, screened porches, or outdoor kitchens. Loudoun Decks plans composite deck replacement and outdoor living scopes for McLean homeowners while keeping manufacturer, project, and neighborhood proof claims gated until verified evidence is available."
-        facts={[
-          'Primary buyer intent: premium composite decks, estate outdoor living, screened porches, and code-reset replacement.',
-          'Conversion path: premium budget guide, material comparison, and written estimate.'
-        ]}
         links={[
           { href: '/mclean-great-falls-premium-deck-budget', label: 'McLean budget guide' },
           { href: '/trex-vs-timbertech-vs-azek', label: 'Material comparison' },

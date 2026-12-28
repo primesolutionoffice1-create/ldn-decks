@@ -198,7 +198,6 @@ export default function DeckPermitHoaCostLoudounPage() {
         facts={[
           'Primary county path: Loudoun County deck guidance and LandMARC',
           'Primary HOA path: community ARC/DRB architectural review',
-          'Conversion path: HOA-ready written estimate with permit scope, structural details, and inspection sequencing',
         ]}
         links={[
           { href: '/deck-permit-loudoun-county-virginia', label: 'Loudoun permit guide' },
