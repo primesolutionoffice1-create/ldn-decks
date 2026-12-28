@@ -80,10 +80,6 @@ export default function robots() {
     sitemap: [
       `${SITE_URL}/sitemap.xml`,
       `${SITE_URL}/image-sitemap.xml`,
-      // Always declared. news-sitemap.xml is live and already submitted in
-      // Search Console. The route stays valid when no post is inside the
-      // 2-day Google News window (it falls back to the newest post).
-      `${SITE_URL}/news-sitemap.xml`,
     ],
     // host directive removed 2026-05-29: Yandex (the only parser that reads it)
     // wants a bare domain ('ldndecks.com'), not a URL with scheme. Google and
