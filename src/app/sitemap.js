@@ -128,6 +128,8 @@ const EXCLUDE_PATHS = [
   // noindex, and is kept out of sitemap.xml. It remains in the image sitemap.
   '/showcase/rooftop-deck-washington-dc',
   '/blog/trex-vs-timbertech-vs-azek',
+  // O3 Step 2: consolidated into /services/deck-resurfacing (308).
+  '/deck-resurfacing-northern-virginia',
 ];
 
 const educationPriorityOverrides = new Map([
@@ -391,7 +393,8 @@ export default async function sitemap() {
                 // /northern-virginia-deck-cost-report-2026 removed 2026-05-26:
                 // 301 → /composite-deck-cost-northern-virginia (cannibalization fix).
                 { path: "/covered-deck-builder-northern-virginia",      priority: 0.90, lastMod: TIER1, freq: "weekly" },
-                { path: "/deck-resurfacing-northern-virginia",         priority: 0.90, lastMod: TIER1, freq: "weekly" },
+                // /deck-resurfacing-northern-virginia removed 2026-12-21:
+                // 308 → /services/deck-resurfacing (O3 Step 2 consolidation).
                 { path: "/monthly-payment-composite-deck-northern-virginia", priority: 0.80, lastMod: TIER1, freq: "weekly" },
                 { path: "/timbertech-azek-deck-cost-northern-virginia", priority: 0.85, lastMod: TIER1, freq: "weekly" },
                 { path: "/trex-deck-cost-monthly-payment",             priority: 0.80, lastMod: TIER1, freq: "weekly" },

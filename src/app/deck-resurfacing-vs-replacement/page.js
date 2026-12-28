@@ -331,10 +331,9 @@ export default function ResurfacingVsReplacementPage() {
             {[
               ['/resurface-or-replace-deck-financing', 'Resurface or Replace Before Financing? (decision math)'],
               ['/services/deck-inspection', 'Professional Deck Inspection Service'],
-              ['/deck-resurfacing-northern-virginia', 'Deck Resurfacing in Northern Virginia (service area)'],
               ['/services/deck-repair', 'Deck Repair Service'],
               ['/services/deck-replacement', 'Deck Replacement Service'],
-              ['/services/deck-resurfacing', 'Deck Resurfacing Services'],
+              ['/services/deck-resurfacing', 'Deck Resurfacing in Northern Virginia'],
               ['/composite-decks', 'Composite Deck Builder for Resurfacing Upgrades'],
               ['/education/deck-stair-safety-inspection-checklist', 'Deck Stair Safety Checklist PDF'],
               ['/education/common-deck-stair-inspection-failures-virginia', 'Common Deck Stair Inspection Failures'],

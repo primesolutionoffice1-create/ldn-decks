@@ -20,8 +20,8 @@ const ENRICHMENTS = {
     links: '\\n\\n---\\n\\n**Related:** [Screened Porch Builder Northern Virginia](/screened-porch-builder-northern-virginia) · [Three-Season Room Options](/three-season-room-northern-virginia)',
   },
   'deck-resurfacing-guide': {
-    check: '/deck-resurfacing-northern-virginia',
-    links: '\\n\\n---\\n\\n**Related:** [Deck Resurfacing in Northern Virginia](/deck-resurfacing-northern-virginia) · [Resurfacing Services](/services/deck-resurfacing) · [Resurfacing vs Replacement Decision Guide](/deck-resurfacing-vs-replacement)',
+    check: '/services/deck-resurfacing',
+    links: '\\n\\n---\\n\\n**Related:** [Deck Resurfacing in Northern Virginia](/services/deck-resurfacing) · [Resurfacing vs Replacement Decision Guide](/deck-resurfacing-vs-replacement)',
   },
   'how-much-does-deck-cost-northern-virginia': {
     check: '/deck-cost-calculator',
@@ -40,8 +40,8 @@ const ENRICHMENTS = {
     links: '\\n\\n---\\n\\n**Related:** [Screened Porch Builder Northern Virginia](/screened-porch-builder-northern-virginia) · [Three-Season Room Builder](/three-season-room-northern-virginia) · [Screened Porch Cost Guide](/screened-porch-cost-northern-virginia)',
   },
   'choosing-deck-resurfacing-contractor-va': {
-    check: '/deck-resurfacing-northern-virginia',
-    links: '\\n\\n---\\n\\n**Related:** [Deck Resurfacing in Northern Virginia](/deck-resurfacing-northern-virginia) · [Resurfacing Services](/services/deck-resurfacing)',
+    check: '/services/deck-resurfacing',
+    links: '\\n\\n---\\n\\n**Related:** [Deck Resurfacing in Northern Virginia](/services/deck-resurfacing)',
   },
   'how-long-does-it-take-to-build-a-deck-northern-virginia': {
     check: '/how-long-to-build-a-deck-northern-virginia',
