@@ -255,6 +255,69 @@ if (napDriftFiles.length) {
   process.exitCode = 1;
 }
 
+// Unverified manufacturer tiers. A certificate, dealer ID, or locator listing
+// is not on file, so these phrases and tier credentials must not ship.
+const TIER_CLAIM_PATTERNS = [
+  { label: 'Trex Platinum', re: /Trex\s+Platinum/i },
+  { label: 'TrexPro', re: /TrexPro(?![A-Za-z])/i },
+  { label: 'TimberTech Certified', re: /TimberTech\s+Certified/i },
+];
+
+const TIER_TEXT_EXTENSIONS = new Set(['.js', '.jsx', '.ts', '.tsx', '.mjs', '.cjs', '.txt', '.html', '.json', '.md', '.xml']);
+
+function isTierAllowlisted(file) {
+  const rel = file.split(path.sep).join('/');
+  return /(?:^|\/)(?:__tests__|tests)\//.test(rel) || /\.(?:test|spec)\.(?:js|jsx|mjs|ts|tsx)$/.test(rel);
+}
+
+function stripAllowlistedComments(source) {
+  const withoutBlock = source
+    .replace(/\/\*[\s\S]*?\*\//g, '')
+    .replace(/<!--[\s\S]*?-->/g, '');
+  return withoutBlock.split('\n').map((line) => {
+    let out = '';
+    for (let i = 0; i < line.length; i += 1) {
+      if (line[i] === '/' && line[i + 1] === '/' && line[i - 1] !== ':') break;
+      out += line[i];
+    }
+    return out;
+  }).join('\n');
+}
+
+function walkTierFiles(dir) {
+  const out = [];
+  if (!fs.existsSync(dir)) return out;
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    if (entry.name === 'node_modules' || entry.name === '.next') continue;
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) {
+      out.push(...walkTierFiles(full));
+    } else if (entry.isFile() && TIER_TEXT_EXTENSIONS.has(path.extname(entry.name))) {
+      out.push(full);
+    }
+  }
+  return out;
+}
+
+const tierHits = [];
+for (const file of [...walkTierFiles(path.resolve('src')), ...walkTierFiles(path.resolve('public'))]) {
+  if (isTierAllowlisted(file)) continue;
+  const source = stripAllowlistedComments(fs.readFileSync(file, 'utf8'));
+  for (const pattern of TIER_CLAIM_PATTERNS) {
+    if (pattern.re.test(source)) {
+      tierHits.push(`${path.relative(process.cwd(), file)} (${pattern.label})`);
+    }
+  }
+  const tierCredential = /(?:hasCredential|award|memberOf)[\s\S]{0,240}(?:Trex\s+Platinum|TrexPro(?![A-Za-z])|TimberTech\s+Certified)|(?:Trex\s+Platinum|TrexPro(?![A-Za-z])|TimberTech\s+Certified)[\s\S]{0,240}(?:hasCredential|award|memberOf)/i.test(source);
+  if (tierCredential) {
+    tierHits.push(`${path.relative(process.cwd(), file)} (tier credential)`);
+  }
+}
+
+if (tierHits.length) {
+  fail(`Unverified Trex or TimberTech tier claim. Remove the tier wording unless a certificate, dealer ID, or locator proof is on file:\n${[...new Set(tierHits)].join('\n')}`);
+}
+
 console.log(JSON.stringify({
   ok: napDriftFiles.length === 0,
   appFiles: appFiles.length,
