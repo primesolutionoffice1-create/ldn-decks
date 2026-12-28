@@ -31,12 +31,12 @@ function hasGlobalPrivacyControl() {
 export function getOptionalTrackingConsent() {
   if (typeof window === 'undefined') return 'declined';
 
+  // An in-page Decline must win over a stale stored Accept when writes fail.
+  if (window.ldnAttributionAllowed === false) return 'declined';
   if (window.ldnConsentGranted === true) return 'accepted';
   const choice = readStoredConsentChoice();
   if (choice === 'accepted') return 'accepted';
-  if (choice === 'declined' || hasGlobalPrivacyControl() || window.ldnAttributionAllowed === false) {
-    return 'declined';
-  }
+  if (choice === 'declined' || hasGlobalPrivacyControl()) return 'declined';
   return 'unset';
 }
 

@@ -327,6 +327,18 @@ leadPrivacyContext.window = {
 };
 assert.equal(getOptionalTrackingConsent(), 'declined', 'Global Privacy Control must count as a Decline for optional tracking');
 assert.equal(getLeadAttributionConsent(), 'declined', 'Global Privacy Control must block click-ID forwarding');
+leadPrivacyContext.window = {
+  ldnConsentGranted: false,
+  ldnAttributionAllowed: false,
+  localStorage: { getItem() { return 'accepted'; } },
+  navigator: { globalPrivacyControl: false },
+};
+assert.equal(
+  getOptionalTrackingConsent(),
+  'declined',
+  'an in-memory Decline must override a stale stored Accept when localStorage writes fail'
+);
+assert.equal(getLeadAttributionConsent(), 'declined');
 const unavailableStorage = await captureLeadSubmission('accepted', false);
 assert.deepEqual(
   unavailableStorage.confirmationOrder,
