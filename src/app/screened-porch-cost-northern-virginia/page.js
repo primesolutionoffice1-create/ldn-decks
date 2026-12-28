@@ -16,7 +16,7 @@ import { linkEstimateUrl } from '@/components/linkEstimateUrl';
 
 const PORCH_PRICE_BLOCK =
   `A roofed or screened porch with an attached open deck was $77,000–$112,500. ${ROOF_ONLY_PUBLIC_CTA}`;
-const description = `Loudoun Decks 2026 quoted prices: a roofed or screened porch with an attached open deck was $77,000–$112,500. ${ROOF_ONLY_PUBLIC_CTA} External benchmarks are labeled below. A written estimate is the only project price.`;
+const description = 'Screened porch cost in Northern Virginia depends on roof, screens, size, and site conditions. See quoted examples and labeled national benchmarks.';
 const porchAnswer = `${PORCH_PRICE_BLOCK} Loudoun Decks 2026 quoted prices (Sep–Oct 2026 quotes); your written estimate is the only price.`;
 
 export const metadata = buildMetadata({
@@ -62,7 +62,7 @@ export default function ScreenedPorchCostPage() {
       <section style={{ background: '#fff3e0', borderLeft: '4px solid var(--color-primary)', padding: '1.5rem 0' }} data-speakable="true">
         <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
           <p style={{ fontWeight: 600, marginBottom: '0.5rem' }}>Quick Answer:</p>
-          <p data-speakable>{linkEstimateUrl(porchAnswer, 'quick')}</p>
+          <p data-speakable>{linkEstimateUrl(porchAnswer, 'quick', 'Request a screened porch estimate')}</p>
         </div>
       </section>
 
@@ -85,7 +85,7 @@ export default function ScreenedPorchCostPage() {
             />
           </div>
 
-          <QuotedPricesBlock paragraphs={[PORCH_PRICE_BLOCK]} />
+          <QuotedPricesBlock paragraphs={[PORCH_PRICE_BLOCK]} estimateLinkLabel="Request a screened porch estimate" />
           <h2 style={S.h2}>External benchmarks</h2>
           <p style={S.p}>{PLANNING_DISCLAIMER}</p>
           <p style={S.p}>National 2026 screened-porch guides are linked in the table. This page does not repeat those national figures. They are not a Loudoun Decks price.</p>
@@ -170,7 +170,7 @@ export default function ScreenedPorchCostPage() {
           {faqs.map((faq) => (
             <details key={faq.q} style={{ border: '1px solid #e5e5e5', borderRadius: 8, padding: '1.25rem', marginBottom: '0.75rem' }}>
               <summary style={{ fontWeight: 600, cursor: 'pointer', fontSize: '1.05rem' }}>{faq.q}</summary>
-              <p style={{ marginTop: '1rem', lineHeight: 1.7, color: '#555' }}>{linkEstimateUrl(faq.a, faq.q)}</p>
+              <p style={{ marginTop: '1rem', lineHeight: 1.7, color: '#555' }}>{linkEstimateUrl(faq.a, faq.q, 'Request a screened porch estimate')}</p>
             </details>
           ))}
 
