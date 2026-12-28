@@ -4,7 +4,7 @@ import { PORCH_QUOTED } from '@/lib/quotedPrices';
 import { buildMetadata } from '@/lib/seo';
 
 const path = '/screened-porch-contractor-prince-william-county';
-const description = 'Screened porch contractor in Prince William County. Recent quotes for a roofed porch with a deck: about $77,000–$112,500. Written estimate only.';
+const description = 'Screened porch contractor in Prince William County. Cost depends on size, materials and design; request a free estimate. Written estimate only.';
 
 export const metadata = buildMetadata({
   path,
@@ -26,11 +26,11 @@ export default function Page() {
       countySlug="prince-william-county"
       areaServedName="Prince William County, VA"
       question="Who is a screened porch contractor in Prince William County?"
-      answer={`Loudoun Decks is a screened porch contractor for Prince William County, including Woodbridge, Lake Ridge, Gainesville, Haymarket, and Bristow. Manassas and Manassas Park are independent cities with their own permit offices. ${PARTNER_SENTENCE} A roofed or screened porch with an attached open deck was about $77,000–$112,500 in recent September–October 2026 quotes. Call (571) 655-7207 or request a written estimate.`}
+      answer={`Loudoun Decks is a screened porch contractor for Prince William County, including Woodbridge, Lake Ridge, Gainesville, Haymarket, and Bristow. Manassas and Manassas Park are independent cities with their own permit offices. ${PARTNER_SENTENCE} Cost depends on size, materials and design; request a free estimate. Call (571) 655-7207 or request a written estimate.`}
       priceParagraphs={[PORCH_QUOTED]}
       localParagraphs={[
         'Screened porch additions are a common request in Woodbridge and Lake Ridge, often next to an open deck. County parcels use the Prince William County permit office. Manassas and Manassas Park do not. Confirm the parcel before you choose an office.',
-        'The quoted range above comes from recent Northern Virginia porch-and-deck quotes. It is not a Prince William percentage and not a per-square-foot porch rate.',
+        'Cost depends on size, materials and design. Request a free estimate. This is not a Prince William-only price.',
       ]}
       permitHref="/deck-permit-prince-william-county-virginia"
       permitLabel="Prince William County permit guide"
@@ -65,7 +65,7 @@ export default function Page() {
         },
         {
           q: 'How much does a screened porch cost in Prince William County?',
-          a: 'Loudoun Decks 2026 quoted prices: a roofed or screened porch with an attached open deck was about $77,000–$112,500 in September–October 2026 quotes. Those figures are Northern Virginia quoted prices, not a Prince William guarantee. The written estimate is the only project price.',
+          a: 'Cost depends on size, materials and design; request a free estimate. This is not a Prince William-only rate. The written estimate is the only project price.',
         },
       ]}
     />

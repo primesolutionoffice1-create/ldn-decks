@@ -16,7 +16,7 @@ import AnswerBlock from '@/components/AnswerBlock';
 import WebPageSchema from '@/components/WebPageSchema';
 
 import NamedAuthor from '@/components/NamedAuthor';
-import { ROOF_ONLY_PUBLIC_CTA } from '@/lib/quotedPrices';
+import { PORCH_QUOTED, ROOF_ONLY_PUBLIC_CTA } from '@/lib/quotedPrices';
 export const metadata = buildMetadata({
   path: "/services/porches",
   title: 'Premium Porch Builder NoVA | Screened & Open Porch Design',
@@ -117,7 +117,7 @@ export default function PorchesPage() {
       >
         <AnswerBlock
           where="Loudoun, Fairfax, and Prince William counties"
-          price={`A roofed or screened porch with an attached open deck was $77,000–$112,500. ${ROOF_ONLY_PUBLIC_CTA}`}
+          price={`${PORCH_QUOTED} ${ROOF_ONLY_PUBLIC_CTA}`}
         />
       </ServicesHeader>
       <section style={{ maxWidth: 900, margin: '0 auto', padding: '1.5rem 1.5rem 0' }}>

@@ -18,7 +18,7 @@ import { ESTIMATE_URL, linkEstimateUrl } from '@/components/linkEstimateUrl';
 const PATH = '/covered-deck-cost-northern-virginia';
 const PAGE_TITLE = 'Covered Deck Cost in Northern Virginia';
 const UPDATED = '2026-12-03';
-const DESCRIPTION = `Loudoun Decks 2026 quoted prices: a roofed or screened porch with an attached open deck about $77,000–$112,500. ${ROOF_ONLY_PUBLIC_CTA} External benchmarks are labeled below.`;
+const DESCRIPTION = `${PORCH_QUOTED} ${ROOF_ONLY_PUBLIC_CTA} External benchmarks are labeled below.`;
 
 const deckBenchmark = 'For a simple, low-height composite deck with standard railing and without complex stairs or elevation, external 2026 benchmarks put installed cost at $35–$80 per square foot (RemodelCalculators, reviewed October 11, 2026, https://remodelcalculators.com/deck-cost ; Angi lists $30–$60 per square foot for deck construction, updated September 24, 2026, https://www.angi.com/articles/how-much-does-it-cost-build-deck.htm). For 300 sq ft that is about $10,500–$24,000 for the deck only. These are national planning estimates, not Loudoun Decks prices or quotes. The range excludes a roof, a pergola, screens, permits, demolition, and elevation.';
 
@@ -46,12 +46,12 @@ const roofTypes = [
   {
     name: 'Hip or gable roof',
     desc: 'A pitched roof tied to the house gives full overhead weather cover.',
-    notes: 'Loudoun County\'s Typical Deck detail cannot be used for a roof. A 14×12 or 14×14 gable roof plus a 120 sq ft open deck was quoted at $76,737–$84,253. This quote set does not include a hip-roof-only price.',
+    notes: 'Loudoun County\'s Typical Deck detail cannot be used for a roof. Cost depends on size, materials and design; request a free estimate. This page does not publish a hip-roof-only price.',
   },
   {
     name: 'Screened porch',
     desc: 'Screens around a roofed structure keep insects out. A window package such as EZE-Breeze is a separate option.',
-    notes: 'Recent roofed or screened porch quotes with an attached open deck were about $77,000–$112,500. The HomeAdvisor figure below applies only when a sound roof and structure already exist. A new roof is outside that external range.',
+    notes: 'Cost depends on size, materials and design; request a free estimate. The HomeAdvisor figure below applies only when a sound roof and structure already exist. A new roof is outside that external range.',
   },
 ];
 
@@ -94,7 +94,7 @@ const benchmarkRows = [
   ],
 ];
 
-const costAnswer = `${QUOTE_SOURCE} ${PORCH_QUOTED} External benchmarks: ${deckBenchmark}`;
+const costAnswer = `${PORCH_QUOTED} External benchmarks: ${deckBenchmark}`;
 
 const faqs = [
   {
@@ -251,7 +251,7 @@ export default function CoveredDeckCostPage() {
           <QuotedPricesBlock paragraphs={[PORCH_QUOTED, OPEN_DECK_QUOTED]} />
           <h2 style={{ ...S.h2, marginTop: 0 }}>What each roof type provides</h2>
           <p style={S.p}>
-            The roof changes weather protection, the structure, and the permit drawings. The quoted prices are in the block above. These descriptions are not a 2026 add-on price list.
+            The roof changes weather protection, the structure, and the permit drawings. Cost depends on size, materials and design; request a free estimate. These descriptions are not a 2026 add-on price list.
           </p>
           {roofTypes.map((r) => (
             <div key={r.name} style={{ background: '#f9f9f9', border: '1px solid #e5e5e5', borderRadius: 12, padding: '1.5rem', marginBottom: '1rem' }}>

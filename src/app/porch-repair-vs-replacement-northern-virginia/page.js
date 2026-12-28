@@ -8,9 +8,7 @@ import RelatedGuides from '@/components/RelatedGuides';
 import { buildMetadata } from '@/lib/seo';
 import WebPageSchema from '@/components/WebPageSchema';
 import NamedAuthor from '@/components/NamedAuthor';
-import { QUOTE_LABEL } from '@/lib/quotedPrices';
-
-const PORCH_RANGE = 'A roofed or screened porch with an attached open deck was about $77,000–$112,500 in recent quotes.';
+const PORCH_RANGE = 'Cost depends on size, materials and design; request a free estimate.';
 const REPAIR_RULE = 'Repair when the damage is limited to surface boards, screens, or trim and the structure is solid. Replace when posts are rotting at the base, the roof is sagging, the foundation is shifting, or the framing is soft. When the repair quote is a large share of a full replacement quote for the same porch, replacement is usually the better long-term investment. The written estimate compares both scopes.';
 
 export const metadata = buildMetadata({
@@ -25,7 +23,7 @@ const faqSchema = {
   mainEntity: [
     { "@type": "Question", name: "Should I repair or replace my porch?", acceptedAnswer: { "@type": "Answer", text: REPAIR_RULE } },
     { "@type": "Question", name: "How much does porch repair cost in Northern Virginia?", acceptedAnswer: { "@type": "Answer", text: "Porch repair is priced in a written estimate after an inspection. Screen, board, post, and railing scope each change the quote. Compare that repair quote with a replacement quote for the same porch." } },
-    { "@type": "Question", name: "How much does a new porch cost in Northern Virginia?", acceptedAnswer: { "@type": "Answer", text: `${QUOTE_LABEL}: ${PORCH_RANGE} Those are quoted prices, not a guarantee and not a repair total. Open porches and demolition of an old structure are separate scope. The written estimate after a site visit is the only project price.` } },
+    { "@type": "Question", name: "How much does a new porch cost in Northern Virginia?", acceptedAnswer: { "@type": "Answer", text: `${PORCH_RANGE} This is not a repair total. Open porches and demolition of an old structure are separate scope. The written estimate after a site visit is the only project price.` } },
   ],
 };
 
@@ -45,7 +43,7 @@ export default function PorchRepairPage() {
       <section style={{ background: '#fff3e0', borderLeft: '4px solid var(--color-primary)', padding: '1.5rem 0' }}>
         <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
           <p style={{ fontWeight: 600, marginBottom: '0.5rem' }}>Rule of Thumb:</p>
-          <p><strong>Repair</strong> when damage is cosmetic or on the surface and the structure is sound. <strong>Replace</strong> when the repair quote is a large share of a replacement quote for the same porch, or when posts, beams, or the roof are failing. {QUOTE_LABEL}: {PORCH_RANGE} Those are quoted prices, not a repair total. We offer free inspections to compare both scopes.</p>
+          <p><strong>Repair</strong> when damage is cosmetic or on the surface and the structure is sound. <strong>Replace</strong> when the repair quote is a large share of a replacement quote for the same porch, or when posts, beams, or the roof are failing. {PORCH_RANGE} This is not a repair total. We offer free inspections to compare both scopes.</p>
         </div>
       </section>
       <article style={{ padding: '4rem 0' }}>
@@ -123,7 +121,7 @@ export default function PorchRepairPage() {
             <li style={{ marginBottom: '0.5rem', lineHeight: 1.7 }}>New construction brings the porch up to current building code (required at sale anyway)</li>
             <li style={{ marginBottom: '0.5rem', lineHeight: 1.7 }}>Composite materials mean the new porch needs near-zero maintenance going forward</li>
           </ul>
-          <p style={S.p}><strong>Example:</strong> {QUOTE_LABEL}: {PORCH_RANGE} Those are quoted prices, not a repair total and not a guarantee. If the repair quote is a small share of a new porch quote, repair can be the right scope. If the repair quote is close to the replacement quote, replacement is usually the better investment. The written estimate shows both numbers for the porch. Last reviewed December 3, 2026.</p>
+          <p style={S.p}><strong>Example:</strong> {PORCH_RANGE} If the repair quote is a small share of a new porch quote, repair can be the right scope. If the repair quote is close to the replacement quote, replacement is usually the better investment. The written estimate shows both numbers for the porch. Last reviewed December 3, 2026.</p>
 
           <h2 style={S.h2}>Free Porch Inspection</h2>
           <p style={S.p}>Not sure if your porch needs repair or replacement? We offer <strong>free on-site inspections</strong>. We check every structural element posts, beams, joists, ledger, roof, footings and give you an honest assessment with photos. No obligation, no pressure. If the issue is tied to the deck structure, stairs, railings, or ledger connection rather than the porch roof system, start with our <Link href="/services/deck-repair" style={{ color: 'var(--color-primary)', fontWeight: 600 }}>deck repair service</Link>, compare stair parts with the <Link href="/education/deck-stair-construction-diagram" style={{ color: 'var(--color-primary)', fontWeight: 600 }}>deck stair construction diagram</Link>, and review the <Link href="/education/ledger-board-flashing-deck-attachment-virginia" style={{ color: 'var(--color-primary)', fontWeight: 600 }}>ledger board flashing guide</Link>.</p>
@@ -132,7 +130,7 @@ export default function PorchRepairPage() {
           {[
             { q: "Should I repair or replace my porch?", a: REPAIR_RULE },
             { q: "How much does porch repair cost?", a: "Porch repair is priced in a written estimate after an inspection. Screen, board, post, and railing scope each change the quote. Compare that repair quote with a replacement quote for the same porch." },
-            { q: "How much for a new porch?", a: `${QUOTE_LABEL}: ${PORCH_RANGE} Those are quoted prices, not a repair total and not a guarantee. Open porches and demolition of an old structure are separate scope. The written estimate after a site visit is the only project price.` },
+            { q: "How much for a new porch?", a: `${PORCH_RANGE} This is not a repair total. Open porches and demolition of an old structure are separate scope. The written estimate after a site visit is the only project price.` },
           ].map((faq, i) => (
             <details key={i} style={{ border: '1px solid #e5e5e5', borderRadius: 8, padding: '1.25rem', marginBottom: '0.75rem' }}>
               <summary style={{ fontWeight: 600, cursor: 'pointer', fontSize: '1.05rem' }}>{faq.q}</summary>

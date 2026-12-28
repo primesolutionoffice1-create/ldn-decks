@@ -4,7 +4,7 @@ import { PORCH_QUOTED } from '@/lib/quotedPrices';
 import { buildMetadata } from '@/lib/seo';
 
 const path = '/screened-porch-contractor-fairfax-county';
-const description = 'Screened porch contractor in Fairfax County. Recent quotes for a roofed porch with a deck: about $77,000–$112,500. Written estimate only.';
+const description = 'Screened porch contractor in Fairfax County. Cost depends on size, materials and design; request a free estimate. Written estimate only.';
 
 export const metadata = buildMetadata({
   path,
@@ -26,10 +26,10 @@ export default function Page() {
       countySlug="fairfax-county"
       areaServedName="Fairfax County, VA"
       question="Who is a screened porch contractor in Fairfax County?"
-      answer={`Loudoun Decks is a screened porch contractor for Fairfax County, including Fairfax, Centreville, McLean, Vienna, Herndon, and Reston. The City of Fairfax, Falls Church, and Alexandria use their own permit offices. ${PARTNER_SENTENCE} A roofed or screened porch with an attached open deck was about $77,000–$112,500 in recent September–October 2026 quotes. Those figures are Northern Virginia quotes, not a Fairfax-only price. Call (571) 655-7207 or request a written estimate.`}
+      answer={`Loudoun Decks is a screened porch contractor for Fairfax County, including Fairfax, Centreville, McLean, Vienna, Herndon, and Reston. The City of Fairfax, Falls Church, and Alexandria use their own permit offices. ${PARTNER_SENTENCE} Cost depends on size, materials and design; request a free estimate. This is not a Fairfax-only price. Call (571) 655-7207 or request a written estimate.`}
       priceParagraphs={[PORCH_QUOTED]}
       localParagraphs={[
-        'Screened porch projects in Fairfax County are often tied to an open deck. The quoted range above is for that combined scope in recent Northern Virginia quotes. It is not a per-square-foot porch rate and not a Fairfax-only price.',
+        'Screened porch projects in Fairfax County are often tied to an open deck. Cost depends on size, materials and design. Request a free estimate. This is not a Fairfax-only price.',
         'The City of Fairfax, Falls Church, and Alexandria use their own permit offices. A Fairfax County parcel uses the Fairfax County permit guide. Confirm the jurisdiction before you apply.',
       ]}
       permitHref="/deck-permit-fairfax-county-virginia"
@@ -68,7 +68,7 @@ export default function Page() {
         },
         {
           q: 'How much does a screened porch cost in Fairfax County?',
-          a: 'Loudoun Decks 2026 quoted prices: a roofed or screened porch with an attached open deck was about $77,000–$112,500 in September–October 2026 quotes. Those figures are quoted prices for Northern Virginia, not a guarantee and not a Fairfax-only rate. The written estimate is the only project price.',
+          a: 'Cost depends on size, materials and design; request a free estimate. This is not a Fairfax-only rate. The written estimate is the only project price.',
         },
       ]}
     />

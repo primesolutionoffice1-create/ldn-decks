@@ -20,7 +20,7 @@ const REVIEWED = '2026-12-03';
 
 const deckBenchmark = `${QUOTE_SOURCE} ${OPEN_DECK_QUOTED} External benchmarks: for a simple, low-height composite deck with standard railing and without complex stairs or elevation, installed cost is about $35–$80 per square foot (RemodelCalculators, reviewed October 11, 2026, https://remodelcalculators.com/deck-cost ; Angi lists $30–$60 per square foot for deck construction, updated September 24, 2026, https://www.angi.com/articles/how-much-does-it-cost-build-deck.htm). For 300 sq ft that external rate is about $10,500–$24,000. These external figures are not Loudoun Decks prices.`;
 
-const porchBenchmark = `${QUOTE_SOURCE} ${PORCH_QUOTED} External benchmarks: screening an existing structure that already has a sound roof is about $5–$20 per square foot in HomeAdvisor's screened-porch guide (updated June 17, 2026, https://www.homeadvisor.com/cost/outdoor-living/screened-in-porch/). The external range assumes the roof and structure already exist and are sound. These external benchmarks are not Loudoun Decks prices.`;
+const porchBenchmark = `${PORCH_QUOTED} External benchmarks: screening an existing structure that already has a sound roof is about $5–$20 per square foot in HomeAdvisor's screened-porch guide (updated June 17, 2026, https://www.homeadvisor.com/cost/outdoor-living/screened-in-porch/). The external range assumes the roof and structure already exist and are sound. These external benchmarks are not Loudoun Decks prices.`;
 
 const permitBenchmark = 'Loudoun County requires building and zoning permits for all decks; the county\'s typical deck permit for decks under 1,000 sq ft outside incorporated towns is $265 (Loudoun County, https://www.loudoun.gov/1166/Decks, accessed October 18, 2026). That county fee is not a Loudoun Decks price. Loudoun\'s Typical Deck detail cannot be used for a screened porch, which needs a full plan set, so we do not publish a flat screened-porch permit fee.';
 
@@ -89,7 +89,7 @@ function LinkedText({ text }) {
 }
 
 const comparisonRows = [
-  ['Cost', 'Loudoun Decks 2026 quoted prices: about $61–$102 per sq ft, most around $64–$68. External benchmark for 300 sq ft: about $10,500–$24,000 at $35–$80/sq ft, not a Loudoun Decks price.', 'Loudoun Decks 2026 quoted prices: roofed or screened porch with an attached open deck about $77,000–$112,500. External benchmark for screening an existing roof: about $5–$20 per sq ft, not a Loudoun Decks price.'],
+  ['Cost', 'Loudoun Decks 2026 quoted prices: about $61–$102 per sq ft, most around $64–$68. External benchmark for 300 sq ft: about $10,500–$24,000 at $35–$80/sq ft, not a Loudoun Decks price.', 'Cost depends on size, materials and design; request a free estimate. External benchmark for screening an existing roof: about $5–$20 per sq ft, not a Loudoun Decks price.'],
   ['Weather use', 'Weather-exposed', 'A roof and screens allow use in rain and during bug and pollen season'],
   ['Bug protection', 'None', 'Full'],
   ['Rain use', 'No', 'Yes (roof + screens)'],

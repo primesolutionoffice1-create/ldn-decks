@@ -4,7 +4,7 @@ import { PORCH_QUOTED } from '@/lib/quotedPrices';
 import { buildMetadata } from '@/lib/seo';
 
 const path = '/screened-porch-contractor-loudoun-county';
-const description = 'Screened porch contractor in Loudoun County. Recent quotes for a roofed porch with a deck: about $77,000–$112,500. Written estimate only.';
+const description = 'Screened porch contractor in Loudoun County. Cost depends on size, materials and design; request a free estimate. Written estimate only.';
 
 export const metadata = buildMetadata({
   path,
@@ -26,11 +26,11 @@ export default function Page() {
       countySlug="loudoun-county"
       areaServedName="Loudoun County, VA"
       question="Who is a screened porch contractor in Loudoun County?"
-      answer={`Loudoun Decks is a screened porch contractor for Loudoun County, including Ashburn, Leesburg, Sterling, Brambleton, Purcellville, and South Riding. ${PARTNER_SENTENCE} A roofed or screened porch with an attached open deck was about $77,000–$112,500 in recent September–October 2026 quotes. Call (571) 655-7207 or request a written estimate.`}
+      answer={`Loudoun Decks is a screened porch contractor for Loudoun County, including Ashburn, Leesburg, Sterling, Brambleton, Purcellville, and South Riding. ${PARTNER_SENTENCE} Cost depends on size, materials and design; request a free estimate. Call (571) 655-7207 or request a written estimate.`}
       priceParagraphs={[PORCH_QUOTED]}
       localParagraphs={[
         'A roofed screened porch in Loudoun County does not use the county Typical Deck path. The porch needs its own plan set. Confirm that path in the Loudoun County permit guide before work starts. Incorporated towns can use a different intake than unincorporated Loudoun.',
-        'Screened porch projects here are often tied to an open deck. The quoted range above is for that combined scope in recent Northern Virginia quotes. It is not a per-square-foot porch rate and not a Loudoun-only price.',
+        'Screened porch projects here are often tied to an open deck. Cost depends on size, materials and design. Request a free estimate. This is not a Loudoun-only price.',
       ]}
       permitHref="/deck-permit-loudoun-county-virginia"
       permitLabel="Loudoun County permit guide"
@@ -65,7 +65,7 @@ export default function Page() {
         },
         {
           q: 'How much does a screened porch cost in Loudoun County?',
-          a: 'Loudoun Decks 2026 quoted prices: a roofed or screened porch with an attached open deck was about $77,000–$112,500 in September–October 2026 quotes. Those figures are quoted prices for Northern Virginia, not a guarantee and not a Loudoun-only rate. The written estimate is the only project price.',
+          a: 'Cost depends on size, materials and design; request a free estimate. This is not a Loudoun-only rate. The written estimate is the only project price.',
         },
       ]}
     />
