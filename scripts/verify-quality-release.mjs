@@ -6,7 +6,7 @@ const require = createRequire(import.meta.url);
 const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
 const origin = process.env.SEO_AUDIT_ORIGIN || 'http://127.0.0.1:3197';
 const output = process.env.AUDIT_OUTPUT || 'scripts/output/quality-release-local';
-const routes = ['/get-estimate', '/before-and-after', '/review', '/deck-builder-centreville-va', '/composite-decks/ashburn', '/deck-repair/fairfax', '/screened-porches/reston'];
+const routes = ['/get-estimate', '/before-and-after', '/review', '/deck-builder-centreville-va', '/composite-decks/ashburn', '/services/deck-repair', '/screened-porches/reston'];
 await mkdir(output, { recursive: true });
 const browser = await chromium.launch({ channel: 'chrome', headless: true });
 const results = [];

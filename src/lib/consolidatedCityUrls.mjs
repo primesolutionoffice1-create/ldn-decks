@@ -4,6 +4,10 @@
 // Screened-porch city URLs consolidate to the county or regional porch page
 // that matches the search intent. Stafford is omitted: it is not in the
 // local-service target counties, so those three city URLs are not generated.
+//
+// O3 Step 1: the remaining 45 /deck-repair/{city} URLs also 308 to
+// /services/deck-repair. Composite and screened-porch city pages for those
+// 45 slugs stay live.
 
 export const CONSOLIDATED_CITY_SLUGS = [
   'sterling',
@@ -19,6 +23,56 @@ export const CONSOLIDATED_CITY_SLUGS = [
   'springfield',
   'lorton',
   'bristow',
+];
+
+// Remaining /deck-repair/{city} slugs after PR #334. Indexable and noindex
+// city repair pages both merge; noindex is not the end state.
+export const REMAINING_DECK_REPAIR_CITY_SLUGS = [
+  'ashburn',
+  'leesburg',
+  'fairfax',
+  'herndon',
+  'reston',
+  'mclean',
+  'vienna',
+  'manassas',
+  'woodbridge',
+  'aldie',
+  'south-riding',
+  'brambleton',
+  'purcellville',
+  'hamilton',
+  'lovettsville',
+  'round-hill',
+  'middleburg',
+  'dulles',
+  'arcola',
+  'belmont',
+  'countryside',
+  'lowes-island',
+  'potomac-falls',
+  'stone-ridge',
+  'fairfax-station',
+  'burke',
+  'west-springfield',
+  'annandale',
+  'chantilly',
+  'clifton',
+  'tysons',
+  'dunn-loring',
+  'merrifield',
+  'alexandria',
+  'mount-vernon',
+  'gainesville',
+  'manassas-park',
+  'lake-ridge',
+  'dumfries',
+  'occoquan',
+  'nokesville',
+  'independent-hill',
+  'montclair',
+  'dale-city',
+  'triangle',
 ];
 
 export const COMPETING_CITY_SERVICE_PREFIXES = [
@@ -56,13 +110,19 @@ const PORCH_LINK_LABEL = {
 };
 
 const slugSet = new Set(CONSOLIDATED_CITY_SLUGS);
+const remainingDeckRepairSlugSet = new Set(REMAINING_DECK_REPAIR_CITY_SLUGS);
 const prefixSet = new Set(COMPETING_CITY_SERVICE_PREFIXES);
 
 export function deckBuilderPath(citySlug) {
   return `/deck-builder-${citySlug}-va`;
 }
 
+export function isConsolidatedDeckRepairCity(citySlug) {
+  return slugSet.has(citySlug) || remainingDeckRepairSlugSet.has(citySlug);
+}
+
 export function isCompetingCityServicePath(prefix, citySlug) {
+  if (prefix === 'deck-repair' && isConsolidatedDeckRepairCity(citySlug)) return true;
   return prefixSet.has(prefix) && slugSet.has(citySlug);
 }
 
@@ -83,11 +143,17 @@ export function competingCityServiceLinkLabel(prefix, citySlug, cityName) {
 }
 
 export function competingCityServiceRedirects() {
-  return CONSOLIDATED_CITY_SLUGS.flatMap((citySlug) =>
+  const consolidated = CONSOLIDATED_CITY_SLUGS.flatMap((citySlug) =>
     COMPETING_CITY_SERVICE_PREFIXES.map((prefix) => ({
       source: `/${prefix}/${citySlug}`,
       destination: competingCityServiceDestination(prefix, citySlug),
       permanent: true,
     }))
   );
+  const remainingDeckRepair = REMAINING_DECK_REPAIR_CITY_SLUGS.map((citySlug) => ({
+    source: `/deck-repair/${citySlug}`,
+    destination: DECK_REPAIR_DESTINATION,
+    permanent: true,
+  }));
+  return [...consolidated, ...remainingDeckRepair];
 }

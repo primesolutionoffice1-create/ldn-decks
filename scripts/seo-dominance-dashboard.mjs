@@ -14,7 +14,7 @@ const today = localDateStamp();
 const priorityPaths = [
   '/service/ashburn',
   '/composite-decks/leesburg',
-  '/deck-repair/fairfax',
+  '/services/deck-repair',
   '/screened-porches/chantilly',
   '/outdoor-living/woodbridge',
   '/service/mclean',

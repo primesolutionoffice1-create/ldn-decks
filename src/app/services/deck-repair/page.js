@@ -286,9 +286,7 @@ export default function DeckRepairPage() {
         <p style={{ margin: 0, lineHeight: 1.7 }}>
           Loudoun Decks inspects rot, railings, and ledgers first. Loudoun Decks 2026 quoted prices: Trex deck resurfacing was $9,020–$12,678 in a recent Chantilly quote. The written estimate is the project price.{' '}
           <Link href="/deck-repair-loudoun-county" style={{ color: 'var(--color-primary)', fontWeight: 700 }}>Deck Repair in Loudoun County</Link>
-          {', '}
-          <Link href="/deck-repair/woodbridge" style={{ color: 'var(--color-primary)', fontWeight: 700 }}>deck repair in Woodbridge</Link>
-          {', or '}
+          {' or '}
           <Link href="/get-estimate" style={{ color: 'var(--color-primary)', fontWeight: 700 }}>get a written estimate</Link>.
         </p>
       </section>

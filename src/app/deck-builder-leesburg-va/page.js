@@ -181,7 +181,7 @@ export default function DeckBuilderLeesburgPage() {
         <h2 id="leesburg-frame" style={{ color: 'var(--color-primary)' }}>Keep the frame or replace the deck?</h2>
         <p>Want to keep your current layout? Start with a frame assessment before choosing new boards. If you want to move the stairs or change the deck footprint, show us the path to your yard and where you’d like the landing. Ask us to separate decking, railings and stairs in your estimate.</p>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem 1.5rem', marginTop: '1rem', fontWeight: 600, textDecoration: 'underline' }}>
-          <Link href="/deck-repair/leesburg">Explore deck repair in Leesburg</Link>
+          <Link href="/services/deck-repair">Explore deck repair</Link>
           <Link href="/composite-decks/leesburg">Compare composite deck options</Link>
         </div>
       </section>

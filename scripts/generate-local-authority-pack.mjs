@@ -34,7 +34,7 @@ const weeklyThemes = [
   {
     market: 'Fairfax',
     service: 'deck repair and structural safety',
-    url: 'https://ldndecks.com/deck-repair/fairfax',
+    url: 'https://ldndecks.com/services/deck-repair',
     image: 'fairfax-deck-repair-ledger-stairs.jpg',
     citation: 'Angi',
     backlink: 'supplier testimonial link',
@@ -52,7 +52,7 @@ const weeklyThemes = [
 const priorityUrls = [
   'https://ldndecks.com/service/ashburn',
   'https://ldndecks.com/composite-decks/leesburg',
-  'https://ldndecks.com/deck-repair/fairfax',
+  'https://ldndecks.com/services/deck-repair',
   'https://ldndecks.com/screened-porches/chantilly',
   'https://ldndecks.com/outdoor-living/woodbridge',
   'https://ldndecks.com/service/mclean',
