@@ -116,7 +116,7 @@ export default function SouthRidingDeckBuilderPage() {
       <ServicesHeader
         subtext="South Riding, VA's Trusted Deck Company"
         title="Custom Deck Builder in South Riding, VA"
-        description="Loudoun Decks builds composite decks designed for South Riding Proprietary (SRP) Design Review Committee approval. Builder-grade upgrades, under-deck drainage, aluminum railings. Loudoun County permit planning support. publicly documented reputation."
+        description="Loudoun Decks builds composite decks designed for South Riding Proprietary (SRP) Design Review Committee approval. Builder-grade upgrades, under-deck drainage, aluminum railings. Loudoun County permit planning support."
       />
       <ServiceMain
         subtitle="Built for South Riding's DRC Standards"

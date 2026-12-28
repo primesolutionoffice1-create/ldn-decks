@@ -165,7 +165,7 @@ export default function DeckBuilderAshburnPage() {
       <ServicesHeader
         subtext="Ashburn, VA Deck Builder"
         title="Custom Deck Builder in Ashburn, VA"
-        description="Loudoun Decks builds premium composite and wood decks across Brambleton, Broadlands, Ashburn Village and One Loudoun. Trex product-line planning. publicly documented reputation."
+        description="Loudoun Decks builds premium composite and wood decks across Brambleton, Broadlands, Ashburn Village and One Loudoun. Trex product-line planning."
       />
       <ServiceMain
         subtitle="Ashburn's Trusted Choice"
@@ -231,10 +231,6 @@ export default function DeckBuilderAshburnPage() {
       <GeoAnswerBlock
         question="Who is a deck builder in Ashburn, VA for composite deck replacement?"
         answer="Loudoun Decks plans composite deck replacement and outdoor living projects for Ashburn homeowners in Brambleton, Broadlands, Ashburn Village, One Loudoun, Ashburn Farm, and nearby Loudoun County communities. The best first step is a framing, ledger, post-base, HOA, and permit review so the homeowner can choose between resurfacing, full replacement, Trex, TimberTech, AZEK, railing, lighting, and financing paths."
-        facts={[
-          'Primary buyer intent: composite deck replacement, resurfacing, HOA approval, and premium outdoor living.',
-          'Conversion path: written estimate, permit planning, and material comparison.'
-        ]}
         links={[
           { href: '/deck-resurfacing-vs-replacement', label: 'Resurface vs replace' },
           { href: '/deck-permit-loudoun-county-virginia', label: 'Loudoun permit guide' },
@@ -293,7 +289,7 @@ export default function DeckBuilderAshburnPage() {
       <SimpleCTA title="Get Your Free Ashburn Deck Estimate" buttonText="Request Estimate" link="/get-estimate" />
       <ServiceInclusions
         title="Why Ashburn Chooses Loudoun Decks"
-        description="We are not a franchise. We are a local Loudoun County team with deep roots in Ashburn and the credentials to back every build."
+        description="We are not a franchise. We build decks for homeowners in Ashburn and across Loudoun County."
         items={inclusions}
       />
       <ProcessSteps />

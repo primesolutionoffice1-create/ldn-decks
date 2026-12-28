@@ -43,8 +43,8 @@ const faqs = [
     "a": "Loudoun Decks identifies permit triggers and structural-drawing needs, and prepares the county building permit and the HOA architectural review package so the two can run concurrently. What the written scope includes is confirmed in that scope. For parcels in Fairfax County, the homepage table lists plan review at 3–5 weeks through PLUS / Building Development Division, with sealed structural drawings, ledger bolt schedules, and footing depths required up front. The homepage has no row for the City of Falls Church, so this page gives no timeline for city parcels. Loudoun Decks handles the submission."
   },
   {
-    "q": "Which documented project does this Falls Church page cite?",
-    "a": "No Falls Church project page was found. The documented project cited here is the February 2025 deck-construction gallery record in Reston, not Falls Church. That record does not name a decking brand. A fence-and-gate gallery record also exists in Falls Church. That record is not a deck project, so it is not used as the deck example."
+    "q": "Have you published a deck project in Falls Church?",
+    "a": "We have not published a Falls Church project yet. The closest example in our gallery is the February 2025 deck-construction project in Reston. Our gallery also includes a fence and gate project in Falls Church."
   },
   {
     "q": "How do I contact Loudoun Decks about a Falls Church deck?",

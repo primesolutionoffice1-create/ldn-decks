@@ -215,7 +215,7 @@ export default function DeckRepairLoudounCountyPage() {
       </section>
       <ServiceInclusions
         title="Why Loudoun County Homeowners Trust Loudoun Decks for Repairs"
-        description="We are local. We are licensed. We are publicly documented reputation. And we treat every repair project in Loudoun County with the same care and precision as our premium new builds."
+        description="We are local. We are licensed. And we treat every repair project in Loudoun County with the same care and precision as our premium new builds."
         items={inclusions}
       />
       <ProcessSteps />

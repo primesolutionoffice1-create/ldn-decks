@@ -112,7 +112,7 @@ export default function PurcellvilleDeckBuilderPage() {
       <ServicesHeader
         subtext="Purcellville, VA's Trusted Deck Company"
         title="Custom Deck Builder in Purcellville, VA"
-        description="Loudoun Decks builds composite and cedar decks for western Loudoun's larger lots and mountain views. Cable railings, pergolas, multi-level designs. Loudoun County permits handled. publicly documented reputation."
+        description="Loudoun Decks builds composite and cedar decks for western Loudoun's larger lots and mountain views. Cable railings, pergolas, multi-level designs. Loudoun County permits handled."
       />
       <ServiceMain
         subtitle="Built for Western Loudoun's Larger Lots"
@@ -143,10 +143,6 @@ export default function PurcellvilleDeckBuilderPage() {
       <GeoAnswerBlock
         question="What makes Purcellville deck projects different from eastern Loudoun decks?"
         answer="Purcellville and western Loudoun deck projects often involve larger lots, slope, access, soil, view corridors, town-or-county zoning, and more design freedom than tighter eastern Loudoun neighborhoods. Homeowners should compare composite, PVC, cedar, and IPE against maintenance tolerance, sun exposure, railing visibility, stairs, shade, permits, and the written estimate path before choosing a deck plan."
-        facts={[
-          'Primary buyer intent: western Loudoun deck builder, mountain-view decks, larger-lot planning, and material comparison.',
-          'Conversion path: Loudoun permit guide, material comparison, and written Purcellville estimate.'
-        ]}
         links={[
           { href: '/deck-permit-loudoun-county-virginia', label: 'Loudoun permit guide' },
           { href: '/deck-materials-comparison-virginia', label: 'Material comparison' },

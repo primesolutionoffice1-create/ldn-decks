@@ -44,8 +44,8 @@ const faqs = [
     a: 'Loudoun Decks identifies permit triggers and structural-drawing needs, and prepares the building permit for the office that covers the parcel. What the written scope includes is confirmed in that scope. For a Fairfax County parcel, the permit note used here is the one published on the Loudoun Decks homepage. The table lists Fairfax County plan review at 3–5 weeks through PLUS / Building Development Division, calls Fairfax County the most documentation-heavy jurisdiction in Northern Virginia, and says sealed structural drawings, ledger bolt schedules, and footing depths are required up front. The homepage permit table has no Town of Clifton row, so this page gives no Town of Clifton timeline. Loudoun Decks handles the submission.',
   },
   {
-    q: 'Which documented project does this Clifton page cite?',
-    a: 'No Clifton project page was found. Nearby planning context is on the Fairfax deck builder page and the Fairfax County hub.',
+    q: 'Have you published a deck project in Clifton?',
+    a: 'We have not published a Clifton project yet. Nearby planning context is on the Fairfax deck builder page and the Fairfax County hub.',
   },
   {
     q: 'How do I contact Loudoun Decks about a Clifton deck?',

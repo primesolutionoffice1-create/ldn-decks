@@ -182,10 +182,6 @@ export default function FairfaxStationDeckBuilderPage() {
           <GeoAnswerBlock
             question="What makes Fairfax Station deck projects different from standard Fairfax deck projects?"
             answer="Fairfax Station deck projects often involve larger wooded lots, stronger privacy expectations, sloped backyards, walkout basements, HOA review, and premium outdoor living goals. Homeowners should confirm Fairfax County permit needs, inspect the existing deck structure, plan drainage and access, and compare composite or PVC materials before choosing replacement, resurfacing, or a deck-plus-screened-porch design."
-            facts={[
-              'Primary buyer intent: premium composite deck replacement, wooded-lot planning, screened porch combinations, and Fairfax County permit-safe structure.',
-              'Conversion path: structural inspection, Fairfax permit guide, premium estimate request, and material comparison.'
-            ]}
             links={[
               { href: '/deck-permit-fairfax-county-virginia', label: 'Fairfax permit guide' },
               { href: '/trex-vs-timbertech-vs-azek', label: 'Compare deck materials' },

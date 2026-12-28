@@ -117,7 +117,7 @@ export default function DeckBuilderGainesvillePage() {
       <ServicesHeader
         subtext="Gainesville, VA's Trusted Deck Company"
         title="Custom Deck Builder in Gainesville, VA"
-        description="Loudoun Decks builds premium composite decks and screened porches in Gainesville. Trex product-line planning. publicly documented reputation."
+        description="Loudoun Decks builds premium composite decks and screened porches in Gainesville. Trex product-line planning."
       />
       <ServiceMain
         subtitle="Prince William County Craftsmanship"

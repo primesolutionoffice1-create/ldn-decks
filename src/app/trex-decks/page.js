@@ -22,7 +22,7 @@ import { buildMetadata } from '@/lib/seo';
 export const metadata = buildMetadata({
   path: '/trex-decks',
   title: 'Trex Deck Builder NoVA | Composite Deck Contractor',
-  description: 'Looking for a Trex product-line planning in Northern Virginia? Loudoun Decks specializes in premium Trex Transcend & Lineage installations. Free written estimates!',
+  description: 'Planning a Trex deck in Northern Virginia? Compare Trex product lines with Loudoun Decks and request a written estimate.',
   image: '/social/trex-decks-social.png',
 });
 
@@ -162,7 +162,7 @@ export default function TrexDecksPage() {
       <section style={{ backgroundColor: '#fff5f2', padding: '24px 20px', borderBottom: '1px solid #ffdbd1' }}>
         <div style={{ maxWidth: '900px', margin: '0 auto', textAlign: 'center' }}>
           <p style={{ fontSize: '16px', color: '#d14817', margin: 0, fontWeight: '500' }}>
-            <strong style={{ color: '#111', fontSize: '18px' }}>New Trex deck projects from a written estimate</strong>
+            <strong style={{ color: '#111', fontSize: '18px' }}>Every new Trex deck starts with a written estimate</strong>
             <br />
             On this page we focus on <strong style={{ color: '#111' }}>full contractor-installed Trex deck projects</strong>, not board-only retail purchases. Use the <Link href="/deck-payment-estimator" style={{ color: '#d14817', textDecoration: 'underline', fontWeight: 600 }}>payment estimator tool</Link> to model monthly payments, or see our <Link href="/services/deck-repair" style={{ color: '#d14817', textDecoration: 'underline', fontWeight: 600 }}>deck repair service</Link> for repair work, board replacement, railing, or structural fixes.
           </p>

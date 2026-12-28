@@ -201,10 +201,6 @@ export default function DeckBuilderLeesburgPage() {
       <GeoAnswerBlock
         question="What should Leesburg homeowners know before planning a deck?"
         answer="Leesburg deck projects should start with a jurisdiction check. Inside Town limits, planning generally involves Town zoning approval and a Loudoun County building permit. Historic district, River Creek, Lansdowne, Tavistock Farms, Beacon Hill, and Potomac-facing lots may also need earlier decisions on materials, railing visibility, slope, drainage, HOA or ARB review, and whether the existing deck can be resurfaced."
-        facts={[
-          'Primary buyer intent: permit clarity, historic review, premium composite materials, and sloped-lot planning.',
-          'Conversion path: written estimate plus permit and material planning.'
-        ]}
         links={[
           { href: '/deck-permit-loudoun-county-virginia', label: 'Loudoun permit guide' },
           { href: '/lansdowne-hoa-deck-rules', label: 'Lansdowne HOA guide' },
@@ -233,7 +229,7 @@ export default function DeckBuilderLeesburgPage() {
       </div>
       <ServiceInclusions
         title="Why Leesburg Chooses Loudoun Decks"
-        description="We are a local Loudoun County team that knows the town's permit lines, its HOAs and its sloped river lots from the ground up."
+        description="We build decks for homeowners across Loudoun County and help with Leesburg permits, HOA requirements and sloped lots."
         items={inclusions}
       />
       <ProcessSteps />

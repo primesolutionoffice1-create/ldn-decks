@@ -43,8 +43,8 @@ const faqs = [
     "a": "Loudoun Decks identifies permit triggers and structural-drawing needs, and prepares the county building permit and the HOA architectural review package so the two can run concurrently. What the written scope includes is confirmed in that scope. The homepage permit table has no Stafford County row, so this page gives no timeline. Stafford County requirements are confirmed for each project, and Loudoun Decks handles the submission."
   },
   {
-    "q": "Which documented project does this Stafford page cite?",
-    "a": "No Stafford project page was found. The documented project cited here is the September 20, 2026 article about a Trex Foggy Wharf deck in Gainesville, not Stafford. The article says Loudoun Decks built that Gainesville deck with Trex Enhance in Foggy Wharf, matching fascia, a Foggy Wharf cocktail rail top, and Trex Enhance Classic Black-on-Black railings."
+    "q": "Have you published a deck project in Stafford?",
+    "a": "We have not published a Stafford project yet. The closest published example is a Trex Foggy Wharf deck in Gainesville, featured in our September 20, 2026 article. We built it with Trex Enhance in Foggy Wharf, matching fascia, a Foggy Wharf cocktail rail top, and Trex Enhance Classic Black-on-Black railings."
   },
   {
     "q": "How do I contact Loudoun Decks about a Stafford deck?",

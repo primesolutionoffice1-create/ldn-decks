@@ -118,7 +118,7 @@ export default function DeckBuilderWoodbridgePage() {
       <ServicesHeader
         subtext="Woodbridge, VA's Trusted Deck Company"
         title="Custom Deck Builder in Woodbridge, VA"
-        description="Loudoun Decks builds premium composite decks and screened porches in Woodbridge, Lake Ridge, and Montclair. Trex product-line planning. publicly documented reputation."
+        description="Loudoun Decks builds premium composite decks and screened porches in Woodbridge, Lake Ridge, and Montclair. Trex product-line planning."
       />
       <ServiceMain
         subtitle="Prince William's Choice"

@@ -165,7 +165,7 @@ export default function ReplaceWoodDeckWithCompositePage() {
               Built for high-intent homeowners
             </p>
             <h2 style={{ margin: 0, fontSize: 'clamp(1.55rem, 3vw, 2.35rem)', lineHeight: 1.12 }}>
-              If the old wood deck is costing weekends, repairs, and worry, this is the right conversion path.
+              If the old wood deck is costing weekends, repairs, and worry, this is a good time to plan a composite replacement.
             </h2>
             <p style={{ margin: '0.85rem 0 0', color: '#4b5563', lineHeight: 1.65 }}>
               This page is not for retail board shopping or small handyman repairs. It is for homeowners comparing resurfacing versus full replacement, modern composite materials, safer stairs and railings, permits, HOA review, and a written scope.

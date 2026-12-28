@@ -116,7 +116,7 @@ export default function BrambletonDeckBuilderPage() {
       <ServicesHeader
         subtext="Brambleton, VA's Trusted Deck Company"
         title="Custom Deck Builder in Brambleton, VA"
-        description="Loudoun Decks builds composite decks designed for Brambleton Community Association (BCA) Design Review Board approval. Builder-grade upgrades, composite railings, post cap lights. Loudoun County permits handled. publicly documented reputation."
+        description="Loudoun Decks builds composite decks designed for Brambleton Community Association (BCA) Design Review Board approval. Builder-grade upgrades, composite railings, post cap lights. Loudoun County permits handled."
       />
       <ServiceMain
         subtitle="Built for Brambleton's DRB Standards"

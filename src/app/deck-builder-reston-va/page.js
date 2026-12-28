@@ -119,7 +119,7 @@ export default function DeckBuilderRestonPage() {
       <ServicesHeader
         subtext="Reston, VA's Trusted Deck Company"
         title="Custom Deck Builder in Reston, VA"
-        description="Loudoun Decks builds composite decks designed for wooded lots and Reston Association DRB review. Lake Anne, South Lakes, North Point. Fairfax County permits handled. publicly documented reputation."
+        description="Loudoun Decks builds composite decks designed for wooded lots and Reston Association DRB review. Lake Anne, South Lakes, North Point. Fairfax County permits handled."
       />
       <ServiceMain
         subtitle="Built for Reston's Wooded Lots"
@@ -155,10 +155,6 @@ export default function DeckBuilderRestonPage() {
       <GeoAnswerBlock
         question="What makes Reston deck projects different from other Fairfax County decks?"
         answer="Reston deck projects often combine Fairfax County permitting with Reston Association Design Review Board planning, wooded-lot constraints, slope, drainage, root zones, privacy, and view-preserving railing choices. Before recommending resurfacing, Loudoun Decks checks the existing frame, ledger, posts, and stairs, then plans composite materials, DRB documentation, and an estimate path around the actual site conditions."
-        facts={[
-          'Primary buyer intent: DRB-ready composite deck planning, wooded-lot replacement, and elevated decks.',
-          'Conversion path: Fairfax permit guide, inspection path, and written Reston estimate.'
-        ]}
         links={[
           { href: '/deck-permit-fairfax-county-virginia', label: 'Fairfax permit guide' },
           { href: '/services/deck-inspection', label: 'Deck inspection' },

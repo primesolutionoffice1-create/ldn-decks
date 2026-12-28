@@ -36,7 +36,7 @@ const featuresData = [
   },
   {
     icon: <LeafIcon />,
-    title: 'NO MAINTENANCE',
+    title: 'LOW MAINTENANCE',
     subtitle: 'Composite Materials'
   },
   {

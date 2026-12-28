@@ -43,8 +43,8 @@ const faqs = [
     "a": "Loudoun Decks identifies permit triggers and structural-drawing needs, and prepares the county building permit and the HOA architectural review package so the two can run concurrently. What the written scope includes is confirmed in that scope. The permit note used here is the one published on the Loudoun Decks homepage. Decks over 256 sqft, attached to a house, or more than 16.5″ above grade require a permit. The same table lists Loudoun County plan review at 2–4 weeks through the LOLA online portal. Loudoun Decks handles every submission, so the homeowner does not log into the county portal."
   },
   {
-    "q": "Which documented project does this Sterling page cite?",
-    "a": "The documented project cited here is the December 2024 deck and balcony resurfacing gallery record in Sterling. The gallery page says resurfacing is appropriate only when the existing frame, ledger, footings, stairs, and rails are safe to reuse. The record is a gallery record, and formal case-study claims are not confirmed there."
+    "q": "Have you published a deck project in Sterling?",
+    "a": "Our photo gallery includes a December 2024 deck and balcony resurfacing project in Sterling. It is a gallery entry, not a full case study. Resurfacing is appropriate only when the existing frame, ledger, footings, stairs, and rails are safe to reuse."
   },
   {
     "q": "How do I contact Loudoun Decks about a Sterling deck?",

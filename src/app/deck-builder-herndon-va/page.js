@@ -119,7 +119,7 @@ export default function DeckBuilderHerndonPage() {
       <ServicesHeader
         subtext="Herndon, VA's Trusted Deck Company"
         title="Custom Deck Builder in Herndon, VA"
-        description="Loudoun Decks builds premium composite decks and screened porches in Herndon. Trex product-line planning. publicly documented reputation."
+        description="Loudoun Decks builds premium composite decks and screened porches in Herndon. Trex product-line planning."
       />
       <ServiceMain
         subtitle="Dulles Corridor Craftsmanship"
@@ -156,10 +156,6 @@ export default function DeckBuilderHerndonPage() {
       <GeoAnswerBlock
         question="What should Herndon homeowners confirm before building a deck?"
         answer="Herndon deck projects should confirm whether Town of Herndon, Fairfax County, HOA, or tech-corridor community rules apply before drawings and pricing are finalized. The first planning step should review composite material options, permit path, deck framing condition, screened porch options, railings, lighting, and whether the project is a resurfacing or full replacement."
-        facts={[
-          'Primary buyer intent: Herndon deck builder, Town of Herndon permits, composite decks, and screened porches.',
-          'Conversion path: permit guide, material comparison, and written estimate.'
-        ]}
         links={[
           { href: '/deck-permit-fairfax-county-virginia', label: 'Fairfax permit guide' },
           { href: '/trex-vs-timbertech-vs-azek', label: 'Material comparison' },

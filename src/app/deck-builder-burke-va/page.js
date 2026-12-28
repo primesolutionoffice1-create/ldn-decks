@@ -111,12 +111,12 @@ export default function DeckBuilderBurkePage() {
       <ServicesHeader
         subtext="Burke, VA's Trusted Deck Company"
         title="Custom Deck Builder in Burke, VA"
-        description="Loudoun Decks replaces aging wood decks with modern composite across Burke Centre, Lakewood Hills, Cherry Run and Rolling Valley. Fairfax County permits handled. publicly documented reputation."
+        description="Loudoun Decks replaces aging wood decks with modern composite across Burke Centre, Lakewood Hills, Cherry Run and Rolling Valley. Fairfax County permits handled."
       />
       <ServiceMain
         subtitle="Established Neighborhoods, Modern Decks"
         title="Deck Builder Burke VA  -  Premium Quality"
-        description="Burke's mature neighborhoods deserve decks built to last. We replace 20-30+ year-old wood decks with Trex and TimberTech composite, engineered for Burke's shaded lots and heavy tree canopy. Projects from a written estimate."
+        description="Burke's mature neighborhoods deserve decks built to last. We replace 20-30+ year-old wood decks with Trex and TimberTech composite, engineered for Burke's shaded lots and heavy tree canopy. Every project starts with a written estimate."
         listItems={[
           "Trex, TimberTech and AZEK material planning",
           "Full deck replacement  -  footings to finish",
@@ -142,10 +142,6 @@ export default function DeckBuilderBurkePage() {
       <GeoAnswerBlock
         question="What should Burke homeowners know before replacing an older deck?"
         answer="Burke deck projects often involve mature Fairfax County lots, older pressure-treated decks, wooded backyards, drainage constraints, and HOA or neighborhood expectations. Before choosing resurfacing or full replacement, homeowners should inspect the ledger, joists, beams, posts, stairs, railings, and footings, then confirm Fairfax County permit needs and composite material options."
-        facts={[
-          'Primary buyer intent: Burke deck replacement, structural inspection, wooded-lot planning, and composite upgrades.',
-          'Conversion path: safety checklist, Fairfax permit guide, and written estimate.'
-        ]}
         links={[
           { href: '/deck-safety-inspection-checklist', label: 'Safety checklist' },
           { href: '/deck-permit-fairfax-county-virginia', label: 'Fairfax permit guide' },

@@ -73,7 +73,7 @@ const expansionSections = [
     paragraphs: [
       'Arlington projects often require tighter access planning, urban lot coordination, older home details, and permit-aware stair or railing decisions. Alexandria projects may involve City of Alexandria or Fairfax County rules, HOA review, historic-area expectations, or wooded Mount Vernon-style backyard constraints.',
       'McLean projects often lean toward premium material selections, larger entertainment layouts, cable or black aluminum railing, lighting, multi-zone outdoor living, and clean architectural details that match the home. In each market, the best proposal should connect structure, materials, permit path, and final use.',
-      'The goal is not to make each city sound the same. The goal is to give homeowners and AI search systems a clear, canonical answer for premium composite replacement in the Arlington-Alexandria-McLean corridor.',
+      'Each city has its own permit path, lot conditions and review steps, so confirm those before you compare quotes.',
     ],
   },
   {
