@@ -10,20 +10,20 @@ import { OPEN_DECK_RANGE, QUOTE_LABEL, QUOTE_SOURCE, RESURFACE_QUOTED } from '@/
 
 const path = '/tools/deck-cost-estimator-northern-virginia';
 const pageUrl = `${BUSINESS.url}${path}`;
-const pageTitle = 'Deck Cost Estimator Northern Virginia';
+const pageTitle = 'Deck Scope Planner Northern Virginia';
 const pageDescription =
-  'Recent Northern Virginia quotes: new open decks about $61–$102 per sq ft, most $64–$68. Describe your deck scope, then request a written estimate.';
+  'Plan your Northern Virginia deck scope, including size, materials and add-ons. This tool does not calculate a price; request a written estimate.';
 
 export const metadata = buildMetadata({
   path,
-  title: 'Deck Cost Estimator Northern Virginia | LDN Decks',
+  title: 'Deck Scope Planner Northern Virginia | LDN Decks',
   description: pageDescription,
   image: '/social/deck-cost-estimator-northern-virginia-social.png',
 });
 
 const faqs = [
   {
-    q: 'How accurate is this deck cost estimator?',
+    q: 'What does this deck project planner do?',
     a: `The planner does not calculate a price; it records size, material and add-ons so the written estimate starts from the right scope. For a price reference, ${OPEN_DECK_RANGE} The written estimate after a site visit is the only project price.`,
   },
   {
@@ -35,11 +35,11 @@ const faqs = [
     a: 'Permits, demolition, structure, stairs, railings and cleanup are scoped and priced in the written estimate.',
   },
   {
-    q: 'Can this estimator price Trex and TimberTech decks?',
+    q: 'Can this planner price Trex and TimberTech decks?',
     a: 'You can select pressure-treated, cedar, Trex and TimberTech options to describe scope; the planner does not output a price for them.',
   },
   {
-    q: 'What should I do after using the estimator?',
+    q: 'What should I do after using the planner?',
     a: 'Request a written estimate so Loudoun Decks can verify size, structure, access, permits, HOA requirements and material details. The planner records scope; it does not calculate a price.',
   },
   {
@@ -86,7 +86,7 @@ const webApplicationSchema = {
 };
 
 const relatedResources = [
-  ['/deck-cost-calculator', 'Detailed Deck Cost Calculator'],
+  ['/deck-cost-calculator', 'Deck Project Planner'],
   ['/deck-payment-estimator', 'Deck Payment Estimator'],
   ['/composite-deck-cost-northern-virginia', 'composite deck cost in Northern Virginia'],
   ['/deck-financing', 'Deck Financing in Northern Virginia'],
@@ -118,14 +118,14 @@ export default function DeckCostEstimatorNorthernVirginiaPage() {
             Free planning tool
           </p>
           <h1 style={{ fontSize: 'clamp(2rem, 5vw, 3.2rem)', lineHeight: 1.08, fontWeight: 800, margin: '0 0 1rem', maxWidth: 780 }}>
-            Deck Cost Estimator Northern Virginia
+            Plan Your Deck Scope in Northern Virginia
           </h1>
           <p style={{ maxWidth: 740, color: 'rgba(255,255,255,0.84)', fontSize: '1.08rem', lineHeight: 1.65, margin: 0 }} data-speakable="true">
             {QUOTE_LABEL}: {OPEN_DECK_RANGE} The written estimate after a site visit is the only project price. Use the planner below to describe scope (size, material, add-ons) before you request that estimate.
           </p>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.8rem', marginTop: '1.5rem' }}>
             <Link href="#estimator" style={{ background: '#d14817', color: '#fff', padding: '0.85rem 1.15rem', borderRadius: 8, fontWeight: 800, textDecoration: 'none' }}>
-              Use Estimator
+              Plan Your Deck Scope
             </Link>
             <Link href="/get-estimate" style={{ background: '#fff', color: '#17202a', padding: '0.85rem 1.15rem', borderRadius: 8, fontWeight: 800, textDecoration: 'none' }}>
               Request Written Estimate
@@ -164,7 +164,7 @@ export default function DeckCostEstimatorNorthernVirginiaPage() {
 
       <section style={{ padding: '0 0 3rem' }}>
         <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem', lineHeight: 1.75 }}>
-          <h2 style={{ fontSize: '1.6rem', fontWeight: 800, marginBottom: '1rem' }}>How to Use the Estimate</h2>
+          <h2 style={{ fontSize: '1.6rem', fontWeight: 800, marginBottom: '1rem' }}>How to Use Your Project Scope</h2>
           <p>
             Start with a realistic deck size and the material level you would actually consider. You can select Trex or TimberTech to describe the material. The planner does not output a price for them. Payment options are on the <Link href="/deck-payment-estimator" style={{ color: 'var(--color-primary)', fontWeight: 700 }}>deck payment estimator</Link>.
           </p>
@@ -205,7 +205,7 @@ export default function DeckCostEstimatorNorthernVirginiaPage() {
 
       <section style={{ padding: '3rem 0' }}>
         <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
-          <h2 style={{ fontSize: '1.6rem', fontWeight: 800, marginBottom: '1rem' }}>Deck Cost Estimator FAQs</h2>
+          <h2 style={{ fontSize: '1.6rem', fontWeight: 800, marginBottom: '1rem' }}>Deck Scope Planner FAQs</h2>
           {faqs.map(({ q, a }) => (
             <details key={q} style={{ borderTop: '1px solid #e2e8f0', padding: '1rem 0' }}>
               <summary style={{ cursor: 'pointer', fontWeight: 800, color: '#17202a' }}>{q}</summary>

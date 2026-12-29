@@ -17,7 +17,7 @@ const CORNERSTONE_GUIDES = [
   { path: '/deck-financing', title: 'Deck Financing Options', desc: 'Financing options may be available for eligible deck, resurfacing, repair and composite upgrade projects.' },
   { path: '/deck-payment-estimator', title: 'Deck Payment Estimator', desc: 'Plan payment ranges and project scope before requesting a consultation.' },
   { path: '/composite-deck-cost-northern-virginia', title: 'Composite Deck Cost in Northern Virginia', desc: 'Material pricing, verified source references, planning examples and what drives the price.' },
-  { path: '/deck-cost-calculator', title: 'Free Deck Cost Calculator', desc: 'Get an instant estimate by material, size, and add-ons.' },
+  { path: '/deck-cost-calculator', title: 'Free Deck Project Planner', desc: 'Record material, size, and add-ons before requesting a written estimate.' },
   { path: '/composite-deck-cost-by-size', title: 'Composite Deck Cost by Size', desc: '300, 400, 500 and 600 sqft pricing examples with monthly payment ranges.' },
   { path: '/deck-cost-12x20-northern-virginia', title: '12x20 Deck Cost', desc: 'Small-deck pricing by material, permit notes and realistic NoVA examples.' },
   { path: '/deck-cost-16x20-northern-virginia', title: '16x20 Deck Cost', desc: 'Family-deck pricing for the most requested Northern Virginia footprint.' },

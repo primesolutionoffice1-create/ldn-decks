@@ -105,7 +105,7 @@ export default function Footer() {
               <li><Link href="/showcase">Recent Projects</Link></li>
               <li><Link href="/houzz-deck-projects">Houzz Projects</Link></li>
               <li><Link href="/before-and-after">Before &amp; After</Link></li>
-              <li><Link href="/deck-cost-calculator">Cost Calculator</Link></li>
+              <li><Link href="/deck-cost-calculator">Deck Project Planner</Link></li>
               <li><Link href="/reviews">Reviews</Link></li>
               <li><Link href="/review">Leave a Review</Link></li>
               <li><Link href="/blog" prefetch={false}>Blog &amp; Tips</Link></li>

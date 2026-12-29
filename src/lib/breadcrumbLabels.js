@@ -103,7 +103,7 @@ export const SEGMENT_LABELS = {
   'deck-builder-loudoun': 'Deck Builders Loudoun',
 
   // Major content / authority pages
-  'deck-cost-calculator': 'Deck Cost Calculator',
+  'deck-cost-calculator': 'Deck Project Planner',
   'deck-financing': 'Deck Financing',
   'deck-financing-northern-virginia': 'Deck Financing in Northern Virginia',
   'deck-repair': 'Deck Repair',
@@ -214,7 +214,7 @@ export const SEGMENT_LABELS = {
   'belmont-country-club-hoa-deck-rules': 'Belmont Country Club HOA Deck Rules',
   'tools': 'Tools & Calculators',
   'deck-beam-span-calculator-virginia': 'Deck Beam Span Calculator',
-  'deck-cost-estimator-northern-virginia': 'Deck Cost Estimator Northern Virginia',
+  'deck-cost-estimator-northern-virginia': 'Deck Scope Planner Northern Virginia',
   'deck-footing-depth-calculator-virginia': 'Deck Footing Depth Calculator',
   'deck-joist-span-calculator-virginia': 'Deck Joist Span Calculator',
   'deck-load-calculator-virginia': 'Deck Load Calculator',

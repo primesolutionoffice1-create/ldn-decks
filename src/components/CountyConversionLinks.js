@@ -1,7 +1,7 @@
 import Link from 'next/link';
 
 const defaultLinks = [
-  { href: '/deck-cost-calculator', label: 'Deck Cost Calculator' },
+  { href: '/deck-cost-calculator', label: 'Deck Project Planner' },
   { href: '/deck-payment-estimator', label: 'Deck Payment Estimator' },
   { href: '/reviews', label: 'Customer Reviews' },
   { href: '/bbb-accredited-deck-builder-virginia', label: 'BBB Accredited Builder' },

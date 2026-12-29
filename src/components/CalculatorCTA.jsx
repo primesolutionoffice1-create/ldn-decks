@@ -14,20 +14,20 @@ export default function CalculatorCTA() {
     <section className={styles.container}>
       <div className={styles.content}>
         <div className={styles.textSide}>
-          <span className={styles.badge}>Budget & Estimate Tool</span>
-          <h2 className={styles.title}>Plan your deck budget before you request an estimate</h2>
+          <span className={styles.badge}>Deck Scope Planning Tool</span>
+          <h2 className={styles.title}>Plan your deck scope before you request an estimate</h2>
           <p className={styles.description}>
             Choose a size and material, then request a written estimate. {QUOTE_LABEL}: {OPEN_DECK_RANGE} Those are quoted prices, not a price for the size selected here.
           </p>
           <Link href="/deck-cost-calculator" className={styles.ctaButton}>
-            Use Deck Cost Calculator
+            Use Deck Project Planner
           </Link>
         </div>
         <div className={styles.visualSide}>
           <div className={styles.mockupContainer}>
             <div className={styles.miniCalc}>
               <div className={styles.calcHeader}>
-                <h3>Instant Estimator</h3>
+                <h3>Project Scope Planner</h3>
               </div>
               <div className={styles.calcBody}>
                 <div className={styles.inputGroup}>
