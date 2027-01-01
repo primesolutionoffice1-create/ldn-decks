@@ -12,7 +12,9 @@ export const projectCaseStudies = [
   {
     slug: 'new-composite-deck-ashburn',
     published: true,
-    title: 'BUILD NEW COMPOSITE DECK',
+    title: 'New composite deck',
+    heading: 'New composite deck in Ashburn, VA',
+    intro: 'See the finished deck we built in Ashburn. Planning a similar project? Tell us where you want to step outside, how you’ll use the deck and where the stairs should land. We’ll discuss decking and railing options for your written estimate.',
     city: 'Ashburn',
     county: 'Loudoun County',
     state: 'VA',

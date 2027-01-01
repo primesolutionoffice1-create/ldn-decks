@@ -6,6 +6,7 @@ export const UTM_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_conten
 const ATTRIBUTION_KEYS = [...CLICK_ID_KEYS, ...UTM_KEYS];
 const CONSENT_KEY = 'ldn_cookie_consent';
 const ATTRIBUTION_TTL_SECONDS = 60 * 60 * 24 * 90;
+export const PROPAGATED_ATTRIBUTION_PARAM = 'ldn_xp';
 
 export function hasAnalyticsConsent() {
   if (typeof window === 'undefined') return false;
@@ -32,6 +33,30 @@ function readCurrentUrlValue(name) {
     return new URL(window.location.href).searchParams.get(name) || '';
   } catch {
     return '';
+  }
+}
+
+export function isInternallyPropagatedUrl() {
+  if (typeof window === 'undefined') return false;
+  try {
+    return new URL(window.location.href).searchParams.get(PROPAGATED_ATTRIBUTION_PARAM) === '1';
+  } catch {
+    return false;
+  }
+}
+
+function stripPropagatedAttributionFromUrl() {
+  if (typeof window === 'undefined' || !isInternallyPropagatedUrl()) return;
+  try {
+    const url = new URL(window.location.href);
+    ATTRIBUTION_KEYS.forEach((key) => url.searchParams.delete(key));
+    url.searchParams.delete(PROPAGATED_ATTRIBUTION_PARAM);
+    const next = `${url.pathname}${url.search}${url.hash}`;
+    if (typeof window.history?.replaceState === 'function') {
+      window.history.replaceState(window.history.state ?? null, '', next);
+    }
+  } catch {
+    // URL cleanup is best effort. Expiry still ignores propagated params.
   }
 }
 
@@ -105,8 +130,12 @@ export function getFbp() {
 const SESSION_KEY = 'ldn_attribution_session';
 const SESSION_MS = 30 * 60 * 1000;
 function currentTouch() {
-  const urlValues = Object.fromEntries(ATTRIBUTION_KEYS.map(k => [k, readCurrentUrlValue(k)]).filter(([,v]) => v));
-  if (Object.keys(urlValues).length) return urlValues;
+  // Internally copied query params are not a new landing. After the
+  // 30-minute session expires they must not recreate the old paid touch.
+  if (!isInternallyPropagatedUrl()) {
+    const urlValues = Object.fromEntries(ATTRIBUTION_KEYS.map(k => [k, readCurrentUrlValue(k)]).filter(([,v]) => v));
+    if (Object.keys(urlValues).length) return urlValues;
+  }
   const pending = Object.fromEntries(ATTRIBUTION_KEYS.map(k => [k, readPendingValue(k)]).filter(([,v]) => v));
   return Object.keys(pending).length ? pending : null;
 }
@@ -121,7 +150,10 @@ export function captureAttributionContext() {
   if (!context) { try { context = JSON.parse(window.sessionStorage.getItem(SESSION_KEY)); } catch {} }
   if (!context || !Number.isFinite(context.captured_at) || now < context.captured_at || now - context.captured_at >= SESSION_MS) {
     const expired = Boolean(context);
-    if (expired) window.__ldnPendingAttribution = {};
+    if (expired) {
+      window.__ldnPendingAttribution = {};
+      stripPropagatedAttributionFromUrl();
+    }
     let referral = '';
     try { referral = new URL(document.referrer).origin; } catch {}
     context = { captured_at: now, first_landing_path: safePagePath(expired ? window.location.href : window.__ldnFirstLanding || window.location.href), referrer: referral, arrival_recorded: false };
@@ -140,7 +172,7 @@ export function getLeadAttributionContext() {
   const context = captureAttributionContext();
   if (!context) return {};
   const utm = getUtmParams();
-  const resolved = resolveLeadAttribution({ source: utm.utm_source, medium: utm.utm_medium, referrer: context.referrer, consent: true, basis: context.touch ? context.basis : 'legacy_cookie' });
+  const resolved = resolveLeadAttribution({ source: utm.utm_source, medium: utm.utm_medium, campaign: utm.utm_campaign, referrer: context.referrer, consent: true, basis: context.touch ? context.basis : 'legacy_cookie' });
   return { arrival_referrer: context.referrer || '', arrival_campaign: context.arrival?.campaign || 'unknown', arrival_channel: context.arrival?.channel || 'unknown', arrival_observed: context.arrival_recorded === true, attribution_channel: resolved.channel, attribution_basis: resolved.basis, campaign: safeCampaign(utm.utm_campaign), first_landing_path: safePagePath(context.first_landing_path), submit_page_path: safePagePath(window.location.href) };
 }
 export function claimChatGPTArrival() {
@@ -148,7 +180,7 @@ export function claimChatGPTArrival() {
   if (!context || context.arrival_recorded) return null;
   // Persisted campaign cookies alone do not establish a new paid arrival.
   const utm = context.touch || {};
-  const resolved = resolveLeadAttribution({ source: utm.utm_source, medium: utm.utm_medium, referrer: context.referrer, consent: true });
+  const resolved = resolveLeadAttribution({ source: utm.utm_source, medium: utm.utm_medium, campaign: utm.utm_campaign, referrer: context.referrer, consent: true });
   if (!resolved.channel.startsWith('chatgpt_')) return null;
   context.arrival_recorded = true;
   context.arrival = { channel: resolved.channel, campaign: safeCampaign(utm.utm_campaign), first_landing_path: safePagePath(context.first_landing_path) };

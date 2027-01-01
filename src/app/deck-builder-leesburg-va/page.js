@@ -172,10 +172,19 @@ export default function DeckBuilderLeesburgPage() {
         image2="/images/img37.jpeg"
       />
       <CityLeadFormSection
+        formIntro="Request a written estimate for your Leesburg deck replacement, composite deck or screened porch. Have your neighborhood, approximate dimensions and photos of the existing deck ready for the follow-up. If you are unsure about resurfacing versus replacement, tell us what you want to change."
         city="Leesburg"
         county="Loudoun County / Town of Leesburg"
         service="deck replacement, composite deck, or screened porch"
       />
+      <section aria-labelledby="leesburg-frame" style={{ maxWidth: 900, margin: '0 auto 2rem', padding: '0 1.5rem', lineHeight: 1.7 }}>
+        <h2 id="leesburg-frame" style={{ color: 'var(--color-primary)' }}>Keep the frame or replace the deck?</h2>
+        <p>Want to keep your current layout? Start with a frame assessment before choosing new boards. If you want to move the stairs or change the deck footprint, show us the path to your yard and where you’d like the landing. Ask us to separate decking, railings and stairs in your estimate.</p>
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem 1.5rem', marginTop: '1rem', fontWeight: 600, textDecoration: 'underline' }}>
+          <Link href="/deck-repair/leesburg">Explore deck repair in Leesburg</Link>
+          <Link href="/composite-decks/leesburg">Compare composite deck options</Link>
+        </div>
+      </section>
       <PlanningUpdate
         market="Leesburg decks in 2026"
         notes={[
@@ -199,6 +208,8 @@ export default function DeckBuilderLeesburgPage() {
         links={[
           { href: '/deck-permit-loudoun-county-virginia', label: 'Loudoun permit guide' },
           { href: '/lansdowne-hoa-deck-rules', label: 'Lansdowne HOA guide' },
+          { href: '/composite-decks/leesburg', label: 'Composite decks in Leesburg' },
+          { href: '/screened-porches/leesburg', label: 'Screened porches in Leesburg' },
           { href: '/get-estimate', label: 'Get a Leesburg estimate' }
         ]}
       />
@@ -232,6 +243,33 @@ export default function DeckBuilderLeesburgPage() {
         canonicalUrl="https://ldndecks.com/deck-builder-leesburg-va"
       />
       <ServiceAreasGrid />
+      <section aria-labelledby="loudoun-county-cities" style={{ padding: '2rem 1.5rem', maxWidth: 900, margin: '0 auto' }}>
+        <h2 id="loudoun-county-cities" style={{ fontSize: '1.5rem', fontWeight: 700, marginBottom: '0.75rem' }}>Loudoun County deck builder pages</h2>
+        <p style={{ lineHeight: 1.7, marginBottom: '1rem' }}>
+          Leesburg is in Loudoun County. These are the other Loudoun city pages, plus the county hub and the screened porch page.
+        </p>
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '1rem' }}>
+          {[
+            ['/deck-builder-aldie-va', 'Aldie'],
+            ['/deck-builder-ashburn-va', 'Ashburn'],
+            ['/deck-builder-brambleton-va', 'Brambleton'],
+            ['/deck-builder-broadlands-va', 'Broadlands'],
+            ['/deck-builder-cascades-va', 'Cascades'],
+            ['/deck-builder-lansdowne-va', 'Lansdowne'],
+            ['/deck-builder-one-loudoun-va', 'One Loudoun'],
+            ['/deck-builder-purcellville-va', 'Purcellville'],
+            ['/deck-builder-south-riding-va', 'South Riding'],
+            ['/deck-builder-sterling-va', 'Sterling'],
+          ].map(([href, label]) => (
+            <Link key={href} href={href} style={{ padding: '0.4rem 0.8rem', border: '1px solid #e5e5e5', borderRadius: 20, fontSize: '0.9rem', textDecoration: 'none', color: 'var(--color-dark)' }}>{label}</Link>
+          ))}
+        </div>
+        <ul style={{ listStyle: 'none', padding: 0 }}>
+          <li style={{ marginBottom: '0.45rem' }}><Link href="/deck-builders-loudoun" style={{ color: 'var(--color-primary)', fontWeight: 700 }}>Deck builders in Loudoun County</Link></li>
+          <li style={{ marginBottom: '0.45rem' }}><Link href="/near-you/loudoun-county" style={{ color: 'var(--color-primary)', fontWeight: 700 }}>Loudoun County deck builder hub</Link></li>
+          <li><Link href="/screened-porch-contractor-loudoun-county" style={{ color: 'var(--color-primary)', fontWeight: 700 }}>Screened porch contractor in Loudoun County</Link></li>
+        </ul>
+      </section>
       <section style={{ padding: '2rem 1.5rem', maxWidth: 900, margin: '0 auto' }}>
         <h2 style={{ fontSize: '1.5rem', fontWeight: 700, marginBottom: '1rem' }}>Related Guides</h2>
         <ul style={{ listStyle: 'none', padding: 0 }}>

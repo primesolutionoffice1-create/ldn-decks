@@ -1,6 +1,8 @@
 // Highest-click guides from Google Search Console, web, final data,
 // 2026-08-25 through 2026-11-24. These are the five guide/blog URLs
 // with the most clicks. The homepage is excluded because it is not a guide.
+// The final two entries serve externally cited guides reviewed on 2026-12-12;
+// no Search Console click count is inferred for those pages.
 export const GUIDE_COMMERCIAL_LINKS = {
   'blog/2x8-vs-2x10-deck-joists': {
     clicks: 306,
@@ -45,6 +47,22 @@ export const GUIDE_COMMERCIAL_LINKS = {
       { href: '/deck-builder-northern-virginia', label: 'Deck builder in Northern Virginia' },
       { href: '/composite-decks', label: 'Composite decks' },
       { href: '/services/deck-replacement', label: 'Deck replacement' },
+    ],
+  },
+  'blog/composite-railing-vs-aluminum-railing': {
+    text: 'Choosing a railing material is part of defining the installation scope. For an existing deck, have the framing and post connections assessed before planning a railing change. Include the rail length, stairs, photographs and preferred finish in your estimate request.',
+    links: [
+      { href: '/services/trex-railings', label: 'Trex railing installation options' },
+      { href: '/services/deck-inspection', label: 'Assess an existing deck before replacing railings' },
+      { href: '/get-estimate', label: 'Request a written railing estimate' },
+    ],
+  },
+  'blog/deck-replacement-checklist-loudoun-county': {
+    text: 'Use the checklist to prepare a replacement scope, including the existing structure, stairs, railings and access. If you are unsure whether the deck can be resurfaced, start with an assessment. Send the project city, photographs, rough dimensions and any existing plans with your estimate request.',
+    links: [
+      { href: '/services/deck-replacement', label: 'See what a full deck replacement includes' },
+      { href: '/services/deck-inspection', label: 'Request an assessment of the existing deck' },
+      { href: '/get-estimate', label: 'Request a written deck replacement estimate' },
     ],
   },
 };

@@ -75,4 +75,40 @@ for (const [channel,tag] of [['chatgpt_paid','source-chatgpt-paid'],['chatgpt_or
  const f=new FormData();f.set('attribution_channel',channel);f.set('leadSource','Local SEO city page');f.set('utm_source','chatgpt');f.set('utm_medium',channel==='chatgpt_paid'?'paid':'referral');f.set('event_id','offline-event');
  await c.send(f);check(`${channel} CRM source overrides static form label and preserves it separately`,()=>{assert.ok(captured[0].tags.includes(tag));assert.equal(captured[0].custom_fields.lead_source,'Local SEO city page');});
 }
+
+check('GBP profile tag survives navigation and server normalization only with consent',()=>{
+ const href='https://ldndecks.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp_profile';
+ for(const accepted of [true,false]){
+  const b=browser({href,accepted});
+  b.api.captureAttributionContext();
+  b.window.location=new URL('https://ldndecks.com/get-estimate');
+  const f=new FormData();
+  const context=b.api.getLeadAttributionContext();
+  if(accepted)assert.equal(context.attribution_channel,'google_business_profile');
+  for(const [key,v] of Object.entries(b.api.getUtmParams()))f.set(key,v);
+  f.set('optional_tracking_consent',accepted?'accepted':'declined');
+  pure.normalizeLeadAttribution(f);
+  assert.equal(f.get('attribution_channel'),accepted?'google_business_profile':'consent_not_granted');
+  assert.equal(f.get('utm_campaign'),accepted?'gbp_profile':'');
+  assert.equal(b.api.claimChatGPTArrival(),null);
+ }
+});
+check('Paid, post and unrelated tags are not profile visits',()=>{
+ for(const [source,medium,campaign] of [['google','cpc','gbp_profile'],['google','organic','gbp_ashburn_trex'],['other','organic','gbp_profile']])
+  assert.equal(pure.resolveLeadAttribution({source,medium,campaign,consent:true}).channel,'other_tagged');
+});
+check('n8n receives the selected profile campaign and unchanged website event ID',()=>{
+ const c={};
+ vm.runInNewContext(strip(read('src/server/n8nLeadForwarder.js'))+'\nglobalThis.build=buildN8nWebsiteLeadPayload;',c);
+ for(const consent of ['accepted','declined']){
+  const f=new FormData();
+  for(const [key,value] of Object.entries({optional_tracking_consent:consent,utm_source:'google',utm_medium:'organic',utm_campaign:'gbp_profile',event_id:'offline-only',source_url:'https://ldndecks.com/?utm_campaign=gbp_profile'})) f.set(key,value);
+  pure.normalizeLeadAttribution(f);
+  const p=c.build(f);
+  assert.equal(p.lead_id,'WEB-offline-only');
+  assert.equal(p.utm_campaign,consent==='accepted'?'gbp_profile':'');
+  assert.equal(p.landing_page,'https://ldndecks.com/');
+  assert.equal(p.attribution_channel,consent==='accepted'?'google_business_profile':'consent_not_granted');
+ }
+});
 console.log(`PASS: ${count} funnel cases; all transports stubbed, no live events or lead records.`);

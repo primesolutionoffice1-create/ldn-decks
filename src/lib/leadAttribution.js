@@ -13,10 +13,13 @@ export function safePagePath(value) {
     return routes.includes(url.pathname) ? url.pathname : '/other';
   } catch { return ''; }
 }
-export function resolveLeadAttribution({ source = '', medium = '', referrer = '', consent = false, basis = 'utm_session' } = {}) {
+export function resolveLeadAttribution({ source = '', medium = '', campaign = '', referrer = '', consent = false, basis = 'utm_session' } = {}) {
   if (!consent) return { channel: 'consent_not_granted', basis: 'unknown' };
   const s = String(source).trim().toLowerCase();
   const m = String(medium).trim().toLowerCase();
+  if (s === 'google' && m === 'organic' && campaign === 'gbp_profile') {
+    return { channel: 'google_business_profile', basis };
+  }
   if (['chatgpt', 'openai', 'chatgpt.com'].includes(s)) {
     if (['paid', 'cpc', 'ppc', 'paid_social'].includes(m)) return { channel: 'chatgpt_paid', basis };
     if (['organic', 'referral', 'social'].includes(m)) return { channel: 'chatgpt_organic', basis };
@@ -43,7 +46,7 @@ export function normalizeLeadAttribution(formData) {
     formData.set(key, consent ? String(formData.get(key) || '').replace(/[\u0000-\u001f\u007f]/g, '').slice(0,200) : '');
   }
   const basis = ['utm_session', 'persisted_last_non_direct', 'legacy_cookie'].includes(formData.get('attribution_basis')) ? formData.get('attribution_basis') : 'utm_session';
-  const resolved = resolveLeadAttribution({ source: formData.get('utm_source'), medium: formData.get('utm_medium'), referrer: formData.get('arrival_referrer') || formData.get('referrer'), consent, basis });
+  const resolved = resolveLeadAttribution({ source: formData.get('utm_source'), medium: formData.get('utm_medium'), campaign: formData.get('utm_campaign'), referrer: formData.get('arrival_referrer') || formData.get('referrer'), consent, basis });
   formData.set('attribution_channel', resolved.channel);
   formData.set('attribution_basis', resolved.basis);
   return resolved;

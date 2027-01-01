@@ -6,6 +6,8 @@ export default function CityLeadFormSection({
   service = 'Deck replacement or composite deck',
   formLocation,
   heading,
+  formTitle,
+  formIntro,
   pageType = 'local_city_landing_page',
 }) {
   const cityService = `${city} ${service}`;
@@ -19,10 +21,10 @@ export default function CityLeadFormSection({
             {city} homeowner estimate path
           </p>
           <h2 style={{ margin: 0, color: '#181818', fontSize: 'clamp(1.45rem, 2.3vw, 2rem)', lineHeight: 1.2, fontWeight: 900 }}>
-            Deck Replacement and Composite Deck Estimates in {city}
+            {formTitle ?? <>Deck Replacement and Composite Deck Estimates in {city}</>}
           </h2>
           <p style={{ margin: '0.8rem auto 0', color: '#5c514b', lineHeight: 1.65, maxWidth: 700 }}>
-            Use this short form if you are planning a serious {city} deck replacement, composite deck, screened porch, or outdoor living project. We prioritize homeowner requests with clear project scope, location, and budget range.
+            {formIntro ?? <>Use this short form if you are planning a serious {city} deck replacement, composite deck, screened porch, or outdoor living project. We prioritize homeowner requests with clear project scope, location, and budget range.</>}
           </p>
         </div>
         <PaidSearchLeadForm

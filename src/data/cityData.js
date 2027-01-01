@@ -62,7 +62,7 @@ export function getCityData(countySlug, citySlug) {
 export const canonicalCities = new Set([
   'ashburn', 'leesburg', 'sterling', 'aldie', 'purcellville', 'brambleton', 'broadlands', 'cascades', 'south-riding', 'lansdowne', 'one-loudoun', // Loudoun
   'alexandria', 'fairfax', 'vienna', 'reston', 'herndon', 'mclean', 'centreville', 'chantilly',
-  'falls-church', 'burke', 'springfield', 'oakton', 'great-falls', 'lorton', 'tysons', // Fairfax
+  'falls-church', 'burke', 'springfield', 'oakton', 'great-falls', 'lorton', 'tysons', 'annandale', 'clifton', // Fairfax
   'manassas', 'woodbridge', 'haymarket', 'gainesville', 'bristow', // Prince William
   'arlington', // Arlington
   'stafford' // Stafford

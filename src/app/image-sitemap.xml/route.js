@@ -6,31 +6,32 @@ import { SITE_URL } from '@/lib/seo';
 // https://developers.google.com/search/docs/crawling-indexing/sitemaps/image-sitemaps
 
 export async function GET() {
-  const entries = [];
+  // One URL per page, with each distinct image nested under it. First metadata
+  // wins when the same page/image pair occurs in both content and gallery lists.
+  const entries = new Map();
+  function addImage(page, image, markup) {
+    if (!entries.has(page)) entries.set(page, new Map());
+    const images = entries.get(page);
+    if (!images.has(image)) images.set(image, markup);
+  }
 
   // Showcase project images
   for (const project of showcaseProjects) {
-    entries.push(`
-    <url>
-      <loc>${SITE_URL}/showcase/${project.slug}</loc>
+    addImage(`${SITE_URL}/showcase/${project.slug}`, `${SITE_URL}${project.image}`, `
       <image:image>
         <image:loc>${SITE_URL}${project.image}</image:loc>
         <image:title>${escapeXml(project.title)} ${escapeXml(project.location)}</image:title>
         <image:caption>${escapeXml(project.title)} by Loudoun Decks in ${escapeXml(project.location)}. Professional deck and outdoor living construction in Northern Virginia.</image:caption>
-      </image:image>
-    </url>`);
+      </image:image>`);
   }
 
   // Homepage hero
-  entries.push(`
-    <url>
-      <loc>${SITE_URL}</loc>
+  addImage(`${SITE_URL}`, `${SITE_URL}/home-page-ldn.webp`, `
       <image:image>
         <image:loc>${SITE_URL}/home-page-ldn.webp</image:loc>
         <image:title>Loudoun Decks Custom Deck Builder Northern Virginia</image:title>
         <image:caption>Custom composite deck building in Northern Virginia by Loudoun Decks.</image:caption>
-      </image:image>
-    </url>`);
+      </image:image>`);
 
   // Key content page images
   const contentImages = [
@@ -80,15 +81,12 @@ export async function GET() {
   ];
 
   for (const ci of contentImages) {
-    entries.push(`
-    <url>
-      <loc>${SITE_URL}${ci.page}</loc>
+    addImage(`${SITE_URL}${ci.page}`, `${SITE_URL}${ci.image}`, `
       <image:image>
         <image:loc>${SITE_URL}${ci.image}</image:loc>
         <image:title>${escapeXml(ci.title)}</image:title>
         <image:caption>${escapeXml(ci.title)} Expert guide by Loudoun Decks, Northern Virginia's trusted deck builder.</image:caption>
-      </image:image>
-    </url>`);
+      </image:image>`);
   }
 
   // Gallery images mapped to their actual display pages
@@ -126,21 +124,18 @@ export async function GET() {
   ];
 
   for (const gi of galleryImages) {
-    entries.push(`
-    <url>
-      <loc>${SITE_URL}${gi.page}</loc>
+    addImage(`${SITE_URL}${gi.page}`, `${SITE_URL}${gi.image}`, `
       <image:image>
         <image:loc>${SITE_URL}${gi.image}</image:loc>
         <image:title>${escapeXml(gi.title)}</image:title>
         <image:caption>${escapeXml(gi.title)} Professional deck and outdoor living project by Loudoun Decks.</image:caption>
-      </image:image>
-    </url>`);
+      </image:image>`);
   }
 
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-${entries.join('')}
+${[...entries].map(([page, images]) => `<url><loc>${escapeXml(page)}</loc>${[...images.values()].join('')}</url>`).join('')}
 </urlset>`;
 
   return new Response(xml, {

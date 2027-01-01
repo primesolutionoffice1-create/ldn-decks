@@ -49,7 +49,58 @@ const STATIC_DECK_BUILDER_CITY_SLUGS = new Set([
   'woodbridge',
 ]);
 
+const PORCH_FOCUS_CITIES = new Set(['ashburn', 'leesburg', 'fairfax']);
+const WRITTEN_PORCH_ESTIMATE_PATHS = new Set(['/screened-porches/ashburn', '/screened-porches/leesburg']);
+const porchTableCellStyle = { padding: '12px', borderBottom: '1px solid #e6ded7', verticalAlign: 'top' };
+
+function PorchEstimateComparison({ city, projectExample }) {
+  return (
+    <div className={styles.answerCard} style={{ maxWidth: '1120px', margin: '24px auto 0' }}>
+      <table style={{ width: '100%', borderCollapse: 'collapse', textAlign: 'left', lineHeight: 1.6 }}>
+        <caption style={{ textAlign: 'left', fontWeight: 800, marginBottom: '12px' }}>Compare Porch Options for Your {city} Home</caption>
+        <thead>
+          <tr><th scope="col" style={porchTableCellStyle}>Option</th><th scope="col" style={porchTableCellStyle}>Define in the written scope</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row" style={porchTableCellStyle}><Link href="/services/porches">Open covered porch</Link></th>
+            <td style={porchTableCellStyle}>A roofed outdoor space with open sides. Identify the roof connection, supports and water handling.</td>
+          </tr>
+          <tr>
+            <th scope="row" style={porchTableCellStyle}><Link href="/screened-porch-builder-northern-virginia">Screened porch</Link></th>
+            <td style={porchTableCellStyle}>Define the roof, screen panels, doors, flooring and railing details as one clear porch scope.</td>
+          </tr>
+          <tr>
+            <th scope="row" style={porchTableCellStyle}><Link href="/three-season-room-northern-virginia">Window enclosure</Link></th>
+            <td style={porchTableCellStyle}>Scope the window system, openings and compatible roof or floor work separately from a screened porch.</td>
+          </tr>
+        </tbody>
+      </table>
+      <h3>What Your Written Estimate Should Identify</h3>
+      <ul>
+        <li><strong>Retained structure:</strong> what can remain after assessment and any included repairs or supports.</li>
+        <li><strong>Roof and drainage:</strong> roof shape, house connection, flashing and water handling.</li>
+        <li><strong>Enclosure:</strong> open sides, screens and doors, or a separately scoped window system.</li>
+        <li><strong>Finishes and stairs:</strong> flooring, trim, railings, landings and stair work.</li>
+        <li><strong>Utilities:</strong> requested lighting, fan or electrical work and any exclusions.</li>
+        <li><strong>Review:</strong> property jurisdiction, drawings, permit process and HOA steps.</li>
+      </ul>
+      <h3>Example {city} Project Brief</h3>
+      <p>{projectExample}</p>
+    </div>
+  );
+}
+
+
+function isAshburnRepair(city, service) {
+  return service.path === 'deck-repair' && city.citySlug === 'ashburn';
+}
+
 function cityIntro(city, service) {
+  if (isAshburnRepair(city, service)) return `What changed on your Ashburn deck? Tell us if a railing moves, a stair feels uneven, or boards are wearing out. We’ll look at the affected area and the structure beneath it before recommending a repair, resurfacing, or replacement.`;
+  if (service.path === 'screened-porches' && PORCH_FOCUS_CITIES.has(city.citySlug)) {
+    return `Plan a screened porch in ${city.city}, VA with Loudoun Decks. Compare screened and three-season room options, then define the structure, roof connection and review requirements in a written estimate.`;
+  }
   const profile = buildCityProfile(city);
   return `${city.city} homeowners planning ${service.intro} need a contractor who understands ${profile.context}. Loudoun Decks designs and builds around ${profile.homeStyle}, with ${profile.permit} handled before crews arrive.`;
 }
@@ -58,8 +109,11 @@ function buildFaqs(city, service) {
   const profile = buildCityProfile(city);
   const buyerFaq = localServiceBuyerFaqs[`/${service.path}/${city.citySlug}`];
   return [
-    ...(buyerFaq ? [{ q: buyerFaq.q, a: buyerFaq.a }] : []),
-    {
+    ...(buyerFaq ? [{ q: buyerFaq.q, a: buyerFaq.a, sources: buyerFaq.sources, dateModified: buyerFaq.dateModified }] : []),
+    isAshburnRepair(city, service) ? {
+      q: `What deck repairs do you handle in Ashburn?`,
+      a: `We repair stairs, railings, deck boards, and ledger connections. When you request an estimate, tell us where you noticed the issue and when it started. Existing photos are helpful if you have them.`,
+    } : {
       q: `Do you build ${service.label.toLowerCase()} in ${city.city}, VA?`,
       a: `Yes. Loudoun Decks serves ${city.city} and nearby ${city.county} communities with ${service.intro}. We review the property, confirm permit and HOA requirements, and prepare a written scope before construction.`,
     },
@@ -82,7 +136,7 @@ function buildQuickAnswers(city, service) {
   const profile = buildCityProfile(city);
   return [
     {
-      q: `How much does ${service.label.toLowerCase()} cost in ${city.city}?`,
+      q: `What affects the cost of ${service.label.toLowerCase()} in ${city.city}?`,
       a: `Loudoun Decks does not publish a fixed price for ${service.label.toLowerCase()} in ${city.city}. Size, elevation, materials, demolition, structure, stairs, railings, and permit review change the total. Request a written estimate for the project.`,
     },
     {
@@ -191,6 +245,8 @@ export default function LocalServicePage({ city, serviceKey }) {
   const service = servicePageTypes[serviceKey];
   const profile = buildCityProfile(city);
   const path = `/${service.path}/${city.citySlug}`;
+  const writtenPorchEstimate = WRITTEN_PORCH_ESTIMATE_PATHS.has(path);
+  const buyerFaq = localServiceBuyerFaqs[path];
   const { faqs, schemas } = schemaForPage({ city, service, path });
   const quickAnswers = buildQuickAnswers(city, service);
   const nearbyCities = profile.neighborhoods.slice(0, 4);
@@ -256,7 +312,7 @@ export default function LocalServicePage({ city, serviceKey }) {
             <TrackedLink href="/get-estimate" ctaLocation={`${service.path}_${city.citySlug}_hero`} ctaLabel="Request a Written Estimate" pageContext={pageContext} className={styles.primaryCta}>
               Request a Written Estimate
             </TrackedLink>
-            <CallLink className={styles.secondaryCta} ctaLocation={`${service.path}_${city.citySlug}_hero_phone`} pageContext={pageContext}>Call {city.city} Team</CallLink>
+            <CallLink className={styles.secondaryCta} ctaLocation={`${service.path}_${city.citySlug}_hero_phone`} pageContext={pageContext}>Call Loudoun Decks</CallLink>
           </div>
         </div>
         <div className={styles.heroImageWrap}>
@@ -290,6 +346,34 @@ export default function LocalServicePage({ city, serviceKey }) {
         </div>
       </section>
 
+      {serviceKey === 'screened-porches' && PORCH_FOCUS_CITIES.has(city.citySlug) && (
+        <section className={styles.answerSection} aria-label="Screened porch estimate planning">
+          <div className={styles.sectionHeader}>
+            <p className={styles.kicker}>Before Your Estimate</p>
+            <h2>Plan Your {city.city} Screened Porch Scope</h2>
+            <p>Loudoun Decks is based in Centreville and serves {city.city}. Start with the decisions that shape your written estimate.</p>
+          </div>
+          <div className={styles.answerGrid}>
+            <article className={styles.answerCard}>
+              <h3>Choose the type of room</h3>
+              <p>Tell us whether you want an open screened porch or window enclosure options for a three-season room. Include how you plan to use the space and which seasons matter most.</p>
+              <Link href="/three-season-room-northern-virginia">Compare three-season room options</Link>
+            </article>
+            <article className={styles.answerCard}>
+              <h3>Assess the existing deck</h3>
+              <p>If you want to cover an existing deck, send photos of the framing, posts and house connection, plus any original plans. Reusing the structure needs an assessment; photographs alone do not confirm that it can support a roof.</p>
+              <Link href="/services/deck-inspection">Plan a deck assessment</Link>
+            </article>
+            <article className={styles.answerCard}>
+              <h3>Prepare the project details</h3>
+              <p>Have your project city, rough dimensions, roof preferences and HOA documents ready. The written scope should identify included work, exclusions and the review steps that apply to your address.</p>
+              <TrackedLink href="#local-service-inquiry" ctaLocation={`${service.path}_${city.citySlug}_planning`} ctaLabel="Start a screened porch inquiry" pageContext={pageContext}>Start a screened porch inquiry</TrackedLink>
+            </article>
+          </div>
+          {writtenPorchEstimate && <PorchEstimateComparison city={city.city} projectExample={buyerFaq.projectExample} />}
+        </section>
+      )}
+
       <section className={styles.cityServiceNav} aria-label={`Compare Loudoun Decks services in ${city.city}`}>
         <div className={styles.sectionHeader}>
           <p className={styles.kicker}>More {city.city} Services</p>
@@ -310,13 +394,32 @@ export default function LocalServicePage({ city, serviceKey }) {
       <section className={styles.contentBand}>
         <div className={styles.contentGrid}>
           <article>
-            <h2>{city.city} {service.titleNoun}: Local Planning That Prevents Expensive Rework</h2>
-            <p>
-              A strong {service.label.toLowerCase()} project in {city.city} starts before the first footing or base excavation. We look at access, drainage, sun exposure, existing elevations, stair placement, door thresholds, property lines, and how the new space will connect to daily life inside the home.
-            </p>
-            <p>
-              In {city.county}, the small details matter: permit notes, railing height, footing depth, ledger flashing, HOA color rules, stormwater patterns, and inspection expectations. Loudoun Decks builds these items into the design package so the finished project feels polished and passes review cleanly.
-            </p>
+            {path === '/screened-porches/leesburg' ? (
+              <>
+                <h2>Where should the screened porch end and the open deck begin?</h2>
+                <p>Start with the door you use most. Picture carrying dinner outside, walking to the yard, and opening the screen door with chairs pulled back from the table. Those routes help determine the size of the screened area and where the stairs belong.</p>
+                <p>If you want to keep part of an existing deck open, tell us which section gets the most use. We’ll review how the proposed roof meets the house and where rainwater would drain before recommending a layout.</p>
+              </>
+            ) : (
+              <>
+                {isAshburnRepair(city, service) ? (
+                  <>
+                    <h2>Can the existing deck frame stay?</h2>
+                    <p>A worn surface and a damaged frame call for different work. For a loose railing, we check how the posts connect to the framing. For worn boards, we assess the joists and supports before discussing resurfacing. Ask us to identify what can stay and what needs replacement in your written estimate.</p>
+                  </>
+                ) : (
+                  <>
+                    <h2>{city.city} {service.titleNoun}: Local Planning That Prevents Expensive Rework</h2>
+                    <p>
+                      A strong {service.label.toLowerCase()} project in {city.city} starts before the first footing or base excavation. We look at access, drainage, sun exposure, existing elevations, stair placement, door thresholds, property lines, and how the new space will connect to daily life inside the home.
+                    </p>
+                  </>
+                )}
+                <p>
+                  In {city.county}, the small details matter: permit notes, railing height, footing depth, ledger flashing, HOA color rules, stormwater patterns, and inspection expectations. Loudoun Decks builds these items into the design package so the finished project feels polished and passes review cleanly.
+                </p>
+              </>
+            )}
             <p>
               For {city.city} addresses near {proofAreas.join(', ')}, we plan the scope around the way the property is actually used: sun exposure, privacy, stair traffic, furniture zones, maintenance expectations, and the level of finish the neighborhood supports.
             </p>
@@ -425,6 +528,12 @@ export default function LocalServicePage({ city, serviceKey }) {
             <article key={faq.q} className={styles.faqCard}>
               <h3>{faq.q}</h3>
               <p>{faq.a}</p>
+              {writtenPorchEstimate && faq.dateModified && (
+                <p>Planning guidance updated: <time dateTime={faq.dateModified}>{faq.dateModified}</time></p>
+              )}
+              {faq.sources?.map((source) => (
+                <p key={source.href}><a href={source.href} target="_blank" rel="noopener noreferrer">{source.label}</a></p>
+              ))}
             </article>
           ))}
         </div>
@@ -436,8 +545,8 @@ export default function LocalServicePage({ city, serviceKey }) {
           <p>Send a few details and we will respond with the right next step for your address, scope, and review requirements.</p>
         </div>
         <div className={styles.ctaRow}>
-          <TrackedLink href="/get-estimate" ctaLocation={`${service.path}_${city.citySlug}_final`} ctaLabel="Get Free Estimate" pageContext={pageContext} className={styles.primaryCta}>
-            Get Free Estimate
+          <TrackedLink href="/get-estimate" ctaLocation={`${service.path}_${city.citySlug}_final`} ctaLabel={writtenPorchEstimate ? 'Request a Written Estimate' : 'Get Free Estimate'} pageContext={pageContext} className={styles.primaryCta}>
+            {writtenPorchEstimate ? 'Request a Written Estimate →' : 'Get Free Estimate'}
           </TrackedLink>
           <TrackedLink href="mailto:office@ldndecks.com" ctaLocation={`${service.path}_${city.citySlug}_email`} ctaLabel="Email Office" pageContext={pageContext} className={styles.secondaryCta}>
             Email Office
@@ -454,9 +563,16 @@ export default function LocalServicePage({ city, serviceKey }) {
         </CallLink>
       </div>
 
-      <NamedAuthor context={`${service.label} in ${city.city}, ${city.county}`} lastUpdated="2026-06-01" />
+      <NamedAuthor context={`${service.label} in ${city.city}, ${city.county}`} {...(writtenPorchEstimate ? {} : { lastUpdated: '2026-06-01' })} />
       <RelatedGuides currentPath={path} />
-      <ContactHome pageContext={pageContext} />
+      <ContactHome
+        formId="local-service-inquiry"
+        pageContext={pageContext}
+        {...(writtenPorchEstimate ? {
+          submitLabel: 'Request a Written Estimate →',
+          messagePlaceholder: `Tell us about your ${city.city} porch: rough size, existing deck, roof/screens, stairs, utilities and HOA details.`,
+        } : {})}
+      />
     </main>
   );
 }

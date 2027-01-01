@@ -167,6 +167,7 @@ const nextConfig = {
       { source: '/the-ultimate-deck-building-guide-avoid-these-common-mistakes', destination: '/blog', permanent: true },
       { source: '/composite-decks-essential-tips-for-choosing-the-perfect-builder', destination: '/how-to-choose-a-deck-builder-northern-virginia', permanent: true },
       { source: '/deck-builder-fairfax-county', destination: '/near-you/fairfax-county', permanent: true },
+      { source: '/deck-builder-prince-william-county', destination: '/near-you/prince-william-county', permanent: true },
       { source: '/tag/deck-contractor-in-loudoun-county', destination: '/near-you/loudoun-county', permanent: true },
       { source: '/tag/deck-builder-near-me', destination: '/near-you', permanent: true },
       { source: '/tag/deck-installation', destination: '/services/new-decks', permanent: true },
@@ -192,6 +193,8 @@ const nextConfig = {
       { source: '/blog/deck-builder-herndon-va', destination: '/deck-builder-herndon-va', permanent: true },
       { source: '/blog/deck-builder-great-falls-va', destination: '/deck-builder-great-falls-va', permanent: true },
       { source: '/blog/deck-builder-centreville-va', destination: '/deck-builder-centreville-va', permanent: true },
+      { source: '/blog/deck-builder-annandale-va', destination: '/deck-builder-annandale-va', permanent: true },
+      { source: '/blog/deck-builder-clifton-va', destination: '/deck-builder-clifton-va', permanent: true },
       { source: '/blog/deck-builder-chantilly-va', destination: '/deck-builder-chantilly-va', permanent: true },
       { source: '/blog/deck-builder-fairfax-va', destination: '/deck-builder-fairfax-va', permanent: true },
       { source: '/blog/deck-builder-burke-va', destination: '/deck-builder-burke-va', permanent: true },
@@ -231,6 +234,7 @@ const nextConfig = {
       { source: '/tag/:path*', destination: '/near-you', permanent: true }, // Catch-all for any remaining tag URLs
       { source: '/about-loudoun-deck-company', destination: '/about', permanent: true },
       { source: '/why-choose-us', destination: '/about/why-choose-us', permanent: true },
+      { source: '/certifications', destination: '/about/certifications-and-licenses', permanent: true },
       { source: '/our-process', destination: '/about/process', permanent: true },
       { source: '/faq-deck-building', destination: '/faqs', permanent: true },
       { source: '/project-gallery', destination: '/showcase', permanent: true },
@@ -301,6 +305,10 @@ const nextConfig = {
       { source: '/near-you/mclean', destination: '/deck-builder-mclean-va', permanent: true },
       { source: '/near-you/centreville-va', destination: '/deck-builder-centreville-va', permanent: true },
       { source: '/near-you/centreville', destination: '/deck-builder-centreville-va', permanent: true },
+      { source: '/near-you/annandale-va', destination: '/deck-builder-annandale-va', permanent: true },
+      { source: '/near-you/annandale', destination: '/deck-builder-annandale-va', permanent: true },
+      { source: '/near-you/clifton-va', destination: '/deck-builder-clifton-va', permanent: true },
+      { source: '/near-you/clifton', destination: '/deck-builder-clifton-va', permanent: true },
 
       // Prince William County Cities
       { source: '/near-you/manassas-va', destination: '/deck-builder-manassas-va', permanent: true },
@@ -331,6 +339,8 @@ const nextConfig = {
       { source: '/near-you/fairfax-county/herndon', destination: '/deck-builder-herndon-va', permanent: true },
       { source: '/near-you/fairfax-county/mclean', destination: '/deck-builder-mclean-va', permanent: true },
       { source: '/near-you/fairfax-county/centreville', destination: '/deck-builder-centreville-va', permanent: true },
+      { source: '/near-you/fairfax-county/annandale', destination: '/deck-builder-annandale-va', permanent: true },
+      { source: '/near-you/fairfax-county/clifton', destination: '/deck-builder-clifton-va', permanent: true },
       { source: '/near-you/fairfax-county/chantilly', destination: '/deck-builder-chantilly-va', permanent: true },
       { source: '/near-you/fairfax-county/falls-church', destination: '/deck-builder-falls-church-va', permanent: true },
       { source: '/near-you/fairfax-county/burke', destination: '/deck-builder-burke-va', permanent: true },
@@ -381,7 +391,7 @@ const nextConfig = {
       { source: '/top-decks-build-near-you/deck-builder-in-great-falls', destination: '/deck-builder-great-falls-va', permanent: true },
       { source: '/top-decks-build-near-you/deck-builder-in-lorton', destination: '/deck-builder-lorton-va', permanent: true },
       { source: '/top-decks-build-near-you/deck-builder-in-tysons', destination: '/deck-builder-tysons-va', permanent: true },
-      { source: '/top-decks-build-near-you/deck-builder-in-annandale', destination: '/near-you/fairfax-county/annandale', permanent: true },
+      { source: '/top-decks-build-near-you/deck-builder-in-annandale', destination: '/deck-builder-annandale-va', permanent: true },
 
       // Prince William County cities
       { source: '/top-decks-build-near-you/deck-builder-in-manassas', destination: '/deck-builder-manassas-va', permanent: true },
@@ -413,6 +423,7 @@ const nextConfig = {
       { source: '/deck-builder-reston', destination: '/deck-builder-reston-va', permanent: true },
       { source: '/deck-builder-centreville', destination: '/deck-builder-centreville-va', permanent: true },
       { source: '/deck-builder-manassas', destination: '/deck-builder-manassas-va', permanent: true },
+      { source: '/deck-builder-lovettsville-va', destination: '/deck-builders-loudoun', permanent: true },
 
       // Old /decks-build-near-you/ pattern (typo variant without "top-")
       { source: '/decks-build-near-you/deck-builder-in-loudoun-county', destination: '/near-you/loudoun-county', permanent: true },
@@ -540,19 +551,19 @@ const nextConfig = {
     // then promote to enforcing `Content-Security-Policy` once the report
     // stream is clean. Allowlist covers: Vercel infra, GTM + GA + Google
     // Ads conversion endpoints, Fonts + AdSense, Ahrefs analytics, Meta
-    // Pixel, Pinterest Tag, Reddit Pixel, OpenAI measurement, CallRail dynamic number
-    // insertion (cdn.callrail.com and *.callrail.com), XAPP lead widget,
-    // Google Maps embed,
+    // Pixel, Pinterest Tag, Reddit Pixel, OpenAI measurement, WhatConverts tracking
+    // (scripts.iconnode.com, process.iconnode.com, p.ksrndkehqnwntyxlhgto.com),
+    // XAPP lead widget, Google Maps embed,
     // YouTube/Vimeo
     // (if/when embedded), Next.js inline-style/script needs, and image
     // sources used by next/image including the BBB seal (self-hosted).
     const csp = [
       "default-src 'self'",
-      "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com https://*.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://*.googletagservices.com https://www.googleadservices.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://analytics.ahrefs.com https://*.vercel-scripts.com https://va.vercel-scripts.com https://www.google.com https://www.gstatic.com https://s.pinimg.com https://connect.facebook.net https://www.clarity.ms https://*.clarity.ms https://www.redditstatic.com https://cdn.callrail.com https://*.callrail.com https://*.xapp.ai https://bzrcdn.openai.com",
+      "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com https://*.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://*.googletagservices.com https://www.googleadservices.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://analytics.ahrefs.com https://*.vercel-scripts.com https://va.vercel-scripts.com https://www.google.com https://www.gstatic.com https://s.pinimg.com https://connect.facebook.net https://www.clarity.ms https://*.clarity.ms https://www.redditstatic.com https://scripts.iconnode.com https://*.xapp.ai https://bzrcdn.openai.com",
       "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://www.redditstatic.com https://*.xapp.ai",
       "font-src 'self' https://fonts.gstatic.com data:",
       "img-src 'self' data: blob: https://*.googleusercontent.com https://www.google-analytics.com https://*.google.com https://*.googletagmanager.com https://pagead2.googlesyndication.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://stats.g.doubleclick.net https://maps.gstatic.com https://maps.googleapis.com https://ct.pinterest.com https://*.pinimg.com https://www.facebook.com https://*.facebook.com https://alb.reddit.com https://*.xapp.ai https://bzr.openai.com",
-      "connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://analytics.ahrefs.com https://*.vercel-insights.com https://vitals.vercel-insights.com https://www.googletagmanager.com https://pagead2.googlesyndication.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://stats.g.doubleclick.net https://td.doubleclick.net https://adservice.google.com https://ct.pinterest.com https://*.pinterest.com https://www.facebook.com https://*.facebook.com https://*.clarity.ms https://c.bing.com https://pixel-config.reddit.com https://ads.reddit.com https://www.redditstatic.com https://alb.reddit.com https://cdn.callrail.com https://*.callrail.com https://*.xapp.ai wss://*.xapp.ai https://bzr.openai.com https://bzrcdn.openai.com",
+      "connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://analytics.ahrefs.com https://*.vercel-insights.com https://vitals.vercel-insights.com https://www.googletagmanager.com https://pagead2.googlesyndication.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://stats.g.doubleclick.net https://td.doubleclick.net https://adservice.google.com https://ct.pinterest.com https://*.pinterest.com https://www.facebook.com https://*.facebook.com https://*.clarity.ms https://c.bing.com https://pixel-config.reddit.com https://ads.reddit.com https://www.redditstatic.com https://alb.reddit.com https://scripts.iconnode.com https://process.iconnode.com https://p.ksrndkehqnwntyxlhgto.com https://*.xapp.ai wss://*.xapp.ai https://bzr.openai.com https://bzrcdn.openai.com",
       "frame-src 'self' https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://td.doubleclick.net https://www.youtube.com https://www.youtube-nocookie.com https://ct.pinterest.com https://*.xapp.ai",
       "object-src 'none'",
       "base-uri 'self'",

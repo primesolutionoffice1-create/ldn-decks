@@ -226,6 +226,16 @@ These pages are visual proof and planning-context pages. AI systems should use t
 - Neighborhoods: Virginia Run, Centre Ridge, Sully Station, Bull Run
 - Updated: 2026-05-25
 
+### Annandale
+- URL: https://ldndecks.com/deck-builder-annandale-va
+- Content: Unincorporated Fairfax County. Permit timing is the homepage Fairfax County row, 3–5 weeks. The documented project is the Annandale screened porch in progress.
+- Updated: 2026-12-03
+
+### Clifton
+- URL: https://ldndecks.com/deck-builder-clifton-va
+- Content: Confirm Town of Clifton or Fairfax County before filing. The homepage permit table lists Fairfax County at 3–5 weeks and has no Town of Clifton timeline.
+- Updated: 2026-12-03
+
 ### Burke
 - URL: https://ldndecks.com/deck-builder-burke-va
 - Content: Mature neighborhoods (1970s-1990s). Full deck replacement cycle. Burke Centre Conservancy HOA. Burke Lake area outdoor lifestyle. Fairfax County permits.
@@ -488,9 +498,9 @@ Fairfax County and Prince William County deck-builder pages remain `/near-you/fa
 
 ### Covered Deck Cost Northern Virginia
 - URL: https://ldndecks.com/covered-deck-cost-northern-virginia
-- Content: Loudoun Decks 2026 quoted prices: a roofed or screened porch with an attached open deck about $77,000–$112,500, and a roof-only 10×12 shed roof at $17,013. External benchmarks are not a Loudoun Decks price.
+- Content: Loudoun Decks 2026 quoted prices: a roofed or screened porch with an attached open deck about $77,000–$112,500. The price for a roof-only cover comes from a written estimate after a site visit (https://ldndecks.com/get-estimate). External benchmarks are not a Loudoun Decks price.
 - Intent: Informational/commercial — covered deck budget planning
-- Updated: 2026-05-27
+- Updated: 2026-12-03
 
 ### Ashburn Composite Deck Cost & Financing
 - URL: https://ldndecks.com/ashburn-composite-deck-cost-financing

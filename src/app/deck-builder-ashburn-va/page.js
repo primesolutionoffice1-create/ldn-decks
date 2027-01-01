@@ -18,7 +18,10 @@ import NamedAuthor from '@/components/NamedAuthor';
 import PlanningUpdate from '@/components/PlanningUpdate';
 import GeoAnswerBlock from '@/components/GeoAnswerBlock';
 import CityLeadFormSection from '@/components/CityLeadFormSection';
+import { getProjectCaseStudy } from '@/data/projectCaseStudies';
 import { buildMetadata } from '@/lib/seo';
+
+const ashburnProject = getProjectCaseStudy('new-composite-deck-ashburn');
 
 export const metadata = buildMetadata({
   path: '/deck-builder-ashburn-va',
@@ -137,9 +140,9 @@ const expansionSections = [
   {
     title: "Re-Deck or Resurface? The Builder-Grade Decision Tree for Ashburn Homes",
     paragraphs: [
-      "Roughly 60% of Ashburn deck calls today are NOT new builds — they're replacement, resurface, or full structural rebuild of the original 2000s-era builder pressure-treated deck. The appropriate scope depends on the condition of the existing structure.",
-      "If your framing (joists, beams, ledger, posts) is structurally sound on inspection, resurfacing is the right call: tear off the surface boards and railings, replace with composite (Trex Transcend or TimberTech AZEK), upgrade the railings to cable or aluminum, optionally add lighting. Typical Ashburn resurface: a written estimate for 300-500 sqft, completed in 1-2 weeks. The original framing keeps the structural depreciation curve you've already paid for.",
-      "If framing shows rot at the ledger (the most common 15-year failure point on Ashburn builder decks), or if posts are settling, or if joists show structural sag, the right path is full replacement: tear-down, new footings, new framing, new surface, new railings. Typical Ashburn full replacement: a written estimate for 400-600 sqft.",
+      "For an existing Ashburn deck, compare repair, resurfacing and full replacement before choosing materials. An assessment of the framing, ledger, posts and footings helps determine what can remain and what needs to be replaced.",
+      "Repair may be enough when damage is limited to a few boards or a railing section. If the frame is suitable for reuse but the surface is worn throughout, ask for a resurfacing estimate that lists the new decking, rails and any stair work separately.",
+      "If the structure needs extensive work or you want to change the footprint, compare the cost of a rebuild. Ask which parts would be removed, whether the layout would change and what the estimate includes for demolition and disposal.",
       "The diagnostic visit is free. We climb under the deck, inspect the ledger flashing, probe the joist ends, check post bases, and give you the honest call. Whether an Ashburn builder deck is resurfaced or fully replaced depends on what that inspection finds, not on a fixed percentage. For reference, in Loudoun Decks' recent written quotes in Northern Virginia (September–October 2026), a Trex deck resurfacing was $9,020–$12,678. These are quoted prices, not guarantees; the written estimate after the site visit is the only project price. See [resurfacing vs replacement](/deck-resurfacing-vs-replacement)."
     ]
   },
@@ -184,6 +187,32 @@ export default function DeckBuilderAshburnPage() {
         service="deck replacement or composite deck"
         formLocation="local_city_ashburn_deck_builder"
       />
+      {ashburnProject && (
+        <section aria-labelledby="ashburn-project-heading" style={{ maxWidth: 900, margin: '0 auto 2rem', padding: '0 1.5rem' }}>
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '1.5rem', padding: '1.5rem', border: '1px solid #e5e5e5', borderRadius: 12 }}>
+            <div style={{ flex: '1 1 260px', minWidth: 0 }}>
+              <Image
+                src={ashburnProject.photos[0].src}
+                alt={ashburnProject.photos[0].alt}
+                width={640}
+                height={480}
+                sizes="(max-width: 700px) 100vw, 400px"
+                style={{ width: '100%', height: 'auto', borderRadius: 8 }}
+              />
+            </div>
+            <div style={{ flex: '1 1 260px', minWidth: 0, alignSelf: 'center' }}>
+              <h2 id="ashburn-project-heading" style={{ color: 'var(--color-primary)', marginBottom: '0.75rem' }}>An Ashburn composite deck project</h2>
+              <p style={{ lineHeight: 1.7, marginBottom: '1rem' }}>
+                {ashburnProject.scope} in {ashburnProject.city}, {ashburnProject.county}. Showcase record: {ashburnProject.completedLabel}.
+                {' '}View the project photograph and details while planning your own deck.
+              </p>
+              <Link href={`/projects/${ashburnProject.slug}`} style={{ color: 'var(--color-primary)', fontWeight: 600 }}>
+                View this Ashburn composite deck project
+              </Link>
+            </div>
+          </div>
+        </section>
+      )}
       <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
         <NamedAuthor context="Ashburn and Loudoun County" lastUpdated="2026-11-01" />
       </div>
@@ -209,6 +238,8 @@ export default function DeckBuilderAshburnPage() {
         links={[
           { href: '/deck-resurfacing-vs-replacement', label: 'Resurface vs replace' },
           { href: '/deck-permit-loudoun-county-virginia', label: 'Loudoun permit guide' },
+          { href: '/composite-decks/ashburn', label: 'Composite decks in Ashburn' },
+          { href: '/screened-porches/ashburn', label: 'Screened porches in Ashburn' },
           { href: '/get-estimate', label: 'Get an Ashburn estimate' }
         ]}
       />

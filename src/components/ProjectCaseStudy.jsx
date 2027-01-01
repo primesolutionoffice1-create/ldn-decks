@@ -17,10 +17,10 @@ export default function ProjectCaseStudy({ project }) {
     <article className={styles.page}>
       <header className={styles.hero}>
         <p className={styles.kicker}>Project case study</p>
-        <h1>{project.title}</h1>
+        <h1>{project.heading ?? project.title}</h1>
         <p className={styles.location}>{project.city}, {project.county}, {project.state}</p>
         <p className={styles.note}>
-          Published from the existing showcase record for this project. This page does not add measurements, a homeowner name, or a quote that the record does not contain.
+          {project.intro ?? 'Published from the existing showcase record for this project. This page does not add measurements, a homeowner name, or a quote that the record does not contain.'}
         </p>
       </header>
 

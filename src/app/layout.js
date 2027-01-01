@@ -82,26 +82,34 @@ export default function RootLayout({ children }) {
         <link rel="dns-prefetch" href="https://connect.facebook.net" />
         <link rel="dns-prefetch" href="https://www.facebook.com" />
         {CLARITY_PROJECT_ID && <link rel="dns-prefetch" href="https://www.clarity.ms" />}
-        <link rel="dns-prefetch" href="https://cdn.callrail.com" />
+        <link rel="dns-prefetch" href="https://scripts.iconnode.com" />
         
+        {process.env.AGENT_SEARCH_ENABLED === 'true' && <link rel="search" type="text/markdown" href="https://ldndecks.com/.well-known/search?q={searchTerms}" title="Loudoun Decks public search" />}
         {/* AI content discovery — llms.txt standard */}
         <link rel="alternate" type="text/plain" href="https://ldndecks.com/llms.txt" title="LLM content index" />
         <link rel="alternate" type="text/plain" href="https://ldndecks.com/llms-full.txt" title="LLM full content" />
         
         {/* Attribution capture — query values stay in page memory until the
             visitor accepts optional tracking. Only then are first-party
-            attribution cookies written for offline conversion matching. */}
+            attribution cookies written for offline conversion matching.
+            Next.js client routing uses history.pushState, which bypasses
+            GTM anchor decoration, so pending click IDs are restored onto
+            same-origin URLs without writing cookies. Copied params are
+            marked with ldn_xp=1 so a later session expiry can discard them. */}
         <Script id="click-id-capture" strategy="beforeInteractive">
-          {`(function(){try{var u=new URL(window.location.href);var keys=['gclid','gbraid','wbraid','fbclid','msclkid','utm_source','utm_medium','utm_campaign','utm_content','utm_term'];window.__ldnFirstLanding=u.origin+u.pathname;var pending={};keys.forEach(function(k){var v=u.searchParams.get(k);if(v){pending[k]=v;}});window.__ldnPendingAttribution=pending;}catch(e){}})();`}
+          {`(function(){try{var keys=['gclid','gbraid','wbraid','fbclid','msclkid','utm_source','utm_medium','utm_campaign','utm_content','utm_term'];var u=new URL(window.location.href);window.__ldnFirstLanding=u.origin+u.pathname;window.__ldnPropagatedAttribution=u.searchParams.get('ldn_xp')==='1';var pending={};keys.forEach(function(k){var v=u.searchParams.get(k);if(v){pending[k]=v;}});window.__ldnPendingAttribution=pending;function decorate(url){if(url==null||url==='')return url;var store=window.__ldnPendingAttribution||{};if(!keys.some(function(k){return store[k];}))return url;var next=new URL(String(url),window.location.href);if(next.origin!==window.location.origin)return url;var changed=false;keys.forEach(function(k){if(store[k]&&!next.searchParams.get(k)){next.searchParams.set(k,store[k]);changed=true;}});if(changed||next.searchParams.get('ldn_xp')==='1'){next.searchParams.set('ldn_xp','1');changed=true;}return changed?next.pathname+next.search+next.hash:url;}var push=history.pushState.bind(history);var replace=history.replaceState.bind(history);history.pushState=function(state,title,url){return push(state,title,decorate(url));};history.replaceState=function(state,title,url){return replace(state,title,decorate(url));};}catch(e){}})();`}
         </Script>
 
         {/* Consent Mode defaults — MUST run before the GTM container script
             so tags fire with explicit consent state from the very first event.
             beforeInteractive guarantees this script executes before any
             afterInteractive / lazyOnload script regardless of network order.
-            Optional tracking stays denied until the visitor accepts the CMP. */}
+            Optional tracking stays denied until the visitor accepts the CMP.
+            url_passthrough asks Google tags to keep gclid/gbraid/wbraid on
+            decorated anchors while ad_storage is denied. Next.js client
+            routing still needs the history passthrough above. */}
         <Script id="gtm-consent-defaults" strategy="beforeInteractive">
-          {`window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} try{var c=localStorage.getItem('ldn_cookie_consent');window.ldnConsentGranted=c==='accepted';}catch(e){window.ldnConsentGranted=false;} gtag('consent','default',{'ad_storage':window.ldnConsentGranted?'granted':'denied','ad_user_data':window.ldnConsentGranted?'granted':'denied','ad_personalization':window.ldnConsentGranted?'granted':'denied','analytics_storage':window.ldnConsentGranted?'granted':'denied'});`}
+          {`window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} try{var c=localStorage.getItem('ldn_cookie_consent');window.ldnConsentGranted=c==='accepted';}catch(e){window.ldnConsentGranted=false;} gtag('consent','default',{'ad_storage':window.ldnConsentGranted?'granted':'denied','ad_user_data':window.ldnConsentGranted?'granted':'denied','ad_personalization':window.ldnConsentGranted?'granted':'denied','analytics_storage':window.ldnConsentGranted?'granted':'denied'}); gtag('set','url_passthrough',true);`}
         </Script>
 
         {/* Google Tag Manager — afterInteractive (not lazyOnload) so the
@@ -186,19 +194,15 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <ConsentBanner />
         </ContactProvider>
         <XappChatWidget />
-        {/* CallRail dynamic number insertion. CallRail requires the swap
-            tag on every page, immediately before </body>. next/script
-            afterInteractive runs after hydration, then this loader appends
-            swap.js to document.body. The snippet sets visitor cookies and
-            reports sessions, so it uses the same optional-tracking gate as
-            Meta, Pinterest, and Clarity: window.ldnConsentGranted is set
-            before GTM, and ldn:consent-accepted fires when the visitor
-            accepts. */}
+        {/* WhatConverts profile 180908. Same optional-tracking gate as
+            Meta: window.ldnConsentGranted is set from
+            localStorage ldn_cookie_consent === 'accepted' before GTM, and
+            ldn:consent-accepted loads the script when the visitor accepts. */}
         <Script
-          id="callrail-swap"
+          id="whatconverts-tracking"
           strategy="afterInteractive"
           dangerouslySetInnerHTML={{
-            __html: `function ldnLoadCallRail(){if(window.__ldnCallRailLoaded||!window.ldnConsentGranted)return;window.__ldnCallRailLoaded=true;var s=document.createElement("script");s.type="text/javascript";s.src="https://cdn.callrail.com/companies/651128722/18c17fb63aefc9b12216/12/swap.js";s.async=false;document.body.appendChild(s);}ldnLoadCallRail();window.addEventListener("ldn:consent-accepted",ldnLoadCallRail);`,
+            __html: `function ldnLoadWhatConverts(){if(window.__ldnWhatConvertsLoaded||!window.ldnConsentGranted)return;window.__ldnWhatConvertsLoaded=true;var s=document.createElement("script");s.type="text/javascript";s.src="https://scripts.iconnode.com/180908.js";s.async=true;document.body.appendChild(s);}ldnLoadWhatConverts();window.addEventListener("ldn:consent-accepted",ldnLoadWhatConverts);`,
           }}
         />
       </body>

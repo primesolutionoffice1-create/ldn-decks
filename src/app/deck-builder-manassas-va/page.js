@@ -122,6 +122,10 @@ export default function ManassasDeckBuilderPage() {
         service="deck replacement, composite deck, or historic-area deck"
       />
 
+      <p style={{ textAlign: 'center', padding: '1rem', margin: 0 }}>
+        <Link href="/showcase/deck-construction-manassas" style={{ color: 'var(--color-primary)', fontWeight: 600, textDecoration: 'underline' }}>See a deck project in Manassas</Link>
+      </p>
+
       <article style={{ padding: '3rem 0' }}>
         <div style={{ maxWidth: 900, margin: '0 auto', padding: '0 1.5rem' }}>
 

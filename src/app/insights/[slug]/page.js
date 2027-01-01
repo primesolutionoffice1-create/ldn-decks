@@ -36,6 +36,18 @@ const SECOND_STORY_SLUG = 'second-story-deck-builder-northern-virginia';
 const SECOND_STORY_MODIFIED = '2026-11-27';
 const SECOND_STORY_UPDATED_LABEL = 'Updated November 27, 2026';
 const ASHBURN_HOA_INSIGHT_SLUG = 'ashburn-hoa-deck-approval-steps-before-you-build';
+// Local editorial navigation is independent of the upstream Soro article body.
+const RESURFACING_CONTEXT = {
+  'deck-resurfacing-vs-replacement-decisions': {
+    before: 'Before reusing an existing frame, ask your builder what can stay, what needs repair, and whether the structure suits the selected decking. Use our ',
+    after: ' to compare the two paths, then request an evaluation of your deck.',
+  },
+  [COMPARISON_SLUG]: {
+    before: 'Planning a rebuild? This article explains the scope decisions to resolve before demolition. For the initial choice between retaining the frame and rebuilding, start with our ',
+    after: '.',
+  },
+};
+const RESURFACING_GUIDE_LABEL = 'deck resurfacing versus replacement decision guide';
 
 function insightModified(slug) {
   if (slug === COMPARISON_SLUG) return COMPARISON_MODIFIED;
@@ -93,6 +105,10 @@ export async function generateMetadata({ params }) {
 
 function buildInsightArticleSchema(article) {
   const articleUrl = `${BUSINESS.url}${SECTION_PATH}/${article.slug}`;
+  const context = RESURFACING_CONTEXT[article.slug];
+  const contextWordCount = context
+    ? `${context.before}${RESURFACING_GUIDE_LABEL}${context.after}`.trim().split(/\s+/).length
+    : 0;
 
   return {
     '@context': 'https://schema.org',
@@ -127,7 +143,7 @@ function buildInsightArticleSchema(article) {
       { '@type': 'Thing', name: 'Northern Virginia deck construction' },
     ],
     keywords: article.categories,
-    wordCount: article.wordCount,
+    wordCount: article.wordCount + contextWordCount,
     isAccessibleForFree: true,
     inLanguage: 'en-US',
     speakable: {
@@ -177,6 +193,7 @@ export default async function InsightArticlePage({ params }) {
   const isCostDrivers = article.slug === COST_DRIVERS_SLUG;
   const isSecondStory = article.slug === SECOND_STORY_SLUG;
   const isAshburnHoaInsight = article.slug === ASHBURN_HOA_INSIGHT_SLUG;
+  const resurfacingContext = RESURFACING_CONTEXT[article.slug];
   const modified = insightModified(article.slug);
   const updatedLabel = insightUpdatedLabel(article.slug);
   const showLead = !isComparison && Boolean(leadText) && !bodyText.startsWith(leadText);
@@ -254,6 +271,14 @@ export default async function InsightArticlePage({ params }) {
 
             {showLead && (
               <p className={blogStyles.leadParagraph} data-speakable>{leadText}</p>
+            )}
+
+            {resurfacingContext && (
+              <p className={styles.servicePointer}>
+                {resurfacingContext.before}
+                <Link href="/deck-resurfacing-vs-replacement">{RESURFACING_GUIDE_LABEL}</Link>
+                {resurfacingContext.after}
+              </p>
             )}
 
             {isAshburnHoaInsight && (

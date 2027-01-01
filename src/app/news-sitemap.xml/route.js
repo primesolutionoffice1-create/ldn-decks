@@ -1,24 +1,17 @@
 import { blogPosts } from '@/lib/blogData';
 import { SITE_URL } from '@/lib/seo';
 
-// Google News Sitemap helps blog posts get indexed faster and appear in Google News
+// Include only articles originally published within the past two days.
 // https://developers.google.com/search/docs/crawling-indexing/sitemaps/news-sitemap
 
 export async function GET() {
-  // Google News requires posts within 2 days. Older posts cause sitemap rejection.
+  // An empty news sitemap is expected when no articles are recent enough.
   const TWO_DAYS_MS = 2 * 24 * 60 * 60 * 1000;
   const now = Date.now();
   const withDates = blogPosts
     .map(post => ({ post, date: new Date(post.date) }))
     .filter(({ date }) => !isNaN(date.getTime()));
-  const fresh = withDates.filter(({ date }) => now - date.getTime() <= TWO_DAYS_MS);
-  // Google News only features posts under 2 days old, but an EMPTY urlset makes
-  // Search Console report "Missing XML tag" (no <url> element). When nothing is
-  // fresh, fall back to the single most recent post with its real date: the XML
-  // stays valid, Google simply skips the stale entry for the News surface.
-  const selected = fresh.length
-    ? fresh
-    : withDates.sort((a, b) => b.date - a.date).slice(0, 1);
+  const selected = withDates.filter(({ date }) => now - date.getTime() <= TWO_DAYS_MS);
   const entries = selected
     .map(({ post, date }) => {
       const isoDate = date.toISOString();
